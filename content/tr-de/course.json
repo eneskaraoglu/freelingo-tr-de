@@ -11,7 +11,8 @@
       "cefr": "preA1",
       "title": "Başlangıç",
       "unitFiles": [
-        "u01.json"
+        "u01.json",
+        "u02.json"
       ]
     }
   ]

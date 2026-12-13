@@ -1,0 +1,1787 @@
+{
+  "id": "tr-de.u02",
+  "sectionId": "tr-de.s1",
+  "order": 2,
+  "title": "Woher kommst du?",
+  "canDo": "Nereden geldiğimi, nerede yaşadığımı ve hangi dilleri konuştuğumu söyleyebilirim.",
+  "guidebook": "## Ben … -im: sein\n\nTürkçede \"Ben Ali'yim\" deriz; \"olmak\" kelimenin sonuna ek olarak gelir. Almancada **sein** (olmak) ayrı bir fiildir ve her zaman yazılır:\n\n- **ich bin** = ben …-im: *Ich bin Ali.*\n- **du bist** = sen …-sin: *Du bist Anna.*\n- **er / sie ist** = o …-dir: *Er ist hier.*\n- **wir sind** = biz …-iz\n- **ihr seid** = siz …-siniz (arkadaşlar)\n- **sie / Sie sind** = onlar …-ler / siz …-siniz (resmî)\n\n## Nereden? Nerede?\n\n- **Woher kommst du?** = Nerelisin? (Nereden geliyorsun?)\n- **Ich komme aus Deutschland.** = Almanya'dan geliyorum.\n- Türkiye artikelle söylenir: **aus der Türkei**, **in der Türkei**.\n- **Wo wohnst du?** = Nerede oturuyorsun?\n- **Ich wohne in Berlin.** = Berlin'de oturuyorum.\n\nTürkçedeki -den / -de ekleri Almancada kelimenin önüne gelen ayrı kelimelerdir: **aus** = -den, **in** = -de.\n\n## Fiilin sonu kişiye göre değişir\n\nTürkçedeki kişi ekleri gibi, Almanca fiilin sonu da kişiye göre değişir:\n\n- ich komm**e**, du komm**st**, er komm**t**, wir komm**en**, ihr komm**t**, sie komm**en**\n\nBazı fiillerde du ve er/sie için sesli harf de değişir: ich **spreche**, du **sprichst**, er **spricht**.\n\n## Dil konuşmak\n\n- **Ich spreche Türkisch und ein bisschen Deutsch.** = Türkçe ve biraz Almanca konuşuyorum.\n- Dil adları büyük harfle yazılır: **Deutsch**, **Türkisch**, **Englisch**.\n\n## du ve Sie\n\n- **du**: arkadaş, aile, çocuk. *Wie geht es dir?* = Nasılsın?\n- **Sie**: tanımadığın yetişkinler, iş yeri. *Wie geht es Ihnen?* = Nasılsınız?\n- Cevap: **Mir geht es gut.** = İyiyim. **nicht** ile olumsuz: *Mir geht es nicht gut.*\n\n## Okunuş\n\n- **sp** ve **st** kelime başında \"şp\", \"şt\" okunur: **sp**rechen = \"şprehın\"\n- **ch** \"ich\" kelimesindeki gibi yumuşak bir \"h\": spre**ch**en\n- **w** \"v\" okunur: **w**o, **w**ohnen, **w**er\n- **eu** \"oy\" okunur: **Deu**tsch = \"doyç\"",
+  "lessons": [
+    {
+      "id": "tr-de.u02.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": [
+        "item.sein",
+        "item.wer",
+        "item.er",
+        "item.sie",
+        "item.hier",
+        "item.auch"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u02.l01.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.wer"
+          ],
+          "targetItemIds": [
+            "item.wer"
+          ],
+          "direction": "toSource",
+          "prompt": "wer",
+          "choices": [
+            "kim",
+            "nerede",
+            "nasıl"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u02.l01.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.er"
+          ],
+          "targetItemIds": [
+            "item.er"
+          ],
+          "direction": "toSource",
+          "prompt": "er",
+          "choices": [
+            "o (erkek)",
+            "ben",
+            "sen"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u02.l01.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.sie"
+          ],
+          "targetItemIds": [
+            "item.sie"
+          ],
+          "direction": "toTarget",
+          "prompt": "o (kadın)",
+          "choices": [
+            "sie",
+            "er",
+            "du"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u02.l01.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.wer",
+            "item.er",
+            "item.hier",
+            "item.auch"
+          ],
+          "targetItemIds": [
+            "item.wer",
+            "item.er",
+            "item.hier",
+            "item.auch"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.wer",
+              "target": "wer",
+              "source": "kim"
+            },
+            {
+              "itemId": "item.er",
+              "target": "er",
+              "source": "o (erkek)"
+            },
+            {
+              "itemId": "item.hier",
+              "target": "hier",
+              "source": "burada"
+            },
+            {
+              "itemId": "item.auch",
+              "target": "auch",
+              "source": "de / da"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u02.l01.e05",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.sein"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich bin Anna.",
+          "choices": [
+            "Ben Anna'yım.",
+            "Sen Anna'sın.",
+            "O, Anna."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u02.l01.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.sein"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "sentence": "Ich ___ Ali.",
+          "translation": "Ben Ali'yim.",
+          "choices": [
+            "bin",
+            "bist",
+            "ist"
+          ],
+          "answers": [
+            "bin"
+          ],
+          "note": "ich → bin, du → bist, er/sie → ist."
+        },
+        {
+          "id": "tr-de.u02.l01.e07",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.sein"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "sentence": "Du ___ Anna.",
+          "translation": "Sen Anna'sın.",
+          "choices": [
+            "bist",
+            "bin",
+            "ist"
+          ],
+          "answers": [
+            "bist"
+          ]
+        },
+        {
+          "id": "tr-de.u02.l01.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.wer",
+            "item.er",
+            "item.sie"
+          ],
+          "targetItemIds": [
+            "item.wer"
+          ],
+          "direction": "toTarget",
+          "prompt": "Kim o? O, Tom.",
+          "answer": "Wer ist er? Er ist Tom.",
+          "distractors": [
+            "bin",
+            "sie"
+          ]
+        },
+        {
+          "id": "tr-de.u02.l01.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.hier",
+            "item.auch",
+            "item.du"
+          ],
+          "targetItemIds": [
+            "item.auch"
+          ],
+          "direction": "toTarget",
+          "prompt": "Ben de buradayım.",
+          "answer": "Ich bin auch hier.",
+          "distractors": [
+            "du",
+            "ist"
+          ]
+        },
+        {
+          "id": "tr-de.u02.l01.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.sie",
+            "item.hier",
+            "item.er"
+          ],
+          "targetItemIds": [
+            "item.sie"
+          ],
+          "answer": "Sie ist hier.",
+          "distractors": [
+            "er",
+            "bin"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u02.l01.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.du",
+            "item.sein",
+            "item.wer"
+          ],
+          "targetItemIds": [
+            "item.wer"
+          ],
+          "direction": "toTarget",
+          "prompt": "Sen kimsin?",
+          "answers": [
+            "Wer bist du?"
+          ]
+        },
+        {
+          "id": "tr-de.u02.l01.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.er",
+            "item.hier",
+            "item.auch"
+          ],
+          "targetItemIds": [
+            "item.auch"
+          ],
+          "direction": "toSource",
+          "prompt": "Er ist auch hier.",
+          "answers": [
+            "O da burada.",
+            "O da burda."
+          ]
+        },
+        {
+          "id": "tr-de.u02.l01.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.hallo",
+            "item.ich",
+            "item.du",
+            "item.sein",
+            "item.wer"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "text": "Hallo, ich bin Anna. Wer bist du?",
+          "translation": "Merhaba, ben Anna. Sen kimsin?"
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u02.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": [
+        "item.kommen",
+        "item.woher",
+        "item.aus",
+        "item.deutschland",
+        "item.tuerkei",
+        "item.wir"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u02.l02.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.woher"
+          ],
+          "targetItemIds": [
+            "item.woher"
+          ],
+          "direction": "toSource",
+          "prompt": "woher",
+          "choices": [
+            "nereden",
+            "kim",
+            "nerede"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u02.l02.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.wir"
+          ],
+          "targetItemIds": [
+            "item.wir"
+          ],
+          "direction": "toTarget",
+          "prompt": "biz",
+          "choices": [
+            "wir",
+            "er",
+            "sie"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u02.l02.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.deutschland"
+          ],
+          "targetItemIds": [
+            "item.deutschland"
+          ],
+          "direction": "toSource",
+          "prompt": "Deutschland",
+          "choices": [
+            "Almanya",
+            "Türkiye",
+            "Almanca"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u02.l02.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.kommen",
+            "item.woher",
+            "item.deutschland",
+            "item.wir"
+          ],
+          "targetItemIds": [
+            "item.kommen",
+            "item.woher",
+            "item.deutschland",
+            "item.wir"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.kommen",
+              "target": "kommen",
+              "source": "gelmek"
+            },
+            {
+              "itemId": "item.woher",
+              "target": "woher",
+              "source": "nereden"
+            },
+            {
+              "itemId": "item.deutschland",
+              "target": "Deutschland",
+              "source": "Almanya"
+            },
+            {
+              "itemId": "item.wir",
+              "target": "wir",
+              "source": "biz"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u02.l02.e05",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.kommen",
+            "item.aus",
+            "item.tuerkei"
+          ],
+          "targetItemIds": [
+            "item.tuerkei"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich komme aus der Türkei.",
+          "choices": [
+            "Türkiye'den geliyorum.",
+            "Türkiye'de oturuyorum.",
+            "Almanya'dan geliyorum."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u02.l02.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.kommen",
+            "item.woher"
+          ],
+          "targetItemIds": [
+            "item.kommen"
+          ],
+          "sentence": "Woher ___ du?",
+          "translation": "Nerelisin?",
+          "choices": [
+            "kommst",
+            "komme",
+            "kommt"
+          ],
+          "answers": [
+            "kommst"
+          ],
+          "note": "du ile fiil -st alır: du kommst."
+        },
+        {
+          "id": "tr-de.u02.l02.e07",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.er",
+            "item.kommen",
+            "item.aus",
+            "item.deutschland"
+          ],
+          "targetItemIds": [
+            "item.kommen"
+          ],
+          "sentence": "Er ___ aus Deutschland.",
+          "translation": "O, Almanya'dan geliyor.",
+          "choices": [
+            "kommt",
+            "kommst",
+            "kommen"
+          ],
+          "answers": [
+            "kommt"
+          ]
+        },
+        {
+          "id": "tr-de.u02.l02.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.du",
+            "item.kommen",
+            "item.woher",
+            "item.wer"
+          ],
+          "targetItemIds": [
+            "item.woher"
+          ],
+          "direction": "toTarget",
+          "prompt": "Nerelisin?",
+          "answer": "Woher kommst du?",
+          "distractors": [
+            "wer",
+            "komme"
+          ]
+        },
+        {
+          "id": "tr-de.u02.l02.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.kommen",
+            "item.aus",
+            "item.tuerkei",
+            "item.wir",
+            "item.deutschland"
+          ],
+          "targetItemIds": [
+            "item.wir"
+          ],
+          "direction": "toTarget",
+          "prompt": "Biz Türkiye'den geliyoruz.",
+          "answer": "Wir kommen aus der Türkei.",
+          "distractors": [
+            "kommt",
+            "Deutschland"
+          ],
+          "note": "Türkiye artikelle: aus der Türkei."
+        },
+        {
+          "id": "tr-de.u02.l02.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.ich",
+            "item.kommen",
+            "item.aus",
+            "item.deutschland",
+            "item.wer"
+          ],
+          "targetItemIds": [
+            "item.aus"
+          ],
+          "answer": "Ich komme aus Deutschland.",
+          "distractors": [
+            "kommst",
+            "wer"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u02.l02.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.kommen",
+            "item.aus",
+            "item.deutschland"
+          ],
+          "targetItemIds": [
+            "item.kommen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Almanya'dan geliyorum.",
+          "answers": [
+            "Ich komme aus Deutschland."
+          ]
+        },
+        {
+          "id": "tr-de.u02.l02.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sie",
+            "item.kommen",
+            "item.woher"
+          ],
+          "targetItemIds": [
+            "item.woher"
+          ],
+          "direction": "toSource",
+          "prompt": "Woher kommt sie?",
+          "answers": [
+            "O nereli?",
+            "O nereden geliyor?",
+            "Nereli o?"
+          ]
+        },
+        {
+          "id": "tr-de.u02.l02.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.du",
+            "item.kommen",
+            "item.woher",
+            "item.aus",
+            "item.tuerkei"
+          ],
+          "targetItemIds": [
+            "item.tuerkei"
+          ],
+          "text": "Ich komme aus der Türkei. Woher kommst du?",
+          "translation": "Türkiye'den geliyorum. Sen nerelisin?"
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u02.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": [
+        "item.wohnen",
+        "item.wo",
+        "item.in",
+        "item.jetzt",
+        "item.ihr",
+        "item.aber"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u02.l03.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.wo"
+          ],
+          "targetItemIds": [
+            "item.wo"
+          ],
+          "direction": "toSource",
+          "prompt": "wo",
+          "choices": [
+            "nerede",
+            "nereden",
+            "kim"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u02.l03.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.jetzt"
+          ],
+          "targetItemIds": [
+            "item.jetzt"
+          ],
+          "direction": "toTarget",
+          "prompt": "şimdi",
+          "choices": [
+            "jetzt",
+            "hier",
+            "auch"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u02.l03.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.aber"
+          ],
+          "targetItemIds": [
+            "item.aber"
+          ],
+          "direction": "toSource",
+          "prompt": "aber",
+          "choices": [
+            "ama",
+            "ve",
+            "de / da"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u02.l03.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.wohnen",
+            "item.wo",
+            "item.jetzt",
+            "item.ihr",
+            "item.aber"
+          ],
+          "targetItemIds": [
+            "item.wohnen",
+            "item.wo",
+            "item.jetzt",
+            "item.ihr",
+            "item.aber"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.wohnen",
+              "target": "wohnen",
+              "source": "oturmak"
+            },
+            {
+              "itemId": "item.wo",
+              "target": "wo",
+              "source": "nerede"
+            },
+            {
+              "itemId": "item.jetzt",
+              "target": "jetzt",
+              "source": "şimdi"
+            },
+            {
+              "itemId": "item.ihr",
+              "target": "ihr",
+              "source": "siz"
+            },
+            {
+              "itemId": "item.aber",
+              "target": "aber",
+              "source": "ama"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u02.l03.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.wohnen",
+            "item.in"
+          ],
+          "targetItemIds": [
+            "item.wohnen"
+          ],
+          "sentence": "Ich ___ in Berlin.",
+          "translation": "Berlin'de oturuyorum.",
+          "choices": [
+            "wohne",
+            "wohnst",
+            "wohnt"
+          ],
+          "answers": [
+            "wohne"
+          ]
+        },
+        {
+          "id": "tr-de.u02.l03.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wohnen",
+            "item.wo",
+            "item.ihr"
+          ],
+          "targetItemIds": [
+            "item.ihr"
+          ],
+          "sentence": "Wo ___ ihr?",
+          "translation": "Siz nerede oturuyorsunuz?",
+          "choices": [
+            "wohnt",
+            "wohnst",
+            "wohne"
+          ],
+          "answers": [
+            "wohnt"
+          ],
+          "note": "ihr ile fiil -t alır: ihr wohnt."
+        },
+        {
+          "id": "tr-de.u02.l03.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.du",
+            "item.wohnen",
+            "item.wo",
+            "item.woher"
+          ],
+          "targetItemIds": [
+            "item.wo"
+          ],
+          "direction": "toTarget",
+          "prompt": "Nerede oturuyorsun?",
+          "answer": "Wo wohnst du?",
+          "distractors": [
+            "woher",
+            "wohne"
+          ]
+        },
+        {
+          "id": "tr-de.u02.l03.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.kommen",
+            "item.aus",
+            "item.tuerkei",
+            "item.wohnen",
+            "item.in",
+            "item.jetzt",
+            "item.aber",
+            "item.hier",
+            "item.deutschland"
+          ],
+          "targetItemIds": [
+            "item.aber"
+          ],
+          "direction": "toTarget",
+          "prompt": "Türkiye'den geliyorum ama şimdi Berlin'de oturuyorum.",
+          "answer": "Ich komme aus der Türkei, aber ich wohne jetzt in Berlin.",
+          "distractors": [
+            "hier",
+            "Deutschland"
+          ]
+        },
+        {
+          "id": "tr-de.u02.l03.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.wir",
+            "item.wohnen",
+            "item.in",
+            "item.jetzt",
+            "item.ihr",
+            "item.aus"
+          ],
+          "targetItemIds": [
+            "item.jetzt"
+          ],
+          "answer": "Wir wohnen jetzt in Hamburg.",
+          "distractors": [
+            "ihr",
+            "aus"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u02.l03.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.wohnen",
+            "item.wo",
+            "item.ihr"
+          ],
+          "targetItemIds": [
+            "item.ihr"
+          ],
+          "direction": "toTarget",
+          "prompt": "Nerede oturuyorsunuz? (arkadaşlara)",
+          "answers": [
+            "Wo wohnt ihr?"
+          ]
+        },
+        {
+          "id": "tr-de.u02.l03.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sie",
+            "item.wohnen",
+            "item.in"
+          ],
+          "targetItemIds": [
+            "item.wohnen"
+          ],
+          "direction": "toSource",
+          "prompt": "Sie wohnt in Istanbul.",
+          "answers": [
+            "O, İstanbul'da oturuyor.",
+            "O, İstanbul'da yaşıyor."
+          ]
+        },
+        {
+          "id": "tr-de.u02.l03.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.deutschland",
+            "item.wohnen",
+            "item.in",
+            "item.jetzt"
+          ],
+          "targetItemIds": [
+            "item.wohnen"
+          ],
+          "text": "Ich wohne jetzt in Deutschland.",
+          "translation": "Şimdi Almanya'da oturuyorum."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u02.l04",
+      "order": 4,
+      "kind": "learn",
+      "newItemIds": [
+        "item.sprechen",
+        "item.deutsch",
+        "item.tuerkisch",
+        "item.englisch",
+        "item.ein_bisschen",
+        "item.gut",
+        "item.sehr"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u02.l04.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.deutsch"
+          ],
+          "targetItemIds": [
+            "item.deutsch"
+          ],
+          "direction": "toSource",
+          "prompt": "Deutsch",
+          "choices": [
+            "Almanca",
+            "Almanya",
+            "Türkçe"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u02.l04.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.tuerkisch"
+          ],
+          "targetItemIds": [
+            "item.tuerkisch"
+          ],
+          "direction": "toTarget",
+          "prompt": "Türkçe",
+          "choices": [
+            "Türkisch",
+            "Deutsch",
+            "Englisch"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u02.l04.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ein_bisschen"
+          ],
+          "targetItemIds": [
+            "item.ein_bisschen"
+          ],
+          "direction": "toSource",
+          "prompt": "ein bisschen",
+          "choices": [
+            "biraz",
+            "çok",
+            "iyi"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u02.l04.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.deutsch",
+            "item.tuerkisch",
+            "item.englisch",
+            "item.gut",
+            "item.sehr"
+          ],
+          "targetItemIds": [
+            "item.deutsch",
+            "item.tuerkisch",
+            "item.englisch",
+            "item.gut",
+            "item.sehr"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.deutsch",
+              "target": "Deutsch",
+              "source": "Almanca"
+            },
+            {
+              "itemId": "item.tuerkisch",
+              "target": "Türkisch",
+              "source": "Türkçe"
+            },
+            {
+              "itemId": "item.englisch",
+              "target": "Englisch",
+              "source": "İngilizce"
+            },
+            {
+              "itemId": "item.gut",
+              "target": "gut",
+              "source": "iyi"
+            },
+            {
+              "itemId": "item.sehr",
+              "target": "sehr",
+              "source": "çok"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u02.l04.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.sprechen",
+            "item.deutsch",
+            "item.gut",
+            "item.sehr"
+          ],
+          "targetItemIds": [
+            "item.sprechen"
+          ],
+          "sentence": "Du ___ sehr gut Deutsch.",
+          "translation": "Çok iyi Almanca konuşuyorsun.",
+          "choices": [
+            "sprichst",
+            "sprechst",
+            "spreche"
+          ],
+          "answers": [
+            "sprichst"
+          ],
+          "note": "sprechen: du sprichst, er spricht (e → i)."
+        },
+        {
+          "id": "tr-de.u02.l04.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.er",
+            "item.sprechen",
+            "item.tuerkisch"
+          ],
+          "targetItemIds": [
+            "item.sprechen"
+          ],
+          "sentence": "Er ___ Türkisch.",
+          "translation": "O, Türkçe konuşuyor.",
+          "choices": [
+            "spricht",
+            "sprecht",
+            "sprichst"
+          ],
+          "answers": [
+            "spricht"
+          ]
+        },
+        {
+          "id": "tr-de.u02.l04.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.sprechen",
+            "item.deutsch",
+            "item.ein_bisschen",
+            "item.sehr"
+          ],
+          "targetItemIds": [
+            "item.ein_bisschen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Biraz Almanca konuşuyorum.",
+          "answer": "Ich spreche ein bisschen Deutsch.",
+          "distractors": [
+            "sehr",
+            "sprichst"
+          ]
+        },
+        {
+          "id": "tr-de.u02.l04.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sie",
+            "item.sprechen",
+            "item.tuerkisch",
+            "item.gut",
+            "item.sehr",
+            "item.deutsch"
+          ],
+          "targetItemIds": [
+            "item.sehr"
+          ],
+          "direction": "toTarget",
+          "prompt": "Çok iyi Türkçe konuşuyor.",
+          "answer": "Sie spricht sehr gut Türkisch.",
+          "distractors": [
+            "ein",
+            "Deutsch"
+          ]
+        },
+        {
+          "id": "tr-de.u02.l04.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.du",
+            "item.sprechen",
+            "item.englisch",
+            "item.gut"
+          ],
+          "targetItemIds": [
+            "item.englisch"
+          ],
+          "answer": "Sprichst du Englisch?",
+          "distractors": [
+            "spreche",
+            "gut"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u02.l04.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.und",
+            "item.sprechen",
+            "item.deutsch",
+            "item.tuerkisch"
+          ],
+          "targetItemIds": [
+            "item.tuerkisch"
+          ],
+          "direction": "toTarget",
+          "prompt": "Türkçe ve Almanca konuşuyorum.",
+          "answers": [
+            "Ich spreche Türkisch und Deutsch."
+          ]
+        },
+        {
+          "id": "tr-de.u02.l04.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.wir",
+            "item.sprechen",
+            "item.deutsch",
+            "item.gut"
+          ],
+          "targetItemIds": [
+            "item.gut"
+          ],
+          "direction": "toSource",
+          "prompt": "Wir sprechen gut Deutsch.",
+          "answers": [
+            "İyi Almanca konuşuyoruz.",
+            "Biz iyi Almanca konuşuyoruz."
+          ]
+        },
+        {
+          "id": "tr-de.u02.l04.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.und",
+            "item.sprechen",
+            "item.deutsch",
+            "item.tuerkisch",
+            "item.ein_bisschen"
+          ],
+          "targetItemIds": [
+            "item.deutsch"
+          ],
+          "text": "Ich spreche Türkisch und ein bisschen Deutsch.",
+          "translation": "Türkçe ve biraz Almanca konuşuyorum."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u02.l05",
+      "order": 5,
+      "kind": "learn",
+      "newItemIds": [
+        "item.nicht",
+        "item.sie_formal",
+        "item.wie_geht_es_dir",
+        "item.wie_geht_es_ihnen",
+        "item.mir_geht_es_gut",
+        "item.schlecht"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u02.l05.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.wie",
+            "item.wie_geht_es_dir"
+          ],
+          "targetItemIds": [
+            "item.wie_geht_es_dir"
+          ],
+          "direction": "toSource",
+          "prompt": "Wie geht es dir?",
+          "choices": [
+            "Nasılsın?",
+            "Nerelisin?",
+            "Adın ne?"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u02.l05.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.gut",
+            "item.mir_geht_es_gut"
+          ],
+          "targetItemIds": [
+            "item.mir_geht_es_gut"
+          ],
+          "direction": "toSource",
+          "prompt": "Mir geht es gut.",
+          "choices": [
+            "İyiyim.",
+            "Kötüyüm.",
+            "Buradayım."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u02.l05.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.schlecht"
+          ],
+          "targetItemIds": [
+            "item.schlecht"
+          ],
+          "direction": "toTarget",
+          "prompt": "kötü",
+          "choices": [
+            "schlecht",
+            "gut",
+            "sehr"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u02.l05.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.nicht",
+            "item.schlecht",
+            "item.wie_geht_es_dir",
+            "item.wie_geht_es_ihnen"
+          ],
+          "targetItemIds": [
+            "item.nicht",
+            "item.schlecht",
+            "item.wie_geht_es_dir",
+            "item.wie_geht_es_ihnen"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.nicht",
+              "target": "nicht",
+              "source": "değil"
+            },
+            {
+              "itemId": "item.schlecht",
+              "target": "schlecht",
+              "source": "kötü"
+            },
+            {
+              "itemId": "item.wie_geht_es_dir",
+              "target": "Wie geht es dir?",
+              "source": "Nasılsın?"
+            },
+            {
+              "itemId": "item.wie_geht_es_ihnen",
+              "target": "Wie geht es Ihnen?",
+              "source": "Nasılsınız?"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u02.l05.e05",
+          "type": "dialogue",
+          "itemIds": [
+            "item.guten_tag",
+            "item.wie",
+            "item.wie_geht_es_ihnen",
+            "item.danke",
+            "item.gut",
+            "item.mir_geht_es_gut"
+          ],
+          "targetItemIds": [
+            "item.mir_geht_es_gut"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Guten Tag, Frau Müller! Wie geht es Ihnen?",
+              "translation": "İyi günler Müller Hanım! Nasılsınız?"
+            }
+          ],
+          "choices": [
+            "Danke, mir geht es gut.",
+            "Ich komme aus der Türkei.",
+            "Tschüss, Anna!"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u02.l05.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.kommen",
+            "item.woher",
+            "item.sie_formal"
+          ],
+          "targetItemIds": [
+            "item.sie_formal"
+          ],
+          "sentence": "Woher kommen ___?",
+          "translation": "Nerelisiniz? (resmî)",
+          "choices": [
+            "Sie",
+            "du",
+            "ihr"
+          ],
+          "answers": [
+            "Sie"
+          ],
+          "note": "Resmî \"siz\" Sie'dir; fiil -en alır: kommen Sie."
+        },
+        {
+          "id": "tr-de.u02.l05.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.wie",
+            "item.wie_geht_es_ihnen",
+            "item.sie",
+            "item.sie_formal"
+          ],
+          "targetItemIds": [
+            "item.wie_geht_es_ihnen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Nasılsınız?",
+          "answer": "Wie geht es Ihnen?",
+          "distractors": [
+            "dir",
+            "Sie"
+          ]
+        },
+        {
+          "id": "tr-de.u02.l05.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.gut",
+            "item.nicht",
+            "item.mir_geht_es_gut",
+            "item.schlecht",
+            "item.sehr"
+          ],
+          "targetItemIds": [
+            "item.nicht"
+          ],
+          "direction": "toTarget",
+          "prompt": "İyi değilim.",
+          "answer": "Mir geht es nicht gut.",
+          "distractors": [
+            "schlecht",
+            "sehr"
+          ],
+          "note": "nicht, olumsuz yaptığı kelimenin önüne gelir: nicht gut."
+        },
+        {
+          "id": "tr-de.u02.l05.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.mir_geht_es_gut",
+            "item.schlecht",
+            "item.gut"
+          ],
+          "targetItemIds": [
+            "item.schlecht"
+          ],
+          "answer": "Mir geht es schlecht.",
+          "distractors": [
+            "gut",
+            "dir"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u02.l05.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.wie",
+            "item.wie_geht_es_dir"
+          ],
+          "targetItemIds": [
+            "item.wie_geht_es_dir"
+          ],
+          "direction": "toTarget",
+          "prompt": "Nasılsın?",
+          "answers": [
+            "Wie geht es dir?",
+            "Wie geht's?",
+            "Wie geht's dir?"
+          ]
+        },
+        {
+          "id": "tr-de.u02.l05.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.wohnen",
+            "item.in",
+            "item.nicht"
+          ],
+          "targetItemIds": [
+            "item.nicht"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich wohne nicht in Berlin.",
+          "answers": [
+            "Berlin'de oturmuyorum.",
+            "Ben Berlin'de oturmuyorum.",
+            "Berlin'de yaşamıyorum."
+          ]
+        },
+        {
+          "id": "tr-de.u02.l05.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.guten_tag",
+            "item.wie",
+            "item.wie_geht_es_ihnen"
+          ],
+          "targetItemIds": [
+            "item.wie_geht_es_ihnen"
+          ],
+          "text": "Guten Tag! Wie geht es Ihnen?",
+          "translation": "İyi günler! Nasılsınız?"
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u02.l06",
+      "order": 6,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        {
+          "id": "tr-de.u02.l06.e01",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.sein",
+            "item.kommen",
+            "item.wohnen",
+            "item.sprechen"
+          ],
+          "targetItemIds": [
+            "item.sein",
+            "item.kommen",
+            "item.wohnen",
+            "item.sprechen"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.sein",
+              "target": "sein",
+              "source": "olmak"
+            },
+            {
+              "itemId": "item.kommen",
+              "target": "kommen",
+              "source": "gelmek"
+            },
+            {
+              "itemId": "item.wohnen",
+              "target": "wohnen",
+              "source": "oturmak"
+            },
+            {
+              "itemId": "item.sprechen",
+              "target": "sprechen",
+              "source": "konuşmak"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u02.l06.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.du",
+            "item.wohnen",
+            "item.wo"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "direction": "toSource",
+          "prompt": "Wo wohnst du?",
+          "choices": [
+            "Nerede oturuyorsun?",
+            "Nerelisin?",
+            "Nasılsın?"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u02.l06.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.kommen",
+            "item.woher",
+            "item.sie_formal"
+          ],
+          "targetItemIds": [
+            "item.kommen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Nerelisiniz? (resmî)",
+          "choices": [
+            "Woher kommen Sie?",
+            "Wo wohnen Sie?",
+            "Wer sind Sie?"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u02.l06.e04",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.kommen",
+            "item.aus",
+            "item.tuerkei",
+            "item.wir"
+          ],
+          "targetItemIds": [
+            "item.kommen"
+          ],
+          "sentence": "Wir ___ aus der Türkei.",
+          "translation": "Türkiye'den geliyoruz.",
+          "choices": [
+            "kommen",
+            "kommt",
+            "kommst"
+          ],
+          "answers": [
+            "kommen"
+          ]
+        },
+        {
+          "id": "tr-de.u02.l06.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ihr",
+            "item.sprechen",
+            "item.deutsch",
+            "item.gut",
+            "item.sehr"
+          ],
+          "targetItemIds": [
+            "item.ihr"
+          ],
+          "sentence": "Ihr ___ sehr gut Deutsch.",
+          "translation": "Çok iyi Almanca konuşuyorsunuz.",
+          "choices": [
+            "sprecht",
+            "sprichst",
+            "spricht"
+          ],
+          "answers": [
+            "sprecht"
+          ]
+        },
+        {
+          "id": "tr-de.u02.l06.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.sie",
+            "item.in",
+            "item.jetzt",
+            "item.sie_formal"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "sentence": "Sie ___ jetzt in Berlin.",
+          "translation": "O şimdi Berlin'de.",
+          "choices": [
+            "ist",
+            "sind",
+            "bin"
+          ],
+          "answers": [
+            "ist"
+          ]
+        },
+        {
+          "id": "tr-de.u02.l06.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.hallo",
+            "item.ich",
+            "item.du",
+            "item.und",
+            "item.sein",
+            "item.wer",
+            "item.heissen",
+            "item.freut_mich",
+            "item.kommen",
+            "item.woher",
+            "item.aus",
+            "item.tuerkei"
+          ],
+          "targetItemIds": [
+            "item.hallo"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Hallo! Ich bin Lena. Und wer bist du?",
+              "translation": "Merhaba! Ben Lena. Ya sen kimsin?"
+            },
+            {
+              "speaker": "b",
+              "text": "Ich heiße Murat. Freut mich!",
+              "translation": "Adım Murat. Memnun oldum!"
+            },
+            {
+              "speaker": "a",
+              "text": "Woher kommst du, Murat?",
+              "translation": "Nerelisin Murat?"
+            }
+          ],
+          "choices": [
+            "Ich komme aus der Türkei.",
+            "Ich wohne nicht hier.",
+            "Mir geht es gut."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u02.l06.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.er",
+            "item.sprechen",
+            "item.englisch",
+            "item.nicht",
+            "item.schlecht"
+          ],
+          "targetItemIds": [
+            "item.er"
+          ],
+          "direction": "toTarget",
+          "prompt": "O İngilizce konuşmuyor.",
+          "answer": "Er spricht nicht Englisch.",
+          "distractors": [
+            "schlecht",
+            "sprecht"
+          ],
+          "note": "nicht burada dilin önüne gelir: nicht Englisch."
+        },
+        {
+          "id": "tr-de.u02.l06.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.deutschland",
+            "item.wir",
+            "item.wohnen",
+            "item.in",
+            "item.jetzt",
+            "item.aber",
+            "item.woher",
+            "item.tuerkei"
+          ],
+          "targetItemIds": [
+            "item.deutschland"
+          ],
+          "direction": "toTarget",
+          "prompt": "Ama şimdi Almanya'da oturuyoruz.",
+          "answer": "Aber wir wohnen jetzt in Deutschland.",
+          "distractors": [
+            "woher",
+            "Türkei"
+          ]
+        },
+        {
+          "id": "tr-de.u02.l06.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.kommen",
+            "item.woher",
+            "item.ihr",
+            "item.wo"
+          ],
+          "targetItemIds": [
+            "item.kommen"
+          ],
+          "answer": "Woher kommt ihr?",
+          "distractors": [
+            "wo",
+            "kommst"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u02.l06.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sie",
+            "item.sprechen",
+            "item.tuerkisch",
+            "item.ein_bisschen",
+            "item.sie_formal",
+            "item.sehr",
+            "item.deutsch"
+          ],
+          "targetItemIds": [
+            "item.sie"
+          ],
+          "answer": "Sie spricht ein bisschen Türkisch.",
+          "distractors": [
+            "sehr",
+            "Deutsch"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u02.l06.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.auch",
+            "item.kommen",
+            "item.aus",
+            "item.tuerkei"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Ben de Türkiye'den geliyorum.",
+          "answers": [
+            "Ich komme auch aus der Türkei."
+          ]
+        },
+        {
+          "id": "tr-de.u02.l06.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.wie",
+            "item.wie_geht_es_ihnen"
+          ],
+          "targetItemIds": [
+            "item.wie"
+          ],
+          "direction": "toSource",
+          "prompt": "Wie geht es Ihnen?",
+          "answers": [
+            "Nasılsınız?"
+          ]
+        },
+        {
+          "id": "tr-de.u02.l06.e14",
+          "type": "reading",
+          "itemIds": [
+            "item.sein",
+            "item.sie",
+            "item.kommen",
+            "item.aus",
+            "item.tuerkei",
+            "item.wohnen",
+            "item.in",
+            "item.jetzt",
+            "item.sie_formal",
+            "item.und",
+            "item.sprechen",
+            "item.deutsch",
+            "item.tuerkisch",
+            "item.englisch",
+            "item.ein_bisschen"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "title": "Das ist Elif",
+          "paragraphs": [
+            {
+              "text": "Elif kommt aus der Türkei. Sie wohnt jetzt in Köln.",
+              "translation": "Elif Türkiye'den geliyor. Şimdi Köln'de oturuyor."
+            },
+            {
+              "text": "Sie spricht Türkisch, Englisch und ein bisschen Deutsch.",
+              "translation": "Türkçe, İngilizce ve biraz Almanca konuşuyor."
+            }
+          ],
+          "questions": [
+            {
+              "prompt": "Elif nerede oturuyor?",
+              "choices": [
+                "Köln'de",
+                "Türkiye'de",
+                "Berlin'de"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "prompt": "Elif biraz hangi dili konuşuyor?",
+              "choices": [
+                "Almanca",
+                "Türkçe",
+                "İngilizce"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

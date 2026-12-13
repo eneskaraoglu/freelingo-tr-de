@@ -190,6 +190,402 @@
       ],
       "pos": "phrase",
       "cefr": "preA1"
+    },
+    {
+      "id": "item.sein",
+      "text": "sein",
+      "translations": [
+        "olmak"
+      ],
+      "forms": [
+        "bin",
+        "bist",
+        "ist",
+        "sind",
+        "seid",
+        "gewesen"
+      ],
+      "lex": {
+        "present": {
+          "ich": "bin",
+          "du": "bist",
+          "er": "ist",
+          "wir": "sind",
+          "ihr": "seid",
+          "sie": "sind"
+        },
+        "aux": "sein",
+        "partizip2": "gewesen"
+      },
+      "pos": "verb",
+      "cefr": "preA1",
+      "note": "Almancada \"olmak\" ayrı bir fiildir: ich bin = (ben) …-im."
+    },
+    {
+      "id": "item.wer",
+      "text": "wer",
+      "translations": [
+        "kim"
+      ],
+      "pos": "question word",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.er",
+      "text": "er",
+      "translations": [
+        "o (erkek)"
+      ],
+      "pos": "pronoun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.sie",
+      "text": "sie",
+      "translations": [
+        "o (kadın)",
+        "onlar"
+      ],
+      "pos": "pronoun",
+      "cefr": "preA1",
+      "note": "Küçük harfle: o (kadın) ya da onlar. Büyük harfle Sie: siz (resmî)."
+    },
+    {
+      "id": "item.hier",
+      "text": "hier",
+      "translations": [
+        "burada",
+        "burda"
+      ],
+      "pos": "adverb",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.auch",
+      "text": "auch",
+      "translations": [
+        "de",
+        "da",
+        "dahi"
+      ],
+      "pos": "adverb",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.kommen",
+      "text": "kommen",
+      "translations": [
+        "gelmek"
+      ],
+      "forms": [
+        "komme",
+        "kommst",
+        "kommt",
+        "gekommen"
+      ],
+      "lex": {
+        "present": {
+          "ich": "komme",
+          "du": "kommst",
+          "er": "kommt",
+          "wir": "kommen",
+          "ihr": "kommt",
+          "sie": "kommen"
+        },
+        "aux": "sein",
+        "partizip2": "gekommen"
+      },
+      "pos": "verb",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.woher",
+      "text": "woher",
+      "translations": [
+        "nereden",
+        "nereli"
+      ],
+      "pos": "question word",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.aus",
+      "text": "aus",
+      "translations": [
+        "-den",
+        "-dan"
+      ],
+      "lex": {
+        "governs": "dat"
+      },
+      "pos": "preposition",
+      "cefr": "preA1",
+      "note": "aus + ülke: Ich komme aus Deutschland. Türkiye için: aus der Türkei."
+    },
+    {
+      "id": "item.deutschland",
+      "text": "Deutschland",
+      "translations": [
+        "Almanya"
+      ],
+      "pos": "name",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.tuerkei",
+      "text": "die Türkei",
+      "translations": [
+        "Türkiye"
+      ],
+      "forms": [
+        "Türkei",
+        "der Türkei"
+      ],
+      "pos": "name",
+      "cefr": "preA1",
+      "note": "Türkiye adı artikelle kullanılır: die Türkei, aus der Türkei, in der Türkei."
+    },
+    {
+      "id": "item.wir",
+      "text": "wir",
+      "translations": [
+        "biz"
+      ],
+      "pos": "pronoun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.wohnen",
+      "text": "wohnen",
+      "translations": [
+        "oturmak",
+        "yaşamak"
+      ],
+      "forms": [
+        "wohne",
+        "wohnst",
+        "wohnt",
+        "gewohnt"
+      ],
+      "lex": {
+        "present": {
+          "ich": "wohne",
+          "du": "wohnst",
+          "er": "wohnt",
+          "wir": "wohnen",
+          "ihr": "wohnt",
+          "sie": "wohnen"
+        },
+        "aux": "haben",
+        "partizip2": "gewohnt"
+      },
+      "pos": "verb",
+      "cefr": "preA1",
+      "note": "wohnen = bir yerde oturmak, ikamet etmek."
+    },
+    {
+      "id": "item.wo",
+      "text": "wo",
+      "translations": [
+        "nerede"
+      ],
+      "pos": "question word",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.in",
+      "text": "in",
+      "translations": [
+        "-de",
+        "-da",
+        "içinde"
+      ],
+      "lex": {
+        "governs": "wechsel"
+      },
+      "pos": "preposition",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.jetzt",
+      "text": "jetzt",
+      "translations": [
+        "şimdi",
+        "artık"
+      ],
+      "pos": "adverb",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.ihr",
+      "text": "ihr",
+      "translations": [
+        "siz"
+      ],
+      "pos": "pronoun",
+      "cefr": "preA1",
+      "note": "ihr: birden fazla arkadaşa \"siz\". Resmî \"siz\" Sie'dir."
+    },
+    {
+      "id": "item.aber",
+      "text": "aber",
+      "translations": [
+        "ama",
+        "fakat"
+      ],
+      "pos": "conjunction",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.sprechen",
+      "text": "sprechen",
+      "translations": [
+        "konuşmak"
+      ],
+      "forms": [
+        "spreche",
+        "sprichst",
+        "spricht",
+        "sprecht",
+        "gesprochen"
+      ],
+      "lex": {
+        "present": {
+          "ich": "spreche",
+          "du": "sprichst",
+          "er": "spricht",
+          "wir": "sprechen",
+          "ihr": "sprecht",
+          "sie": "sprechen"
+        },
+        "aux": "haben",
+        "partizip2": "gesprochen",
+        "stemChange": "e>i"
+      },
+      "pos": "verb",
+      "cefr": "preA1",
+      "note": "du ve er/sie'de e → i olur: du sprichst, er spricht."
+    },
+    {
+      "id": "item.deutsch",
+      "text": "Deutsch",
+      "translations": [
+        "Almanca"
+      ],
+      "pos": "language",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.tuerkisch",
+      "text": "Türkisch",
+      "translations": [
+        "Türkçe"
+      ],
+      "pos": "language",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.englisch",
+      "text": "Englisch",
+      "translations": [
+        "İngilizce"
+      ],
+      "pos": "language",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.ein_bisschen",
+      "text": "ein bisschen",
+      "translations": [
+        "biraz",
+        "azıcık"
+      ],
+      "pos": "phrase",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.gut",
+      "text": "gut",
+      "translations": [
+        "iyi",
+        "güzel"
+      ],
+      "pos": "adjective",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.sehr",
+      "text": "sehr",
+      "translations": [
+        "çok"
+      ],
+      "pos": "adverb",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.nicht",
+      "text": "nicht",
+      "translations": [
+        "değil",
+        "-me",
+        "-ma"
+      ],
+      "pos": "adverb",
+      "cefr": "preA1",
+      "note": "nicht fiili ya da sıfatı olumsuz yapar: Ich wohne nicht in Berlin."
+    },
+    {
+      "id": "item.sie_formal",
+      "text": "Sie",
+      "translations": [
+        "siz (resmî)"
+      ],
+      "pos": "pronoun",
+      "cefr": "preA1",
+      "note": "Tanımadığın yetişkinlere Sie dersin; hep büyük harfle yazılır."
+    },
+    {
+      "id": "item.wie_geht_es_dir",
+      "text": "wie geht es dir",
+      "translations": [
+        "nasılsın"
+      ],
+      "forms": [
+        "wie geht's"
+      ],
+      "pos": "phrase",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.wie_geht_es_ihnen",
+      "text": "wie geht es Ihnen",
+      "translations": [
+        "nasılsınız"
+      ],
+      "pos": "phrase",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.mir_geht_es_gut",
+      "text": "mir geht es gut",
+      "translations": [
+        "iyiyim"
+      ],
+      "forms": [
+        "mir geht es",
+        "mir geht's"
+      ],
+      "pos": "phrase",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.schlecht",
+      "text": "schlecht",
+      "translations": [
+        "kötü"
+      ],
+      "pos": "adjective",
+      "cefr": "preA1"
     }
   ]
 }

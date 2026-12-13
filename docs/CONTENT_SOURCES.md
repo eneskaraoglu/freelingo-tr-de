@@ -36,3 +36,4 @@ file:
 | `content/tr-de/course.json` | Draft |
 | `content/tr-de/items.json` | Draft, pending native-speaker review (Phase 6) |
 | `content/tr-de/units/u01.json` | Draft – 3 lessons + review (18 words), pending curriculum fit and native-speaker review (Phase 6) |
+| `content/tr-de/units/u02.json` | Draft – 5 lessons + review (31 words): sein, kommen aus, wohnen in, sprechen, du/Sie; pending native-speaker review (Phase 6) |

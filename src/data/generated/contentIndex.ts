@@ -3,9 +3,11 @@ import course from '../../../content/tr-de/course.json';
 import items from '../../../content/tr-de/items.json';
 import released from '../../../content/tr-de/released.json';
 import unitU01 from '../../../content/tr-de/units/u01.json';
+import unitU02 from '../../../content/tr-de/units/u02.json';
 
 export { course, items, released };
 export const units: Record<string, unknown> = {
   'u01.json': unitU01,
+  'u02.json': unitU02,
 };
 export const sheets: Record<string, unknown> = {};
