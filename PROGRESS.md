@@ -23,7 +23,7 @@ Known state after Phase 1: `content/en-tr/` is gone, so `src/data/bundledContent
 - [x] `src/config/langPair.ts` (zod-validated `langpair.json`)
 - [x] UI strings to `src/i18n/tr.ts` with a target-language name table (no "İngilizce" literals)
 - [x] Language profiles `src/lang/{tr,en,de}`; grading takes `source`/`target` instead of `'en'`/`'tr'`
-- [ ] Neutral content fields: `direction: toSource|toTarget`, matchPairs/sheet `{ target, source }`; item `forms` and `lex` (validated per target profile)
+- [x] Neutral content fields: `direction: toSource|toTarget`, matchPairs/sheet `{ target, source }`; item `forms` and `lex` (validated per target profile)
 - [ ] `npm run content:index` generates the static content imports from `course.json`; validation fails when it is stale
 - [ ] Move tests to a neutral fixture course (also `releaseUpgrade.test.ts` and the `tr -> en` release SQL fixtures in `src/data/__tests__/releases/`); `tests/no-hardcoded-lang.test.ts`
 - [ ] Adapt `docs/SPEC.md` to `tr -> de` (content dir, grading, TTS) and add `docs/LANG_PAIR.md`
@@ -31,6 +31,7 @@ Known state after Phase 1: `content/en-tr/` is gone, so `src/data/bundledContent
 ## Phase 4 – German answer checking and TTS
 - [ ] German profile: ae/oe/ue/ss → ä/ö/ü/ß accepted with a note; umlaut-less typo only when not another course word; strict words (articles, kein-, possessives, pronouns); inflection-suffix rule
 - [ ] Capitalisation: `correctWithCase` for lower-case nouns, `caseStrict` exercises
+- [ ] German content rules in `validate:content`: nouns have `lex.gender`, start with the matching article and a capital, have `plural` or `pluralNone`; verbs have `present` and `aux`; separable verbs start with their prefix; prepositions have `governs`
 - [ ] Special-letter bar (ä ö ü ß Ä Ö Ü) above typing inputs
 - [ ] `speakTarget()` with `ttsLocale`; voice status check and "German voice missing" card with Android TTS settings intents; listenTap skipped while no voice
 
@@ -44,6 +45,7 @@ Owner answers needed first: word/sentence sources (open question 5), Perfekt in 
 - [ ] Review the interface texts that describe the course for German: Settings `contentNote` (who reviews the content), the sheets hint ("düzensiz fiiller, zamanlar, edatlar")
 - [ ] `docs/curriculum-tr-de-a1.md`: sections, ~20 units, can-do goals, grammar, word lists, Turkish speakers' typical errors
 - [ ] Units, one per session (`content: …`), each passing `validate:content` and sent for review
+- [ ] Adapt or drop `scripts/import-tatoeba.ts` (English–Turkish pairs) for German–Turkish sentences (depends on open question 5)
 - [ ] Reference sheets (articles and cases, verb conjugation, separable verbs, question words, pronouns, numbers)
 
 ## Phase 7 – Brand, store and first release
@@ -61,3 +63,4 @@ Owner answer needed first: privacy policy location (open question 8).
 - 2026-12-13 – langPair config – `src/config/langPair.ts` validates `langpair.json` with zod (ISO 639 codes, source ≠ target, `pairId` = source-target, Android package ID, TTS locale of the target language, store title ≤ 30, slug, `.db` name, #RRGGBB, https privacy URL, Gradle property prefix) and exports the typed `langPair`; `expoDb.ts` and the Settings privacy link use it. `app.config.ts` and the signing plugin keep reading the JSON directly (Expo's config loader cannot load other TS files); a broken file fails `npm run check` and app start. 15 new tests, 535 pass; the 3 suites on the missing `content/en-tr/` still fail.
 - 2026-12-13 – i18n – `src/features/strings.ts` moved to `src/i18n/tr.ts` as `trStrings({ appName, targetLang })`; the target language's name comes from a Turkish name table (`de`: Almanca/Almancası, `en`: İngilizce/İngilizcesi), so the welcome tagline, "…hangisi?", "Bunu … yaz" and two reminder messages say Almanca; app name and reminder title from `langpair.json`. `src/i18n/index.ts` picks the catalog by `sourceLang` and exports `t`; 34 imports updated; UI tests read pair-dependent texts from `t`. The `'en-tr'`/`'tr-en'` keys stay until the neutral-direction task. 6 new tests, 541 pass; the 3 suites on the missing `content/en-tr/` still fail.
 - 2026-12-13 – Language profiles – `src/lang/{tr,en,de}` hold what answer checking needs per language: lowercasing locale, contractions (en, moved from `normalize.ts`), letter folding (tr), strict words and endings (en: articles, he/she/it, -s/-es); `de` is a skeleton until Phase 4. `buildCourse` resolves `course.languages` from the course's `fromLang`/`toLang`, and normalization, typing, fill-in, tiles, hints, course words, sheet drills and the validator take profiles by side (`source`/`target`) through `core/content/direction.ts`, the only place that still reads `'en-tr'`/`'tr-en'`. Exercise `grade` gets the course's languages from `SessionPlayer`. Grading tests pass the tr/en profiles explicitly with unchanged expectations; 9 new profile tests, 550 pass; the 3 suites on the missing `content/en-tr/` still fail.
+- 2026-12-13 – Neutral content fields – `direction` is `toTarget`/`toSource` (was `tr-en`/`en-tr`; `core/content/direction.ts`, also the i18n keys); matchPairs pairs, match state (`selectedTarget`/`selectedSource`), lesson mistakes and sheet examples use `target`/`source`; course.json names `sourceLang`/`targetLang` (any ISO 639 code). Validator rule 13: both languages need a profile and, in `validate:content`, must match `langpair.json`; rule 14: item `lex` is checked against the target profile's `lexSchema` (German: gender, plural, present tense, stem change, aux, Partizip II, separable prefix, governed case). Items may list `forms`, which count as course words for the typo check. 8 new tests, 556 pass; the 3 suites on the missing `content/en-tr/` still fail.

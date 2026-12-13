@@ -20,8 +20,8 @@ describe('Turkish interface text', () => {
   it('names German with the right Turkish forms', () => {
     const de = forPair('de');
     expect(de.welcome.tagline).toBe('Ücretsiz Almanca öğren');
-    expect(de.lesson.selectMeaning['tr-en']).toBe('Almancası hangisi?');
-    expect(de.lesson.typeAnswer['tr-en']).toBe('Bunu Almanca yaz');
+    expect(de.lesson.selectMeaning['toTarget']).toBe('Almancası hangisi?');
+    expect(de.lesson.typeAnswer['toTarget']).toBe('Bunu Almanca yaz');
     expect(de.reminders.messages).toContain('Birkaç dakikalık Almanca için güzel bir zaman.');
     expect(de.reminders.messages).toContain('Almanca pratiği için birkaç dakikan var mı?');
   });
@@ -29,8 +29,8 @@ describe('Turkish interface text', () => {
   it('names English the same way, so the tr -> en texts stay as they were', () => {
     const en = forPair('en');
     expect(en.welcome.tagline).toBe('Ücretsiz İngilizce öğren');
-    expect(en.lesson.selectMeaning['tr-en']).toBe('İngilizcesi hangisi?');
-    expect(en.lesson.typeAnswer['tr-en']).toBe('Bunu İngilizce yaz');
+    expect(en.lesson.selectMeaning['toTarget']).toBe('İngilizcesi hangisi?');
+    expect(en.lesson.typeAnswer['toTarget']).toBe('Bunu İngilizce yaz');
   });
 
   it('never names another target language', () => {
