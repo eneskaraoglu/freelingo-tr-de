@@ -21,7 +21,7 @@ Known state after Phase 1: `content/en-tr/` is gone, so `src/data/bundledContent
 
 ## Phase 3 – Language-pair abstraction
 - [x] `src/config/langPair.ts` (zod-validated `langpair.json`)
-- [ ] UI strings to `src/i18n/tr.ts` with a target-language name table (no "İngilizce" literals)
+- [x] UI strings to `src/i18n/tr.ts` with a target-language name table (no "İngilizce" literals)
 - [ ] Language profiles `src/lang/{tr,en,de}`; grading takes `source`/`target` instead of `'en'`/`'tr'`
 - [ ] Neutral content fields: `direction: toSource|toTarget`, matchPairs/sheet `{ target, source }`; item `forms` and `lex` (validated per target profile)
 - [ ] `npm run content:index` generates the static content imports from `course.json`; validation fails when it is stale
@@ -41,6 +41,7 @@ Known state after Phase 1: `content/en-tr/` is gone, so `src/data/bundledContent
 
 ## Phase 6 – German A1 course
 Owner answers needed first: word/sentence sources (open question 5), Perfekt in A1 (6), native reviewer (7).
+- [ ] Review the interface texts that describe the course for German: Settings `contentNote` (who reviews the content), the sheets hint ("düzensiz fiiller, zamanlar, edatlar")
 - [ ] `docs/curriculum-tr-de-a1.md`: sections, ~20 units, can-do goals, grammar, word lists, Turkish speakers' typical errors
 - [ ] Units, one per session (`content: …`), each passing `validate:content` and sent for review
 - [ ] Reference sheets (articles and cases, verb conjugation, separable verbs, question words, pronouns, numbers)
@@ -58,3 +59,4 @@ Owner answer needed first: privacy policy location (open question 8).
 - 2026-12-13 – Signing and pair values – `withReleaseSigning` reads `keystore.properties` (repo root, storeFile absolute or relative to the root) first, then `FREELINGO_TR_DE_UPLOAD_*` from `langpair.json`'s prefix; never the `tr -> en` `FREELINGO_UPLOAD_*` key. Checked with `expo prebuild` and `gradlew :app:signingReport` against a throwaway key: keystore.properties → signed, -P properties → signed, neither → unsigned; generated `build.gradle` has `com.freelingo.tr.de`, versionCode 1. DB file (`freelingo-tr-de.db`) and privacy URL come from `langpair.json`; `release-tests/phone-smoke.yaml` targets `com.freelingo.tr.de`. New tests: plugin (5), pairIdentity (2). 520 tests pass; the 3 suites on the missing `content/en-tr/` still fail until Phase 3.
 - 2026-12-13 – Build and release docs – `docs/BUILD.md` rewritten for this app: own upload key per pair (placeholder folder, no real path), `keystore.properties` or `FREELINGO_TR_DE_UPLOAD_*`, `signingReport` check, version in `package.json` and `VERSION_CODE` in `app.config.ts`. `docs/RELEASE.md`: facts for `com.freelingo.tr.de` 1.0.0, Play Console steps, app content answers, update rules with `content/tr-de/released.json`, the listing rules learned from the `tr -> en` review; no `tr -> en` release history. Phase 2 done.
 - 2026-12-13 – langPair config – `src/config/langPair.ts` validates `langpair.json` with zod (ISO 639 codes, source ≠ target, `pairId` = source-target, Android package ID, TTS locale of the target language, store title ≤ 30, slug, `.db` name, #RRGGBB, https privacy URL, Gradle property prefix) and exports the typed `langPair`; `expoDb.ts` and the Settings privacy link use it. `app.config.ts` and the signing plugin keep reading the JSON directly (Expo's config loader cannot load other TS files); a broken file fails `npm run check` and app start. 15 new tests, 535 pass; the 3 suites on the missing `content/en-tr/` still fail.
+- 2026-12-13 – i18n – `src/features/strings.ts` moved to `src/i18n/tr.ts` as `trStrings({ appName, targetLang })`; the target language's name comes from a Turkish name table (`de`: Almanca/Almancası, `en`: İngilizce/İngilizcesi), so the welcome tagline, "…hangisi?", "Bunu … yaz" and two reminder messages say Almanca; app name and reminder title from `langpair.json`. `src/i18n/index.ts` picks the catalog by `sourceLang` and exports `t`; 34 imports updated; UI tests read pair-dependent texts from `t`. The `'en-tr'`/`'tr-en'` keys stay until the neutral-direction task. 6 new tests, 541 pass; the 3 suites on the missing `content/en-tr/` still fail.
