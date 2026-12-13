@@ -2,111 +2,174 @@
   "id": "tr-de.sheet.pronouns",
   "order": 5,
   "title": "Zamirler",
-  "intro": "## Ben, beni, bana\n\nTürkçede zamir ek alır: *ben, beni, bana, benim*. Almancada her biri ayrı bir kelimedir:\n\n- **Nominativ** (özne): *Ich komme.*\n- **Akkusativ** (nesne, -i hâli): *Er ruft mich an.* = Beni arıyor.\n- **Dativ** (-e hâli): *Mir geht es gut.* = İyiyim.\n- **İyelik** (benim): *mein Hund*, *meine Katze*\n\n## Dikkat\n\n- **sie** küçük harfle \"o (kadın)\" ya da \"onlar\"; **Sie** büyük harfle resmî \"siz\".\n- **ihr** iki anlamlıdır: \"siz (arkadaşlar)\" ve \"onun (kadın)\": *Ihr Hund* = onun köpeği / sizin köpeğiniz (resmî).",
+  "intro": "## Ben, beni, bana, benim\n\nTürkçede zamir ek alır: *ben, beni, bana, benim*. Almancada her biri ayrı bir kelimedir:\n\n- **ich** → **mich** → **mir** → **mein**\n- **du** → **dich** → **dir** → **dein**\n- **er** → **ihn** → **ihm** → **sein**\n- **sie** → **sie** → **ihr** → **ihr**\n- **es** → **es** → **ihm** → **sein**\n- **wir** → **uns** → **uns** → **unser**\n- **ihr** → **euch** → **euch** → **euer**\n- **sie** → **sie** → **ihnen** → **ihr** (onlar)\n- **Sie** → **Sie** → **Ihnen** → **Ihr** (resmî)\n\nSıra: Nominativ (özne) → Akkusativ (-i hâli) → Dativ (-e hâli) → iyelik.\n\n## Örnekler\n\n- *Er ruft mich an.* = Beni arıyor.\n- *Mir geht es gut.* = İyiyim.\n- *Mein Hund ist klein.* = Köpeğim küçük.\n\n## Dikkat\n\n- **sie** küçük harfle \"o (kadın)\" ya da \"onlar\"; **Sie** büyük harfle resmî \"siz\".\n- **ihr** üç anlamlıdır: \"siz (arkadaşlar)\", \"ona (kadın)\" ve \"onun (kadın)\".",
   "columns": [
-    "Nominativ",
-    "Akkusativ",
-    "Dativ",
-    "İyelik",
-    "Anlam"
+    "Zamir",
+    "Anlam",
+    "Nominativ"
   ],
   "groups": [
     {
-      "title": "Tekil",
+      "title": "Akkusativ (beni, seni …)",
+      "note": "sie, es ve Sie Akkusativ'te değişmez.",
       "rows": [
         {
           "cells": [
-            "ich",
             "mich",
-            "mir",
-            "mein",
-            "ben"
+            "beni",
+            "ich"
           ],
-          "itemId": "item.ich"
+          "itemId": "item.mich"
         },
         {
           "cells": [
-            "du",
             "dich",
-            "dir",
-            "dein",
-            "sen"
+            "seni",
+            "du"
           ],
-          "itemId": "item.du"
+          "itemId": "item.dich"
         },
         {
           "cells": [
-            "er",
             "ihn",
-            "ihm",
-            "sein",
-            "o (erkek)"
+            "onu (erkek)",
+            "er"
           ],
-          "itemId": "item.er"
+          "itemId": "item.ihn"
         },
         {
           "cells": [
-            "sie",
-            "sie",
-            "ihr",
-            "ihr",
-            "o (kadın)"
+            "uns",
+            "bizi",
+            "wir"
           ],
-          "itemId": "item.sie"
+          "itemId": "item.uns"
         },
         {
           "cells": [
-            "es",
-            "es",
-            "ihm",
-            "sein",
-            "o (nötr)"
-          ],
-          "itemId": "item.es"
+            "euch",
+            "sizi (arkadaşlar)",
+            "ihr"
+          ]
         }
       ]
     },
     {
-      "title": "Çoğul ve resmî",
+      "title": "Dativ (bana, sana …)",
       "rows": [
         {
           "cells": [
-            "wir",
-            "uns",
-            "uns",
-            "unser",
-            "biz"
-          ],
-          "itemId": "item.wir"
-        },
-        {
-          "cells": [
-            "ihr",
-            "euch",
-            "euch",
-            "euer",
-            "siz (arkadaşlar)"
-          ],
-          "itemId": "item.ihr"
-        },
-        {
-          "cells": [
-            "sie",
-            "sie",
-            "ihnen",
-            "ihr",
-            "onlar"
+            "mir",
+            "bana",
+            "ich"
           ]
         },
         {
           "cells": [
-            "Sie",
-            "Sie",
+            "dir",
+            "sana",
+            "du"
+          ]
+        },
+        {
+          "cells": [
+            "ihm",
+            "ona (erkek)",
+            "er"
+          ]
+        },
+        {
+          "cells": [
+            "ihr",
+            "ona (kadın)",
+            "sie"
+          ]
+        },
+        {
+          "cells": [
+            "uns",
+            "bize",
+            "wir"
+          ]
+        },
+        {
+          "cells": [
+            "euch",
+            "size (arkadaşlar)",
+            "ihr"
+          ]
+        },
+        {
+          "cells": [
+            "ihnen",
+            "onlara",
+            "sie"
+          ]
+        },
+        {
+          "cells": [
             "Ihnen",
-            "Ihr",
-            "siz (resmî)"
+            "size (resmî)",
+            "Sie"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "İyelik (benim, senin …)",
+      "note": "Önündeki isme göre ek alır: meine Mutter, meinen Bruder.",
+      "rows": [
+        {
+          "cells": [
+            "mein",
+            "benim",
+            "ich"
           ],
-          "itemId": "item.sie_formal"
+          "itemId": "item.mein"
+        },
+        {
+          "cells": [
+            "dein",
+            "senin",
+            "du"
+          ],
+          "itemId": "item.dein"
+        },
+        {
+          "cells": [
+            "sein",
+            "onun (erkek)",
+            "er"
+          ]
+        },
+        {
+          "cells": [
+            "ihr",
+            "onun (kadın)",
+            "sie"
+          ]
+        },
+        {
+          "cells": [
+            "unser",
+            "bizim",
+            "wir"
+          ],
+          "itemId": "item.unser"
+        },
+        {
+          "cells": [
+            "euer",
+            "sizin (arkadaşlar)",
+            "ihr"
+          ]
+        },
+        {
+          "cells": [
+            "Ihr",
+            "sizin (resmî)",
+            "Sie"
+          ]
         }
       ]
     }
@@ -115,19 +178,15 @@
     "kinds": [
       {
         "type": "blank",
-        "pattern": "{0} → Akkusativ: {1}",
+        "pattern": "{2} → {0} ({1})",
         "answerColumns": [
-          1
-        ],
-        "translationColumn": 4
+          0
+        ]
       },
       {
-        "type": "blank",
-        "pattern": "{0} → iyelik: {3}",
-        "answerColumns": [
-          3
-        ],
-        "translationColumn": 4
+        "type": "meaning",
+        "promptColumn": 0,
+        "answerColumn": 1
       }
     ]
   },

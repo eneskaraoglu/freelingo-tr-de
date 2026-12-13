@@ -77,6 +77,30 @@
             "target": "Heute räume ich mein Zimmer auf.",
             "source": "Bugün odamı topluyorum."
           }
+        },
+        {
+          "cells": [
+            "aufmachen",
+            "auf",
+            "hat aufgemacht",
+            "açmak"
+          ],
+          "example": {
+            "target": "Mach bitte das Fenster auf!",
+            "source": "Lütfen pencereyi aç!"
+          }
+        },
+        {
+          "cells": [
+            "mitkommen",
+            "mit",
+            "ist mitgekommen",
+            "birlikte gelmek"
+          ],
+          "example": {
+            "target": "Kommst du mit?",
+            "source": "Sen de geliyor musun?"
+          }
         }
       ]
     },

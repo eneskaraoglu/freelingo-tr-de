@@ -131,6 +131,16 @@
         },
         {
           "cells": [
+            "wie spät",
+            "saat kaç"
+          ],
+          "example": {
+            "target": "Wie spät ist es?",
+            "source": "Saat kaç?"
+          }
+        },
+        {
+          "cells": [
             "warum",
             "neden, niçin"
           ],
