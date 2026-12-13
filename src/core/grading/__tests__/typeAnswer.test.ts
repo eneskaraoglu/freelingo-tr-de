@@ -38,6 +38,7 @@ describe('gradeTypeAnswer (SPEC §6.3, §6.4)', () => {
       correctAnswer: 'Thank you.',
       fixedAnswer: 'Thank you.',
       typoWords: ['thank'],
+      answerLang: 'en',
     });
   });
 
@@ -80,6 +81,7 @@ describe('gradeTypeAnswer (SPEC §6.3, §6.4)', () => {
       usedHint: false,
       correctAnswer: 'teşekkürler',
       asciiFallback: true,
+      answerLang: 'tr',
     });
     expect(grade(toTurkish(['hoşça kal']), 'HOSCA KAL').asciiFallback).toBe(true);
   });

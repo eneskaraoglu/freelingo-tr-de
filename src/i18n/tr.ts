@@ -12,6 +12,7 @@ type LanguageName = {
 
 const LANGUAGE_NAMES: Record<string, LanguageName> = {
   de: { name: 'Almanca', possessive: 'Almancası' },
+  tr: { name: 'Türkçe', possessive: 'Türkçesi' },
   en: { name: 'İngilizce', possessive: 'İngilizcesi' },
 };
 
@@ -112,7 +113,8 @@ export function trStrings(pair: PairForStrings) {
       typeAnswer: { toTarget: `Bunu ${target.name} yaz`, toSource: 'Bunu Türkçe yaz' },
       typeHere: 'Cevabını yaz',
       typoFixed: (words: string) => `Düzeltilen: ${words}`,
-      turkishSpelling: (answer: string) => `Türkçe harflerle: ${answer}`,
+      // An answer typed without the special letters of its language (SPEC §6.4).
+      specialSpelling: (answer: string, lang: string) => `${languageName(lang).name} harflerle: ${answer}`,
       report: 'Cevabım doğru olmalı',
       reported: 'Teşekkürler, kaydedildi.',
       listenTap: 'Duyduğunu yaz',

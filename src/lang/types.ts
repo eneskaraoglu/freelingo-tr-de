@@ -13,10 +13,14 @@ export type LanguageProfile = {
   // normalized answer to plain letters, and `specialLetters` finds the
   // letters it changes, so the feedback can show the right spelling.
   foldLetters?: (normalized: string) => string;
+  // A looser folding (German "a" for "ä"), accepted only for a word that
+  // is not itself another word of the course ("schon" ≠ "schön").
+  looseFoldLetters?: (normalized: string) => string;
   specialLetters?: RegExp;
   // Learning targets: never accepted as a typo, typed or expected (§6.4).
   strictWords: ReadonlySet<string>;
-  // Two words that differ only by one of these endings are never a typo.
+  // Two words that differ only in their endings, where each ending is one
+  // of these or nothing (dog/dogs, spielst/spielt), are never a typo.
   strictSuffixes: readonly string[];
   // The shape of an item's `lex` word details in this language (content
   // rule 14). Without it, items in this language cannot have `lex`.

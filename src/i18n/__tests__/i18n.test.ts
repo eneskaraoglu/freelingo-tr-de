@@ -40,4 +40,10 @@ describe('Turkish interface text', () => {
   it('refuses a target language without Turkish names', () => {
     expect(() => forPair('xx')).toThrow('No Turkish name for the language "xx"');
   });
+
+  it('names the language of a spelling notice (SPEC §6.4)', () => {
+    const strings = trStrings({ appName: 'Freelingo', targetLang: 'de' });
+    expect(strings.lesson.specialSpelling('Mädchen', 'de')).toBe('Almanca harflerle: Mädchen');
+    expect(strings.lesson.specialSpelling('teşekkürler', 'tr')).toBe('Türkçe harflerle: teşekkürler');
+  });
 });

@@ -30,10 +30,17 @@ describe('language profiles', () => {
     expect(normalizeAnswer("Wie geht's?", profileFor('de'))).toBe("wie geht's");
   });
 
-  it('folds special letters only for Turkish so far (German follows in Phase 4)', () => {
+  it('folds special letters for Turkish and German, not for English', () => {
     expect(profileFor('tr').foldLetters?.('çiğ')).toBe('cig');
     expect(profileFor('en').foldLetters).toBeUndefined();
-    expect(profileFor('de').foldLetters).toBeUndefined();
+    expect(profileFor('de').foldLetters?.('größe über mädchen')).toBe('groesse ueber maedchen');
+    expect(profileFor('de').looseFoldLetters?.('schön')).toBe('schon');
+  });
+
+  it('keeps the German learning targets strict', () => {
+    const de = profileFor('de');
+    for (const w of ['der', 'den', 'dem', 'einen', 'keinem', 'meinen', 'unserer', 'ihn', 'ihm', 'ihnen']) expect(de.strictWords.has(w)).toBe(true);
+    expect(de.strictWords.has('hund')).toBe(false);
   });
 
   it('keeps the English learning targets strict', () => {

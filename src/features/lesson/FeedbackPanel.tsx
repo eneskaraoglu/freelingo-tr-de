@@ -54,7 +54,7 @@ export function FeedbackPanel({
         <Text style={styles.title}>{title}</Text>
       </View>
       {outcome.asciiFallback && outcome.correctAnswer ? (
-        <Text style={styles.text}>{t.lesson.turkishSpelling(outcome.fixedAnswer ?? outcome.correctAnswer)}</Text>
+        <Text style={styles.text}>{t.lesson.specialSpelling(outcome.fixedAnswer ?? outcome.correctAnswer, outcome.answerLang ?? '')}</Text>
       ) : outcome.correctAnswer ? (
         <Text style={styles.text}>{t.lesson.correctAnswer(outcome.correctAnswer)}</Text>
       ) : null}
