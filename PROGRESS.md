@@ -1,6 +1,6 @@
 # Progress
 
-Current phase: **Phase 2 – Pair identity**
+Current phase: **Phase 3 – Language-pair abstraction**
 
 Rule: one task per session. Tick the box, add a log line, commit.
 
@@ -17,7 +17,7 @@ Known state after Phase 1: `content/en-tr/` is gone, so `src/data/bundledContent
 ## Phase 2 – Pair identity
 - [x] `app.json` → `app.config.ts` reading `langpair.json` (name, slug, `com.freelingo.tr.de`, brand color), version 1.0.0, versionCode 1; `package.json` name/version
 - [x] `plugins/withReleaseSigning.js` reads `keystore.properties` or `<signingPropertyPrefix>_*`; DB name and privacy URL from `langpair.json`; `release-tests/phone-smoke.yaml` appId
-- [ ] Rewrite `docs/BUILD.md` and `docs/RELEASE.md` for this app (placeholder key path, no `tr -> en` release history)
+- [x] Rewrite `docs/BUILD.md` and `docs/RELEASE.md` for this app (placeholder key path, no `tr -> en` release history)
 
 ## Phase 3 – Language-pair abstraction
 - [ ] `src/config/langPair.ts` (zod-validated `langpair.json`)
@@ -25,7 +25,7 @@ Known state after Phase 1: `content/en-tr/` is gone, so `src/data/bundledContent
 - [ ] Language profiles `src/lang/{tr,en,de}`; grading takes `source`/`target` instead of `'en'`/`'tr'`
 - [ ] Neutral content fields: `direction: toSource|toTarget`, matchPairs/sheet `{ target, source }`; item `forms` and `lex` (validated per target profile)
 - [ ] `npm run content:index` generates the static content imports from `course.json`; validation fails when it is stale
-- [ ] Move tests to a neutral fixture course; `tests/no-hardcoded-lang.test.ts`
+- [ ] Move tests to a neutral fixture course (also `releaseUpgrade.test.ts` and the `tr -> en` release SQL fixtures in `src/data/__tests__/releases/`); `tests/no-hardcoded-lang.test.ts`
 - [ ] Adapt `docs/SPEC.md` to `tr -> de` (content dir, grading, TTS) and add `docs/LANG_PAIR.md`
 
 ## Phase 4 – German answer checking and TTS
@@ -47,7 +47,7 @@ Owner answers needed first: word/sentence sources (open question 5), Perfekt in 
 
 ## Phase 7 – Brand, store and first release
 Owner answer needed first: privacy policy location (open question 8).
-- [ ] Icons, splash, feature graphic and listing for "Freelingo: Almanca Öğren"; new phone screenshots
+- [ ] Icons, splash, feature graphic and listing for "Freelingo: Almanca Öğren" (`store/listing.md` still has the `tr -> en` texts, contact and privacy URL); new phone screenshots
 - [ ] New upload key outside the repo; privacy policy page
 - [ ] First signed AAB 1.0.0 (versionCode 1), phone smoke test; Play Console upload is the owner's step
 
@@ -56,3 +56,4 @@ Owner answer needed first: privacy policy location (open question 8).
 - 2026-12-13 – Bootstrap – Plan approved by the owner (no Firebase/AdMob/IAP; code Apache-2.0, content CC BY-SA 4.0; launcher name "Freelingo", store title "Freelingo: Almanca Öğren"; repo `freelingo-tr-de`). Tracked files of the `tr -> en` code base exported with `git archive` (no `.git`, `android/`, `node_modules`, `release/`); removed `content/en-tr/`, phase docs, phone checks, store screenshots, the CEFR-J wordlist and lesson-draft scripts; added LICENSE, `content/LICENSE`, TRADEMARKS.md, `langpair.json`, `.example` templates, `.githooks/` (not enabled yet), CLAUDE.md, README.md and this file. Tests that need the bundled course fail until Phase 3.
 - 2026-12-13 – app.config.ts – `app.json` replaced by `app.config.ts`, which takes name, slug, package (`com.freelingo.tr.de`, also the iOS bundle ID) and brand color (adaptive icon, splash) from `langpair.json` and the version from `package.json`; versionCode 1, version 1.0.0; npm package renamed `freelingo-tr-de`; `eas.json` reads versions locally. `npx expo config` resolves it. appConfig tests: 9. The current icons are still the `tr -> en` blue ones on the new teal background until Phase 7; `docs/BUILD.md` still says `app.json` until its rewrite in this phase. 3 suites (513 tests pass) still fail on the missing `content/en-tr/` until Phase 3.
 - 2026-12-13 – Signing and pair values – `withReleaseSigning` reads `keystore.properties` (repo root, storeFile absolute or relative to the root) first, then `FREELINGO_TR_DE_UPLOAD_*` from `langpair.json`'s prefix; never the `tr -> en` `FREELINGO_UPLOAD_*` key. Checked with `expo prebuild` and `gradlew :app:signingReport` against a throwaway key: keystore.properties → signed, -P properties → signed, neither → unsigned; generated `build.gradle` has `com.freelingo.tr.de`, versionCode 1. DB file (`freelingo-tr-de.db`) and privacy URL come from `langpair.json`; `release-tests/phone-smoke.yaml` targets `com.freelingo.tr.de`. New tests: plugin (5), pairIdentity (2). 520 tests pass; the 3 suites on the missing `content/en-tr/` still fail until Phase 3.
+- 2026-12-13 – Build and release docs – `docs/BUILD.md` rewritten for this app: own upload key per pair (placeholder folder, no real path), `keystore.properties` or `FREELINGO_TR_DE_UPLOAD_*`, `signingReport` check, version in `package.json` and `VERSION_CODE` in `app.config.ts`. `docs/RELEASE.md`: facts for `com.freelingo.tr.de` 1.0.0, Play Console steps, app content answers, update rules with `content/tr-de/released.json`, the listing rules learned from the `tr -> en` review; no `tr -> en` release history. Phase 2 done.
