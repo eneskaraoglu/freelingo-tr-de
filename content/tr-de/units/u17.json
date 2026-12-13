@@ -1,0 +1,1278 @@
+{
+  "id": "tr-de.u17",
+  "sectionId": "tr-de.s3",
+  "order": 4,
+  "title": "Gesundheit",
+  "canDo": "Nerem ağrıdığını söyleyip doktorda derdimi anlatabilirim.",
+  "guidebook": "## Neren ağrıyor?\n\n- **Was tut weh?** = Neren ağrıyor?\n- **Mein Kopf tut weh.** = Başım ağrıyor.\n- **Meine Beine tun weh.** = Bacaklarım ağrıyor. (çoğul → **tun**)\n- **Ich habe Kopfschmerzen.** = Başım ağrıyor. **Ich habe Fieber.** = Ateşim var.\n\nTürkçede \"başım ağrıyor\" deriz; Almancada da yapı benzer: **mein Kopf** özne, **tut weh** fiil.\n\n## Hasta mısın?\n\n- **Ich bin krank.** = Hastayım. **Ich bin gesund.** = Sağlıklıyım.\n- **Mir geht es nicht gut.** = İyi değilim.\n- Biri hastaysa: **Gute Besserung!** = Geçmiş olsun!\n\n## Doktorda\n\n- **Ich muss zum Arzt.** = Doktora gitmem lazım. (zu + dem = **zum**)\n- **zur Apotheke** = eczaneye (zu + der = **zur**)\n- Kadın doktor: **die Ärztin**. Meslek ve kişi adlarında **-in** kadını gösterir.\n\n## du ile emir\n\nArkadaşına öneri ya da emir: fiilin **kökü**, özne yok:\n\n- komm**en** → **Komm!** = Gel! · trink**en** → **Trink viel Wasser!** = Çok su iç!\n- bleib**en** → **Bleib im Bett!** = Yatakta kal!\n- e → i değişen fiillerde değişim emirde de var: nehmen → **Nimm eine Tablette!**, essen → **Iss!**, sprechen → **Sprich!**\n- Kibar olmak için **bitte**: *Nimm bitte eine Tablette.*\n\n## Okunuş\n\n- **pf**: Ko**pf** = \"kopf\" (p de okunur)\n- **ä** \"e\": **Ä**rztin; **ü**: R**ü**cken\n- **z** \"ts\": Ar**z**t = \"artst\"\n- **ei** \"ay\": B**ei**n, bl**ei**ben",
+  "lessons": [
+    {
+      "id": "tr-de.u17.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": [
+        "item.koerper",
+        "item.kopf",
+        "item.bauch",
+        "item.arm",
+        "item.bein",
+        "item.hand",
+        "item.wehtun"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u17.l01.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.kopf"
+          ],
+          "targetItemIds": [
+            "item.kopf"
+          ],
+          "direction": "toSource",
+          "prompt": "der Kopf",
+          "choices": [
+            "baş",
+            "karın",
+            "kol"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u17.l01.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.bein"
+          ],
+          "targetItemIds": [
+            "item.bein"
+          ],
+          "direction": "toSource",
+          "prompt": "das Bein",
+          "choices": [
+            "bacak",
+            "el",
+            "kol"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u17.l01.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.bauch"
+          ],
+          "targetItemIds": [
+            "item.bauch"
+          ],
+          "direction": "toTarget",
+          "prompt": "karın",
+          "choices": [
+            "der Bauch",
+            "der Kopf",
+            "der Körper"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u17.l01.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.koerper",
+            "item.kopf",
+            "item.arm",
+            "item.bein",
+            "item.hand"
+          ],
+          "targetItemIds": [
+            "item.koerper",
+            "item.kopf",
+            "item.arm",
+            "item.bein",
+            "item.hand"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.koerper",
+              "target": "der Körper",
+              "source": "vücut"
+            },
+            {
+              "itemId": "item.kopf",
+              "target": "der Kopf",
+              "source": "baş"
+            },
+            {
+              "itemId": "item.arm",
+              "target": "der Arm",
+              "source": "kol"
+            },
+            {
+              "itemId": "item.bein",
+              "target": "das Bein",
+              "source": "bacak"
+            },
+            {
+              "itemId": "item.hand",
+              "target": "die Hand",
+              "source": "el"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u17.l01.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.mein",
+            "item.bauch",
+            "item.wehtun"
+          ],
+          "targetItemIds": [
+            "item.wehtun"
+          ],
+          "sentence": "Mein Bauch tut ___.",
+          "translation": "Karnım ağrıyor.",
+          "choices": [
+            "weh",
+            "gut",
+            "krank"
+          ],
+          "answers": [
+            "weh"
+          ]
+        },
+        {
+          "id": "tr-de.u17.l01.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.mein",
+            "item.bein",
+            "item.wehtun"
+          ],
+          "targetItemIds": [
+            "item.bein"
+          ],
+          "sentence": "Meine Beine ___ weh.",
+          "translation": "Bacaklarım ağrıyor.",
+          "choices": [
+            "tun",
+            "tut",
+            "tust"
+          ],
+          "answers": [
+            "tun"
+          ],
+          "note": "Çoğul özne: tun weh."
+        },
+        {
+          "id": "tr-de.u17.l01.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.mein",
+            "item.kopf",
+            "item.wehtun"
+          ],
+          "targetItemIds": [
+            "item.kopf"
+          ],
+          "direction": "toTarget",
+          "prompt": "Başım ağrıyor.",
+          "answer": "Mein Kopf tut weh.",
+          "distractors": [
+            "Meine",
+            "tun"
+          ]
+        },
+        {
+          "id": "tr-de.u17.l01.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.mein",
+            "item.arm",
+            "item.wehtun"
+          ],
+          "targetItemIds": [
+            "item.arm"
+          ],
+          "direction": "toTarget",
+          "prompt": "Kolum ağrıyor.",
+          "answer": "Mein Arm tut weh.",
+          "distractors": [
+            "Meine",
+            "Arme"
+          ]
+        },
+        {
+          "id": "tr-de.u17.l01.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.mein",
+            "item.hand",
+            "item.wehtun"
+          ],
+          "targetItemIds": [
+            "item.hand"
+          ],
+          "answer": "Meine Hand tut weh.",
+          "distractors": [
+            "Mein",
+            "Hände"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u17.l01.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.mein",
+            "item.bauch",
+            "item.wehtun"
+          ],
+          "targetItemIds": [
+            "item.bauch"
+          ],
+          "direction": "toTarget",
+          "prompt": "Karnım ağrıyor.",
+          "answers": [
+            "Mein Bauch tut weh."
+          ]
+        },
+        {
+          "id": "tr-de.u17.l01.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.was",
+            "item.wehtun"
+          ],
+          "targetItemIds": [
+            "item.wehtun"
+          ],
+          "direction": "toSource",
+          "prompt": "Was tut weh?",
+          "answers": [
+            "Neren ağrıyor?",
+            "Ne ağrıyor?",
+            "Nereniz ağrıyor?"
+          ]
+        },
+        {
+          "id": "tr-de.u17.l01.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.und",
+            "item.auch",
+            "item.mein",
+            "item.kopf",
+            "item.bauch",
+            "item.wehtun"
+          ],
+          "targetItemIds": [
+            "item.wehtun"
+          ],
+          "text": "Mein Kopf tut weh und mein Bauch tut auch weh.",
+          "translation": "Başım ağrıyor, karnım da ağrıyor."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u17.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": [
+        "item.krank",
+        "item.gesund",
+        "item.fieber",
+        "item.kopfschmerzen",
+        "item.tablette",
+        "item.nehmen",
+        "item.tag"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u17.l02.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.krank"
+          ],
+          "targetItemIds": [
+            "item.krank"
+          ],
+          "direction": "toSource",
+          "prompt": "krank",
+          "choices": [
+            "hasta",
+            "sağlıklı",
+            "yorgun"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u17.l02.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.fieber"
+          ],
+          "targetItemIds": [
+            "item.fieber"
+          ],
+          "direction": "toSource",
+          "prompt": "das Fieber",
+          "choices": [
+            "ateş",
+            "baş ağrısı",
+            "hap"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u17.l02.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.gesund"
+          ],
+          "targetItemIds": [
+            "item.gesund"
+          ],
+          "direction": "toTarget",
+          "prompt": "sağlıklı",
+          "choices": [
+            "gesund",
+            "krank",
+            "müde"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u17.l02.e04",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.tag"
+          ],
+          "targetItemIds": [
+            "item.tag"
+          ],
+          "direction": "toSource",
+          "prompt": "der Tag",
+          "choices": [
+            "gün",
+            "hafta",
+            "ay"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u17.l02.e05",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.krank",
+            "item.gesund",
+            "item.fieber",
+            "item.tablette",
+            "item.nehmen"
+          ],
+          "targetItemIds": [
+            "item.krank",
+            "item.gesund",
+            "item.fieber",
+            "item.tablette",
+            "item.nehmen"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.krank",
+              "target": "krank",
+              "source": "hasta"
+            },
+            {
+              "itemId": "item.gesund",
+              "target": "gesund",
+              "source": "sağlıklı"
+            },
+            {
+              "itemId": "item.fieber",
+              "target": "das Fieber",
+              "source": "ateş"
+            },
+            {
+              "itemId": "item.tablette",
+              "target": "die Tablette",
+              "source": "hap"
+            },
+            {
+              "itemId": "item.nehmen",
+              "target": "nehmen",
+              "source": "almak"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u17.l02.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.kopfschmerzen"
+          ],
+          "targetItemIds": [
+            "item.kopfschmerzen"
+          ],
+          "sentence": "Ich habe ___.",
+          "translation": "Başım ağrıyor.",
+          "choices": [
+            "Kopfschmerzen",
+            "Kopf",
+            "krank"
+          ],
+          "answers": [
+            "Kopfschmerzen"
+          ]
+        },
+        {
+          "id": "tr-de.u17.l02.e07",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.er",
+            "item.tablette",
+            "item.nehmen"
+          ],
+          "targetItemIds": [
+            "item.nehmen"
+          ],
+          "sentence": "Er ___ eine Tablette.",
+          "translation": "Bir hap alıyor.",
+          "choices": [
+            "nimmt",
+            "nehmt",
+            "nimmst"
+          ],
+          "answers": [
+            "nimmt"
+          ],
+          "note": "nehmen: er nimmt (e → i)."
+        },
+        {
+          "id": "tr-de.u17.l02.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.und",
+            "item.sein",
+            "item.haben",
+            "item.krank",
+            "item.fieber"
+          ],
+          "targetItemIds": [
+            "item.fieber"
+          ],
+          "direction": "toTarget",
+          "prompt": "Hastayım ve ateşim var.",
+          "answer": "Ich bin krank und ich habe Fieber.",
+          "distractors": [
+            "hat",
+            "bist"
+          ]
+        },
+        {
+          "id": "tr-de.u17.l02.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.sehr",
+            "item.mein",
+            "item.opa",
+            "item.gesund",
+            "item.krank"
+          ],
+          "targetItemIds": [
+            "item.gesund"
+          ],
+          "direction": "toTarget",
+          "prompt": "Büyükbabam çok sağlıklı.",
+          "answer": "Mein Opa ist sehr gesund.",
+          "distractors": [
+            "krank",
+            "meine"
+          ]
+        },
+        {
+          "id": "tr-de.u17.l02.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.du",
+            "item.tablette",
+            "item.nehmen"
+          ],
+          "targetItemIds": [
+            "item.tablette"
+          ],
+          "answer": "Nimmst du eine Tablette?",
+          "distractors": [
+            "nimmt",
+            "Tabletten"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u17.l02.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.krank"
+          ],
+          "targetItemIds": [
+            "item.krank"
+          ],
+          "direction": "toTarget",
+          "prompt": "Hastayım.",
+          "answers": [
+            "Ich bin krank."
+          ]
+        },
+        {
+          "id": "tr-de.u17.l02.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sie",
+            "item.sie_formal",
+            "item.haben",
+            "item.kopfschmerzen"
+          ],
+          "targetItemIds": [
+            "item.kopfschmerzen"
+          ],
+          "direction": "toSource",
+          "prompt": "Sie hat Kopfschmerzen.",
+          "answers": [
+            "Başı ağrıyor.",
+            "Onun başı ağrıyor.",
+            "Baş ağrısı var."
+          ]
+        },
+        {
+          "id": "tr-de.u17.l02.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.und",
+            "item.haben",
+            "item.fieber",
+            "item.kopfschmerzen"
+          ],
+          "targetItemIds": [
+            "item.kopfschmerzen"
+          ],
+          "text": "Ich habe Fieber und Kopfschmerzen.",
+          "translation": "Ateşim ve baş ağrım var."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u17.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": [
+        "item.arzt",
+        "item.aerztin",
+        "item.zu",
+        "item.bleiben",
+        "item.gute_besserung",
+        "item.ruecken"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u17.l03.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.gute_besserung"
+          ],
+          "targetItemIds": [
+            "item.gute_besserung"
+          ],
+          "direction": "toSource",
+          "prompt": "Gute Besserung!",
+          "choices": [
+            "Geçmiş olsun!",
+            "İyi yolculuklar!",
+            "Afiyet olsun!"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u17.l03.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.aerztin"
+          ],
+          "targetItemIds": [
+            "item.aerztin"
+          ],
+          "direction": "toSource",
+          "prompt": "die Ärztin",
+          "choices": [
+            "kadın doktor",
+            "eczane",
+            "hasta"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u17.l03.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.bleiben"
+          ],
+          "targetItemIds": [
+            "item.bleiben"
+          ],
+          "direction": "toTarget",
+          "prompt": "kalmak",
+          "choices": [
+            "bleiben",
+            "gehen",
+            "nehmen"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u17.l03.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.arzt",
+            "item.aerztin",
+            "item.bleiben",
+            "item.ruecken",
+            "item.gute_besserung"
+          ],
+          "targetItemIds": [
+            "item.arzt",
+            "item.aerztin",
+            "item.bleiben",
+            "item.ruecken",
+            "item.gute_besserung"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.arzt",
+              "target": "der Arzt",
+              "source": "doktor"
+            },
+            {
+              "itemId": "item.aerztin",
+              "target": "die Ärztin",
+              "source": "kadın doktor"
+            },
+            {
+              "itemId": "item.bleiben",
+              "target": "bleiben",
+              "source": "kalmak"
+            },
+            {
+              "itemId": "item.ruecken",
+              "target": "der Rücken",
+              "source": "sırt"
+            },
+            {
+              "itemId": "item.gute_besserung",
+              "target": "Gute Besserung!",
+              "source": "Geçmiş olsun!"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u17.l03.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.muessen",
+            "item.arzt",
+            "item.zu"
+          ],
+          "targetItemIds": [
+            "item.zu"
+          ],
+          "sentence": "Ich muss ___ Arzt.",
+          "translation": "Doktora gitmem lazım.",
+          "choices": [
+            "zum",
+            "zur",
+            "zu"
+          ],
+          "answers": [
+            "zum"
+          ],
+          "note": "zu + dem = zum."
+        },
+        {
+          "id": "tr-de.u17.l03.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.gehen",
+            "item.apotheke",
+            "item.zu"
+          ],
+          "targetItemIds": [
+            "item.zu"
+          ],
+          "sentence": "Geh ___ Apotheke!",
+          "translation": "Eczaneye git!",
+          "choices": [
+            "zur",
+            "zum",
+            "zu"
+          ],
+          "answers": [
+            "zur"
+          ],
+          "note": "zu + der = zur."
+        },
+        {
+          "id": "tr-de.u17.l03.e07",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.im",
+            "item.bett",
+            "item.bleiben"
+          ],
+          "targetItemIds": [
+            "item.bleiben"
+          ],
+          "sentence": "___ im Bett!",
+          "translation": "Yatakta kal!",
+          "choices": [
+            "Bleib",
+            "Bleibst",
+            "Bleiben"
+          ],
+          "answers": [
+            "Bleib"
+          ],
+          "note": "du ile emir: fiil kökü."
+        },
+        {
+          "id": "tr-de.u17.l03.e08",
+          "type": "dialogue",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.mein",
+            "item.wehtun",
+            "item.krank",
+            "item.ruecken",
+            "item.gute_besserung"
+          ],
+          "targetItemIds": [
+            "item.gute_besserung"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Ich bin krank. Mein Rücken tut weh.",
+              "translation": "Hastayım. Sırtım ağrıyor."
+            }
+          ],
+          "choices": [
+            "Gute Besserung!",
+            "Gute Reise!",
+            "Bis Montag!"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u17.l03.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.gut",
+            "item.sehr",
+            "item.arzt"
+          ],
+          "targetItemIds": [
+            "item.arzt"
+          ],
+          "direction": "toTarget",
+          "prompt": "Doktor çok iyi.",
+          "answer": "Der Arzt ist sehr gut.",
+          "distractors": [
+            "Die",
+            "Ärzte"
+          ]
+        },
+        {
+          "id": "tr-de.u17.l03.e10",
+          "type": "wordBank",
+          "itemIds": [
+            "item.und",
+            "item.wasser",
+            "item.trinken",
+            "item.viel",
+            "item.im",
+            "item.bett",
+            "item.bleiben"
+          ],
+          "targetItemIds": [
+            "item.bleiben"
+          ],
+          "direction": "toTarget",
+          "prompt": "Çok su iç ve yatakta kal!",
+          "answer": "Trink viel Wasser und bleib im Bett!",
+          "distractors": [
+            "Trinkst",
+            "bleibst"
+          ]
+        },
+        {
+          "id": "tr-de.u17.l03.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.sehr",
+            "item.nett",
+            "item.aerztin",
+            "item.arzt"
+          ],
+          "targetItemIds": [
+            "item.aerztin"
+          ],
+          "answer": "Die Ärztin ist sehr nett.",
+          "distractors": [
+            "Der",
+            "Arzt"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u17.l03.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.tablette",
+            "item.nehmen"
+          ],
+          "targetItemIds": [
+            "item.nehmen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bir hap al!",
+          "answers": [
+            "Nimm eine Tablette!"
+          ],
+          "note": "nehmen → Nimm!"
+        },
+        {
+          "id": "tr-de.u17.l03.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.mein",
+            "item.wehtun",
+            "item.ruecken"
+          ],
+          "targetItemIds": [
+            "item.ruecken"
+          ],
+          "direction": "toSource",
+          "prompt": "Mein Rücken tut weh.",
+          "answers": [
+            "Sırtım ağrıyor.",
+            "Belim ağrıyor."
+          ]
+        },
+        {
+          "id": "tr-de.u17.l03.e14",
+          "type": "speak",
+          "itemIds": [
+            "item.du",
+            "item.sein",
+            "item.gehen",
+            "item.krank",
+            "item.arzt",
+            "item.zu"
+          ],
+          "targetItemIds": [
+            "item.zu"
+          ],
+          "text": "Du bist krank. Geh zum Arzt!",
+          "translation": "Hastasın. Doktora git!"
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u17.l04",
+      "order": 4,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        {
+          "id": "tr-de.u17.l04.e01",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.kopf",
+            "item.bauch",
+            "item.arzt",
+            "item.tablette",
+            "item.krank"
+          ],
+          "targetItemIds": [
+            "item.kopf",
+            "item.bauch",
+            "item.arzt",
+            "item.tablette",
+            "item.krank"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.kopf",
+              "target": "der Kopf",
+              "source": "baş"
+            },
+            {
+              "itemId": "item.bauch",
+              "target": "der Bauch",
+              "source": "karın"
+            },
+            {
+              "itemId": "item.arzt",
+              "target": "der Arzt",
+              "source": "doktor"
+            },
+            {
+              "itemId": "item.tablette",
+              "target": "die Tablette",
+              "source": "hap"
+            },
+            {
+              "itemId": "item.krank",
+              "target": "krank",
+              "source": "hasta"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u17.l04.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.mein",
+            "item.bein",
+            "item.wehtun"
+          ],
+          "targetItemIds": [
+            "item.mein"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bacaklarım ağrıyor.",
+          "choices": [
+            "Meine Beine tun weh.",
+            "Meine Beine tut weh.",
+            "Mein Beine tun weh."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u17.l04.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.tablette",
+            "item.nehmen"
+          ],
+          "targetItemIds": [
+            "item.tablette"
+          ],
+          "direction": "toSource",
+          "prompt": "Nimm eine Tablette!",
+          "choices": [
+            "Bir hap al!",
+            "Bir hap alıyor.",
+            "Hapın var mı?"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u17.l04.e04",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.tablette",
+            "item.nehmen"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "sentence": "Du ___ eine Tablette.",
+          "translation": "Bir hap alıyorsun.",
+          "choices": [
+            "nimmst",
+            "nehmst",
+            "nimmt"
+          ],
+          "answers": [
+            "nimmst"
+          ]
+        },
+        {
+          "id": "tr-de.u17.l04.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wir",
+            "item.muessen",
+            "item.aerztin",
+            "item.zu"
+          ],
+          "targetItemIds": [
+            "item.wir"
+          ],
+          "sentence": "Wir müssen ___ Ärztin.",
+          "translation": "Doktora gitmemiz lazım.",
+          "choices": [
+            "zur",
+            "zum",
+            "zu"
+          ],
+          "answers": [
+            "zur"
+          ]
+        },
+        {
+          "id": "tr-de.u17.l04.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.mein",
+            "item.kopf",
+            "item.wehtun"
+          ],
+          "targetItemIds": [
+            "item.mein"
+          ],
+          "sentence": "Mein Kopf ___ weh.",
+          "translation": "Başım ağrıyor.",
+          "choices": [
+            "tut",
+            "tun",
+            "tust"
+          ],
+          "answers": [
+            "tut"
+          ]
+        },
+        {
+          "id": "tr-de.u17.l04.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.guten_tag",
+            "item.was",
+            "item.wehtun",
+            "item.tag",
+            "item.ich",
+            "item.und",
+            "item.haben",
+            "item.mein",
+            "item.bauch",
+            "item.fieber",
+            "item.sie_formal",
+            "item.heute",
+            "item.im",
+            "item.bett",
+            "item.bleiben"
+          ],
+          "targetItemIds": [
+            "item.guten_tag"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Guten Tag! Was tut weh?",
+              "translation": "İyi günler! Neren ağrıyor?"
+            },
+            {
+              "speaker": "b",
+              "text": "Mein Bauch tut weh und ich habe Fieber.",
+              "translation": "Karnım ağrıyor ve ateşim var."
+            }
+          ],
+          "choices": [
+            "Bleiben Sie heute im Bett.",
+            "Gehen Sie geradeaus.",
+            "Das macht zehn Euro."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u17.l04.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.muessen",
+            "item.krank",
+            "item.arzt",
+            "item.zu"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Hastayım, doktora gitmem lazım.",
+          "answer": "Ich bin krank, ich muss zum Arzt.",
+          "distractors": [
+            "zur",
+            "bin ich"
+          ]
+        },
+        {
+          "id": "tr-de.u17.l04.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.wasser",
+            "item.trinken",
+            "item.viel",
+            "item.du"
+          ],
+          "targetItemIds": [
+            "item.wasser"
+          ],
+          "direction": "toTarget",
+          "prompt": "Çok su iç!",
+          "answer": "Trink viel Wasser!",
+          "distractors": [
+            "Trinkst",
+            "du"
+          ]
+        },
+        {
+          "id": "tr-de.u17.l04.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.mein",
+            "item.hand",
+            "item.wehtun"
+          ],
+          "targetItemIds": [
+            "item.mein"
+          ],
+          "answer": "Meine Hände tun weh.",
+          "distractors": [
+            "Hand",
+            "tut"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u17.l04.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.gute_besserung",
+            "item.reisen",
+            "item.reise"
+          ],
+          "targetItemIds": [
+            "item.gute_besserung"
+          ],
+          "answer": "Gute Besserung!",
+          "distractors": [
+            "Gute Reise",
+            "Guten"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u17.l04.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.fieber"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Ateşim var.",
+          "answers": [
+            "Ich habe Fieber."
+          ]
+        },
+        {
+          "id": "tr-de.u17.l04.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.heute",
+            "item.zu_hause",
+            "item.zu",
+            "item.bleiben"
+          ],
+          "targetItemIds": [
+            "item.heute"
+          ],
+          "direction": "toSource",
+          "prompt": "Bleib heute zu Hause!",
+          "answers": [
+            "Bugün evde kal!"
+          ]
+        },
+        {
+          "id": "tr-de.u17.l04.e14",
+          "type": "reading",
+          "itemIds": [
+            "item.sein",
+            "item.krank",
+            "item.und",
+            "item.sie",
+            "item.sie_formal",
+            "item.haben",
+            "item.heute",
+            "item.gehen",
+            "item.fieber",
+            "item.kopfschmerzen",
+            "item.aerztin",
+            "item.zu",
+            "item.sehr",
+            "item.drei",
+            "item.nett",
+            "item.wasser",
+            "item.trinken",
+            "item.viel",
+            "item.im",
+            "item.bett",
+            "item.muessen",
+            "item.tablette",
+            "item.nehmen",
+            "item.tag",
+            "item.bleiben"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "title": "Lena ist krank",
+          "paragraphs": [
+            {
+              "text": "Lena ist heute krank. Sie hat Fieber und Kopfschmerzen. Sie geht zur Ärztin.",
+              "translation": "Lena bugün hasta. Ateşi ve baş ağrısı var. Kadın doktora gidiyor."
+            },
+            {
+              "text": "Die Ärztin ist sehr nett. Lena muss drei Tage im Bett bleiben. Sie muss viel Wasser trinken und eine Tablette nehmen.",
+              "translation": "Doktor çok nazik. Lena üç gün yatakta kalmak zorunda. Çok su içmesi ve bir hap alması lazım."
+            }
+          ],
+          "questions": [
+            {
+              "prompt": "Lena'nın nesi var?",
+              "choices": [
+                "Ateşi var ve başı ağrıyor",
+                "Karnı ağrıyor",
+                "Bacağı ağrıyor"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "prompt": "Lena kaç gün yatakta kalmalı?",
+              "choices": [
+                "Üç",
+                "Bir",
+                "Beş"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

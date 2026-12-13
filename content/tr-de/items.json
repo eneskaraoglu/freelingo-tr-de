@@ -281,7 +281,8 @@
         "komme",
         "kommst",
         "kommt",
-        "gekommen"
+        "gekommen",
+        "komm"
       ],
       "lex": {
         "present": {
@@ -447,7 +448,8 @@
         "sprichst",
         "spricht",
         "sprecht",
-        "gesprochen"
+        "gesprochen",
+        "sprich"
       ],
       "lex": {
         "present": {
@@ -1931,7 +1933,8 @@
         "esse",
         "isst",
         "esst",
-        "gegessen"
+        "gegessen",
+        "iss"
       ],
       "lex": {
         "present": {
@@ -2073,7 +2076,8 @@
         "trinke",
         "trinkst",
         "trinkt",
-        "getrunken"
+        "getrunken",
+        "trink"
       ],
       "lex": {
         "present": {
@@ -5129,7 +5133,8 @@
         "gehe",
         "gehst",
         "geht",
-        "gegangen"
+        "gegangen",
+        "geh"
       ],
       "lex": {
         "present": {
@@ -6187,6 +6192,369 @@
         "uykulu"
       ],
       "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.koerper",
+      "text": "der Körper",
+      "translations": [
+        "vücut",
+        "beden"
+      ],
+      "forms": [
+        "Körper"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Körper"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.kopf",
+      "text": "der Kopf",
+      "translations": [
+        "baş",
+        "kafa"
+      ],
+      "forms": [
+        "Kopf",
+        "Köpfe"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Köpfe"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.bauch",
+      "text": "der Bauch",
+      "translations": [
+        "karın",
+        "mide"
+      ],
+      "forms": [
+        "Bauch",
+        "Bäuche"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Bäuche"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.arm",
+      "text": "der Arm",
+      "translations": [
+        "kol"
+      ],
+      "forms": [
+        "Arm",
+        "Arme"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Arme"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.bein",
+      "text": "das Bein",
+      "translations": [
+        "bacak"
+      ],
+      "forms": [
+        "Bein",
+        "Beine"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Beine"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.hand",
+      "text": "die Hand",
+      "translations": [
+        "el"
+      ],
+      "forms": [
+        "Hand",
+        "Hände"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Hände"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.wehtun",
+      "text": "wehtun",
+      "translations": [
+        "ağrımak",
+        "acımak"
+      ],
+      "forms": [
+        "tue weh",
+        "tust weh",
+        "tut weh",
+        "tun weh",
+        "wehgetan"
+      ],
+      "lex": {
+        "present": {
+          "ich": "tue weh",
+          "du": "tust weh",
+          "er": "tut weh",
+          "wir": "tun weh",
+          "ihr": "tut weh",
+          "sie": "tun weh"
+        },
+        "aux": "haben",
+        "partizip2": "wehgetan",
+        "separablePrefix": "weh"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "Mein Kopf tut weh. = Başım ağrıyor. Çoğulda: Meine Beine tun weh."
+    },
+    {
+      "id": "item.krank",
+      "text": "krank",
+      "translations": [
+        "hasta"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.gesund",
+      "text": "gesund",
+      "translations": [
+        "sağlıklı",
+        "sağlam"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.fieber",
+      "text": "das Fieber",
+      "translations": [
+        "ateş"
+      ],
+      "forms": [
+        "Fieber"
+      ],
+      "lex": {
+        "gender": "n",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1",
+      "note": "Fieber haben = ateşi olmak."
+    },
+    {
+      "id": "item.kopfschmerzen",
+      "text": "die Kopfschmerzen",
+      "translations": [
+        "baş ağrısı"
+      ],
+      "forms": [
+        "Kopfschmerzen"
+      ],
+      "lex": {
+        "pluralOnly": true
+      },
+      "pos": "noun",
+      "cefr": "A1",
+      "note": "Çoğul kullanılır: Ich habe Kopfschmerzen."
+    },
+    {
+      "id": "item.tablette",
+      "text": "die Tablette",
+      "translations": [
+        "hap",
+        "tablet"
+      ],
+      "forms": [
+        "Tablette",
+        "Tabletten"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Tabletten"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.nehmen",
+      "text": "nehmen",
+      "translations": [
+        "almak",
+        "içmek (ilaç)"
+      ],
+      "forms": [
+        "nehme",
+        "nimmst",
+        "nimmt",
+        "nehmt",
+        "genommen",
+        "nimm"
+      ],
+      "lex": {
+        "present": {
+          "ich": "nehme",
+          "du": "nimmst",
+          "er": "nimmt",
+          "wir": "nehmen",
+          "ihr": "nehmt",
+          "sie": "nehmen"
+        },
+        "aux": "haben",
+        "partizip2": "genommen",
+        "stemChange": "e>i"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "du nimmst, er nimmt. Emir: Nimm eine Tablette!"
+    },
+    {
+      "id": "item.arzt",
+      "text": "der Arzt",
+      "translations": [
+        "doktor",
+        "hekim"
+      ],
+      "forms": [
+        "Arzt",
+        "Ärzte"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Ärzte"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.aerztin",
+      "text": "die Ärztin",
+      "translations": [
+        "doktor (kadın)",
+        "kadın doktor"
+      ],
+      "forms": [
+        "Ärztin",
+        "Ärztinnen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Ärztinnen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.zu",
+      "text": "zu",
+      "translations": [
+        "-e",
+        "-a",
+        "-in yanına"
+      ],
+      "forms": [
+        "zum",
+        "zur"
+      ],
+      "lex": {
+        "governs": "dat"
+      },
+      "pos": "preposition",
+      "cefr": "A1",
+      "note": "zu + Dativ: zum Arzt (zu dem), zur Apotheke (zu der)."
+    },
+    {
+      "id": "item.bleiben",
+      "text": "bleiben",
+      "translations": [
+        "kalmak"
+      ],
+      "forms": [
+        "bleibe",
+        "bleibst",
+        "bleibt",
+        "geblieben",
+        "bleib"
+      ],
+      "lex": {
+        "present": {
+          "ich": "bleibe",
+          "du": "bleibst",
+          "er": "bleibt",
+          "wir": "bleiben",
+          "ihr": "bleibt",
+          "sie": "bleiben"
+        },
+        "aux": "sein",
+        "partizip2": "geblieben"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.gute_besserung",
+      "text": "gute Besserung",
+      "translations": [
+        "geçmiş olsun"
+      ],
+      "pos": "phrase",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.ruecken",
+      "text": "der Rücken",
+      "translations": [
+        "sırt",
+        "bel"
+      ],
+      "forms": [
+        "Rücken"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Rücken"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.tag",
+      "text": "der Tag",
+      "translations": [
+        "gün"
+      ],
+      "forms": [
+        "Tag",
+        "Tage"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Tage"
+      },
+      "pos": "noun",
       "cefr": "A1"
     }
   ]

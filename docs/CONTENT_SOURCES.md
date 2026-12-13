@@ -51,3 +51,4 @@ file:
 | `content/tr-de/units/u14.json` | Draft – 3 lessons + review (18 words): places in town, neben / vor / in + Dativ (dem / der / im), directions, Sie imperative; pending native-speaker review (Phase 6) |
 | `content/tr-de/units/u15.json` | Draft – 3 lessons + review (18 words): transport, mit + Dativ, nach, separable verbs (abfahren, ankommen, umsteigen, ein-/aussteigen); pending native-speaker review (Phase 6) |
 | `content/tr-de/units/u16.json` | Draft – 3 lessons + review (18 words): daily routine, separable verbs in V2 (aufstehen, einkaufen, fernsehen, anrufen, aufräumen), zuerst/dann/danach, immer/oft/manchmal/nie; pending native-speaker review (Phase 6) |
+| `content/tr-de/units/u17.json` | Draft – 3 lessons + review (20 words): body, tut/tun weh, illness, zum/zur Arzt, du imperative (Nimm! Bleib! Trink!); pending native-speaker review (Phase 6) |
