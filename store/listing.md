@@ -174,7 +174,7 @@ Privacy policy: https://eneskaraoglu.github.io/freelingo-tr-de/privacy/
 
 | Asset | Size | Status |
 |---|---|---|
-| Phone screenshots | 1080×2160 PNG, 8 files | To do: `store/screenshots/phone/` |
+| Phone screenshots | 1080×2160 PNG, 24-bit, 8 files | Ready: `store/screenshots/phone/` |
 | App icon | 512×512 PNG, 32-bit with alpha, max 1 MB | Ready: `store/icon-512.png` (28 KB) |
 | Feature graphic | 1024×500 JPEG or 24-bit PNG, no alpha | Ready: `store/feature-graphic.png` (24-bit) |
 
@@ -184,7 +184,9 @@ run `npx tsx store/render-graphics.ts` (needs Chrome and ffmpeg), which also
 writes the app's icons, adaptive icon layers, splash image and favicon in
 `assets/`.
 
-Screenshots were taken on an emulator with a fresh profile, a 1080×2160
-screen, Expo Go's tools button off and the status bar in demo mode (12:00,
-full battery). Retake them with `store/flows/screenshots.yaml` (see the
-comment at its top) after visible changes.
+Screenshots were taken on the LG V30 test phone (1080×2160 display setting)
+in Expo Go on 2026-12-13, during lesson 1 of unit 1 and the unit 2
+guidebook, with the status bar in demo mode (12:00, full battery; on this
+phone the Wi-Fi level must be 0–3, 4 crashes SystemUI) and saved as 24-bit
+PNG. `store/flows/screenshots.yaml` repeats the same steps with Maestro on
+an emulator (see the comment at its top); retake them after visible changes.
