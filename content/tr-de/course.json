@@ -33,6 +33,15 @@
         "u12.json",
         "u13.json"
       ]
+    },
+    {
+      "id": "tr-de.s3",
+      "order": 3,
+      "cefr": "A1",
+      "title": "Şehirde ve geçmişte",
+      "unitFiles": [
+        "u14.json"
+      ]
     }
   ]
 }

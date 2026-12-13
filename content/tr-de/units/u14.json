@@ -1,0 +1,1273 @@
+{
+  "id": "tr-de.u14",
+  "sectionId": "tr-de.s3",
+  "order": 1,
+  "title": "In der Stadt",
+  "canDo": "Şehirde bir yerin nerede olduğunu sorup yol tarif edebilirim.",
+  "guidebook": "## Şehirde\n\n- **Entschuldigung, wo ist der Bahnhof?** = Affedersiniz, istasyon nerede?\n- **Wo ist hier eine Apotheke?** = Buralarda eczane nerede?\n- **Gibt es hier eine Bank?** = Burada banka var mı?\n\n## Nerede? Dativ\n\n\"Nerede?\" sorusunun cevabında **in, neben, vor** gibi kelimelerden sonra artikel değişir (**Dativ**). Türkçede bu iş **-de** ekiyle yapılır:\n\n- der / das → **dem**: *der Bahnhof* → **neben dem Bahnhof** = istasyonun yanında\n- die → **der**: *die Post* → **neben der Post** = postanenin yanında\n- **in dem** kısaca **im**: *im Hotel* = otelde, *in der Stadt* = şehirde\n- **vor dem Museum** = müzenin önünde\n\n## Yol tarifi\n\n- **links** = sol(a), **rechts** = sağ(a), **geradeaus** = dümdüz\n- **Ist es weit?** = Uzak mı? **Nein, es ist nah.** = Hayır, yakın.\n\n## Sie ile emir\n\nResmî emirde fiil başa gelir, ardından **Sie**:\n\n- **Gehen Sie geradeaus!** = Dümdüz gidin!\n- **Gehen Sie dann links!** = Sonra sola dönün!\n- **Fahren Sie rechts!** = Sağa sürün / sağdan gidin!\n\nFiil, Sie çekimiyle aynıdır; sadece sırası değişir: *Sie gehen* → *Gehen Sie!*\n\n## Okunuş\n\n- **ß** \"ss\": Stra**ß**e\n- **ä**: St**ä**dte; **ö**: Bahnh**ö**fe\n- **th** \"t\" okunur: Apo**th**eke = \"apoteeke\"\n- **ch** e'den sonra yumuşak: re**ch**ts",
+  "lessons": [
+    {
+      "id": "tr-de.u14.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": [
+        "item.stadt",
+        "item.bahnhof",
+        "item.post",
+        "item.bank",
+        "item.apotheke",
+        "item.entschuldigung"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u14.l01.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.bahnhof"
+          ],
+          "targetItemIds": [
+            "item.bahnhof"
+          ],
+          "direction": "toSource",
+          "prompt": "der Bahnhof",
+          "choices": [
+            "tren istasyonu",
+            "banka",
+            "eczane"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u14.l01.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.apotheke"
+          ],
+          "targetItemIds": [
+            "item.apotheke"
+          ],
+          "direction": "toSource",
+          "prompt": "die Apotheke",
+          "choices": [
+            "eczane",
+            "postane",
+            "banka"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u14.l01.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.stadt"
+          ],
+          "targetItemIds": [
+            "item.stadt"
+          ],
+          "direction": "toTarget",
+          "prompt": "şehir",
+          "choices": [
+            "die Stadt",
+            "die Straße",
+            "die Post"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u14.l01.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.stadt",
+            "item.bahnhof",
+            "item.post",
+            "item.bank",
+            "item.apotheke"
+          ],
+          "targetItemIds": [
+            "item.stadt",
+            "item.bahnhof",
+            "item.post",
+            "item.bank",
+            "item.apotheke"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.stadt",
+              "target": "die Stadt",
+              "source": "şehir"
+            },
+            {
+              "itemId": "item.bahnhof",
+              "target": "der Bahnhof",
+              "source": "istasyon"
+            },
+            {
+              "itemId": "item.post",
+              "target": "die Post",
+              "source": "postane"
+            },
+            {
+              "itemId": "item.bank",
+              "target": "die Bank",
+              "source": "banka"
+            },
+            {
+              "itemId": "item.apotheke",
+              "target": "die Apotheke",
+              "source": "eczane"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u14.l01.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.wo",
+            "item.bahnhof",
+            "item.entschuldigung"
+          ],
+          "targetItemIds": [
+            "item.bahnhof"
+          ],
+          "sentence": "Entschuldigung, wo ist ___ Bahnhof?",
+          "translation": "Affedersiniz, istasyon nerede?",
+          "choices": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answers": [
+            "der"
+          ]
+        },
+        {
+          "id": "tr-de.u14.l01.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.hier",
+            "item.es",
+            "item.es_gibt",
+            "item.apotheke"
+          ],
+          "targetItemIds": [
+            "item.apotheke"
+          ],
+          "sentence": "Gibt es hier ___ Apotheke?",
+          "translation": "Burada eczane var mı?",
+          "choices": [
+            "eine",
+            "einen",
+            "ein"
+          ],
+          "answers": [
+            "eine"
+          ]
+        },
+        {
+          "id": "tr-de.u14.l01.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.wo",
+            "item.post",
+            "item.entschuldigung",
+            "item.woher"
+          ],
+          "targetItemIds": [
+            "item.entschuldigung"
+          ],
+          "direction": "toTarget",
+          "prompt": "Affedersiniz, postane nerede?",
+          "answer": "Entschuldigung, wo ist die Post?",
+          "distractors": [
+            "der",
+            "woher"
+          ]
+        },
+        {
+          "id": "tr-de.u14.l01.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.sehr",
+            "item.schoen",
+            "item.stadt"
+          ],
+          "targetItemIds": [
+            "item.stadt"
+          ],
+          "direction": "toTarget",
+          "prompt": "Şehir çok güzel.",
+          "answer": "Die Stadt ist sehr schön.",
+          "distractors": [
+            "Der",
+            "Städte"
+          ]
+        },
+        {
+          "id": "tr-de.u14.l01.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.hier",
+            "item.bank",
+            "item.dort"
+          ],
+          "targetItemIds": [
+            "item.bank"
+          ],
+          "answer": "Die Bank ist hier.",
+          "distractors": [
+            "Banken",
+            "dort"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u14.l01.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.wo",
+            "item.bahnhof"
+          ],
+          "targetItemIds": [
+            "item.bahnhof"
+          ],
+          "direction": "toTarget",
+          "prompt": "İstasyon nerede?",
+          "answers": [
+            "Wo ist der Bahnhof?"
+          ]
+        },
+        {
+          "id": "tr-de.u14.l01.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.hier",
+            "item.es",
+            "item.es_gibt",
+            "item.bank"
+          ],
+          "targetItemIds": [
+            "item.bank"
+          ],
+          "direction": "toSource",
+          "prompt": "Gibt es hier eine Bank?",
+          "answers": [
+            "Burada banka var mı?",
+            "Burada bir banka var mı?",
+            "Buralarda banka var mı?"
+          ]
+        },
+        {
+          "id": "tr-de.u14.l01.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.sein",
+            "item.hier",
+            "item.wo",
+            "item.apotheke",
+            "item.entschuldigung"
+          ],
+          "targetItemIds": [
+            "item.apotheke"
+          ],
+          "text": "Entschuldigung, wo ist hier eine Apotheke?",
+          "translation": "Affedersiniz, buralarda eczane nerede?"
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u14.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": [
+        "item.hotel",
+        "item.restaurant",
+        "item.strasse",
+        "item.neben",
+        "item.museum",
+        "item.park"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u14.l02.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.neben"
+          ],
+          "targetItemIds": [
+            "item.neben"
+          ],
+          "direction": "toSource",
+          "prompt": "neben",
+          "choices": [
+            "yanında",
+            "önünde",
+            "içinde"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u14.l02.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.museum"
+          ],
+          "targetItemIds": [
+            "item.museum"
+          ],
+          "direction": "toSource",
+          "prompt": "das Museum",
+          "choices": [
+            "müze",
+            "otel",
+            "park"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u14.l02.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.strasse"
+          ],
+          "targetItemIds": [
+            "item.strasse"
+          ],
+          "direction": "toTarget",
+          "prompt": "cadde",
+          "choices": [
+            "die Straße",
+            "die Stadt",
+            "der Park"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u14.l02.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.hotel",
+            "item.restaurant",
+            "item.strasse",
+            "item.museum",
+            "item.park"
+          ],
+          "targetItemIds": [
+            "item.hotel",
+            "item.restaurant",
+            "item.strasse",
+            "item.museum",
+            "item.park"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.hotel",
+              "target": "das Hotel",
+              "source": "otel"
+            },
+            {
+              "itemId": "item.restaurant",
+              "target": "das Restaurant",
+              "source": "restoran"
+            },
+            {
+              "itemId": "item.strasse",
+              "target": "die Straße",
+              "source": "cadde"
+            },
+            {
+              "itemId": "item.museum",
+              "target": "das Museum",
+              "source": "müze"
+            },
+            {
+              "itemId": "item.park",
+              "target": "der Park",
+              "source": "park"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u14.l02.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.bahnhof",
+            "item.hotel",
+            "item.neben"
+          ],
+          "targetItemIds": [
+            "item.neben"
+          ],
+          "sentence": "Das Hotel ist neben ___ Bahnhof.",
+          "translation": "Otel istasyonun yanında.",
+          "choices": [
+            "dem",
+            "der",
+            "den"
+          ],
+          "answers": [
+            "dem"
+          ],
+          "note": "Nerede? → Dativ: der Bahnhof → neben dem Bahnhof."
+        },
+        {
+          "id": "tr-de.u14.l02.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.post",
+            "item.restaurant",
+            "item.neben"
+          ],
+          "targetItemIds": [
+            "item.restaurant"
+          ],
+          "sentence": "Das Restaurant ist neben ___ Post.",
+          "translation": "Restoran postanenin yanında.",
+          "choices": [
+            "der",
+            "die",
+            "dem"
+          ],
+          "answers": [
+            "der"
+          ],
+          "note": "die Post → neben der Post."
+        },
+        {
+          "id": "tr-de.u14.l02.e07",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.wir",
+            "item.im",
+            "item.museum"
+          ],
+          "targetItemIds": [
+            "item.museum"
+          ],
+          "sentence": "Wir sind ___ Museum.",
+          "translation": "Müzedeyiz.",
+          "choices": [
+            "im",
+            "in",
+            "am"
+          ],
+          "answers": [
+            "im"
+          ],
+          "note": "in dem → im."
+        },
+        {
+          "id": "tr-de.u14.l02.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.hotel",
+            "item.neben",
+            "item.park"
+          ],
+          "targetItemIds": [
+            "item.park"
+          ],
+          "direction": "toTarget",
+          "prompt": "Park otelin yanında.",
+          "answer": "Der Park ist neben dem Hotel.",
+          "distractors": [
+            "das",
+            "den"
+          ]
+        },
+        {
+          "id": "tr-de.u14.l02.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.vor",
+            "item.bank",
+            "item.museum"
+          ],
+          "targetItemIds": [
+            "item.museum"
+          ],
+          "direction": "toTarget",
+          "prompt": "Banka müzenin önünde.",
+          "answer": "Die Bank ist vor dem Museum.",
+          "distractors": [
+            "das",
+            "der"
+          ]
+        },
+        {
+          "id": "tr-de.u14.l02.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.in",
+            "item.stadt",
+            "item.hotel",
+            "item.im"
+          ],
+          "targetItemIds": [
+            "item.hotel"
+          ],
+          "answer": "Das Hotel ist in der Stadt.",
+          "distractors": [
+            "im",
+            "Hotels"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u14.l02.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.hotel",
+            "item.neben",
+            "item.park"
+          ],
+          "targetItemIds": [
+            "item.neben"
+          ],
+          "direction": "toTarget",
+          "prompt": "Otel parkın yanında.",
+          "answers": [
+            "Das Hotel ist neben dem Park."
+          ]
+        },
+        {
+          "id": "tr-de.u14.l02.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.gut",
+            "item.sehr",
+            "item.restaurant"
+          ],
+          "targetItemIds": [
+            "item.restaurant"
+          ],
+          "direction": "toSource",
+          "prompt": "Das Restaurant ist sehr gut.",
+          "answers": [
+            "Restoran çok iyi.",
+            "Lokanta çok iyi."
+          ]
+        },
+        {
+          "id": "tr-de.u14.l02.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.sein",
+            "item.neben",
+            "item.museum",
+            "item.park"
+          ],
+          "targetItemIds": [
+            "item.museum"
+          ],
+          "text": "Das Museum ist neben dem Park.",
+          "translation": "Müze parkın yanında."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u14.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": [
+        "item.links",
+        "item.rechts",
+        "item.geradeaus",
+        "item.weit",
+        "item.nah",
+        "item.dann"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u14.l03.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.geradeaus"
+          ],
+          "targetItemIds": [
+            "item.geradeaus"
+          ],
+          "direction": "toSource",
+          "prompt": "geradeaus",
+          "choices": [
+            "dümdüz",
+            "sağa",
+            "sola"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u14.l03.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.weit"
+          ],
+          "targetItemIds": [
+            "item.weit"
+          ],
+          "direction": "toSource",
+          "prompt": "weit",
+          "choices": [
+            "uzak",
+            "yakın",
+            "büyük"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u14.l03.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.rechts"
+          ],
+          "targetItemIds": [
+            "item.rechts"
+          ],
+          "direction": "toTarget",
+          "prompt": "sağ",
+          "choices": [
+            "rechts",
+            "links",
+            "richtig"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u14.l03.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.links",
+            "item.rechts",
+            "item.geradeaus",
+            "item.weit",
+            "item.nah"
+          ],
+          "targetItemIds": [
+            "item.links",
+            "item.rechts",
+            "item.geradeaus",
+            "item.weit",
+            "item.nah"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.links",
+              "target": "links",
+              "source": "sol"
+            },
+            {
+              "itemId": "item.rechts",
+              "target": "rechts",
+              "source": "sağ"
+            },
+            {
+              "itemId": "item.geradeaus",
+              "target": "geradeaus",
+              "source": "dümdüz"
+            },
+            {
+              "itemId": "item.weit",
+              "target": "weit",
+              "source": "uzak"
+            },
+            {
+              "itemId": "item.nah",
+              "target": "nah",
+              "source": "yakın"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u14.l03.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sie_formal",
+            "item.gehen",
+            "item.geradeaus"
+          ],
+          "targetItemIds": [
+            "item.geradeaus"
+          ],
+          "sentence": "___ Sie geradeaus!",
+          "translation": "Dümdüz gidin!",
+          "choices": [
+            "Gehen",
+            "Geht",
+            "Gehst"
+          ],
+          "answers": [
+            "Gehen"
+          ],
+          "note": "Sie ile emir: fiil başta, sonra Sie."
+        },
+        {
+          "id": "tr-de.u14.l03.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.und",
+            "item.sie_formal",
+            "item.gehen",
+            "item.links",
+            "item.geradeaus",
+            "item.dann"
+          ],
+          "targetItemIds": [
+            "item.dann"
+          ],
+          "sentence": "Gehen Sie geradeaus und ___ links.",
+          "translation": "Dümdüz gidin, sonra sola.",
+          "choices": [
+            "dann",
+            "wann",
+            "denn"
+          ],
+          "answers": [
+            "dann"
+          ]
+        },
+        {
+          "id": "tr-de.u14.l03.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.sein",
+            "item.bahnhof",
+            "item.entschuldigung",
+            "item.weit",
+            "item.nein",
+            "item.er",
+            "item.sehr",
+            "item.nah"
+          ],
+          "targetItemIds": [
+            "item.nah"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Entschuldigung, ist der Bahnhof weit?",
+              "translation": "Affedersiniz, istasyon uzak mı?"
+            }
+          ],
+          "choices": [
+            "Nein, er ist sehr nah.",
+            "Ja, ich bin pünktlich.",
+            "Rechts, bitte schön."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u14.l03.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sie_formal",
+            "item.gehen",
+            "item.rechts",
+            "item.sie",
+            "item.links"
+          ],
+          "targetItemIds": [
+            "item.rechts"
+          ],
+          "direction": "toTarget",
+          "prompt": "Sağa gidin!",
+          "answer": "Gehen Sie rechts!",
+          "distractors": [
+            "Sie gehen",
+            "links"
+          ]
+        },
+        {
+          "id": "tr-de.u14.l03.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.bank",
+            "item.links",
+            "item.rechts"
+          ],
+          "targetItemIds": [
+            "item.links"
+          ],
+          "direction": "toTarget",
+          "prompt": "Banka solda.",
+          "answer": "Die Bank ist links.",
+          "distractors": [
+            "rechts",
+            "Der"
+          ]
+        },
+        {
+          "id": "tr-de.u14.l03.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.nicht",
+            "item.post",
+            "item.weit",
+            "item.nah",
+            "item.bank"
+          ],
+          "targetItemIds": [
+            "item.weit"
+          ],
+          "answer": "Die Post ist nicht weit.",
+          "distractors": [
+            "nah",
+            "Bank"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u14.l03.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sie_formal",
+            "item.gehen",
+            "item.geradeaus"
+          ],
+          "targetItemIds": [
+            "item.geradeaus"
+          ],
+          "direction": "toTarget",
+          "prompt": "Dümdüz gidin!",
+          "answers": [
+            "Gehen Sie geradeaus!"
+          ]
+        },
+        {
+          "id": "tr-de.u14.l03.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.und",
+            "item.sie_formal",
+            "item.gehen",
+            "item.links",
+            "item.rechts",
+            "item.dann"
+          ],
+          "targetItemIds": [
+            "item.links"
+          ],
+          "direction": "toSource",
+          "prompt": "Gehen Sie links und dann rechts.",
+          "answers": [
+            "Sola gidin, sonra sağa.",
+            "Sola, sonra sağa gidin.",
+            "Sola gidin ve sonra sağa."
+          ]
+        },
+        {
+          "id": "tr-de.u14.l03.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.und",
+            "item.sie_formal",
+            "item.gehen",
+            "item.links",
+            "item.geradeaus",
+            "item.dann"
+          ],
+          "targetItemIds": [
+            "item.geradeaus"
+          ],
+          "text": "Gehen Sie geradeaus und dann links.",
+          "translation": "Dümdüz gidin, sonra sola."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u14.l04",
+      "order": 4,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        {
+          "id": "tr-de.u14.l04.e01",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.bahnhof",
+            "item.apotheke",
+            "item.strasse",
+            "item.links",
+            "item.nah"
+          ],
+          "targetItemIds": [
+            "item.bahnhof",
+            "item.apotheke",
+            "item.strasse",
+            "item.links",
+            "item.nah"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.bahnhof",
+              "target": "der Bahnhof",
+              "source": "istasyon"
+            },
+            {
+              "itemId": "item.apotheke",
+              "target": "die Apotheke",
+              "source": "eczane"
+            },
+            {
+              "itemId": "item.strasse",
+              "target": "die Straße",
+              "source": "cadde"
+            },
+            {
+              "itemId": "item.links",
+              "target": "links",
+              "source": "sol"
+            },
+            {
+              "itemId": "item.nah",
+              "target": "nah",
+              "source": "yakın"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u14.l04.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.sein",
+            "item.bahnhof",
+            "item.hotel",
+            "item.neben"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toTarget",
+          "prompt": "Otel istasyonun yanında.",
+          "choices": [
+            "Das Hotel ist neben dem Bahnhof.",
+            "Das Hotel ist neben der Bahnhof.",
+            "Das Hotel ist neben den Bahnhof."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u14.l04.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.sein",
+            "item.post",
+            "item.weit"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toSource",
+          "prompt": "Ist die Post weit?",
+          "choices": [
+            "Postane uzak mı?",
+            "Postane nerede?",
+            "Postane yakın."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u14.l04.e04",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.bank",
+            "item.apotheke",
+            "item.neben"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "sentence": "Die Apotheke ist neben ___ Bank.",
+          "translation": "Eczane bankanın yanında.",
+          "choices": [
+            "der",
+            "dem",
+            "die"
+          ],
+          "answers": [
+            "der"
+          ]
+        },
+        {
+          "id": "tr-de.u14.l04.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.wohnen",
+            "item.im",
+            "item.hotel"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "sentence": "Ich wohne ___ Hotel.",
+          "translation": "Otelde kalıyorum.",
+          "choices": [
+            "im",
+            "in",
+            "am"
+          ],
+          "answers": [
+            "im"
+          ]
+        },
+        {
+          "id": "tr-de.u14.l04.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sie_formal",
+            "item.gehen",
+            "item.rechts"
+          ],
+          "targetItemIds": [
+            "item.sie_formal"
+          ],
+          "sentence": "___ Sie rechts!",
+          "translation": "Sağa gidin!",
+          "choices": [
+            "Gehen",
+            "Geht",
+            "Gehe"
+          ],
+          "answers": [
+            "Gehen"
+          ]
+        },
+        {
+          "id": "tr-de.u14.l04.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.sein",
+            "item.wo",
+            "item.entschuldigung",
+            "item.museum",
+            "item.und",
+            "item.sie_formal",
+            "item.gehen",
+            "item.rechts",
+            "item.geradeaus",
+            "item.dann",
+            "item.es",
+            "item.weit",
+            "item.nein",
+            "item.nah"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Entschuldigung, wo ist das Museum?",
+              "translation": "Affedersiniz, müze nerede?"
+            },
+            {
+              "speaker": "b",
+              "text": "Gehen Sie geradeaus und dann rechts.",
+              "translation": "Dümdüz gidin, sonra sağa."
+            },
+            {
+              "speaker": "a",
+              "text": "Ist es weit?",
+              "translation": "Uzak mı?"
+            }
+          ],
+          "choices": [
+            "Nein, es ist nah.",
+            "Ja, es ist neben.",
+            "Nein, ich bin zu spät."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u14.l04.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.vor",
+            "item.restaurant",
+            "item.park"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toTarget",
+          "prompt": "Restoran parkın önünde.",
+          "answer": "Das Restaurant ist vor dem Park.",
+          "distractors": [
+            "der",
+            "den"
+          ]
+        },
+        {
+          "id": "tr-de.u14.l04.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.in",
+            "item.viel",
+            "item.es",
+            "item.es_gibt",
+            "item.stadt",
+            "item.museum"
+          ],
+          "targetItemIds": [
+            "item.in"
+          ],
+          "direction": "toTarget",
+          "prompt": "Şehirde çok müze var.",
+          "answer": "In der Stadt gibt es viele Museen.",
+          "distractors": [
+            "es gibt",
+            "Museum"
+          ]
+        },
+        {
+          "id": "tr-de.u14.l04.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.bank",
+            "item.rechts",
+            "item.links"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "answer": "Die Bank ist rechts.",
+          "distractors": [
+            "links",
+            "Banken"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u14.l04.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sie_formal",
+            "item.gehen",
+            "item.geradeaus",
+            "item.rechts"
+          ],
+          "targetItemIds": [
+            "item.sie_formal"
+          ],
+          "answer": "Gehen Sie geradeaus.",
+          "distractors": [
+            "Geht",
+            "rechts"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u14.l04.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.wo",
+            "item.bank",
+            "item.entschuldigung"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toTarget",
+          "prompt": "Affedersiniz, banka nerede?",
+          "answers": [
+            "Entschuldigung, wo ist die Bank?"
+          ]
+        },
+        {
+          "id": "tr-de.u14.l04.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.neben",
+            "item.museum",
+            "item.park"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toSource",
+          "prompt": "Der Park ist neben dem Museum.",
+          "answers": [
+            "Park müzenin yanında."
+          ]
+        },
+        {
+          "id": "tr-de.u14.l04.e14",
+          "type": "reading",
+          "itemIds": [
+            "item.in",
+            "item.stadt",
+            "item.sein",
+            "item.im",
+            "item.bahnhof",
+            "item.hotel",
+            "item.neben",
+            "item.und",
+            "item.er",
+            "item.nicht",
+            "item.brauchen",
+            "item.gehen",
+            "item.post",
+            "item.apotheke",
+            "item.links",
+            "item.geradeaus",
+            "item.weit",
+            "item.dann"
+          ],
+          "targetItemIds": [
+            "item.in"
+          ],
+          "title": "In der Stadt",
+          "paragraphs": [
+            {
+              "text": "Herr Weber ist im Hotel. Das Hotel ist neben dem Bahnhof.",
+              "translation": "Weber Bey otelde. Otel istasyonun yanında."
+            },
+            {
+              "text": "Er braucht eine Apotheke. Die Apotheke ist nicht weit: Er geht geradeaus und dann links. Die Apotheke ist neben der Post.",
+              "translation": "Bir eczaneye ihtiyacı var. Eczane uzak değil: Dümdüz gidiyor, sonra sola. Eczane postanenin yanında."
+            }
+          ],
+          "questions": [
+            {
+              "prompt": "Otel nerede?",
+              "choices": [
+                "İstasyonun yanında",
+                "Postanenin yanında",
+                "Parkın önünde"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "prompt": "Eczane nerede?",
+              "choices": [
+                "Postanenin yanında",
+                "Otelde",
+                "Müzenin önünde"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

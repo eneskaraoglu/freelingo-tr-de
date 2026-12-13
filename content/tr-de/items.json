@@ -2664,7 +2664,10 @@
         "çok"
       ],
       "pos": "adverb",
-      "cefr": "A1"
+      "cefr": "A1",
+      "forms": [
+        "viele"
+      ]
     },
     {
       "id": "item.um",
@@ -5213,6 +5216,267 @@
       "pos": "preposition",
       "cefr": "A1",
       "note": "Bis Montag! = Pazartesi görüşürüz!"
+    },
+    {
+      "id": "item.stadt",
+      "text": "die Stadt",
+      "translations": [
+        "şehir"
+      ],
+      "forms": [
+        "Stadt",
+        "Städte"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Städte"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.bahnhof",
+      "text": "der Bahnhof",
+      "translations": [
+        "tren istasyonu",
+        "gar"
+      ],
+      "forms": [
+        "Bahnhof",
+        "Bahnhöfe"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Bahnhöfe"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.post",
+      "text": "die Post",
+      "translations": [
+        "postane",
+        "posta"
+      ],
+      "forms": [
+        "Post"
+      ],
+      "lex": {
+        "gender": "f",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.bank",
+      "text": "die Bank",
+      "translations": [
+        "banka"
+      ],
+      "forms": [
+        "Bank",
+        "Banken"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Banken"
+      },
+      "pos": "noun",
+      "cefr": "A1",
+      "note": "Banka anlamında çoğul die Banken."
+    },
+    {
+      "id": "item.apotheke",
+      "text": "die Apotheke",
+      "translations": [
+        "eczane"
+      ],
+      "forms": [
+        "Apotheke",
+        "Apotheken"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Apotheken"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.entschuldigung",
+      "text": "Entschuldigung",
+      "translations": [
+        "affedersiniz",
+        "özür dilerim",
+        "pardon"
+      ],
+      "pos": "phrase",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.hotel",
+      "text": "das Hotel",
+      "translations": [
+        "otel"
+      ],
+      "forms": [
+        "Hotel",
+        "Hotels"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Hotels"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.restaurant",
+      "text": "das Restaurant",
+      "translations": [
+        "restoran",
+        "lokanta"
+      ],
+      "forms": [
+        "Restaurant",
+        "Restaurants"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Restaurants"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.strasse",
+      "text": "die Straße",
+      "translations": [
+        "cadde",
+        "sokak",
+        "yol"
+      ],
+      "forms": [
+        "Straße",
+        "Straßen",
+        "Strasse"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Straßen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.neben",
+      "text": "neben",
+      "translations": [
+        "yanında",
+        "yanına"
+      ],
+      "lex": {
+        "governs": "wechsel"
+      },
+      "pos": "preposition",
+      "cefr": "A1",
+      "note": "Nerede? sorusunda Dativ: neben dem Hotel, neben der Post."
+    },
+    {
+      "id": "item.museum",
+      "text": "das Museum",
+      "translations": [
+        "müze"
+      ],
+      "forms": [
+        "Museum",
+        "Museen"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Museen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.park",
+      "text": "der Park",
+      "translations": [
+        "park"
+      ],
+      "forms": [
+        "Park",
+        "Parks"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Parks"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.links",
+      "text": "links",
+      "translations": [
+        "sol",
+        "solda",
+        "sola"
+      ],
+      "pos": "adverb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.rechts",
+      "text": "rechts",
+      "translations": [
+        "sağ",
+        "sağda",
+        "sağa"
+      ],
+      "pos": "adverb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.geradeaus",
+      "text": "geradeaus",
+      "translations": [
+        "dümdüz",
+        "düz"
+      ],
+      "pos": "adverb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.weit",
+      "text": "weit",
+      "translations": [
+        "uzak"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.nah",
+      "text": "nah",
+      "translations": [
+        "yakın"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.dann",
+      "text": "dann",
+      "translations": [
+        "sonra",
+        "o zaman"
+      ],
+      "pos": "adverb",
+      "cefr": "A1"
     }
   ]
 }
