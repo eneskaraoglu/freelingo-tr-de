@@ -102,6 +102,14 @@ export function validateCourse(
     const result = lexSchema.safeParse(item.lex);
     if (!result.success) error('lex', 'items.json', z.prettifyError(result.error).replace(/\n/g, ' '), item.id);
   }
+  const { checkItem } = languages.target;
+  if (checkItem) {
+    for (const item of items.items) {
+      const lex = item.lex !== undefined && lexSchema?.safeParse(item.lex).success ? item.lex : undefined;
+      if (item.lex !== undefined && !lex) continue; // already reported
+      checkItem({ text: item.text, ...(item.pos ? { pos: item.pos } : {}), ...(lex ? { lex } : {}) }).forEach((m) => error('lex', 'items.json', m, item.id));
+    }
+  }
 
   const itemIds = new Set(items.items.map((i) => i.id));
   const sectionIds = new Set(course.sections.map((s) => s.id));

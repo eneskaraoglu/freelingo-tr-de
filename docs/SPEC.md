@@ -929,8 +929,12 @@ Example `items.json` entries:
   defines (`lexSchema` in `src/lang/<code>.ts`). German: `gender` (m/f/n),
   `plural` or `pluralNone`, `present` (six persons), `stemChange`
   (`e>i`), `aux` (haben/sein), `partizip2`, `separablePrefix`, `governs`
-  (akk/dat/gen/wechsel). Which fields a noun, verb or preposition must have
-  is checked by the German content rules (PROGRESS.md Phase 4).
+  (akk/dat/gen/wechsel), `pluralOnly` (`die Eltern`).
+- German item rules (`checkItem` in `src/lang/de.ts`, rule 14): a noun
+  starts with the article of its gender (`der`/`die`/`das`, `die` for
+  plural-only nouns) and a capital, and has `plural` (written with `die`) or
+  `pluralNone`; a verb has `present` and `aux`; a separable verb starts with
+  its `separablePrefix`; a preposition has `governs`.
 - `contentVersion` in `course.json`: an integer, raised on every content
   change, so the app can detect updates (§3.2 `meta`).
 
@@ -971,7 +975,8 @@ break:
     profile in `src/lang/`, and `npm run validate:content` checks that they
     match `langpair.json`.
 14. **Word details**: an item's `lex` matches the target profile's
-    `lexSchema`; a language without one cannot have `lex`.
+    `lexSchema`; a language without one cannot have `lex`. Items also pass
+    the target profile's own item rules (German: §9.3).
 
 ### 9.5 Sheet schema *(Phase 12)*
 `content/tr-de/sheets/<slug>.json`, listed in `course.json` as

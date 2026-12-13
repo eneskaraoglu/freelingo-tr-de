@@ -53,6 +53,12 @@ describe('validateCourse (SPEC §9.4)', () => {
     const wrong = german({ gender: 'x' }).errors;
     expect(wrong).toEqual([expect.objectContaining({ rule: 'lex', file: 'items.json', id: 'item.hello' })]);
     expect(rulesOf(german({ colour: 'red' }).errors)).toEqual(['lex']);
+    // The target language's own item rules (German nouns need their article).
+    const noun = check((c) => {
+      c.course.targetLang = 'de';
+      Object.assign(c.items.items[0]!, { text: 'Hund', pos: 'noun', lex: { gender: 'm', plural: 'die Hunde' } });
+    }).errors;
+    expect(noun).toEqual([expect.objectContaining({ rule: 'lex', id: 'item.hello', message: expect.stringContaining('"der"') })]);
     // A language without word details refuses them.
     expect(rulesOf(check((c) => { (c.items.items[0] as Record<string, unknown>).lex = { gender: 'm' }; }).errors)).toEqual(['lex']);
   });

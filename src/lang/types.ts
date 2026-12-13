@@ -28,6 +28,9 @@ export type LanguageProfile = {
   // The shape of an item's `lex` word details in this language (content
   // rule 14). Without it, items in this language cannot have `lex`.
   lexSchema?: z.ZodType;
+  // The language's own rules for an item of the course (rule 14), e.g. a
+  // German noun starts with its article. Returns the problems found.
+  checkItem?: (item: { text: string; pos?: string; lex?: Record<string, unknown> }) => string[];
 };
 
 // The two languages of a course: `source` explains, `target` is taught.

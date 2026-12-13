@@ -12,6 +12,8 @@ const lexSchema = z.strictObject({
   gender: z.enum(['m', 'f', 'n']).optional(),
   plural: Form.optional(),
   pluralNone: z.literal(true).optional(),
+  // Nouns used only in the plural ("die Eltern"): no gender.
+  pluralOnly: z.literal(true).optional(),
   // Verbs: present tense for the six persons, stem change ("e>i", "a>ä"),
   // auxiliary for the Perfekt, past participle, separable prefix ("auf").
   present: z.strictObject({ ich: Form, du: Form, er: Form, wir: Form, ihr: Form, sie: Form }).optional(),
@@ -43,6 +45,38 @@ const strictWords = new Set([
   ...PRONOUNS,
 ]);
 
+const ARTICLE: Record<string, string> = { m: 'der', f: 'die', n: 'das' };
+
+// German item rules (SPEC §9.3, CLAUDE.md "Nouns are written with their
+// article and a capital letter"). `lex` has already passed lexSchema.
+function checkItem({ text, pos, lex = {} }: { text: string; pos?: string; lex?: Record<string, unknown> }): string[] {
+  const problems: string[] = [];
+  if (pos === 'noun') {
+    const [article, ...rest] = text.split(' ');
+    const noun = rest.join(' ');
+    if (lex.pluralOnly) {
+      if (article !== 'die') problems.push('a plural-only noun starts with "die"');
+    } else if (typeof lex.gender !== 'string') {
+      problems.push('a noun needs lex.gender');
+    } else if (article !== ARTICLE[lex.gender]) {
+      problems.push(`a noun starts with its article "${ARTICLE[lex.gender]}" (gender ${lex.gender})`);
+    }
+    if (noun && noun[0] === noun[0]!.toLocaleLowerCase('de')) {
+      problems.push(`a noun is written with a capital: "${article} ${noun[0]!.toLocaleUpperCase('de')}${noun.slice(1)}"`);
+    }
+    if (!lex.pluralOnly && lex.plural === undefined && !lex.pluralNone) problems.push('a noun needs lex.plural or lex.pluralNone');
+    if (typeof lex.plural === 'string' && !lex.plural.startsWith('die ')) problems.push(`lex.plural starts with "die": "die ${lex.plural}"`);
+  }
+  if (pos === 'verb') {
+    if (!lex.present) problems.push('a verb needs lex.present');
+    if (!lex.aux) problems.push('a verb needs lex.aux');
+    const prefix = lex.separablePrefix;
+    if (typeof prefix === 'string' && !text.startsWith(prefix)) problems.push(`a separable verb starts with its prefix "${prefix}"`);
+  }
+  if (pos === 'preposition' && !lex.governs) problems.push('a preposition needs lex.governs');
+  return problems;
+}
+
 // German. Answers are normalized lower case; capitals are graded on their
 // own (SPEC §6.4 "Capitals").
 export const de: LanguageProfile = {
@@ -58,4 +92,5 @@ export const de: LanguageProfile = {
   // Polite "Sie" and its forms are capitalised but not nouns.
   capitalNouns: { exempt: new Set(['sie', 'ihnen', 'ihr', 'ihre', 'ihren', 'ihrem', 'ihrer', 'ihres']) },
   lexSchema,
+  checkItem,
 };
