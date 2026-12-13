@@ -207,6 +207,19 @@ describe('validateCourse (SPEC §9.4)', () => {
     expect(fine.errors).toEqual([]);
   });
 
+  it('rule 10: rejects bold inside italics, which the guidebook Markdown cannot nest', () => {
+    for (const line of ['- *Ich trinke **den** Kaffee.* = Kahveyi içiyorum.', 'Ich **stehe** auf: *Ich **stehe** auf.*']) {
+      const { errors } = check((c) => {
+        unit(c).guidebook = `## Fine\n\n${line}`;
+      });
+      expect(errors).toContainEqual(expect.objectContaining({ rule: 'guidebook', id: 'test.u01' }));
+    }
+    const fine = check((c) => {
+      unit(c).guidebook = '## Fine\n\n- Ich trinke **den** Kaffee. *der Apfel* → **den** Apfel\n- *Er liest gern.* → **Liest er gern?**';
+    });
+    expect(fine.errors).toEqual([]);
+  });
+
   it('rule 6: fillBlank has exactly one blank, an answer, and 3–4 different choices that include it', () => {
     const blank = (extra: object) =>
       check((c) => {

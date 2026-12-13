@@ -19,6 +19,20 @@ function parseSpans(line: string): Span[] {
   return spans;
 }
 
+// True when an *italic* run contains **bold**: parseSpans cannot nest them
+// and would show the run as italic pieces without the bold.
+export function nestsBoldInItalic(line: string): boolean {
+  let italic = false;
+  let bold = false;
+  for (const token of line.match(/\*\*|\*/g) ?? []) {
+    if (token === '**') {
+      if (italic) return true;
+      bold = !bold;
+    } else if (!bold) italic = !italic;
+  }
+  return false;
+}
+
 export function parseSimpleMarkdown(source: string): Block[] {
   const blocks: Block[] = [];
   let paragraph: string[] = [];

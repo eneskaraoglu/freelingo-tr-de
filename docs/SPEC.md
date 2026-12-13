@@ -963,7 +963,7 @@ break:
 9. `order` values are unique and consecutive within their parent.
 10. Guidebooks use only the Markdown the app shows (`## ` headings,
     `- ` bullets, paragraphs, bold, italic): no tables, no other heading
-    levels. Sheet intros (§9.5) follow the same rule; a sheet's table is
+    levels, no bold inside italics (they cannot nest). Sheet intros (§9.5) follow the same rule; a sheet's table is
     structured data, not Markdown.
 11. The last lesson of a section's last unit is its `sectionReview` (§8.3).
 12. **Sheets** *(Phase 12 K1)*: every row has exactly `columns.length`

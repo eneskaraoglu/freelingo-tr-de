@@ -2,6 +2,7 @@ import { z } from 'zod';
 
 import { pairLanguages, type PairLanguages } from '../../lang';
 import { normalizeAnswer, wordsOf } from '../grading/normalize';
+import { nestsBoldInItalic } from '../markdown';
 import { canDrill } from '../sheets/sheetDrills';
 import { answerSide } from './direction';
 import {
@@ -247,28 +248,19 @@ export function validateCourse(
   for (const { file, unit } of ordered) checkOrder(unit.lessons.map((l) => l.order), file, unit.id, 'lesson');
   if (orderedSheets.length) checkOrder(orderedSheets.map(({ sheet }) => sheet.order), 'course.json', course.id, 'sheet');
 
-  // Rule 10 – guidebooks use only the Markdown the app shows (core/markdown.ts):
-  // no tables, and "## " is the only heading level.
-  for (const { file, unit } of ordered) {
-    for (const line of unit.guidebook.split('\n')) {
+  // Rule 10 – guidebooks and sheet intros use only the Markdown the app shows
+  // (core/markdown.ts): no tables, "## " is the only heading level, and no
+  // bold inside italics.
+  const checkMarkdown = (text: string, file: string, id: string) => {
+    for (const line of text.split('\n')) {
       const trimmed = line.trim();
-      if (trimmed.startsWith('|')) error('guidebook', file, `tables are not shown: "${trimmed}"`, unit.id);
-      else if (/^#+ /.test(trimmed) && !trimmed.startsWith('## ')) {
-        error('guidebook', file, `only "## " headings are shown: "${trimmed}"`, unit.id);
-      }
+      if (trimmed.startsWith('|')) error('guidebook', file, `tables are not shown: "${trimmed}"`, id);
+      else if (/^#+ /.test(trimmed) && !trimmed.startsWith('## ')) error('guidebook', file, `only "## " headings are shown: "${trimmed}"`, id);
+      else if (nestsBoldInItalic(trimmed)) error('guidebook', file, `bold inside italics is not shown: "${trimmed}"`, id);
     }
-  }
-
-  // Rule 10 for sheet intros: the same limited Markdown as guidebooks.
-  for (const { file, sheet } of orderedSheets) {
-    for (const line of sheet.intro.split('\n')) {
-      const trimmed = line.trim();
-      if (trimmed.startsWith('|')) error('guidebook', file, `tables are not shown: "${trimmed}"`, sheet.id);
-      else if (/^#+ /.test(trimmed) && !trimmed.startsWith('## ')) {
-        error('guidebook', file, `only "## " headings are shown: "${trimmed}"`, sheet.id);
-      }
-    }
-  }
+  };
+  for (const { file, unit } of ordered) checkMarkdown(unit.guidebook, file, unit.id);
+  for (const { file, sheet } of orderedSheets) checkMarkdown(sheet.intro, file, sheet.id);
 
   // Rule 12 – sheets (SPEC §9.5): references, cell counts, drill columns,
   // and enough rows for a drill (the generator in core/sheets refines this).
