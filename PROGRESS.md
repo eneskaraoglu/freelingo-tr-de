@@ -1,6 +1,6 @@
 # Progress
 
-Current phase: **Phase 3 – Language-pair abstraction**
+Current phase: **Phase 4 – German answer checking and TTS**
 
 Rule: one task per session. Tick the box, add a log line, commit.
 
@@ -26,7 +26,7 @@ Known state after Phase 1: `content/en-tr/` is gone, so `src/data/bundledContent
 - [x] Neutral content fields: `direction: toSource|toTarget`, matchPairs/sheet `{ target, source }`; item `forms` and `lex` (validated per target profile)
 - [x] `npm run content:index` generates the static content imports from `course.json`; validation fails when it is stale
 - [x] Move tests to a neutral fixture course (also `releaseUpgrade.test.ts` and the `tr -> en` release SQL fixtures in `src/data/__tests__/releases/`); `tests/no-hardcoded-lang.test.ts`
-- [ ] Adapt `docs/SPEC.md` to `tr -> de` (content dir, grading, TTS) and add `docs/LANG_PAIR.md`
+- [x] Adapt `docs/SPEC.md` to `tr -> de` (content dir, grading, TTS) and add `docs/LANG_PAIR.md`
 
 ## Phase 4 – German answer checking and TTS
 - [ ] German profile: ae/oe/ue/ss → ä/ö/ü/ß accepted with a note; umlaut-less typo only when not another course word; strict words (articles, kein-, possessives, pronouns); inflection-suffix rule
@@ -69,3 +69,4 @@ Owner answer needed first: privacy policy location (open question 8).
 - 2026-12-13 – speakTarget – speech uses `langPair.ttsLocale` (`de-DE`) instead of a fixed `en-US`; `pickVoice` falls back to another country's voice of the language (`de-AT`, `de-CH`). The missing-voice card is split into its own task.
 - 2026-12-13 – Icon badge – owner chose design B of four drafts: a round black-red-gold badge at the bottom right of the speech bubble (the part of the mark that changes per pair); the themed icon shows it as a striped disc. Re-rendered the app icons, splash, Play icon and feature graphic (tagline now "Kısa derslerle Almanca öğren") with `store/render-graphics.ts`.
 - 2026-12-13 – Neutral fixture and no-hardcoded-lang – the test course's ID is `test` (was `en-tr`, 250 uses in tests and SQL samples); it still declares tr -> en, so grading is tested with a second language besides the app's German. New `tests/no-hardcoded-lang.test.ts` scans `src/` code outside `src/lang`, `src/i18n`, `src/config/langPair.ts` and generated files (comments ignored) for pair/course IDs, locales, language codes and names and the package name; it found `credits.ts` (`localeCompare` 'en' → default locale) and the Tatoeba ref message. Comments that said English/Turkish now say target/source. 673 tests pass.
+- 2026-12-13 – SPEC and LANG_PAIR – owner answered the open questions: all sentences original (no Tatoeba, no CEFR-J), Perfekt in A1's last section, privacy page on this repo's GitHub Pages, first release Basic + A1 (~20 units). SPEC rewritten where it was English-specific: course and decisions (§2), course map (§4.2), German answer rules (§6.3–6.4: ae/oe/ue/ss, umlaut-less only when not another word, strict articles/kein-/possessives/pronouns and endings, noun capitals), German examples and rules 13–14 in §9. New `docs/LANG_PAIR.md` (making another pair's app); `CONTENT_SOURCES.md` lists no datasets.

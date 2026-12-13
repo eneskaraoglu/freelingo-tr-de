@@ -1,32 +1,35 @@
-# Freelingo – Product Spec
+# Freelingo – Product Spec (`tr -> de`)
 
-The app is called **Freelingo** (renamed 2026-10-18; the owner keeps the
-name although other products use it – `phase8-curriculum-research.md` §6).
-The Android package is `com.freelingo.app`. The code, repository, Expo slug
-and database file keep the name `codeek-lang`.
+The app is called **Freelingo**; this repository is its `tr -> de` app
+(Turkish interface, German taught). Every pair-specific value (package
+`com.freelingo.tr.de`, database file, TTS locale `de-DE`, store title) is in
+`langpair.json` (`docs/LANG_PAIR.md`).
 
-Status: v1 (2026-10-18). All sections decided; the first course (section 2)
-was approved by the owner. Changes are made by updating this file.
+Status: adapted from the `tr -> en` app's spec on 2026-12-13. The app
+behaviour (learning model, gamification, screens) is shared with that app
+and unchanged; the course (§2, §4.2), the answer checking for German
+(§6.3, §6.4) and the content format (§9) are this pair's. Research notes
+cited as `phase1-research.md` etc. are in the `tr -> en` repository.
+Changes are made by updating this file.
 
 ## 1. Vision
 A free, offline-first language-learning app that keeps the motivating parts of
 gamified apps but puts real learning first.
 
 ## 2. Target learners and first course
-- Language pair (decided 2026-10-18): Turkish speakers learning English.
+- Language pair: Turkish speakers learning German (`tr -> de`).
 
-**Approved by the owner on 2026-10-18** (based on `phase1-research.md`
-§2.3, §2.7, §2.8):
+Decided by the owner on 2026-12-13:
 
-| Question | Proposal | Why |
+| Question | Decision | Why |
 |---|---|---|
-| Who is it for? | Turkish-speaking teens (13+) and adults who are complete beginners or know only a few words | Beginners gain most from a guided path; 13+ avoids extra rules for young children's data |
-| App language | Turkish interface, Turkish grammar notes | Learners at Pre-A1 cannot read English instructions |
-| MVP level range | **Pre-A1 → A1**, about 6 units, ~30 lessons, ~250 words | Matches research recommendation (§2.8); small enough for one author to write and review |
-| After MVP | **Up to B2** (owner, 2026-10-18): 9 sections, 80 units, ~4,500 words – `docs/curriculum-a1-b2.md` | Duolingo's English courses reach B2 in 8 sections (`phase8-curriculum-research.md` §1) |
-| English variety | US English for audio and the canonical answer; UK spellings accepted as variants | One TTS voice and one canonical spelling keep content simple; accepting both avoids unfair rejections |
-| Word list source | CEFR-J Wordlist 1.6 (license confirmed on cefr-j.org on 2026-10-18, see CONTENT_SOURCES.md) | Only free-for-commercial-use A1–B2 list found (§2.6) |
-| Focus areas | Articles, SVO word order, /θ/ /ð/ /w/ /v/ sounds | Most frequent Turkish learner difficulties (§2.7) |
+| Who is it for? | Turkish-speaking teens (13+) and adults who are complete beginners or know only a few words | Same audience as the `tr -> en` app; 13+ avoids extra rules for young children's data |
+| App language | Turkish interface, Turkish grammar notes | Learners at Pre-A1 cannot read German instructions |
+| First release | **Basic (Pre-A1) + A1**, about 20 units – `docs/curriculum-tr-de-a1.md` | A complete A1 course is the smallest release that brings a learner to a real level |
+| Perfekt | In A1, last section, common verbs only (haben/sein + Partizip II) | Goethe-Zertifikat A1 and Profile Deutsch A1 expect it for talking about the past |
+| German variety | Standard German of Germany (`de-DE`) for audio and the canonical answer; Austrian/Swiss words only as notes | One TTS voice and one canonical form keep content simple |
+| Sentences | All original, written for this course; no external sentence datasets (`docs/CONTENT_SOURCES.md`) | No licence or attribution load; every sentence fits the unit's grammar |
+| Focus areas | Gender and articles, V2 word order and verb-final clauses, cases (Nominativ, Akkusativ, Dativ), separable verbs, noun capitals, ä ö ü ß and the sounds *ch*, *r*, *z*, *w*, *ei/ie* | Where Turkish and German differ most (agglutinative Turkish has no gender, no articles and verb-final order) |
 
 ## 3. Data model
 
@@ -42,15 +45,17 @@ The model has two halves:
 ### 3.1 Content entities
 
 ```
-Course    { id, fromLang: "tr", toLang: "en", title, contentVersion }
+Course    { id, sourceLang: "tr", targetLang: "de", title, contentVersion }
 Section   { id, courseId, order, cefr: "preA1" | "A1" | "A2" | ..., title }
 Unit      { id, sectionId, order, title, canDo: string,   // goal in Turkish
             guidebook: string }                         // Markdown, Turkish
 Lesson    { id, unitId, order, kind: "learn" | "unitReview",
             newItemIds: string[], exerciseIds: string[] }
-Item      { id, text: string,            // English word or short phrase
+Item      { id, text: string,            // German word or short phrase; nouns with article ("der Hund")
             translations: string[],      // Turkish, first one is canonical
-            variants?: string[],         // other accepted English spellings
+            variants?: string[],         // other accepted German spellings
+            forms?: string[],            // inflected forms ("Hunde", "heißt")
+            lex?: object,                // word details: gender, plural, conjugation… (§9.3)
             pos?: string, cefr: string, note?: string }
 Exercise  { id, lessonId, type: ExerciseType,
             itemIds: string[],           // every item this exercise uses
@@ -69,7 +74,7 @@ Exercise  { id, lessonId, type: ExerciseType,
 - **Sheet** *(Phase 12, §8.12, §9.5)*: a reference page ("Kaynak") with
   columns and grouped rows, outside the path. It introduces no items and
   holds no learner state; its practice exercises are generated at runtime.
-- **IDs are stable strings** such as `en-tr.u03.l02.e05` and `item.apple`.
+- **IDs are stable strings** such as `tr-de.u03.l02.e05` and `item.hund`.
   Content updates must never reuse or rename an ID. Learner state that points
   to a removed ID is ignored, not deleted.
 
@@ -135,19 +140,16 @@ Course → Section → Unit → Lesson → Exercise (entities in §3.1).
 | Learn lesson | 10–15 exercises; introduces 6–10 new items; ordered recognition → production (§6.7) |
 | Unit review | 12–15 exercises built from the unit's items; no new items |
 
-### 4.2 MVP course map (Turkish → English)
+### 4.2 Course map (Turkish → German)
 
-| Section | CEFR | Units | Lessons | New items |
-|---|---|---|---|---|
-| 1 | Pre-A1 | 3 | ~15 + 3 reviews | ~120 |
-| 2 | A1 (start) | 3 | ~15 + 3 reviews | ~130 |
+| Section | CEFR | Units | Contents |
+|---|---|---|---|
+| 1 Başlangıç | Pre-A1 | ~5 | Greetings, introducing yourself, numbers, *sein* and *haben*, gender and the definite article |
+| 2 A1 | A1 | ~8 | Family, food, home, time and the day, regular and stem-changing verbs, Akkusativ, *kein*, possessives, V2 word order, modal verbs |
+| 3 A1 | A1 | ~7 | Town and directions, shopping, travel, health, Dativ and two-way prepositions, separable verbs, the imperative, **Perfekt** |
 
-About 250 items in total, matching §2. **Superseded 2026-10-18 by the
-course map to B2 in `docs/curriculum-a1-b2.md`** (Section 1 = the units
-below; Sections 2–9 follow). The original MVP unit-by-unit plan (topics,
-can-do goals, grammar focus, word lists) is in `docs/phase6-course-plan.md`:
-u01 Merhaba!, u02 Sayılar ve renkler, u03 Ailem (Section 1); u04 Evim ve
-eşyalarım, u05 Yiyecek ve içecek, u06 Günüm (Section 2).
+About 20 units and 600–650 items. The unit-by-unit plan (can-do goals,
+grammar, word lists, typical errors) is `docs/curriculum-tr-de-a1.md`.
 
 ### 4.3 Unlock rules
 - The path is **linear**: lesson N+1 opens when lesson N is completed.
@@ -271,8 +273,8 @@ shipped in 1.0.6 (2026-10-31).
   an authored exercise form one generated `matchPairs` whose pairs are only
   queue words (so only due words are rated; a wrong pair rates both words
   Again, §6.2); a generated `listenTap` is used on every other repetition
-  when listening is not paused; `selectMeaning` runs tr→en for words with
-  lapses. Everything is deterministic (`seededShuffle` with item ids).
+  when listening is not paused; `selectMeaning` runs `toTarget` (source prompt,
+  target choices) for words with lapses. Everything is deterministic (`seededShuffle` with item ids).
 - **Review hub** *(Phase 12 R4)*: the "Tekrar et" button on the path (its
   label carries the due count) opens a hub, not a session. The hub shows a
   due card ("N kelime tekrar bekliyor" → "Başla") and practice cards:
@@ -321,12 +323,14 @@ translation). §3.3 turns this into an FSRS rating per item.
 
 | Type | Shows | Learner does | Fields (besides §3.1) | Correct when |
 |---|---|---|---|---|
-| `selectMeaning` | A word or short phrase, EN or TR | Picks 1 of 3–4 choices | `direction`, `prompt`, `choices[]`, `answerIndex` | The chosen index equals `answerIndex` |
-| `matchPairs` | 4–5 EN words and their TR meanings | Taps matching pairs | `pairs[]` of `{itemId, en, tr}` | Graded **per item**: an item with any mismatch is `wrong` for that item, the others `correct`. A wrong pair counts against **both** items in it. The exercise as a whole is `wrong` (and repeats once) if any pair was mismatched |
+| `selectMeaning` | A word or short phrase, target or source language | Picks 1 of 3–4 choices | `direction`, `prompt`, `choices[]`, `answerIndex` | The chosen index equals `answerIndex` |
+| `matchPairs` | 4–5 target words and their source meanings | Taps matching pairs | `pairs[]` of `{itemId, target, source}` | Graded **per item**: an item with any mismatch is `wrong` for that item, the others `correct`. A wrong pair counts against **both** items in it. The exercise as a whole is `wrong` (and repeats once) if any pair was mismatched |
 | `wordBank` | A sentence in one language | Builds the translation from tiles | `direction`, `prompt`, `answer` (canonical), `distractors[]` (2–4 tiles) | The tile sequence equals the canonical answer's tiles |
-| `listenTap` | A play button (on-device TTS reads `answer`, EN) | Builds what they heard from tiles | `answer`, `distractors[]`, `slowAudio: true` | Same as `wordBank` |
-| `typeAnswer` | A word or sentence, EN or TR | Types the translation | `direction`, `prompt`, `answers[]` (first is canonical) | Matches any accepted answer after §6.3, or within §6.4 typo rules |
+| `listenTap` | A play button (on-device TTS reads `answer` in the target language) | Builds what they heard from tiles | `answer`, `distractors[]`, `slowAudio: true` | Same as `wordBank` |
+| `typeAnswer` | A word or sentence, target or source language | Types the translation | `direction`, `prompt`, `answers[]` (first is canonical) | Matches any accepted answer after §6.3, or within §6.4 typo rules |
 
+- `direction` is `toTarget` (prompt in the source language, answer in the
+  target language) or `toSource` (the other way).
 - Tiles always build exactly one answer (the canonical one), so tile
   exercises need no variant lists (research §2.4).
 - Distractor choices and tiles come from items of the same or earlier units,
@@ -334,16 +338,19 @@ translation). §3.3 turns this into an FSRS rating per item.
 
 ### 6.3 Normalization (typed answers)
 Before comparing, both the learner's answer and every accepted answer are
-normalized:
+normalized with the **answer language's profile** (`src/lang/<code>.ts`):
 1. Unicode NFC; curly quotes and apostrophes → straight (`’` → `'`).
-2. Lowercase with the **answer language's** rules
-   (`toLocaleLowerCase('tr')` for Turkish, so `I` → `ı` and `İ` → `i`).
+2. Lowercase with the answer language's rules
+   (`toLocaleLowerCase('tr')` for Turkish, so `I` → `ı` and `İ` → `i`;
+   German keeps `ß`).
 3. Remove punctuation `. , ! ? ; : " ( )` and the dash; keep apostrophes
-   inside words (`don't`, `Ali'nin`).
+   inside words (`Ali'nin`, `geht's`).
 4. Collapse runs of whitespace; trim.
-5. English only: expand contractions on both sides with a fixed table
-   (`don't` → `do not`, `I'm` → `i am`, `it's` → `it is`, `can't` →
-   `cannot`, …). `can not` and `cannot` are equal.
+5. Language-specific expansions from the profile (English contractions in
+   the `tr -> en` app; none for German).
+
+Capital letters are compared separately (§6.4, *Capitals*), because German
+nouns are written with a capital.
 
 ### 6.4 Typo tolerance (typed answers)
 Compare word by word with the closest accepted answer that has the same
@@ -351,26 +358,40 @@ number of words.
 - A word of **5 or more letters** may differ by **one edit** (insert,
   delete, replace or swap two neighbours: Damerau–Levenshtein distance 1).
 - At most **2 typo words** per answer; otherwise `wrong`.
-- A typo is **never** accepted when:
-  - the typed word is itself a different valid word in the course
-    (`form`/`from`, `then`/`than`), or
-  - the difference is an article (`a`, `an`, `the`), a pronoun
-    (`he`/`she`/`it`), or a final `-s` / `-es` on English words.
-
-  These are the learning targets for Turkish speakers (research §2.7), so
-  they are always graded strictly.
-- Word order is always strict.
-- **Turkish characters:** typing `i s g c o u` instead of `ı ş ğ ç ö ü` is
-  graded `correct` (not a typo), with a short notice showing the correct
-  spelling. This is a keyboard problem, not a memory problem.
-- English variety: UK spellings (`colour`, `travelled`) are accepted as
-  variants of US spellings via the accepted-answer list (§2). An item's
-  `variants` (e.g. `colour` for `color`, `2` for `two`) are added to the
-  accepted answers of the typed exercises the draft generator writes.
-- Implementation: `src/core/grading/typeAnswer.ts`. "A different valid word
-  in the course" means any word of any item's `text` (English) or
-  `translations` (Turkish). The Turkish-letter fallback and one typo can
-  apply together (`teşekkürler` typed as `tesekurler` → correct with typo).
+- A typo is **never** accepted when the typed word is itself a different
+  valid word in the course (`Bruder`/`Brüder`, `ihr`/`ihn`), or when the
+  difference is in one of the answer language's **strict words** or
+  **strict endings** (profile). These are the learning targets, so they are
+  always graded strictly:
+  - German strict words: the articles in every case (`der die das den dem
+    des`, `ein eine einen einem einer eines`), `kein-` in every form,
+    possessives (`mein dein sein ihr unser euer Ihr` with their endings),
+    personal pronouns (`ich du er sie es wir ihr Sie mich dich ihn uns euch
+    mir dir ihm ihnen Ihnen`).
+  - German strict endings: a word that differs from the expected word only
+    in an inflection ending (`-e -en -er -es -em -n -s -st -t`) is wrong,
+    not a typo (`kleine`/`kleinen`, `spielst`/`spielt`).
+- Word order is always strict (V2, verb-final clauses).
+- **Letters missing on the keyboard** are a keyboard problem, not a memory
+  problem, so they are graded `correct` (not a typo) with a short notice
+  showing the right spelling:
+  - Turkish answers: `i s g c o u` for `ı ş ğ ç ö ü`.
+  - German answers: the standard replacements `ae oe ue ss` for `ä ö ü ß`
+    (`Muenchen`, `Strasse`). Plain `a o u` for `ä ö ü` is accepted the same
+    way **only** when the result is not another word of the course
+    (`schon` ≠ `schön`, `Mutter` ≠ `Mütter`, `zahlen` ≠ `zählen`).
+  A special-letter bar (`ä ö ü ß`, with capitals) sits above every German
+  text input, so the learner can always type the real letters.
+- **Capitals** (German answers): a noun typed in lower case is graded
+  `correctWithCase`, which counts as correct and shows the capitalised
+  answer with a note "Almancada isimler büyük harfle başlar". Exercises
+  with `caseStrict: true` (from the unit that teaches it) grade it `wrong`.
+  Capitals of other words (sentence start, `Sie`) are not checked.
+- Implementation: `src/core/grading/typeAnswer.ts` with the profiles in
+  `src/lang/`. "A different valid word in the course" means any word of
+  any item's `text` or `forms` (target language) or `translations` (source
+  language). The keyboard fallback and one typo can apply together
+  (`teşekkürler` typed as `tesekurler` → correct with typo).
 
 ### 6.5 Feedback
 - After **Check**, show whether the answer is right, and always show the
@@ -415,7 +436,7 @@ Sheet drills (§8.12) are the other generated kind: `fillBlank`,
 
 Decided 2026-10-18 (owner): speaking practice now, automatic checking later.
 
-- The learner sees an English sentence (and its Turkish meaning when the
+- The learner sees a German sentence (and its Turkish meaning when the
   sentence came from a word-bank exercise), says it aloud, taps
   "Doğrusunu dinle" to hear the on-device voice, then rates themselves:
   "Doğru söyledim" or "Tekrar denemeliyim". No microphone is used; nothing
@@ -427,33 +448,32 @@ Decided 2026-10-18 (owner): speaking practice now, automatic checking later.
   repeated at the end of the lesson.
 - "Şimdi konuşamıyorum" skips speaking exercises for 15 minutes, like
   "Şimdi dinleyemiyorum" (§8.9).
-- Content: one per learn lesson, drafted by `npm run draft-lessons` from a
-  hand-written listening (preferred) or word-bank sentence. Not used in
+- Content: one per learn lesson, written by hand, usually from the
+  lesson's listening (preferred) or word-bank sentence. Not used in
   unit or review sessions.
 - Later: automatic checking with on-device speech recognition, if the spike
   in PROGRESS.md shows it works offline (§10).
 
 ### 6.10 Fill in the blank (`fillBlank`)
 
-Added 2026-10-19 for grammar contrasts from Section 3 on (*a / an*,
-*is / are*, *he / she*).
+Used for grammar contrasts: articles and cases (*der / den / dem*),
+verb endings (*spiele / spielst / spielt*), *kein / nicht*.
 
-- An English `sentence` with exactly one `___`, an optional Turkish
+- A German `sentence` with exactly one `___`, an optional Turkish
   `translation`, `answers` (accepted words for the blank, first canonical)
   and optional `choices` (3–4, including the answer). Validator: rule 6
   (`blank`, `choices`, `answers`).
 - With choices the learner picks a word; it is shown in the sentence.
-  Without choices they type it, graded like a typed English answer (§6.3,
-  §6.4: case, spacing, one typo in longer words).
+  Without choices they type it, graded like a typed German answer (§6.3,
+  §6.4: capitals, spacing, one typo in longer words).
 - Feedback shows the whole sentence ("Doğru cevap: Yes, please.").
-- Review sessions use it as a production exercise (§6.8). Written by hand;
-  the draft generator does not make them.
+- Review sessions use it as a production exercise (§6.8). Written by hand.
 
 ### 6.11 Dialogue (`dialogue`)
 
-Added 2026-10-19 for Section 4 on.
+Used from Section 2 on.
 
-- `lines`: a short English conversation between speakers `a` (left) and
+- `lines`: a short German conversation between speakers `a` (left) and
   `b` (right), each with an optional Turkish `translation`. Tapping a line
   reads it aloud (on-device voice).
 - The learner chooses the next line from `choices` (3–4, `answerIndex`),
@@ -463,10 +483,9 @@ Added 2026-10-19 for Section 4 on.
 
 ### 6.12 Reading (`reading`)
 
-Added 2026-10-19 for Section 6 on (input grows with level,
-`curriculum-a1-b2.md` §2).
+Used in the A1 sections for short texts (input grows with level).
 
-- A `title`, `paragraphs` of English text (each with an optional Turkish
+- A `title`, `paragraphs` of German text (each with an optional Turkish
   `translation`, shown on request with "Türkçesini göster") and 1–4
   `questions` (3–4 choices each). "Metni dinle" reads the whole text aloud.
 - Check is enabled once every question has an answer. Right only when every
@@ -474,8 +493,7 @@ Added 2026-10-19 for Section 6 on (input grows with level,
   1/2") and the right answer to each missed question. Validator: rule 6
   (`reading`, `choices`).
 - Not used in review sessions (too long for a quick review). Texts use at
-  least 98 % known words (research §4); Tatoeba sentences may be used with
-  their `source`.
+  least 98 % known words (research §4) and are written for the course.
 
 ## 7. Gamification
 
@@ -629,8 +647,8 @@ flowchart TD
   the last one when all is done) is open; others show title and progress
   and open or close with a tap. Keeps ~600 lessons fast.
 - **Section review** ("Bölüm tekrarı", lesson kind `sectionReview`): the
-  last lesson of each section's last unit (validator rule 11); its drafts
-  sample 25 words from the whole section.
+  last lesson of each section's last unit (validator rule 11); it samples
+  about 25 words from the whole section.
 - **Actions:**
   - Tap the current or a completed lesson → Lesson player.
   - Tap a locked lesson → short note on what unlocks it.
@@ -665,7 +683,7 @@ flowchart TD
 ### 8.5 Results
 - XP earned with the breakdown (§7.2), accuracy, new words learned, today's
   goal progress, and the streak update.
-- *(Phase 12 R2)* The words answered wrong in this session (English –
+- *(Phase 12 R2)* The words answered wrong in this session (German –
   Turkish), for every session kind, from the session's own ratings.
 - "Devam" → Milestone celebration (if any, §7.6) → Reminder question (only
   after the very first completed lesson, §7.8) → Path.
@@ -776,9 +794,8 @@ is computed by pure functions in `src/core/stats.ts` from the tables in §3.2
   (§7.1). With no activity yet it shows a short friendly empty state.
 
 ### 8.12 Kaynaklar: reference sheets *(Phase 12)*
-Decided 2026-10-30 (`docs/phase12-practice-and-sheets.md` §3.2). The
-popular "English cheatsheet" topics as pages inside the app, each with a
-practice button. Content format in §9.5.
+Decided 2026-10-30 in the `tr -> en` app. Grammar tables learners look up
+again and again, as pages inside the app, each with a practice button. Content format in §9.5.
 
 - **List** ("Kaynaklar"): opened from the path header and from the review
   hub; sheets in their `order` with title and a one-line intro.
@@ -789,10 +806,10 @@ practice button. Content format in §9.5.
   the related units' guidebooks. Read-only, offline.
 - **"Pratik yap"**: shown when the sheet declares a drill. A session of 12
   generated exercises (§6.8): `fillBlank` from a pattern ("go – ___ – gone")
-  or the row's example sentence, `selectMeaning` en→tr from a meaning
-  column, `wordBank` tr→en from example sentences. Rows rotate with the
+  or the row's example sentence, `selectMeaning` `toSource` from a meaning
+  column, `wordBank` `toTarget` from example sentences. Rows rotate with the
   seed `<sheet id>.<local date>.<sessions today>` so repeated sessions cover
-  the whole sheet; distractors follow the lesson draft generator (same group
+  the whole sheet; distractors: same group
   first, never equal to another cell of the row, no duplicates, typing when
   fewer than two candidates exist). Ids `sheet.<slug>.r<row>.<kind>`.
 - **Drills do not rate word memory** (v1): their exercises have empty
@@ -801,8 +818,8 @@ practice button. Content format in §9.5.
 - **Licensing**: verb forms and grammar facts are not copyrightable; every
   Turkish explanation and example sentence is original. Each sheet has a
   row in `docs/CONTENT_SOURCES.md`.
-- First sheets: irregular verbs, tenses overview, prepositions, phrasal
-  verbs, linking words.
+- First sheets (PROGRESS.md Phase 6): articles and cases, verb
+  conjugation, separable verbs, question words, pronouns, numbers.
 - Implementation: `src/core/sheets/sheetDrills.ts`,
   `src/features/sheets/`, shared Markdown renderer in
   `src/features/ui/Markdown.tsx`.
@@ -815,7 +832,7 @@ Decided 2026-10-18. Implements the content entities in §3.1.
 
 ```
 content/
-  en-tr/                  # course folder: <toLang>-<fromLang>
+  tr-de/                  # course folder: <source>-<target> = langpair.json pairId
     course.json           # course, sections, list of unit files
     items.json            # every word / phrase of the course
     units/
@@ -823,9 +840,13 @@ content/
       u02.json
       ...
     sheets/               # Phase 12: reference sheets (§8.12, §9.5)
-      irregular-verbs.json
+      articles.json
       ...
 ```
+
+`src/data/generated/contentIndex.ts` imports these files for the app
+bundle; `npm run content:index` writes it from `course.json` after a unit
+or sheet file is added, and a test fails when it is stale.
 
 - Lessons and exercises are written **inside** their unit file, so one unit
   can be authored and reviewed as one file. The loader flattens them into
@@ -842,38 +863,39 @@ Example `units/u01.json` (shortened):
 
 ```json
 {
-  "id": "en-tr.u01",
-  "sectionId": "en-tr.s1",
+  "id": "tr-de.u01",
+  "sectionId": "tr-de.s1",
   "order": 1,
-  "title": "Merhaba!",
-  "canDo": "Selam verip kendimi tanıtabilirim.",
-  "guidebook": "## Selamlaşma\nİngilizcede ...",
+  "title": "Hallo!",
+  "canDo": "Selamlaşıp vedalaşabilir, kendimi tanıtıp adını sorabilirim.",
+  "guidebook": "## Selamlaşma\n\n- **hallo** = merhaba ...",
   "lessons": [
     {
-      "id": "en-tr.u01.l01",
+      "id": "tr-de.u01.l01",
       "order": 1,
       "kind": "learn",
-      "newItemIds": ["item.hello", "item.i", "item.am"],
+      "newItemIds": ["item.hallo", "item.ja", "item.nein"],
       "exercises": [
         {
-          "id": "en-tr.u01.l01.e01",
+          "id": "tr-de.u01.l01.e01",
           "type": "selectMeaning",
-          "itemIds": ["item.hello"],
-          "targetItemIds": ["item.hello"],
-          "direction": "en-tr",
-          "prompt": "hello",
+          "itemIds": ["item.hallo"],
+          "targetItemIds": ["item.hallo"],
+          "direction": "toSource",
+          "prompt": "hallo",
           "choices": ["merhaba", "teşekkürler", "evet"],
           "answerIndex": 0
         },
         {
-          "id": "en-tr.u01.l01.e07",
-          "type": "typeAnswer",
-          "itemIds": ["item.i", "item.am"],
-          "targetItemIds": ["item.am"],
-          "direction": "tr-en",
-          "prompt": "Ben Ali'yim.",
-          "answers": ["I am Ali.", "I'm Ali."],
-          "note": "İngilizcede 'am' fiili gerekir: I am ..."
+          "id": "tr-de.u01.l03.e06",
+          "type": "wordBank",
+          "itemIds": ["item.ich", "item.heissen"],
+          "targetItemIds": ["item.heissen"],
+          "direction": "toTarget",
+          "prompt": "Benim adım Ali.",
+          "answer": "Ich heiße Ali.",
+          "distractors": ["du", "heißt"],
+          "note": "Almancada fiilin sonu kişiye göre değişir: ich heiße, du heißt."
         }
       ]
     }
@@ -881,19 +903,32 @@ Example `units/u01.json` (shortened):
 }
 ```
 
-Example `items.json` entry:
+Example `items.json` entries:
 
 ```json
-{ "id": "item.hello", "text": "hello", "translations": ["merhaba", "selam"],
-  "pos": "interjection", "cefr": "preA1",
-  "source": { "dataset": "CEFR-J", "license": "see CONTENT_SOURCES.md" } }
+{ "id": "item.hund", "text": "der Hund", "translations": ["köpek"],
+  "forms": ["Hund", "Hunde", "den Hund"], "pos": "noun", "cefr": "A1",
+  "lex": { "gender": "m", "plural": "die Hunde" } }
+{ "id": "item.heissen", "text": "heißen", "translations": ["adı … olmak"],
+  "forms": ["heiße", "heißt"], "pos": "verb", "cefr": "preA1",
+  "lex": { "present": { "ich": "heiße", "du": "heißt", "er": "heißt",
+           "wir": "heißen", "ihr": "heißt", "sie": "heißen" },
+           "aux": "haben", "partizip2": "geheißen" } }
 ```
 
 ### 9.3 Fields not shown in §3.1
 - `source?: { dataset, ref?, license }` on items and exercises. It is
-  **required** for anything taken from an external dataset (e.g. a Tatoeba
-  sentence ID). Every dataset must also be listed in
+  **required** for anything taken from an external dataset (none in this
+  course so far, §2). Every dataset must also be listed in
   `docs/CONTENT_SOURCES.md` (CLAUDE.md).
+- `forms?` on items: inflected forms of the word. They count as course
+  words for the typo check (§6.4) and help hints find the item.
+- `lex?` on items: word details in the shape the target language's profile
+  defines (`lexSchema` in `src/lang/<code>.ts`). German: `gender` (m/f/n),
+  `plural` or `pluralNone`, `present` (six persons), `stemChange`
+  (`e>i`), `aux` (haben/sein), `partizip2`, `separablePrefix`, `governs`
+  (akk/dat/gen/wechsel). Which fields a noun, verb or preposition must have
+  is checked by the German content rules (PROGRESS.md Phase 4).
 - `contentVersion` in `course.json`: an integer, raised on every content
   change, so the app can detect updates (§3.2 `meta`).
 
@@ -902,7 +937,7 @@ The validator fails with a clear message (file, ID, rule) if any of these
 break:
 1. Every file matches the zod schema.
 2. All IDs are unique across the course and start with the course prefix
-   (`en-tr.`) or `item.`.
+   (`tr-de.`) or `item.`.
 3. Every referenced ID exists: `sectionId`, unit files listed in
    `course.json`, `newItemIds`, `itemIds`, `targetItemIds`.
 4. `targetItemIds` ⊆ `itemIds`, and `targetItemIds` is not empty.
@@ -930,20 +965,25 @@ break:
     `itemId`s exist; ids are unique and prefixed (rule 2); `order` values
     are consecutive (rule 9); a sheet with a `drill` must yield at least 4
     exercises, so "Pratik yap" is never an empty promise.
+13. **Languages**: `sourceLang` and `targetLang` in `course.json` have a
+    profile in `src/lang/`, and `npm run validate:content` checks that they
+    match `langpair.json`.
+14. **Word details**: an item's `lex` matches the target profile's
+    `lexSchema`; a language without one cannot have `lex`.
 
 ### 9.5 Sheet schema *(Phase 12)*
-`content/en-tr/sheets/<slug>.json`, listed in `course.json` as
-`"sheetFiles": ["irregular-verbs.json", …]` (optional, so courses and test
+`content/tr-de/sheets/<slug>.json`, listed in `course.json` as
+`"sheetFiles": ["articles.json", …]` (optional, so courses and test
 fixtures without sheets stay valid).
 
 ```
 Sheet {
-  id: "en-tr.sheet.<slug>", order, title,
+  id: "tr-de.sheet.<slug>", order, title,
   intro: string,                       // Markdown, rule 10
   columns: string[],                   // >= 2 Turkish labels
   groups: [{ title, note?,
              rows: [{ cells: string[], // == columns.length; "a / b" = alternatives
-                      itemId?, example?: { en, tr } }] }],
+                      itemId?, example?: { target, source } }] }],
   drill?: { kinds: ( { type: "blank", pattern: string,      // "{0} – {1} – {2}"
                        answerColumns: number[], translationColumn?: number }
                    | { type: "meaning", promptColumn: number, answerColumn: number }
@@ -955,14 +995,15 @@ Sheet {
 Example (trimmed):
 
 ```json
-{ "id": "en-tr.sheet.irregular-verbs", "order": 1, "title": "Düzensiz fiiller",
-  "intro": "## Neden düzensiz?\n\nBazı fiiller geçmiş zamanda -ed almaz. ...",
-  "columns": ["Fiil", "Geçmiş (V2)", "3. hali (V3)", "Anlam"],
-  "groups": [{ "title": "Hiç değişmeyenler",
-               "rows": [{ "cells": ["cut", "cut", "cut", "kesmek"], "itemId": "item.cut" }] }],
-  "drill": { "kinds": [{ "type": "blank", "pattern": "{0} – {1} – {2}",
-                         "answerColumns": [1, 2], "translationColumn": 3 }] },
-  "relatedUnitIds": ["en-tr.u18", "en-tr.u26"] }
+{ "id": "tr-de.sheet.articles", "order": 1, "title": "Artikeller ve haller",
+  "intro": "## Neden üç artikel?\n\nAlmancada her ismin bir cinsiyeti vardır. ...",
+  "columns": ["Hal", "Eril", "Dişil", "Nötr", "Çoğul"],
+  "groups": [{ "title": "Belirli artikel",
+               "rows": [{ "cells": ["Nominativ", "der", "die", "das", "die"] },
+                        { "cells": ["Akkusativ", "den", "die", "das", "die"] }] }],
+  "drill": { "kinds": [{ "type": "blank", "pattern": "{0}: {1} / {2} / {3}",
+                         "answerColumns": [1], "translationColumn": 0 }] },
+  "relatedUnitIds": ["tr-de.u04", "tr-de.u09"] }
 ```
 
 The loader adds `sheets` to the course object; sheets introduce no items
@@ -984,7 +1025,7 @@ against the project's principles.
 | Adaptive difficulty in lessons | Later | Needs data; MVP only measures accuracy (§5.4) |
 | FSRS weight tuning from learner data | Later | Needs opt-in data export (§5.6) |
 | Content downloads / updates over the network | Later | MVP content is bundled (§9.1) |
-| Other courses and interface languages | Later | First course only (§2) |
+| Other language pairs | Separate apps | Each pair is its own app and repository, made by changing `langpair.json`, a language profile and the content (`docs/LANG_PAIR.md`) |
 | Legendary / hard mode, timed challenges | Later | Not core to learning |
 | Web or desktop version | Later | Mobile first |
 | Tablet-specific layouts | Later | Phone layout must still work on tablets |
