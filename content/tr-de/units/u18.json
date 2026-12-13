@@ -1,0 +1,1535 @@
+{
+  "id": "tr-de.u18",
+  "sectionId": "tr-de.s3",
+  "order": 5,
+  "title": "Arbeit und Beruf",
+  "canDo": "Mesleğimi ve işyerimi anlatabilirim.",
+  "guidebook": "## Mesleğin ne?\n\n- **Was sind Sie von Beruf?** = Mesleğiniz ne?\n- **Ich bin Lehrerin.** = Öğretmenim.\n- **Er ist Verkäufer.** = O satıcı.\n\nDikkat: meslekten önce **artikel yok**! *Ich bin ein Lehrer* değil, **Ich bin Lehrer.**\n\n## Erkek ve kadın meslek adları\n\nÇoğu meslekte kadın için **-in** eklenir:\n\n- der Lehrer → **die Lehrerin**, der Verkäufer → **die Verkäuferin**\n- der Student → **die Studentin**, der Kollege → **die Kollegin**\n- Bazen ünlü de değişir: der Koch → **die Köchin**, der Arzt → **die Ärztin**\n- Çoğulda **-innen**: die Lehrer**innen**\n\n## als: olarak\n\n- **Ich arbeite als Koch.** = Aşçı olarak çalışıyorum.\n- **Sie arbeitet in einem Büro.** = Bir ofiste çalışıyor. (Nerede? → in + Dativ: in **einem** Büro, in **einer** Firma)\n\n## Beni, seni, onu: Akkusativ zamirleri\n\nTürkçede \"beni, seni, onu\" deriz. Almancada da zamir nesne olunca değişir:\n\n- ich → **mich**: *Der Chef sucht mich.* = Patron beni arıyor.\n- du → **dich**: *Ich kenne dich.* = Seni tanıyorum.\n- er → **ihn**: *Kennst du ihn?* = Onu tanıyor musun?\n- sie / es aynı kalır: *Ich kenne sie.*\n- wir → **uns**: *Er ruft uns an.* = Bizi arıyor.\n\n## Okunuş\n\n- **ä**: Verk**äu**fer → **äu** \"oy\" okunur: \"ferkoyfır\"\n- **ü**: B**ü**ro\n- **ch**: Ko**ch** (gırtlaktan), K**ö**chin (yumuşak)\n- **st** kelime başında \"şt\": **St**udent = \"ştudent\"",
+  "lessons": [
+    {
+      "id": "tr-de.u18.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": [
+        "item.beruf",
+        "item.von_beruf",
+        "item.lehrer",
+        "item.lehrerin",
+        "item.verkaeufer",
+        "item.verkaeuferin",
+        "item.als"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u18.l01.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.beruf"
+          ],
+          "targetItemIds": [
+            "item.beruf"
+          ],
+          "direction": "toSource",
+          "prompt": "der Beruf",
+          "choices": [
+            "meslek",
+            "iş",
+            "firma"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u18.l01.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.verkaeuferin"
+          ],
+          "targetItemIds": [
+            "item.verkaeuferin"
+          ],
+          "direction": "toSource",
+          "prompt": "die Verkäuferin",
+          "choices": [
+            "satıcı (kadın)",
+            "öğretmen (kadın)",
+            "aşçı (kadın)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u18.l01.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.lehrerin"
+          ],
+          "targetItemIds": [
+            "item.lehrerin"
+          ],
+          "direction": "toTarget",
+          "prompt": "öğretmen (kadın)",
+          "choices": [
+            "die Lehrerin",
+            "der Lehrer",
+            "die Lehrer"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u18.l01.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.beruf",
+            "item.lehrer",
+            "item.verkaeufer",
+            "item.als"
+          ],
+          "targetItemIds": [
+            "item.beruf",
+            "item.lehrer",
+            "item.verkaeufer",
+            "item.als"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.beruf",
+              "target": "der Beruf",
+              "source": "meslek"
+            },
+            {
+              "itemId": "item.lehrer",
+              "target": "der Lehrer",
+              "source": "öğretmen"
+            },
+            {
+              "itemId": "item.verkaeufer",
+              "target": "der Verkäufer",
+              "source": "satıcı"
+            },
+            {
+              "itemId": "item.als",
+              "target": "als",
+              "source": "olarak"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u18.l01.e05",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.lehrer"
+          ],
+          "targetItemIds": [
+            "item.lehrer"
+          ],
+          "direction": "toTarget",
+          "prompt": "Öğretmenim.",
+          "choices": [
+            "Ich bin Lehrer.",
+            "Ich bin ein Lehrer.",
+            "Ich bin der Lehrer."
+          ],
+          "answerIndex": 0,
+          "note": "Meslekten önce artikel yok."
+        },
+        {
+          "id": "tr-de.u18.l01.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.arbeiten",
+            "item.verkaeuferin",
+            "item.als"
+          ],
+          "targetItemIds": [
+            "item.als"
+          ],
+          "sentence": "Ich arbeite ___ Verkäuferin.",
+          "translation": "Satıcı olarak çalışıyorum.",
+          "choices": [
+            "als",
+            "wie",
+            "mit"
+          ],
+          "answers": [
+            "als"
+          ]
+        },
+        {
+          "id": "tr-de.u18.l01.e07",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.mutter",
+            "item.mein",
+            "item.lehrerin"
+          ],
+          "targetItemIds": [
+            "item.lehrerin"
+          ],
+          "sentence": "Meine Mutter ist ___.",
+          "translation": "Annem öğretmen.",
+          "choices": [
+            "Lehrerin",
+            "Lehrer",
+            "eine Lehrer"
+          ],
+          "answers": [
+            "Lehrerin"
+          ]
+        },
+        {
+          "id": "tr-de.u18.l01.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.sie_formal",
+            "item.was",
+            "item.beruf",
+            "item.von_beruf"
+          ],
+          "targetItemIds": [
+            "item.beruf"
+          ],
+          "direction": "toTarget",
+          "prompt": "Mesleğiniz ne?",
+          "answer": "Was sind Sie von Beruf?",
+          "distractors": [
+            "ist",
+            "Berufe"
+          ]
+        },
+        {
+          "id": "tr-de.u18.l01.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.er",
+            "item.arbeiten",
+            "item.verkaeufer",
+            "item.als",
+            "item.verkaeuferin"
+          ],
+          "targetItemIds": [
+            "item.verkaeufer"
+          ],
+          "direction": "toTarget",
+          "prompt": "O satıcı olarak çalışıyor.",
+          "answer": "Er arbeitet als Verkäufer.",
+          "distractors": [
+            "ein",
+            "Verkäuferin"
+          ]
+        },
+        {
+          "id": "tr-de.u18.l01.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.sie",
+            "item.sie_formal",
+            "item.verkaeuferin",
+            "item.verkaeufer"
+          ],
+          "targetItemIds": [
+            "item.verkaeuferin"
+          ],
+          "answer": "Sie ist Verkäuferin.",
+          "distractors": [
+            "Verkäufer",
+            "eine"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u18.l01.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.lehrerin"
+          ],
+          "targetItemIds": [
+            "item.lehrerin"
+          ],
+          "direction": "toTarget",
+          "prompt": "Öğretmenim. (kadın)",
+          "answers": [
+            "Ich bin Lehrerin."
+          ]
+        },
+        {
+          "id": "tr-de.u18.l01.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.du",
+            "item.sein",
+            "item.was",
+            "item.beruf",
+            "item.von_beruf"
+          ],
+          "targetItemIds": [
+            "item.beruf"
+          ],
+          "direction": "toSource",
+          "prompt": "Was bist du von Beruf?",
+          "answers": [
+            "Mesleğin ne?",
+            "Ne iş yapıyorsun?"
+          ]
+        },
+        {
+          "id": "tr-de.u18.l01.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.sie_formal",
+            "item.was",
+            "item.beruf",
+            "item.von_beruf",
+            "item.lehrerin"
+          ],
+          "targetItemIds": [
+            "item.lehrerin"
+          ],
+          "text": "Was sind Sie von Beruf? Ich bin Lehrerin.",
+          "translation": "Mesleğiniz ne? Öğretmenim."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u18.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": [
+        "item.arbeit",
+        "item.firma",
+        "item.buero",
+        "item.kollege",
+        "item.kollegin",
+        "item.chef"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u18.l02.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.buero"
+          ],
+          "targetItemIds": [
+            "item.buero"
+          ],
+          "direction": "toSource",
+          "prompt": "das Büro",
+          "choices": [
+            "ofis",
+            "firma",
+            "iş"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u18.l02.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.kollegin"
+          ],
+          "targetItemIds": [
+            "item.kollegin"
+          ],
+          "direction": "toSource",
+          "prompt": "die Kollegin",
+          "choices": [
+            "iş arkadaşı (kadın)",
+            "patron",
+            "öğretmen (kadın)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u18.l02.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.arbeit"
+          ],
+          "targetItemIds": [
+            "item.arbeit"
+          ],
+          "direction": "toTarget",
+          "prompt": "iş",
+          "choices": [
+            "die Arbeit",
+            "der Beruf",
+            "die Firma"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u18.l02.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.arbeit",
+            "item.firma",
+            "item.buero",
+            "item.kollege",
+            "item.chef"
+          ],
+          "targetItemIds": [
+            "item.arbeit",
+            "item.firma",
+            "item.buero",
+            "item.kollege",
+            "item.chef"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.arbeit",
+              "target": "die Arbeit",
+              "source": "iş"
+            },
+            {
+              "itemId": "item.firma",
+              "target": "die Firma",
+              "source": "şirket"
+            },
+            {
+              "itemId": "item.buero",
+              "target": "das Büro",
+              "source": "ofis"
+            },
+            {
+              "itemId": "item.kollege",
+              "target": "der Kollege",
+              "source": "iş arkadaşı"
+            },
+            {
+              "itemId": "item.chef",
+              "target": "der Chef",
+              "source": "patron"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u18.l02.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.in",
+            "item.arbeiten",
+            "item.buero"
+          ],
+          "targetItemIds": [
+            "item.buero"
+          ],
+          "sentence": "Ich arbeite in ___ Büro.",
+          "translation": "Bir ofiste çalışıyorum.",
+          "choices": [
+            "einem",
+            "ein",
+            "einen"
+          ],
+          "answers": [
+            "einem"
+          ],
+          "note": "in + Dativ (nerede?): das Büro → in einem Büro."
+        },
+        {
+          "id": "tr-de.u18.l02.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.heissen",
+            "item.mein",
+            "item.kollegin"
+          ],
+          "targetItemIds": [
+            "item.kollegin"
+          ],
+          "sentence": "Meine ___ heißt Anna.",
+          "translation": "İş arkadaşımın adı Anna.",
+          "choices": [
+            "Kollegin",
+            "Kollege",
+            "Kollegen"
+          ],
+          "answers": [
+            "Kollegin"
+          ]
+        },
+        {
+          "id": "tr-de.u18.l02.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.sehr",
+            "item.schoen",
+            "item.arbeit",
+            "item.arbeiten"
+          ],
+          "targetItemIds": [
+            "item.arbeit"
+          ],
+          "direction": "toTarget",
+          "prompt": "İş çok güzel.",
+          "answer": "Die Arbeit ist sehr schön.",
+          "distractors": [
+            "Der",
+            "Arbeiten"
+          ]
+        },
+        {
+          "id": "tr-de.u18.l02.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.sehr",
+            "item.mein",
+            "item.nett",
+            "item.chef"
+          ],
+          "targetItemIds": [
+            "item.chef"
+          ],
+          "direction": "toTarget",
+          "prompt": "Patronum çok sevimli.",
+          "answer": "Mein Chef ist sehr nett.",
+          "distractors": [
+            "Meine",
+            "Chefs"
+          ]
+        },
+        {
+          "id": "tr-de.u18.l02.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.in",
+            "item.firma"
+          ],
+          "targetItemIds": [
+            "item.firma"
+          ],
+          "answer": "Die Firma ist in Berlin.",
+          "distractors": [
+            "Firmen",
+            "Der"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u18.l02.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.kommen",
+            "item.aus",
+            "item.tuerkei",
+            "item.mein",
+            "item.ankommen",
+            "item.kollege"
+          ],
+          "targetItemIds": [
+            "item.kollege"
+          ],
+          "direction": "toTarget",
+          "prompt": "İş arkadaşım Türkiye'den geliyor. (erkek)",
+          "answers": [
+            "Mein Kollege kommt aus der Türkei."
+          ]
+        },
+        {
+          "id": "tr-de.u18.l02.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.heute",
+            "item.viel",
+            "item.arbeit"
+          ],
+          "targetItemIds": [
+            "item.arbeit"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich habe heute viel Arbeit.",
+          "answers": [
+            "Bugün çok işim var.",
+            "Bugün işim çok."
+          ]
+        },
+        {
+          "id": "tr-de.u18.l02.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.in",
+            "item.arbeiten",
+            "item.firma"
+          ],
+          "targetItemIds": [
+            "item.firma"
+          ],
+          "text": "Ich arbeite in einer Firma in Hamburg.",
+          "translation": "Hamburg'da bir firmada çalışıyorum."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u18.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": [
+        "item.verdienen",
+        "item.suchen",
+        "item.kennen",
+        "item.mich",
+        "item.dich",
+        "item.ihn"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u18.l03.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.suchen"
+          ],
+          "targetItemIds": [
+            "item.suchen"
+          ],
+          "direction": "toSource",
+          "prompt": "suchen",
+          "choices": [
+            "aramak",
+            "bulmak",
+            "kazanmak"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u18.l03.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.du",
+            "item.kennen",
+            "item.ihn"
+          ],
+          "targetItemIds": [
+            "item.kennen",
+            "item.ihn"
+          ],
+          "direction": "toSource",
+          "prompt": "Kennst du ihn?",
+          "choices": [
+            "Onu tanıyor musun?",
+            "Beni tanıyor musun?",
+            "Seni tanıyor mu?"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u18.l03.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.mich"
+          ],
+          "targetItemIds": [
+            "item.mich"
+          ],
+          "direction": "toTarget",
+          "prompt": "beni",
+          "choices": [
+            "mich",
+            "mir",
+            "ich"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u18.l03.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.verdienen",
+            "item.suchen",
+            "item.kennen",
+            "item.mich",
+            "item.dich"
+          ],
+          "targetItemIds": [
+            "item.verdienen",
+            "item.suchen",
+            "item.kennen",
+            "item.mich",
+            "item.dich"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.verdienen",
+              "target": "verdienen",
+              "source": "kazanmak"
+            },
+            {
+              "itemId": "item.suchen",
+              "target": "suchen",
+              "source": "aramak"
+            },
+            {
+              "itemId": "item.kennen",
+              "target": "kennen",
+              "source": "tanımak"
+            },
+            {
+              "itemId": "item.mich",
+              "target": "mich",
+              "source": "beni"
+            },
+            {
+              "itemId": "item.dich",
+              "target": "dich",
+              "source": "seni"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u18.l03.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.kennen",
+            "item.dich"
+          ],
+          "targetItemIds": [
+            "item.dich"
+          ],
+          "sentence": "Ich kenne ___.",
+          "translation": "Seni tanıyorum.",
+          "choices": [
+            "dich",
+            "du",
+            "dir"
+          ],
+          "answers": [
+            "dich"
+          ],
+          "note": "du → dich."
+        },
+        {
+          "id": "tr-de.u18.l03.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ja",
+            "item.ich",
+            "item.du",
+            "item.chef",
+            "item.kennen",
+            "item.ihn"
+          ],
+          "targetItemIds": [
+            "item.ihn"
+          ],
+          "sentence": "Kennst du den Chef? – Ja, ich kenne ___.",
+          "translation": "Patronu tanıyor musun? – Evet, onu tanıyorum.",
+          "choices": [
+            "ihn",
+            "er",
+            "sie"
+          ],
+          "answers": [
+            "ihn"
+          ],
+          "note": "er → ihn (Akkusativ)."
+        },
+        {
+          "id": "tr-de.u18.l03.e07",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.chef",
+            "item.suchen",
+            "item.mich"
+          ],
+          "targetItemIds": [
+            "item.mich"
+          ],
+          "sentence": "Der Chef sucht ___.",
+          "translation": "Patron beni arıyor.",
+          "choices": [
+            "mich",
+            "ich",
+            "mein"
+          ],
+          "answers": [
+            "mich"
+          ]
+        },
+        {
+          "id": "tr-de.u18.l03.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.arbeit",
+            "item.suchen"
+          ],
+          "targetItemIds": [
+            "item.suchen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bir iş arıyorum.",
+          "answer": "Ich suche eine Arbeit.",
+          "distractors": [
+            "einen",
+            "sucht"
+          ]
+        },
+        {
+          "id": "tr-de.u18.l03.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.er",
+            "item.viel",
+            "item.geld",
+            "item.verdienen",
+            "item.sehr"
+          ],
+          "targetItemIds": [
+            "item.verdienen"
+          ],
+          "direction": "toTarget",
+          "prompt": "O çok para kazanıyor.",
+          "answer": "Er verdient viel Geld.",
+          "distractors": [
+            "verdienst",
+            "sehr"
+          ]
+        },
+        {
+          "id": "tr-de.u18.l03.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.du",
+            "item.anrufen",
+            "item.mich",
+            "item.dich",
+            "item.ich"
+          ],
+          "targetItemIds": [
+            "item.mich"
+          ],
+          "answer": "Rufst du mich an?",
+          "distractors": [
+            "dich",
+            "ich"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u18.l03.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.kennen",
+            "item.ihn"
+          ],
+          "targetItemIds": [
+            "item.ihn"
+          ],
+          "direction": "toTarget",
+          "prompt": "Onu tanıyorum. (erkek)",
+          "answers": [
+            "Ich kenne ihn."
+          ]
+        },
+        {
+          "id": "tr-de.u18.l03.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.morgen",
+            "item.anrufen",
+            "item.dich"
+          ],
+          "targetItemIds": [
+            "item.dich"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich rufe dich morgen an.",
+          "answers": [
+            "Seni yarın ararım.",
+            "Yarın seni ararım.",
+            "Seni yarın arayacağım.",
+            "Yarın seni arayacağım."
+          ]
+        },
+        {
+          "id": "tr-de.u18.l03.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.nein",
+            "item.ich",
+            "item.du",
+            "item.nicht",
+            "item.chef",
+            "item.kennen",
+            "item.ihn"
+          ],
+          "targetItemIds": [
+            "item.kennen"
+          ],
+          "text": "Kennst du den Chef? Nein, ich kenne ihn nicht.",
+          "translation": "Patronu tanıyor musun? Hayır, onu tanımıyorum."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u18.l04",
+      "order": 4,
+      "kind": "learn",
+      "newItemIds": [
+        "item.student",
+        "item.studentin",
+        "item.koch",
+        "item.koechin",
+        "item.studieren",
+        "item.uns"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u18.l04.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.koch"
+          ],
+          "targetItemIds": [
+            "item.koch"
+          ],
+          "direction": "toSource",
+          "prompt": "der Koch",
+          "choices": [
+            "aşçı",
+            "öğrenci",
+            "satıcı"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u18.l04.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.studieren"
+          ],
+          "targetItemIds": [
+            "item.studieren"
+          ],
+          "direction": "toSource",
+          "prompt": "studieren",
+          "choices": [
+            "üniversitede okumak",
+            "ders vermek",
+            "çalışmak"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u18.l04.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.studentin"
+          ],
+          "targetItemIds": [
+            "item.studentin"
+          ],
+          "direction": "toTarget",
+          "prompt": "öğrenci (kadın)",
+          "choices": [
+            "die Studentin",
+            "der Student",
+            "die Studenten"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u18.l04.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.student",
+            "item.koch",
+            "item.koechin",
+            "item.studieren",
+            "item.uns"
+          ],
+          "targetItemIds": [
+            "item.student",
+            "item.koch",
+            "item.koechin",
+            "item.studieren",
+            "item.uns"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.student",
+              "target": "der Student",
+              "source": "öğrenci"
+            },
+            {
+              "itemId": "item.koch",
+              "target": "der Koch",
+              "source": "aşçı"
+            },
+            {
+              "itemId": "item.koechin",
+              "target": "die Köchin",
+              "source": "aşçı (kadın)"
+            },
+            {
+              "itemId": "item.studieren",
+              "target": "studieren",
+              "source": "üniversitede okumak"
+            },
+            {
+              "itemId": "item.uns",
+              "target": "uns",
+              "source": "bizi"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u18.l04.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sie",
+            "item.in",
+            "item.sie_formal",
+            "item.arbeiten",
+            "item.restaurant",
+            "item.als",
+            "item.koechin"
+          ],
+          "targetItemIds": [
+            "item.koechin"
+          ],
+          "sentence": "Sie arbeitet als ___ in einem Restaurant.",
+          "translation": "Bir restoranda aşçı olarak çalışıyor.",
+          "choices": [
+            "Köchin",
+            "Kochin",
+            "Koch"
+          ],
+          "answers": [
+            "Köchin"
+          ],
+          "note": "der Koch → die Köchin (o → ö)."
+        },
+        {
+          "id": "tr-de.u18.l04.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.er",
+            "item.in",
+            "item.studieren"
+          ],
+          "targetItemIds": [
+            "item.studieren"
+          ],
+          "sentence": "Er ___ in Berlin.",
+          "translation": "Berlin'de üniversite okuyor.",
+          "choices": [
+            "studiert",
+            "studierst",
+            "studieren"
+          ],
+          "answers": [
+            "studiert"
+          ]
+        },
+        {
+          "id": "tr-de.u18.l04.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.student"
+          ],
+          "targetItemIds": [
+            "item.student"
+          ],
+          "direction": "toTarget",
+          "prompt": "Öğrenciyim. (erkek)",
+          "answer": "Ich bin Student.",
+          "distractors": [
+            "ein",
+            "bist"
+          ]
+        },
+        {
+          "id": "tr-de.u18.l04.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.freund",
+            "item.unser",
+            "item.anrufen",
+            "item.uns",
+            "item.wir"
+          ],
+          "targetItemIds": [
+            "item.uns"
+          ],
+          "direction": "toTarget",
+          "prompt": "Arkadaşımız bizi arıyor.",
+          "answer": "Unser Freund ruft uns an.",
+          "distractors": [
+            "wir",
+            "unsere"
+          ]
+        },
+        {
+          "id": "tr-de.u18.l04.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.schwester",
+            "item.studentin",
+            "item.student"
+          ],
+          "targetItemIds": [
+            "item.studentin"
+          ],
+          "answer": "Meine Schwester ist Studentin.",
+          "distractors": [
+            "Student",
+            "eine"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u18.l04.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.koch"
+          ],
+          "targetItemIds": [
+            "item.koch"
+          ],
+          "direction": "toTarget",
+          "prompt": "Aşçıyım. (erkek)",
+          "answers": [
+            "Ich bin Koch."
+          ]
+        },
+        {
+          "id": "tr-de.u18.l04.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.du",
+            "item.kennen",
+            "item.uns"
+          ],
+          "targetItemIds": [
+            "item.uns"
+          ],
+          "direction": "toSource",
+          "prompt": "Kennst du uns?",
+          "answers": [
+            "Bizi tanıyor musun?"
+          ]
+        },
+        {
+          "id": "tr-de.u18.l04.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.in",
+            "item.studentin",
+            "item.studieren"
+          ],
+          "targetItemIds": [
+            "item.studentin"
+          ],
+          "text": "Ich bin Studentin. Ich studiere in Köln.",
+          "translation": "Öğrenciyim. Köln'de üniversite okuyorum."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u18.l05",
+      "order": 5,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        {
+          "id": "tr-de.u18.l05.e01",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.lehrer",
+            "item.buero",
+            "item.kollegin",
+            "item.suchen",
+            "item.ihn"
+          ],
+          "targetItemIds": [
+            "item.lehrer",
+            "item.buero",
+            "item.kollegin",
+            "item.suchen",
+            "item.ihn"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.lehrer",
+              "target": "der Lehrer",
+              "source": "öğretmen"
+            },
+            {
+              "itemId": "item.buero",
+              "target": "das Büro",
+              "source": "ofis"
+            },
+            {
+              "itemId": "item.kollegin",
+              "target": "die Kollegin",
+              "source": "iş arkadaşı (kadın)"
+            },
+            {
+              "itemId": "item.suchen",
+              "target": "suchen",
+              "source": "aramak"
+            },
+            {
+              "itemId": "item.ihn",
+              "target": "ihn",
+              "source": "onu"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u18.l05.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.sein",
+            "item.sie",
+            "item.sie_formal",
+            "item.verkaeuferin"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toTarget",
+          "prompt": "O satıcı. (kadın)",
+          "choices": [
+            "Sie ist Verkäuferin.",
+            "Sie ist eine Verkäufer.",
+            "Sie ist Verkäufer."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u18.l05.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.arbeiten",
+            "item.als",
+            "item.koch"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich arbeite als Koch.",
+          "choices": [
+            "Aşçı olarak çalışıyorum.",
+            "Aşçı arıyorum.",
+            "Aşçıyı tanıyorum."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u18.l05.e04",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ja",
+            "item.du",
+            "item.sein",
+            "item.er",
+            "item.mein",
+            "item.kollege",
+            "item.kennen",
+            "item.ihn"
+          ],
+          "targetItemIds": [
+            "item.ja"
+          ],
+          "sentence": "Kennst du ___? – Ja, er ist mein Kollege.",
+          "translation": "Onu tanıyor musun? – Evet, iş arkadaşım.",
+          "choices": [
+            "ihn",
+            "er",
+            "ihm"
+          ],
+          "answers": [
+            "ihn"
+          ]
+        },
+        {
+          "id": "tr-de.u18.l05.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.freundin",
+            "item.aerztin"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "sentence": "Meine Freundin ist ___.",
+          "translation": "Kız arkadaşım doktor.",
+          "choices": [
+            "Ärztin",
+            "Arzt",
+            "eine Arzt"
+          ],
+          "answers": [
+            "Ärztin"
+          ]
+        },
+        {
+          "id": "tr-de.u18.l05.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wir",
+            "item.wohnung",
+            "item.suchen"
+          ],
+          "targetItemIds": [
+            "item.wir"
+          ],
+          "sentence": "Wir ___ eine Wohnung.",
+          "translation": "Bir daire arıyoruz.",
+          "choices": [
+            "suchen",
+            "sucht",
+            "suchst"
+          ],
+          "answers": [
+            "suchen"
+          ]
+        },
+        {
+          "id": "tr-de.u18.l05.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.sein",
+            "item.sie_formal",
+            "item.was",
+            "item.beruf",
+            "item.von_beruf",
+            "item.ich",
+            "item.und",
+            "item.koch",
+            "item.arbeiten",
+            "item.lehrerin",
+            "item.als"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Was sind Sie von Beruf?",
+              "translation": "Mesleğiniz ne?"
+            },
+            {
+              "speaker": "b",
+              "text": "Ich bin Koch. Und Sie?",
+              "translation": "Aşçıyım. Ya siz?"
+            }
+          ],
+          "choices": [
+            "Ich arbeite als Lehrerin.",
+            "Ich kenne dich.",
+            "Ich bin ein Büro."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u18.l05.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.chef",
+            "item.suchen",
+            "item.uns",
+            "item.wir",
+            "item.unser"
+          ],
+          "targetItemIds": [
+            "item.chef"
+          ],
+          "direction": "toTarget",
+          "prompt": "Patron bizi arıyor.",
+          "answer": "Der Chef sucht uns.",
+          "distractors": [
+            "wir",
+            "unser"
+          ]
+        },
+        {
+          "id": "tr-de.u18.l05.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.in",
+            "item.arbeiten",
+            "item.firma",
+            "item.als"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bir firmada çalışıyorum.",
+          "answer": "Ich arbeite in einer Firma.",
+          "distractors": [
+            "eine",
+            "als"
+          ]
+        },
+        {
+          "id": "tr-de.u18.l05.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.er",
+            "item.nicht",
+            "item.viel",
+            "item.verdienen",
+            "item.kein"
+          ],
+          "targetItemIds": [
+            "item.er"
+          ],
+          "answer": "Er verdient nicht viel.",
+          "distractors": [
+            "verdienst",
+            "kein"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u18.l05.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.du",
+            "item.kennen",
+            "item.mich",
+            "item.dich"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "answer": "Kennst du mich?",
+          "distractors": [
+            "dich",
+            "kennt"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u18.l05.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.lehrer"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Öğretmenim. (erkek)",
+          "answers": [
+            "Ich bin Lehrer."
+          ]
+        },
+        {
+          "id": "tr-de.u18.l05.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.englisch",
+            "item.mein",
+            "item.kollegin",
+            "item.studieren"
+          ],
+          "targetItemIds": [
+            "item.englisch"
+          ],
+          "direction": "toSource",
+          "prompt": "Meine Kollegin studiert Englisch.",
+          "answers": [
+            "İş arkadaşım İngilizce okuyor.",
+            "İş arkadaşım üniversitede İngilizce okuyor."
+          ]
+        },
+        {
+          "id": "tr-de.u18.l05.e14",
+          "type": "reading",
+          "itemIds": [
+            "item.und",
+            "item.sein",
+            "item.er",
+            "item.in",
+            "item.aber",
+            "item.nicht",
+            "item.schoen",
+            "item.arbeiten",
+            "item.viel",
+            "item.restaurant",
+            "item.arbeit",
+            "item.verdienen",
+            "item.koch",
+            "item.sie",
+            "item.sie_formal",
+            "item.suchen",
+            "item.kennen",
+            "item.studentin",
+            "item.studieren"
+          ],
+          "targetItemIds": [
+            "item.und"
+          ],
+          "title": "Murat und Elif",
+          "paragraphs": [
+            {
+              "text": "Murat ist Koch. Er arbeitet in einem Restaurant in Hamburg. Die Arbeit ist schön, aber er verdient nicht viel.",
+              "translation": "Murat aşçı. Hamburg'da bir restoranda çalışıyor. İş güzel ama çok kazanmıyor."
+            },
+            {
+              "text": "Elif ist Studentin. Sie studiert in Hamburg und sucht eine Arbeit. Sie kennt Murat.",
+              "translation": "Elif öğrenci. Hamburg'da üniversite okuyor ve iş arıyor. Murat'ı tanıyor."
+            }
+          ],
+          "questions": [
+            {
+              "prompt": "Murat nerede çalışıyor?",
+              "choices": [
+                "Bir restoranda",
+                "Bir ofiste",
+                "Bir okulda"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "prompt": "Elif ne arıyor?",
+              "choices": [
+                "İş",
+                "Daire",
+                "Doktor"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

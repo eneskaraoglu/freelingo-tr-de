@@ -96,3 +96,4 @@ Owner answer needed first: privacy policy location (open question 8).
 - 2026-12-13 – Unit 15 "Unterwegs" – 18 words, 3 lessons + review (mit dem/der, nach + city, nach Hause vs zu Hause, separable prefix at the end, not split after a modal, Verspätung, Gute Reise!).
 - 2026-12-13 – Unit 16 "Mein Alltag" – 18 words, 3 lessons + review (separable verbs in V2 and after modals, inversion after zuerst/dann/danach, frequency adverbs, nie without a second negation).
 - 2026-12-13 – Unit 17 "Gesundheit" – 20 words, 3 lessons + review (Mein Kopf tut weh / Meine Beine tun weh, Fieber/Kopfschmerzen haben, nehmen e>i, zum/zur, du imperative incl. Nimm!; imperative forms added to the verbs' forms).
+- 2026-12-13 – Unit 18 "Arbeit und Beruf" – 25 words, 4 lessons + review (Was sind Sie von Beruf?, Ich bin Lehrerin without an article, -in / Köchin, als, suchen/kennen + Akk, mich/dich/ihn/uns).

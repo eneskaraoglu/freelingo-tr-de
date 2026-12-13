@@ -6556,6 +6556,446 @@
       },
       "pos": "noun",
       "cefr": "A1"
+    },
+    {
+      "id": "item.beruf",
+      "text": "der Beruf",
+      "translations": [
+        "meslek"
+      ],
+      "forms": [
+        "Beruf",
+        "Berufe"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Berufe"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.lehrer",
+      "text": "der Lehrer",
+      "translations": [
+        "öğretmen (erkek)",
+        "öğretmen"
+      ],
+      "forms": [
+        "Lehrer"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Lehrer"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.lehrerin",
+      "text": "die Lehrerin",
+      "translations": [
+        "öğretmen (kadın)",
+        "öğretmen"
+      ],
+      "forms": [
+        "Lehrerin",
+        "Lehrerinnen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Lehrerinnen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.verkaeufer",
+      "text": "der Verkäufer",
+      "translations": [
+        "satıcı (erkek)",
+        "satıcı",
+        "tezgâhtar"
+      ],
+      "forms": [
+        "Verkäufer"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Verkäufer"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.verkaeuferin",
+      "text": "die Verkäuferin",
+      "translations": [
+        "satıcı (kadın)",
+        "satıcı",
+        "tezgâhtar"
+      ],
+      "forms": [
+        "Verkäuferin",
+        "Verkäuferinnen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Verkäuferinnen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.als",
+      "text": "als",
+      "translations": [
+        "olarak"
+      ],
+      "pos": "conjunction",
+      "cefr": "A1",
+      "note": "Ich arbeite als Lehrer. = Öğretmen olarak çalışıyorum."
+    },
+    {
+      "id": "item.arbeit",
+      "text": "die Arbeit",
+      "translations": [
+        "iş",
+        "çalışma"
+      ],
+      "forms": [
+        "Arbeit",
+        "Arbeiten"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Arbeiten"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.firma",
+      "text": "die Firma",
+      "translations": [
+        "firma",
+        "şirket"
+      ],
+      "forms": [
+        "Firma",
+        "Firmen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Firmen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.buero",
+      "text": "das Büro",
+      "translations": [
+        "ofis",
+        "büro"
+      ],
+      "forms": [
+        "Büro",
+        "Büros"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Büros"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.kollege",
+      "text": "der Kollege",
+      "translations": [
+        "iş arkadaşı (erkek)",
+        "iş arkadaşı",
+        "meslektaş"
+      ],
+      "forms": [
+        "Kollege",
+        "Kollegen"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Kollegen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.kollegin",
+      "text": "die Kollegin",
+      "translations": [
+        "iş arkadaşı (kadın)",
+        "iş arkadaşı",
+        "meslektaş"
+      ],
+      "forms": [
+        "Kollegin",
+        "Kolleginnen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Kolleginnen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.chef",
+      "text": "der Chef",
+      "translations": [
+        "patron",
+        "şef",
+        "müdür"
+      ],
+      "forms": [
+        "Chef",
+        "Chefs"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Chefs"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.verdienen",
+      "text": "verdienen",
+      "translations": [
+        "kazanmak (para)"
+      ],
+      "forms": [
+        "verdiene",
+        "verdienst",
+        "verdient"
+      ],
+      "lex": {
+        "present": {
+          "ich": "verdiene",
+          "du": "verdienst",
+          "er": "verdient",
+          "wir": "verdienen",
+          "ihr": "verdient",
+          "sie": "verdienen"
+        },
+        "aux": "haben",
+        "partizip2": "verdient"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.suchen",
+      "text": "suchen",
+      "translations": [
+        "aramak"
+      ],
+      "forms": [
+        "suche",
+        "suchst",
+        "sucht",
+        "gesucht"
+      ],
+      "lex": {
+        "present": {
+          "ich": "suche",
+          "du": "suchst",
+          "er": "sucht",
+          "wir": "suchen",
+          "ihr": "sucht",
+          "sie": "suchen"
+        },
+        "aux": "haben",
+        "partizip2": "gesucht"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "suchen + Akkusativ: Ich suche eine Arbeit."
+    },
+    {
+      "id": "item.kennen",
+      "text": "kennen",
+      "translations": [
+        "tanımak",
+        "bilmek"
+      ],
+      "forms": [
+        "kenne",
+        "kennst",
+        "kennt",
+        "gekannt"
+      ],
+      "lex": {
+        "present": {
+          "ich": "kenne",
+          "du": "kennst",
+          "er": "kennt",
+          "wir": "kennen",
+          "ihr": "kennt",
+          "sie": "kennen"
+        },
+        "aux": "haben",
+        "partizip2": "gekannt"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.mich",
+      "text": "mich",
+      "translations": [
+        "beni"
+      ],
+      "pos": "pronoun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.dich",
+      "text": "dich",
+      "translations": [
+        "seni"
+      ],
+      "pos": "pronoun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.ihn",
+      "text": "ihn",
+      "translations": [
+        "onu (erkek)"
+      ],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "note": "er → ihn: Kennst du ihn? Kadın için sie aynı kalır."
+    },
+    {
+      "id": "item.student",
+      "text": "der Student",
+      "translations": [
+        "öğrenci (erkek)",
+        "üniversite öğrencisi"
+      ],
+      "forms": [
+        "Student",
+        "Studenten"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Studenten"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.studentin",
+      "text": "die Studentin",
+      "translations": [
+        "öğrenci (kadın)",
+        "üniversite öğrencisi"
+      ],
+      "forms": [
+        "Studentin",
+        "Studentinnen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Studentinnen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.koch",
+      "text": "der Koch",
+      "translations": [
+        "aşçı (erkek)",
+        "aşçı"
+      ],
+      "forms": [
+        "Koch",
+        "Köche"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Köche"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.koechin",
+      "text": "die Köchin",
+      "translations": [
+        "aşçı (kadın)",
+        "aşçı"
+      ],
+      "forms": [
+        "Köchin",
+        "Köchinnen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Köchinnen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.studieren",
+      "text": "studieren",
+      "translations": [
+        "üniversitede okumak",
+        "okumak"
+      ],
+      "forms": [
+        "studiere",
+        "studierst",
+        "studiert"
+      ],
+      "lex": {
+        "present": {
+          "ich": "studiere",
+          "du": "studierst",
+          "er": "studiert",
+          "wir": "studieren",
+          "ihr": "studiert",
+          "sie": "studieren"
+        },
+        "aux": "haben",
+        "partizip2": "studiert"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.uns",
+      "text": "uns",
+      "translations": [
+        "bizi",
+        "bize"
+      ],
+      "pos": "pronoun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.von_beruf",
+      "text": "von Beruf",
+      "translations": [
+        "meslek olarak",
+        "mesleği"
+      ],
+      "pos": "phrase",
+      "cefr": "A1",
+      "note": "Was sind Sie von Beruf? = Mesleğiniz ne?"
     }
   ]
 }

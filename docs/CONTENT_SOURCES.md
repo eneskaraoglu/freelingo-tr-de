@@ -52,3 +52,4 @@ file:
 | `content/tr-de/units/u15.json` | Draft – 3 lessons + review (18 words): transport, mit + Dativ, nach, separable verbs (abfahren, ankommen, umsteigen, ein-/aussteigen); pending native-speaker review (Phase 6) |
 | `content/tr-de/units/u16.json` | Draft – 3 lessons + review (18 words): daily routine, separable verbs in V2 (aufstehen, einkaufen, fernsehen, anrufen, aufräumen), zuerst/dann/danach, immer/oft/manchmal/nie; pending native-speaker review (Phase 6) |
 | `content/tr-de/units/u17.json` | Draft – 3 lessons + review (20 words): body, tut/tun weh, illness, zum/zur Arzt, du imperative (Nimm! Bleib! Trink!); pending native-speaker review (Phase 6) |
+| `content/tr-de/units/u18.json` | Draft – 4 lessons + review (25 words): jobs m/f (-in), no article before a job, als, workplace, mich/dich/ihn/uns; pending native-speaker review (Phase 6) |
