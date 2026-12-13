@@ -1,0 +1,1534 @@
+{
+  "id": "tr-de.u09",
+  "sectionId": "tr-de.s2",
+  "order": 4,
+  "title": "Wohnen",
+  "canDo": "Evimi, odalarını ve eşyalarını anlatabilirim.",
+  "guidebook": "## Evim\n\n- **die Wohnung** = daire, **das Haus** = ev (bina), **das Zimmer** = oda\n- **die Küche**, **das Bad**, **das Schlafzimmer**, **das Wohnzimmer**, **der Garten**\n\n## es gibt: var\n\n\"Var\" demek için **es gibt** kullanılır. Ardından gelen isim **Akkusativ**'tir (der → einen):\n\n- **Es gibt einen Garten.** = Bir bahçe var.\n- **Es gibt eine Küche und ein Bad.** = Bir mutfak ve bir banyo var.\n- Soru: **Gibt es einen Schrank?** = Dolap var mı?\n\nNerede olduğunu söylerken: **im** Wohnzimmer, **im** Garten (der / das), **in der** Küche (die). *Im Garten gibt es einen Tisch.* = Bahçede bir masa var.\n\n## kein: yok\n\n\"Yok\" demek için **kein** kullanılır, o da Akkusativ'e uyar:\n\n- **Es gibt keinen Garten.** = Bahçe yok.\n- **Es gibt keine Küche.** = Mutfak yok.\n- **Ich habe kein Sofa.** = Kanepem yok.\n\n## Sıfat sein'dan sonra değişmez\n\n- **Die Wohnung ist hell.** = Daire aydınlık.\n- **Das Zimmer ist klein, aber ruhig.** = Oda küçük ama sessiz.\n- **Die Häuser sind teuer.** = Evler pahalı.\n\n## Sayılar 21–100\n\n- Onlar: **zwanzig, dreißig, vierzig, fünfzig, sechzig, siebzig, achtzig, neunzig, hundert**\n- Dikkat: drei**ß**ig (ß ile), **sech**zig, **sieb**zig\n- Arası sayılar birler önce söylenir: **einundzwanzig** = 21 (\"bir ve yirmi\"), **fünfundvierzig** = 45, **achtundneunzig** = 98\n- Türkçeden farklı: önce birler basamağı, sonra onlar!\n\n## Okunuş\n\n- **ü** ve **ä**: K**ü**che, H**ä**user = \"hoyzır\" (**äu** = \"oy\")\n- **ch** e, i, ü'den sonra yumuşak: Kü**ch**e\n- sondaki **-ig** \"iç\" gibi okunur: zwanz**ig**, ruh**ig**\n- **eu** \"oy\": t**eu**er = \"toyır\"",
+  "lessons": [
+    {
+      "id": "tr-de.u09.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": [
+        "item.wohnung",
+        "item.haus",
+        "item.zimmer",
+        "item.kueche",
+        "item.bad",
+        "item.es_gibt"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u09.l01.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.kueche"
+          ],
+          "targetItemIds": [
+            "item.kueche"
+          ],
+          "direction": "toSource",
+          "prompt": "die Küche",
+          "choices": [
+            "mutfak",
+            "banyo",
+            "oda"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u09.l01.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.zimmer"
+          ],
+          "targetItemIds": [
+            "item.zimmer"
+          ],
+          "direction": "toSource",
+          "prompt": "das Zimmer",
+          "choices": [
+            "oda",
+            "ev",
+            "daire"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u09.l01.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.bad"
+          ],
+          "targetItemIds": [
+            "item.bad"
+          ],
+          "direction": "toTarget",
+          "prompt": "banyo",
+          "choices": [
+            "das Bad",
+            "die Küche",
+            "das Haus"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u09.l01.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.wohnung",
+            "item.haus",
+            "item.zimmer",
+            "item.kueche",
+            "item.bad"
+          ],
+          "targetItemIds": [
+            "item.wohnung",
+            "item.haus",
+            "item.zimmer",
+            "item.kueche",
+            "item.bad"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.wohnung",
+              "target": "die Wohnung",
+              "source": "daire"
+            },
+            {
+              "itemId": "item.haus",
+              "target": "das Haus",
+              "source": "ev"
+            },
+            {
+              "itemId": "item.zimmer",
+              "target": "das Zimmer",
+              "source": "oda"
+            },
+            {
+              "itemId": "item.kueche",
+              "target": "die Küche",
+              "source": "mutfak"
+            },
+            {
+              "itemId": "item.bad",
+              "target": "das Bad",
+              "source": "banyo"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u09.l01.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.es",
+            "item.kueche",
+            "item.es_gibt"
+          ],
+          "targetItemIds": [
+            "item.es_gibt"
+          ],
+          "sentence": "Es gibt ___ Küche.",
+          "translation": "Bir mutfak var.",
+          "choices": [
+            "eine",
+            "einen",
+            "ein"
+          ],
+          "answers": [
+            "eine"
+          ]
+        },
+        {
+          "id": "tr-de.u09.l01.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.drei",
+            "item.haben",
+            "item.wohnung",
+            "item.zimmer"
+          ],
+          "targetItemIds": [
+            "item.zimmer"
+          ],
+          "sentence": "Die Wohnung hat drei ___.",
+          "translation": "Dairenin üç odası var.",
+          "choices": [
+            "Zimmer",
+            "Zimmern",
+            "Zimmers"
+          ],
+          "answers": [
+            "Zimmer"
+          ],
+          "note": "das Zimmer → die Zimmer (çoğulda aynı kalır)."
+        },
+        {
+          "id": "tr-de.u09.l01.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.und",
+            "item.es",
+            "item.kueche",
+            "item.bad",
+            "item.es_gibt"
+          ],
+          "targetItemIds": [
+            "item.bad"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bir mutfak ve bir banyo var.",
+          "answer": "Es gibt eine Küche und ein Bad.",
+          "distractors": [
+            "einen",
+            "gibt es"
+          ]
+        },
+        {
+          "id": "tr-de.u09.l01.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.unser",
+            "item.gross",
+            "item.haus"
+          ],
+          "targetItemIds": [
+            "item.haus"
+          ],
+          "direction": "toTarget",
+          "prompt": "Evimiz büyük.",
+          "answer": "Unser Haus ist groß.",
+          "distractors": [
+            "unsere",
+            "Häuser"
+          ]
+        },
+        {
+          "id": "tr-de.u09.l01.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.klein",
+            "item.wohnung"
+          ],
+          "targetItemIds": [
+            "item.wohnung"
+          ],
+          "answer": "Meine Wohnung ist klein.",
+          "distractors": [
+            "mein",
+            "Wohnungen"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u09.l01.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.es",
+            "item.bad",
+            "item.es_gibt"
+          ],
+          "targetItemIds": [
+            "item.es_gibt"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bir banyo var.",
+          "answers": [
+            "Es gibt ein Bad."
+          ]
+        },
+        {
+          "id": "tr-de.u09.l01.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.es",
+            "item.kueche",
+            "item.es_gibt"
+          ],
+          "targetItemIds": [
+            "item.kueche"
+          ],
+          "direction": "toSource",
+          "prompt": "Gibt es eine Küche?",
+          "answers": [
+            "Mutfak var mı?",
+            "Bir mutfak var mı?"
+          ]
+        },
+        {
+          "id": "tr-de.u09.l01.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.und",
+            "item.zwei",
+            "item.haben",
+            "item.mein",
+            "item.wohnung",
+            "item.zimmer",
+            "item.kueche",
+            "item.bad"
+          ],
+          "targetItemIds": [
+            "item.wohnung"
+          ],
+          "text": "Meine Wohnung hat zwei Zimmer, eine Küche und ein Bad.",
+          "translation": "Dairemin iki odası, bir mutfağı ve bir banyosu var."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u09.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": [
+        "item.schlafzimmer",
+        "item.wohnzimmer",
+        "item.im",
+        "item.garten",
+        "item.bett",
+        "item.schrank",
+        "item.sofa"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u09.l02.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.schrank"
+          ],
+          "targetItemIds": [
+            "item.schrank"
+          ],
+          "direction": "toSource",
+          "prompt": "der Schrank",
+          "choices": [
+            "dolap",
+            "yatak",
+            "kanepe"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u09.l02.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.wohnzimmer"
+          ],
+          "targetItemIds": [
+            "item.wohnzimmer"
+          ],
+          "direction": "toSource",
+          "prompt": "das Wohnzimmer",
+          "choices": [
+            "oturma odası",
+            "yatak odası",
+            "mutfak"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u09.l02.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.garten"
+          ],
+          "targetItemIds": [
+            "item.garten"
+          ],
+          "direction": "toTarget",
+          "prompt": "bahçe",
+          "choices": [
+            "der Garten",
+            "das Bett",
+            "die Küche"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u09.l02.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.schlafzimmer",
+            "item.garten",
+            "item.bett",
+            "item.schrank",
+            "item.sofa"
+          ],
+          "targetItemIds": [
+            "item.schlafzimmer",
+            "item.garten",
+            "item.bett",
+            "item.schrank",
+            "item.sofa"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.schlafzimmer",
+              "target": "das Schlafzimmer",
+              "source": "yatak odası"
+            },
+            {
+              "itemId": "item.garten",
+              "target": "der Garten",
+              "source": "bahçe"
+            },
+            {
+              "itemId": "item.bett",
+              "target": "das Bett",
+              "source": "yatak"
+            },
+            {
+              "itemId": "item.schrank",
+              "target": "der Schrank",
+              "source": "dolap"
+            },
+            {
+              "itemId": "item.sofa",
+              "target": "das Sofa",
+              "source": "kanepe"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u09.l02.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.es",
+            "item.es_gibt",
+            "item.garten"
+          ],
+          "targetItemIds": [
+            "item.garten"
+          ],
+          "sentence": "Es gibt ___ Garten.",
+          "translation": "Bir bahçe var.",
+          "choices": [
+            "einen",
+            "ein",
+            "eine"
+          ],
+          "answers": [
+            "einen"
+          ],
+          "note": "es gibt + Akkusativ: der Garten → einen Garten."
+        },
+        {
+          "id": "tr-de.u09.l02.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.kein",
+            "item.es",
+            "item.es_gibt",
+            "item.schrank"
+          ],
+          "targetItemIds": [
+            "item.schrank"
+          ],
+          "sentence": "Es gibt ___ Schrank.",
+          "translation": "Dolap yok.",
+          "choices": [
+            "keinen",
+            "kein",
+            "nicht"
+          ],
+          "answers": [
+            "keinen"
+          ]
+        },
+        {
+          "id": "tr-de.u09.l02.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.und",
+            "item.es",
+            "item.es_gibt",
+            "item.schlafzimmer",
+            "item.im",
+            "item.bett",
+            "item.schrank"
+          ],
+          "targetItemIds": [
+            "item.schlafzimmer"
+          ],
+          "direction": "toTarget",
+          "prompt": "Yatak odasında bir yatak ve bir dolap var.",
+          "answer": "Im Schlafzimmer gibt es ein Bett und einen Schrank.",
+          "distractors": [
+            "es gibt",
+            "eine"
+          ],
+          "note": "Im Schlafzimmer başta, fiil (gibt) ikinci sırada."
+        },
+        {
+          "id": "tr-de.u09.l02.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.sehr",
+            "item.gross",
+            "item.wohnzimmer",
+            "item.zimmer"
+          ],
+          "targetItemIds": [
+            "item.wohnzimmer"
+          ],
+          "direction": "toTarget",
+          "prompt": "Oturma odası çok büyük.",
+          "answer": "Das Wohnzimmer ist sehr groß.",
+          "distractors": [
+            "Der",
+            "Zimmer"
+          ]
+        },
+        {
+          "id": "tr-de.u09.l02.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.neu",
+            "item.sofa",
+            "item.bett"
+          ],
+          "targetItemIds": [
+            "item.sofa"
+          ],
+          "answer": "Das Sofa ist neu.",
+          "distractors": [
+            "Sofas",
+            "Bett"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u09.l02.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.kein",
+            "item.es",
+            "item.es_gibt",
+            "item.garten"
+          ],
+          "targetItemIds": [
+            "item.garten"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bahçe yok.",
+          "answers": [
+            "Es gibt keinen Garten."
+          ]
+        },
+        {
+          "id": "tr-de.u09.l02.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.alt",
+            "item.bett"
+          ],
+          "targetItemIds": [
+            "item.bett"
+          ],
+          "direction": "toSource",
+          "prompt": "Das Bett ist alt.",
+          "answers": [
+            "Yatak eski."
+          ]
+        },
+        {
+          "id": "tr-de.u09.l02.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.es",
+            "item.es_gibt",
+            "item.wohnzimmer",
+            "item.im",
+            "item.sofa"
+          ],
+          "targetItemIds": [
+            "item.sofa"
+          ],
+          "text": "Im Wohnzimmer gibt es ein Sofa.",
+          "translation": "Oturma odasında bir kanepe var."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u09.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": [
+        "item.hell",
+        "item.dunkel",
+        "item.teuer",
+        "item.billig",
+        "item.ruhig",
+        "item.laut"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u09.l03.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.teuer"
+          ],
+          "targetItemIds": [
+            "item.teuer"
+          ],
+          "direction": "toSource",
+          "prompt": "teuer",
+          "choices": [
+            "pahalı",
+            "ucuz",
+            "yeni"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u09.l03.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ruhig"
+          ],
+          "targetItemIds": [
+            "item.ruhig"
+          ],
+          "direction": "toSource",
+          "prompt": "ruhig",
+          "choices": [
+            "sessiz",
+            "gürültülü",
+            "karanlık"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u09.l03.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.hell"
+          ],
+          "targetItemIds": [
+            "item.hell"
+          ],
+          "direction": "toTarget",
+          "prompt": "aydınlık",
+          "choices": [
+            "hell",
+            "dunkel",
+            "laut"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u09.l03.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.hell",
+            "item.dunkel",
+            "item.teuer",
+            "item.billig",
+            "item.laut"
+          ],
+          "targetItemIds": [
+            "item.hell",
+            "item.dunkel",
+            "item.teuer",
+            "item.billig",
+            "item.laut"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.hell",
+              "target": "hell",
+              "source": "aydınlık"
+            },
+            {
+              "itemId": "item.dunkel",
+              "target": "dunkel",
+              "source": "karanlık"
+            },
+            {
+              "itemId": "item.teuer",
+              "target": "teuer",
+              "source": "pahalı"
+            },
+            {
+              "itemId": "item.billig",
+              "target": "billig",
+              "source": "ucuz"
+            },
+            {
+              "itemId": "item.laut",
+              "target": "laut",
+              "source": "gürültülü"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u09.l03.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.nicht",
+            "item.es",
+            "item.zimmer",
+            "item.hell",
+            "item.dunkel"
+          ],
+          "targetItemIds": [
+            "item.dunkel"
+          ],
+          "sentence": "Das Zimmer ist nicht hell, es ist ___.",
+          "translation": "Oda aydınlık değil, karanlık.",
+          "choices": [
+            "dunkel",
+            "hell",
+            "teuer"
+          ],
+          "answers": [
+            "dunkel"
+          ]
+        },
+        {
+          "id": "tr-de.u09.l03.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.aber",
+            "item.sehr",
+            "item.schoen",
+            "item.wohnung",
+            "item.teuer"
+          ],
+          "targetItemIds": [
+            "item.teuer"
+          ],
+          "sentence": "Die Wohnung ist schön, aber sehr ___.",
+          "translation": "Daire güzel ama çok pahalı.",
+          "choices": [
+            "teuer",
+            "billig",
+            "ruhig"
+          ],
+          "answers": [
+            "teuer"
+          ]
+        },
+        {
+          "id": "tr-de.u09.l03.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.aber",
+            "item.haus",
+            "item.billig",
+            "item.laut",
+            "item.teuer"
+          ],
+          "targetItemIds": [
+            "item.billig"
+          ],
+          "direction": "toTarget",
+          "prompt": "Ev ucuz ama gürültülü.",
+          "answer": "Das Haus ist billig, aber laut.",
+          "distractors": [
+            "teuer",
+            "Die"
+          ]
+        },
+        {
+          "id": "tr-de.u09.l03.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.sehr",
+            "item.garten",
+            "item.ruhig",
+            "item.laut"
+          ],
+          "targetItemIds": [
+            "item.ruhig"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bahçe çok sessiz.",
+          "answer": "Der Garten ist sehr ruhig.",
+          "distractors": [
+            "Das",
+            "laut"
+          ]
+        },
+        {
+          "id": "tr-de.u09.l03.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.kueche",
+            "item.hell",
+            "item.dunkel"
+          ],
+          "targetItemIds": [
+            "item.hell"
+          ],
+          "answer": "Die Küche ist hell.",
+          "distractors": [
+            "dunkel",
+            "Das"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u09.l03.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.wohnung",
+            "item.teuer"
+          ],
+          "targetItemIds": [
+            "item.teuer"
+          ],
+          "direction": "toTarget",
+          "prompt": "Daire pahalı.",
+          "answers": [
+            "Die Wohnung ist teuer."
+          ]
+        },
+        {
+          "id": "tr-de.u09.l03.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.aber",
+            "item.mein",
+            "item.klein",
+            "item.zimmer",
+            "item.ruhig"
+          ],
+          "targetItemIds": [
+            "item.ruhig"
+          ],
+          "direction": "toSource",
+          "prompt": "Mein Zimmer ist klein, aber ruhig.",
+          "answers": [
+            "Odam küçük ama sessiz.",
+            "Benim odam küçük ama sessiz."
+          ]
+        },
+        {
+          "id": "tr-de.u09.l03.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.und",
+            "item.sein",
+            "item.wohnzimmer",
+            "item.hell",
+            "item.ruhig"
+          ],
+          "targetItemIds": [
+            "item.hell"
+          ],
+          "text": "Das Wohnzimmer ist hell und ruhig.",
+          "translation": "Oturma odası aydınlık ve sessiz."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u09.l04",
+      "order": 4,
+      "kind": "learn",
+      "newItemIds": [
+        "item.dreissig",
+        "item.vierzig",
+        "item.fuenfzig",
+        "item.sechzig",
+        "item.siebzig",
+        "item.achtzig",
+        "item.neunzig",
+        "item.hundert",
+        "item.einundzwanzig"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u09.l04.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.vierzig"
+          ],
+          "targetItemIds": [
+            "item.vierzig"
+          ],
+          "direction": "toSource",
+          "prompt": "vierzig",
+          "choices": [
+            "kırk",
+            "dört",
+            "on dört"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u09.l04.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.siebzig"
+          ],
+          "targetItemIds": [
+            "item.siebzig"
+          ],
+          "direction": "toSource",
+          "prompt": "siebzig",
+          "choices": [
+            "yetmiş",
+            "on yedi",
+            "yedi"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u09.l04.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.dreissig"
+          ],
+          "targetItemIds": [
+            "item.dreissig"
+          ],
+          "direction": "toTarget",
+          "prompt": "otuz",
+          "choices": [
+            "dreißig",
+            "dreizig",
+            "dreizehn"
+          ],
+          "answerIndex": 0,
+          "note": "otuz: dreißig (ß ile)."
+        },
+        {
+          "id": "tr-de.u09.l04.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.dreissig",
+            "item.fuenfzig",
+            "item.sechzig",
+            "item.neunzig",
+            "item.hundert"
+          ],
+          "targetItemIds": [
+            "item.dreissig",
+            "item.fuenfzig",
+            "item.sechzig",
+            "item.neunzig",
+            "item.hundert"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.dreissig",
+              "target": "dreißig",
+              "source": "otuz"
+            },
+            {
+              "itemId": "item.fuenfzig",
+              "target": "fünfzig",
+              "source": "elli"
+            },
+            {
+              "itemId": "item.sechzig",
+              "target": "sechzig",
+              "source": "altmış"
+            },
+            {
+              "itemId": "item.neunzig",
+              "target": "neunzig",
+              "source": "doksan"
+            },
+            {
+              "itemId": "item.hundert",
+              "target": "hundert",
+              "source": "yüz"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u09.l04.e05",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.einundzwanzig"
+          ],
+          "targetItemIds": [
+            "item.einundzwanzig"
+          ],
+          "direction": "toSource",
+          "prompt": "einundzwanzig",
+          "choices": [
+            "yirmi bir",
+            "on iki",
+            "on bir"
+          ],
+          "answerIndex": 0,
+          "note": "ein-und-zwanzig: önce birler, sonra onlar."
+        },
+        {
+          "id": "tr-de.u09.l04.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.achtzig"
+          ],
+          "targetItemIds": [
+            "item.achtzig"
+          ],
+          "sentence": "80 = ___",
+          "choices": [
+            "achtzig",
+            "achtzehn",
+            "achtunddreißig"
+          ],
+          "answers": [
+            "achtzig"
+          ]
+        },
+        {
+          "id": "tr-de.u09.l04.e07",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.zwanzig",
+            "item.plus",
+            "item.vierzig"
+          ],
+          "targetItemIds": [
+            "item.vierzig"
+          ],
+          "sentence": "Zwanzig plus zwanzig ist ___.",
+          "translation": "Yirmi artı yirmi kırk eder.",
+          "choices": [
+            "vierzig",
+            "vierzehn",
+            "vier"
+          ],
+          "answers": [
+            "vierzig"
+          ]
+        },
+        {
+          "id": "tr-de.u09.l04.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.alt",
+            "item.jahr",
+            "item.mein",
+            "item.oma",
+            "item.achtzig",
+            "item.achtzehn"
+          ],
+          "targetItemIds": [
+            "item.achtzig"
+          ],
+          "direction": "toTarget",
+          "prompt": "Büyükannem seksen yaşında.",
+          "answer": "Meine Oma ist achtzig Jahre alt.",
+          "distractors": [
+            "achtzehn",
+            "mein"
+          ]
+        },
+        {
+          "id": "tr-de.u09.l04.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.opa",
+            "item.neunzig",
+            "item.neunzehn",
+            "item.oma"
+          ],
+          "targetItemIds": [
+            "item.neunzig"
+          ],
+          "answer": "Mein Opa ist neunzig.",
+          "distractors": [
+            "neunzehn",
+            "Oma"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u09.l04.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.alt",
+            "item.jahr",
+            "item.haus",
+            "item.hundert",
+            "item.achtzig"
+          ],
+          "targetItemIds": [
+            "item.hundert"
+          ],
+          "answer": "Das Haus ist hundert Jahre alt.",
+          "distractors": [
+            "achtzig",
+            "Häuser"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u09.l04.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.fuenfzig"
+          ],
+          "targetItemIds": [
+            "item.fuenfzig"
+          ],
+          "direction": "toTarget",
+          "prompt": "elli",
+          "answers": [
+            "fünfzig",
+            "fuenfzig"
+          ]
+        },
+        {
+          "id": "tr-de.u09.l04.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sechzig"
+          ],
+          "targetItemIds": [
+            "item.sechzig"
+          ],
+          "direction": "toTarget",
+          "prompt": "altmış",
+          "answers": [
+            "sechzig"
+          ],
+          "note": "sechzig: \"s\" düşer."
+        },
+        {
+          "id": "tr-de.u09.l04.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.sie",
+            "item.sie_formal",
+            "item.einundzwanzig"
+          ],
+          "targetItemIds": [
+            "item.einundzwanzig"
+          ],
+          "direction": "toSource",
+          "prompt": "Sie ist einundzwanzig.",
+          "answers": [
+            "O yirmi bir yaşında.",
+            "Yirmi bir yaşında."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u09.l05",
+      "order": 5,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        {
+          "id": "tr-de.u09.l05.e01",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.kueche",
+            "item.garten",
+            "item.schrank",
+            "item.billig",
+            "item.vierzig"
+          ],
+          "targetItemIds": [
+            "item.kueche",
+            "item.garten",
+            "item.schrank",
+            "item.billig",
+            "item.vierzig"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.kueche",
+              "target": "die Küche",
+              "source": "mutfak"
+            },
+            {
+              "itemId": "item.garten",
+              "target": "der Garten",
+              "source": "bahçe"
+            },
+            {
+              "itemId": "item.schrank",
+              "target": "der Schrank",
+              "source": "dolap"
+            },
+            {
+              "itemId": "item.billig",
+              "target": "billig",
+              "source": "ucuz"
+            },
+            {
+              "itemId": "item.vierzig",
+              "target": "vierzig",
+              "source": "kırk"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u09.l05.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.es",
+            "item.es_gibt",
+            "item.garten"
+          ],
+          "targetItemIds": [
+            "item.es"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bir bahçe var.",
+          "choices": [
+            "Es gibt einen Garten.",
+            "Es gibt ein Garten.",
+            "Es ist einen Garten."
+          ],
+          "answerIndex": 0,
+          "note": "es gibt + Akkusativ: einen Garten."
+        },
+        {
+          "id": "tr-de.u09.l05.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.kein",
+            "item.es",
+            "item.es_gibt",
+            "item.sofa"
+          ],
+          "targetItemIds": [
+            "item.kein"
+          ],
+          "direction": "toSource",
+          "prompt": "Es gibt kein Sofa.",
+          "choices": [
+            "Kanepe yok.",
+            "Bir kanepe var.",
+            "Kanepe yeni."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u09.l05.e04",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.es",
+            "item.bad",
+            "item.es_gibt"
+          ],
+          "targetItemIds": [
+            "item.es"
+          ],
+          "sentence": "Gibt es ___ Bad?",
+          "translation": "Banyo var mı?",
+          "choices": [
+            "ein",
+            "einen",
+            "eine"
+          ],
+          "answers": [
+            "ein"
+          ]
+        },
+        {
+          "id": "tr-de.u09.l05.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.kein",
+            "item.es",
+            "item.es_gibt",
+            "item.wohnzimmer"
+          ],
+          "targetItemIds": [
+            "item.kein"
+          ],
+          "sentence": "Es gibt ___ Wohnzimmer.",
+          "translation": "Oturma odası yok.",
+          "choices": [
+            "kein",
+            "keinen",
+            "nicht"
+          ],
+          "answers": [
+            "kein"
+          ],
+          "note": "das Wohnzimmer → kein Wohnzimmer."
+        },
+        {
+          "id": "tr-de.u09.l05.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.sie",
+            "item.nicht",
+            "item.wohnung",
+            "item.teuer",
+            "item.billig"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "sentence": "Die Wohnung ist nicht teuer, sie ist ___.",
+          "translation": "Daire pahalı değil, ucuz.",
+          "choices": [
+            "billig",
+            "laut",
+            "hell"
+          ],
+          "answers": [
+            "billig"
+          ]
+        },
+        {
+          "id": "tr-de.u09.l05.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.wie",
+            "item.sein",
+            "item.dein",
+            "item.wohnung",
+            "item.sie",
+            "item.aber",
+            "item.sie_formal",
+            "item.zwei",
+            "item.klein",
+            "item.es",
+            "item.zimmer",
+            "item.es_gibt",
+            "item.hell",
+            "item.garten",
+            "item.nein",
+            "item.kein"
+          ],
+          "targetItemIds": [
+            "item.wie"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Wie ist deine Wohnung?",
+              "translation": "Dairen nasıl?"
+            },
+            {
+              "speaker": "b",
+              "text": "Sie ist klein, aber hell. Es gibt zwei Zimmer.",
+              "translation": "Küçük ama aydınlık. İki oda var."
+            },
+            {
+              "speaker": "a",
+              "text": "Gibt es einen Garten?",
+              "translation": "Bahçe var mı?"
+            }
+          ],
+          "choices": [
+            "Nein, es gibt keinen Garten.",
+            "Ja, es ist laut.",
+            "Nein, ich habe Hunger."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u09.l05.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.und",
+            "item.in",
+            "item.vier",
+            "item.tisch",
+            "item.stuhl",
+            "item.es",
+            "item.kueche",
+            "item.es_gibt"
+          ],
+          "targetItemIds": [
+            "item.und"
+          ],
+          "direction": "toTarget",
+          "prompt": "Mutfakta bir masa ve dört sandalye var.",
+          "answer": "In der Küche gibt es einen Tisch und vier Stühle.",
+          "distractors": [
+            "es gibt",
+            "ein"
+          ]
+        },
+        {
+          "id": "tr-de.u09.l05.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.und",
+            "item.sein",
+            "item.sehr",
+            "item.alt",
+            "item.haus",
+            "item.dunkel",
+            "item.hell"
+          ],
+          "targetItemIds": [
+            "item.und"
+          ],
+          "direction": "toTarget",
+          "prompt": "Ev çok eski ve karanlık.",
+          "answer": "Das Haus ist sehr alt und dunkel.",
+          "distractors": [
+            "Die",
+            "hell"
+          ]
+        },
+        {
+          "id": "tr-de.u09.l05.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.kein",
+            "item.es",
+            "item.es_gibt",
+            "item.schrank"
+          ],
+          "targetItemIds": [
+            "item.kein"
+          ],
+          "answer": "Es gibt keinen Schrank.",
+          "distractors": [
+            "kein",
+            "Schränke"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u09.l05.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.vater",
+            "item.mein",
+            "item.sechzig",
+            "item.sechzehn",
+            "item.siebzig"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "answer": "Mein Vater ist sechzig.",
+          "distractors": [
+            "sechzehn",
+            "siebzig"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u09.l05.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.zimmer",
+            "item.hell"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toTarget",
+          "prompt": "Odam aydınlık.",
+          "answers": [
+            "Mein Zimmer ist hell."
+          ]
+        },
+        {
+          "id": "tr-de.u09.l05.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.es",
+            "item.es_gibt",
+            "item.schlafzimmer",
+            "item.im",
+            "item.bett"
+          ],
+          "targetItemIds": [
+            "item.es"
+          ],
+          "direction": "toSource",
+          "prompt": "Im Schlafzimmer gibt es ein Bett.",
+          "answers": [
+            "Yatak odasında bir yatak var."
+          ]
+        },
+        {
+          "id": "tr-de.u09.l05.e14",
+          "type": "reading",
+          "itemIds": [
+            "item.in",
+            "item.wohnung",
+            "item.und",
+            "item.sein",
+            "item.nicht",
+            "item.gross",
+            "item.kein",
+            "item.es",
+            "item.kueche",
+            "item.bad",
+            "item.es_gibt",
+            "item.schlafzimmer",
+            "item.wohnzimmer",
+            "item.garten",
+            "item.sie",
+            "item.aber",
+            "item.sehr",
+            "item.schoen",
+            "item.hell",
+            "item.billig",
+            "item.ruhig"
+          ],
+          "targetItemIds": [
+            "item.in"
+          ],
+          "title": "Eine Wohnung in Köln",
+          "paragraphs": [
+            {
+              "text": "Die Wohnung ist nicht groß. Es gibt ein Wohnzimmer, ein Schlafzimmer, eine Küche und ein Bad. Es gibt keinen Garten.",
+              "translation": "Daire büyük değil. Bir oturma odası, bir yatak odası, bir mutfak ve bir banyo var. Bahçe yok."
+            },
+            {
+              "text": "Das Wohnzimmer ist sehr hell und ruhig. Die Wohnung ist nicht billig, aber sie ist sehr schön.",
+              "translation": "Oturma odası çok aydınlık ve sessiz. Daire ucuz değil ama çok güzel."
+            }
+          ],
+          "questions": [
+            {
+              "prompt": "Dairede ne yok?",
+              "choices": [
+                "Bahçe",
+                "Mutfak",
+                "Banyo"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "prompt": "Oturma odası nasıl?",
+              "choices": [
+                "Aydınlık ve sessiz",
+                "Karanlık ve gürültülü",
+                "Küçük ve pahalı"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

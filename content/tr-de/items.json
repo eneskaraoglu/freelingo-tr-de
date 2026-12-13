@@ -3275,6 +3275,363 @@
       },
       "pos": "verb",
       "cefr": "A1"
+    },
+    {
+      "id": "item.wohnung",
+      "text": "die Wohnung",
+      "translations": [
+        "daire",
+        "ev"
+      ],
+      "forms": [
+        "Wohnung",
+        "Wohnungen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Wohnungen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.haus",
+      "text": "das Haus",
+      "translations": [
+        "ev",
+        "bina"
+      ],
+      "forms": [
+        "Haus",
+        "Häuser"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Häuser"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.zimmer",
+      "text": "das Zimmer",
+      "translations": [
+        "oda"
+      ],
+      "forms": [
+        "Zimmer"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Zimmer"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.kueche",
+      "text": "die Küche",
+      "translations": [
+        "mutfak"
+      ],
+      "forms": [
+        "Küche",
+        "Küchen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Küchen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.bad",
+      "text": "das Bad",
+      "translations": [
+        "banyo"
+      ],
+      "forms": [
+        "Bad",
+        "Bäder"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Bäder"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.es_gibt",
+      "text": "es gibt",
+      "translations": [
+        "var"
+      ],
+      "forms": [
+        "gibt es"
+      ],
+      "pos": "phrase",
+      "cefr": "A1",
+      "note": "es gibt + Akkusativ: Es gibt einen Garten. = Bir bahçe var."
+    },
+    {
+      "id": "item.schlafzimmer",
+      "text": "das Schlafzimmer",
+      "translations": [
+        "yatak odası"
+      ],
+      "forms": [
+        "Schlafzimmer"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Schlafzimmer"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.wohnzimmer",
+      "text": "das Wohnzimmer",
+      "translations": [
+        "oturma odası",
+        "salon"
+      ],
+      "forms": [
+        "Wohnzimmer"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Wohnzimmer"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.garten",
+      "text": "der Garten",
+      "translations": [
+        "bahçe"
+      ],
+      "forms": [
+        "Garten",
+        "Gärten"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Gärten"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.bett",
+      "text": "das Bett",
+      "translations": [
+        "yatak"
+      ],
+      "forms": [
+        "Bett",
+        "Betten"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Betten"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.schrank",
+      "text": "der Schrank",
+      "translations": [
+        "dolap"
+      ],
+      "forms": [
+        "Schrank",
+        "Schränke"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Schränke"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.sofa",
+      "text": "das Sofa",
+      "translations": [
+        "kanepe"
+      ],
+      "forms": [
+        "Sofa",
+        "Sofas"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Sofas"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.hell",
+      "text": "hell",
+      "translations": [
+        "aydınlık"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.dunkel",
+      "text": "dunkel",
+      "translations": [
+        "karanlık"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.teuer",
+      "text": "teuer",
+      "translations": [
+        "pahalı"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.billig",
+      "text": "billig",
+      "translations": [
+        "ucuz"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.ruhig",
+      "text": "ruhig",
+      "translations": [
+        "sessiz",
+        "sakin"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.laut",
+      "text": "laut",
+      "translations": [
+        "gürültülü",
+        "yüksek sesle"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.einundzwanzig",
+      "text": "einundzwanzig",
+      "translations": [
+        "yirmi bir"
+      ],
+      "pos": "number",
+      "cefr": "A1",
+      "note": "Önce birler, sonra und, sonra onlar: ein-und-zwanzig = \"bir ve yirmi\"."
+    },
+    {
+      "id": "item.dreissig",
+      "text": "dreißig",
+      "translations": [
+        "otuz"
+      ],
+      "pos": "number",
+      "cefr": "A1",
+      "note": "Diğerleri -zig ile biter, otuz ise -ßig: dreißig."
+    },
+    {
+      "id": "item.vierzig",
+      "text": "vierzig",
+      "translations": [
+        "kırk"
+      ],
+      "pos": "number",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.fuenfzig",
+      "text": "fünfzig",
+      "translations": [
+        "elli"
+      ],
+      "pos": "number",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.sechzig",
+      "text": "sechzig",
+      "translations": [
+        "altmış"
+      ],
+      "pos": "number",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.siebzig",
+      "text": "siebzig",
+      "translations": [
+        "yetmiş"
+      ],
+      "pos": "number",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.achtzig",
+      "text": "achtzig",
+      "translations": [
+        "seksen"
+      ],
+      "pos": "number",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.neunzig",
+      "text": "neunzig",
+      "translations": [
+        "doksan"
+      ],
+      "pos": "number",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.hundert",
+      "text": "hundert",
+      "translations": [
+        "yüz"
+      ],
+      "pos": "number",
+      "cefr": "A1",
+      "forms": [
+        "einhundert"
+      ]
+    },
+    {
+      "id": "item.im",
+      "text": "im",
+      "translations": [
+        "-de",
+        "-da",
+        "içinde"
+      ],
+      "lex": {
+        "governs": "dat"
+      },
+      "pos": "preposition",
+      "cefr": "A1",
+      "note": "im = in dem: der ve das kelimelerinde im Garten, im Zimmer; die kelimelerinde in der Küche."
     }
   ]
 }
