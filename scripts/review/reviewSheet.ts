@@ -9,6 +9,10 @@ export function reviewSheet(files: CourseFiles, unitFile: string): string {
   if (!unit) throw new Error(`${unitFile} not found`);
   const items = new Map(files.items.items.map((i) => [i.id, i]));
   const cell = (s: string) => s.replace(/\|/g, '\\|');
+  // The sheet's own words are English; the columns name the course's languages.
+  const languageName = (code: string) => new Intl.DisplayNames(['en'], { type: 'language' }).of(code) ?? code;
+  const target = languageName(files.course.targetLang);
+  const source = languageName(files.course.sourceLang);
   const lines: string[] = [
     `# Review: ${unit.title} (${unit.id})`,
     '',
@@ -20,15 +24,15 @@ export function reviewSheet(files: CourseFiles, unitFile: string): string {
     '',
     '## Words',
     '',
-    '| English | Turkish (all accepted) | Note |',
+    `| ${target} | ${source} (all accepted) | Note |`,
     '|---|---|---|',
   ];
   for (const lesson of unit.lessons) {
     for (const id of lesson.newItemIds) {
       const item = items.get(id);
       if (!item) continue;
-      const english = [item.text, ...(item.variants ?? [])].join(' / ');
-      lines.push(`| ${cell(english)} | ${cell(item.translations.join(', '))} | ${cell(item.note ?? '')} |`);
+      const text = [item.text, ...(item.variants ?? [])].join(' / ');
+      lines.push(`| ${cell(text)} | ${cell(item.translations.join(', '))} | ${cell(item.note ?? '')} |`);
     }
   }
 
@@ -40,6 +44,36 @@ export function reviewSheet(files: CourseFiles, unitFile: string): string {
   }
 
   lines.push('## Rehber', '', unit.guidebook, '');
+  return `${lines.join('\n')}\n`;
+}
+
+// A reference sheet as a reviewer reads it: its intro, every row of its
+// table (one table per group) and each row's example sentence.
+export function referenceSheetReview(files: CourseFiles, sheetFile: string): string {
+  const sheet = files.sheets?.[sheetFile];
+  if (!sheet) throw new Error(`${sheetFile} not found`);
+  const cell = (s: string) => s.replace(/\|/g, '\\|');
+  const lines: string[] = [
+    `# Review: ${sheet.title} (${sheet.id})`,
+    '',
+    'Reviewer: ______________________   Date: __________   Result: OK / changes listed below',
+    '',
+    'Mark each line ✓ or write the correction next to it. Checklist: docs/content-review-checklist.md',
+    '',
+    '## Giriş',
+    '',
+    sheet.intro,
+    '',
+  ];
+  for (const group of sheet.groups) {
+    lines.push(`## ${group.title}`, '');
+    if (group.note) lines.push(group.note, '');
+    lines.push(`| ${sheet.columns.map(cell).join(' | ')} |`, `|${sheet.columns.map(() => '---|').join('')}`);
+    for (const row of group.rows) lines.push(`| ${row.cells.map(cell).join(' | ')} |`);
+    const examples = group.rows.flatMap((row) => (row.example ? [`- [ ] ${row.example.target} = ${row.example.source}`] : []));
+    if (examples.length) lines.push('', ...examples);
+    lines.push('');
+  }
   return `${lines.join('\n')}\n`;
 }
 

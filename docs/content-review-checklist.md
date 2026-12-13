@@ -11,6 +11,9 @@ its author.
 1. `npm run review:export -- u01` writes `.generated/review/u01.md`: the
    unit's words with every accepted translation, every sentence a learner
    sees with the answers the app accepts, and the guidebook.
+   `npm run review:export -- sheets` writes one
+   `.generated/review/sheet-<name>.md` per reference sheet: its intro, its
+   tables and their example sentences (the same checklist applies).
 2. Go through the sheet with the checklist below. Mark each line ✓ or write
    the correction next to it.
 3. Play the unit once in the app (Expo Go or a test build): type a few
