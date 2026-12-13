@@ -7304,6 +7304,275 @@
       "pos": "participle",
       "cefr": "A1",
       "note": "-ieren ile biten fiiller ge- almaz: studiert."
+    },
+    {
+      "id": "item.p_gegangen",
+      "text": "gegangen",
+      "translations": [
+        "gitti"
+      ],
+      "lex": {
+        "aux": "sein"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "Hareket bildirdiği için sein ile: Ich bin gegangen."
+    },
+    {
+      "id": "item.p_gefahren",
+      "text": "gefahren",
+      "translations": [
+        "gitti (araçla)",
+        "sürdü"
+      ],
+      "lex": {
+        "aux": "sein"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "fahren fiilinin Perfekt hâli: sein + gefahren."
+    },
+    {
+      "id": "item.p_gekommen",
+      "text": "gekommen",
+      "translations": [
+        "geldi"
+      ],
+      "lex": {
+        "aux": "sein"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "kommen fiilinin Perfekt hâli: sein + gekommen."
+    },
+    {
+      "id": "item.p_geflogen",
+      "text": "geflogen",
+      "translations": [
+        "uçtu",
+        "uçakla gitti"
+      ],
+      "lex": {
+        "aux": "sein"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "fliegen fiilinin Perfekt hâli: sein + geflogen."
+    },
+    {
+      "id": "item.p_geblieben",
+      "text": "geblieben",
+      "translations": [
+        "kaldı"
+      ],
+      "lex": {
+        "aux": "sein"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "bleiben de sein ile: Ich bin zu Hause geblieben."
+    },
+    {
+      "id": "item.p_aufgestanden",
+      "text": "aufgestanden",
+      "translations": [
+        "kalktı"
+      ],
+      "lex": {
+        "aux": "sein"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "auf-ge-standen, sein ile: Ich bin früh aufgestanden."
+    },
+    {
+      "id": "item.war",
+      "text": "war",
+      "translations": [
+        "idi",
+        "-di"
+      ],
+      "forms": [
+        "warst",
+        "waren",
+        "wart"
+      ],
+      "pos": "verb form",
+      "cefr": "A1",
+      "note": "sein'ın geçmişi: ich war, du warst, er war, wir waren, ihr wart, sie waren."
+    },
+    {
+      "id": "item.hatte",
+      "text": "hatte",
+      "translations": [
+        "vardı",
+        "sahipti"
+      ],
+      "forms": [
+        "hattest",
+        "hatten",
+        "hattet"
+      ],
+      "pos": "verb form",
+      "cefr": "A1",
+      "note": "haben'in geçmişi: ich hatte, du hattest, er hatte, wir hatten, ihr hattet, sie hatten."
+    },
+    {
+      "id": "item.toll",
+      "text": "toll",
+      "translations": [
+        "harika",
+        "süper"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.langweilig",
+      "text": "langweilig",
+      "translations": [
+        "sıkıcı"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.interessant",
+      "text": "interessant",
+      "translations": [
+        "ilginç"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.lustig",
+      "text": "lustig",
+      "translations": [
+        "eğlenceli",
+        "komik"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.urlaub",
+      "text": "der Urlaub",
+      "translations": [
+        "tatil",
+        "izin"
+      ],
+      "forms": [
+        "Urlaub",
+        "Urlaube"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Urlaube"
+      },
+      "pos": "noun",
+      "cefr": "A1",
+      "note": "im Urlaub = tatilde; Urlaub machen = tatil yapmak."
+    },
+    {
+      "id": "item.meer",
+      "text": "das Meer",
+      "translations": [
+        "deniz"
+      ],
+      "forms": [
+        "Meer",
+        "Meere"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Meere"
+      },
+      "pos": "noun",
+      "cefr": "A1",
+      "note": "am Meer = deniz kenarında; ans Meer = denize."
+    },
+    {
+      "id": "item.ausflug",
+      "text": "der Ausflug",
+      "translations": [
+        "gezi",
+        "gezinti"
+      ],
+      "forms": [
+        "Ausflug",
+        "Ausflüge"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Ausflüge"
+      },
+      "pos": "noun",
+      "cefr": "A1",
+      "note": "einen Ausflug machen = geziye çıkmak."
+    },
+    {
+      "id": "item.besuchen",
+      "text": "besuchen",
+      "translations": [
+        "ziyaret etmek",
+        "gezmek"
+      ],
+      "forms": [
+        "besuche",
+        "besuchst",
+        "besucht"
+      ],
+      "lex": {
+        "present": {
+          "ich": "besuche",
+          "du": "besuchst",
+          "er": "besucht",
+          "wir": "besuchen",
+          "ihr": "besucht",
+          "sie": "besuchen"
+        },
+        "aux": "haben",
+        "partizip2": "besucht"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "be- ile başladığı için ge- yok: besucht. besuchen + Akkusativ: Ich besuche meine Oma."
+    },
+    {
+      "id": "item.strand",
+      "text": "der Strand",
+      "translations": [
+        "plaj",
+        "kumsal"
+      ],
+      "forms": [
+        "Strand",
+        "Strände"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Strände"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.berg",
+      "text": "der Berg",
+      "translations": [
+        "dağ"
+      ],
+      "forms": [
+        "Berg",
+        "Berge"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Berge"
+      },
+      "pos": "noun",
+      "cefr": "A1"
     }
   ]
 }

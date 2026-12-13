@@ -1,0 +1,1715 @@
+{
+  "id": "tr-de.u20",
+  "sectionId": "tr-de.s3",
+  "order": 7,
+  "title": "Am Wochenende",
+  "canDo": "Geçen hafta sonunu anlatabilir, war ve hatte kullanabilirim.",
+  "guidebook": "## Perfekt: sein ile\n\nÜnite 19'da **haben** + Partizip II öğrendin. Bir yerden bir yere **hareket** bildiren fiiller ve **bleiben** Perfekt'i **sein** ile kurar:\n\n- gehen → **Ich bin gegangen.** = Gittim.\n- fahren → **Wir sind nach Hamburg gefahren.** = Hamburg'a gittik.\n- kommen → **Er ist spät gekommen.** = Geç geldi.\n- fliegen → **Sie ist nach Izmir geflogen.** = İzmir'e uçtu.\n- bleiben → **Ich bin zu Hause geblieben.** = Evde kaldım.\n- aufstehen → **Ich bin früh aufgestanden.** = Erken kalktım.\n\nDikkat: *Ich habe gegangen* yanlış! Hareket → **sein**.\n\n## war ve hatte\n\n**sein** ve **haben** için geçmişte Perfekt yerine çoğunlukla kısa biçim kullanılır:\n\n- **sein → war**: ich war, du warst, er war, wir waren, ihr wart, sie waren\n- **haben → hatte**: ich hatte, du hattest, er hatte, wir hatten, ihr hattet, sie hatten\n- **Das Wetter war toll.** = Hava harikaydı.\n- **Ich hatte keine Zeit.** = Vaktim yoktu.\n- **Wo warst du?** = Neredeydin?\n\n## Hafta sonu ve tatil\n\n- **Am Wochenende habe ich einen Ausflug gemacht.** = Hafta sonu geziye çıktım.\n- **Im Urlaub waren wir am Meer.** = Tatilde deniz kenarındaydık.\n- **Ich habe meine Oma besucht.** = Büyükannemi ziyaret ettim.\n- **Es war toll / langweilig / interessant / lustig.** = Harika / sıkıcı / ilginç / eğlenceliydi.\n\n## Okunuş\n\n- **au** \"av\": **Au**sflug = \"ausfluk\", Url**au**b\n- **ee** uzun \"e\": M**ee**r = \"meer\"\n- **ei** \"ay\": langw**ei**lig\n- sondaki **-ig** \"iç\": lust**ig**, langweil**ig**",
+  "lessons": [
+    {
+      "id": "tr-de.u20.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": [
+        "item.p_gegangen",
+        "item.p_gefahren",
+        "item.p_gekommen",
+        "item.p_geflogen",
+        "item.p_geblieben",
+        "item.p_aufgestanden"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u20.l01.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.gehen",
+            "item.p_gegangen"
+          ],
+          "targetItemIds": [
+            "item.p_gegangen"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich bin gegangen.",
+          "choices": [
+            "Gittim.",
+            "Gidiyorum.",
+            "Gitmeliyim."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u20.l01.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.bleiben",
+            "item.p_geblieben"
+          ],
+          "targetItemIds": [
+            "item.p_geblieben"
+          ],
+          "direction": "toSource",
+          "prompt": "geblieben",
+          "choices": [
+            "kaldı",
+            "geldi",
+            "gitti"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u20.l01.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.sein",
+            "item.er",
+            "item.kommen",
+            "item.spaet",
+            "item.p_gekommen"
+          ],
+          "targetItemIds": [
+            "item.p_gekommen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Geç geldi.",
+          "choices": [
+            "Er ist spät gekommen.",
+            "Er hat spät gekommen.",
+            "Er ist spät kommt."
+          ],
+          "answerIndex": 0,
+          "note": "Hareket fiili: sein + gekommen."
+        },
+        {
+          "id": "tr-de.u20.l01.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.p_gegangen",
+            "item.p_gefahren",
+            "item.p_gekommen",
+            "item.p_geflogen",
+            "item.p_geblieben"
+          ],
+          "targetItemIds": [
+            "item.p_gegangen",
+            "item.p_gefahren",
+            "item.p_gekommen",
+            "item.p_geflogen",
+            "item.p_geblieben"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.p_gegangen",
+              "target": "gegangen",
+              "source": "gitti"
+            },
+            {
+              "itemId": "item.p_gefahren",
+              "target": "gefahren",
+              "source": "gitti (araçla)"
+            },
+            {
+              "itemId": "item.p_gekommen",
+              "target": "gekommen",
+              "source": "geldi"
+            },
+            {
+              "itemId": "item.p_geflogen",
+              "target": "geflogen",
+              "source": "uçtu"
+            },
+            {
+              "itemId": "item.p_geblieben",
+              "target": "geblieben",
+              "source": "kaldı"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u20.l01.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.wir",
+            "item.fahren",
+            "item.nach",
+            "item.p_gefahren"
+          ],
+          "targetItemIds": [
+            "item.p_gefahren"
+          ],
+          "sentence": "Wir ___ nach Berlin gefahren.",
+          "translation": "Berlin'e gittik.",
+          "choices": [
+            "sind",
+            "haben",
+            "seid"
+          ],
+          "answers": [
+            "sind"
+          ],
+          "note": "fahren hareket fiili: sein."
+        },
+        {
+          "id": "tr-de.u20.l01.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.zu_hause",
+            "item.zu",
+            "item.bleiben",
+            "item.p_geblieben"
+          ],
+          "targetItemIds": [
+            "item.p_geblieben"
+          ],
+          "sentence": "Ich bin zu Hause ___.",
+          "translation": "Evde kaldım.",
+          "choices": [
+            "geblieben",
+            "gebleibt",
+            "bleiben"
+          ],
+          "answers": [
+            "geblieben"
+          ]
+        },
+        {
+          "id": "tr-de.u20.l01.e07",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.er",
+            "item.frueh",
+            "item.aufstehen",
+            "item.p_aufgestanden"
+          ],
+          "targetItemIds": [
+            "item.p_aufgestanden"
+          ],
+          "sentence": "Er ___ früh aufgestanden.",
+          "translation": "Erken kalktı.",
+          "choices": [
+            "ist",
+            "hat",
+            "bin"
+          ],
+          "answers": [
+            "ist"
+          ]
+        },
+        {
+          "id": "tr-de.u20.l01.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.nach",
+            "item.gehen",
+            "item.nach_hause",
+            "item.gestern",
+            "item.p_gegangen",
+            "item.haben"
+          ],
+          "targetItemIds": [
+            "item.p_gegangen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Dün eve gittim.",
+          "answer": "Gestern bin ich nach Hause gegangen.",
+          "distractors": [
+            "habe",
+            "gehe"
+          ]
+        },
+        {
+          "id": "tr-de.u20.l01.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.sie",
+            "item.sie_formal",
+            "item.nach",
+            "item.fliegen",
+            "item.p_geflogen",
+            "item.haben"
+          ],
+          "targetItemIds": [
+            "item.p_geflogen"
+          ],
+          "direction": "toTarget",
+          "prompt": "O İstanbul'a uçtu.",
+          "answer": "Sie ist nach Istanbul geflogen.",
+          "distractors": [
+            "hat",
+            "fliegt"
+          ]
+        },
+        {
+          "id": "tr-de.u20.l01.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.du",
+            "item.sein",
+            "item.kommen",
+            "item.wann",
+            "item.p_gekommen",
+            "item.haben",
+            "item.ankommen"
+          ],
+          "targetItemIds": [
+            "item.p_gekommen"
+          ],
+          "answer": "Wann bist du gekommen?",
+          "distractors": [
+            "hast",
+            "kommst"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u20.l01.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.zu_hause",
+            "item.zu",
+            "item.bleiben",
+            "item.p_geblieben"
+          ],
+          "targetItemIds": [
+            "item.p_geblieben"
+          ],
+          "direction": "toTarget",
+          "prompt": "Evde kaldım.",
+          "answers": [
+            "Ich bin zu Hause geblieben."
+          ]
+        },
+        {
+          "id": "tr-de.u20.l01.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.wir",
+            "item.fahren",
+            "item.zug",
+            "item.mit",
+            "item.p_gefahren"
+          ],
+          "targetItemIds": [
+            "item.p_gefahren"
+          ],
+          "direction": "toSource",
+          "prompt": "Wir sind mit dem Zug gefahren.",
+          "answers": [
+            "Trenle gittik.",
+            "Biz trenle gittik."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u20.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": [
+        "item.war",
+        "item.hatte",
+        "item.toll",
+        "item.langweilig",
+        "item.interessant",
+        "item.lustig"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u20.l02.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.war",
+            "item.toll"
+          ],
+          "targetItemIds": [
+            "item.war",
+            "item.toll"
+          ],
+          "direction": "toSource",
+          "prompt": "Das war toll!",
+          "choices": [
+            "Harikaydı!",
+            "Sıkıcıydı!",
+            "Harika olacak!"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u20.l02.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.langweilig"
+          ],
+          "targetItemIds": [
+            "item.langweilig"
+          ],
+          "direction": "toSource",
+          "prompt": "langweilig",
+          "choices": [
+            "sıkıcı",
+            "eğlenceli",
+            "ilginç"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u20.l02.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.kein",
+            "item.zeit",
+            "item.hatte"
+          ],
+          "targetItemIds": [
+            "item.hatte"
+          ],
+          "direction": "toTarget",
+          "prompt": "Vaktim yoktu.",
+          "choices": [
+            "Ich hatte keine Zeit.",
+            "Ich habe keine Zeit.",
+            "Ich war keine Zeit."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u20.l02.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.war",
+            "item.hatte",
+            "item.toll",
+            "item.langweilig",
+            "item.lustig"
+          ],
+          "targetItemIds": [
+            "item.war",
+            "item.hatte",
+            "item.toll",
+            "item.langweilig",
+            "item.lustig"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.war",
+              "target": "war",
+              "source": "idi"
+            },
+            {
+              "itemId": "item.hatte",
+              "target": "hatte",
+              "source": "vardı"
+            },
+            {
+              "itemId": "item.toll",
+              "target": "toll",
+              "source": "harika"
+            },
+            {
+              "itemId": "item.langweilig",
+              "target": "langweilig",
+              "source": "sıkıcı"
+            },
+            {
+              "itemId": "item.lustig",
+              "target": "lustig",
+              "source": "eğlenceli"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u20.l02.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.wo",
+            "item.gestern",
+            "item.war"
+          ],
+          "targetItemIds": [
+            "item.war"
+          ],
+          "sentence": "Wo ___ du gestern?",
+          "translation": "Dün neredeydin?",
+          "choices": [
+            "warst",
+            "war",
+            "bist"
+          ],
+          "answers": [
+            "warst"
+          ]
+        },
+        {
+          "id": "tr-de.u20.l02.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wir",
+            "item.kein",
+            "item.hunger",
+            "item.hatte"
+          ],
+          "targetItemIds": [
+            "item.hatte"
+          ],
+          "sentence": "Wir ___ keinen Hunger.",
+          "translation": "Aç değildik.",
+          "choices": [
+            "hatten",
+            "hatte",
+            "waren"
+          ],
+          "answers": [
+            "hatten"
+          ]
+        },
+        {
+          "id": "tr-de.u20.l02.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sehr",
+            "item.film",
+            "item.war",
+            "item.interessant",
+            "item.sein",
+            "item.hatte"
+          ],
+          "targetItemIds": [
+            "item.interessant"
+          ],
+          "direction": "toTarget",
+          "prompt": "Film çok ilginçti.",
+          "answer": "Der Film war sehr interessant.",
+          "distractors": [
+            "ist",
+            "hatte"
+          ]
+        },
+        {
+          "id": "tr-de.u20.l02.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.abend",
+            "item.war",
+            "item.lustig",
+            "item.hatte",
+            "item.sein"
+          ],
+          "targetItemIds": [
+            "item.lustig"
+          ],
+          "direction": "toTarget",
+          "prompt": "Akşam eğlenceliydi.",
+          "answer": "Der Abend war lustig.",
+          "distractors": [
+            "hatte",
+            "ist"
+          ]
+        },
+        {
+          "id": "tr-de.u20.l02.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.wetter",
+            "item.war",
+            "item.toll",
+            "item.sein",
+            "item.hatte"
+          ],
+          "targetItemIds": [
+            "item.toll"
+          ],
+          "answer": "Das Wetter war toll.",
+          "distractors": [
+            "ist",
+            "hatte"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u20.l02.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.kurs",
+            "item.war",
+            "item.langweilig",
+            "item.lustig",
+            "item.sein"
+          ],
+          "targetItemIds": [
+            "item.langweilig"
+          ],
+          "answer": "Der Kurs war langweilig.",
+          "distractors": [
+            "lustig",
+            "ist"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u20.l02.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.krank",
+            "item.gestern",
+            "item.war"
+          ],
+          "targetItemIds": [
+            "item.war"
+          ],
+          "direction": "toTarget",
+          "prompt": "Dün hastaydım.",
+          "answers": [
+            "Gestern war ich krank.",
+            "Ich war gestern krank."
+          ]
+        },
+        {
+          "id": "tr-de.u20.l02.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.kopfschmerzen",
+            "item.gestern",
+            "item.hatte"
+          ],
+          "targetItemIds": [
+            "item.hatte"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich hatte gestern Kopfschmerzen.",
+          "answers": [
+            "Dün başım ağrıyordu.",
+            "Dün baş ağrım vardı."
+          ]
+        },
+        {
+          "id": "tr-de.u20.l02.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.wochenende",
+            "item.war",
+            "item.toll"
+          ],
+          "targetItemIds": [
+            "item.toll"
+          ],
+          "text": "Das Wochenende war toll!",
+          "translation": "Hafta sonu harikaydı!"
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u20.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": [
+        "item.urlaub",
+        "item.meer",
+        "item.ausflug",
+        "item.besuchen",
+        "item.strand",
+        "item.berg"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u20.l03.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.urlaub"
+          ],
+          "targetItemIds": [
+            "item.urlaub"
+          ],
+          "direction": "toSource",
+          "prompt": "der Urlaub",
+          "choices": [
+            "tatil",
+            "gezi",
+            "hafta sonu"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u20.l03.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.meer"
+          ],
+          "targetItemIds": [
+            "item.meer"
+          ],
+          "direction": "toSource",
+          "prompt": "das Meer",
+          "choices": [
+            "deniz",
+            "dağ",
+            "plaj"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u20.l03.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.besuchen"
+          ],
+          "targetItemIds": [
+            "item.besuchen"
+          ],
+          "direction": "toTarget",
+          "prompt": "ziyaret etmek",
+          "choices": [
+            "besuchen",
+            "suchen",
+            "bleiben"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u20.l03.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.urlaub",
+            "item.meer",
+            "item.ausflug",
+            "item.strand",
+            "item.berg"
+          ],
+          "targetItemIds": [
+            "item.urlaub",
+            "item.meer",
+            "item.ausflug",
+            "item.strand",
+            "item.berg"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.urlaub",
+              "target": "der Urlaub",
+              "source": "tatil"
+            },
+            {
+              "itemId": "item.meer",
+              "target": "das Meer",
+              "source": "deniz"
+            },
+            {
+              "itemId": "item.ausflug",
+              "target": "der Ausflug",
+              "source": "gezi"
+            },
+            {
+              "itemId": "item.strand",
+              "target": "der Strand",
+              "source": "plaj"
+            },
+            {
+              "itemId": "item.berg",
+              "target": "der Berg",
+              "source": "dağ"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u20.l03.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.mein",
+            "item.oma",
+            "item.besuchen"
+          ],
+          "targetItemIds": [
+            "item.besuchen"
+          ],
+          "sentence": "Ich habe meine Oma ___.",
+          "translation": "Büyükannemi ziyaret ettim.",
+          "choices": [
+            "besucht",
+            "gebesucht",
+            "besuchen"
+          ],
+          "answers": [
+            "besucht"
+          ],
+          "note": "be- ile başlayan fiil: ge- yok."
+        },
+        {
+          "id": "tr-de.u20.l03.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wir",
+            "item.am",
+            "item.im",
+            "item.war",
+            "item.urlaub",
+            "item.meer"
+          ],
+          "targetItemIds": [
+            "item.urlaub"
+          ],
+          "sentence": "Im Urlaub ___ wir am Meer.",
+          "translation": "Tatilde deniz kenarındaydık.",
+          "choices": [
+            "waren",
+            "hatten",
+            "sind"
+          ],
+          "answers": [
+            "waren"
+          ]
+        },
+        {
+          "id": "tr-de.u20.l03.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.wir",
+            "item.haben",
+            "item.machen",
+            "item.am",
+            "item.wochenende",
+            "item.p_gemacht",
+            "item.ausflug",
+            "item.sein"
+          ],
+          "targetItemIds": [
+            "item.ausflug"
+          ],
+          "direction": "toTarget",
+          "prompt": "Hafta sonu geziye çıktık.",
+          "answer": "Am Wochenende haben wir einen Ausflug gemacht.",
+          "distractors": [
+            "sind",
+            "machen"
+          ]
+        },
+        {
+          "id": "tr-de.u20.l03.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sehr",
+            "item.schoen",
+            "item.war",
+            "item.strand",
+            "item.sein"
+          ],
+          "targetItemIds": [
+            "item.strand"
+          ],
+          "direction": "toTarget",
+          "prompt": "Plaj çok güzeldi.",
+          "answer": "Der Strand war sehr schön.",
+          "distractors": [
+            "ist",
+            "Die"
+          ]
+        },
+        {
+          "id": "tr-de.u20.l03.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.war",
+            "item.toll",
+            "item.berg",
+            "item.sein"
+          ],
+          "targetItemIds": [
+            "item.berg"
+          ],
+          "answer": "Die Berge waren toll.",
+          "distractors": [
+            "Berg",
+            "sind"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u20.l03.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.am",
+            "item.im",
+            "item.war",
+            "item.urlaub",
+            "item.meer"
+          ],
+          "targetItemIds": [
+            "item.meer"
+          ],
+          "direction": "toTarget",
+          "prompt": "Tatilde deniz kenarındaydım.",
+          "answers": [
+            "Im Urlaub war ich am Meer.",
+            "Ich war im Urlaub am Meer."
+          ]
+        },
+        {
+          "id": "tr-de.u20.l03.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.wir",
+            "item.eltern",
+            "item.unser",
+            "item.am",
+            "item.sonntag",
+            "item.besuchen"
+          ],
+          "targetItemIds": [
+            "item.besuchen"
+          ],
+          "direction": "toSource",
+          "prompt": "Wir besuchen am Sonntag unsere Eltern.",
+          "answers": [
+            "Pazar günü annemizle babamızı ziyaret ediyoruz.",
+            "Pazar günü ailemizi ziyaret ediyoruz.",
+            "Pazar günü anne babamızı ziyaret ediyoruz."
+          ]
+        },
+        {
+          "id": "tr-de.u20.l03.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.wir",
+            "item.am",
+            "item.es",
+            "item.im",
+            "item.war",
+            "item.toll",
+            "item.urlaub",
+            "item.meer"
+          ],
+          "targetItemIds": [
+            "item.urlaub"
+          ],
+          "text": "Im Urlaub waren wir am Meer. Es war toll!",
+          "translation": "Tatilde deniz kenarındaydık. Harikaydı!"
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u20.l04",
+      "order": 4,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        {
+          "id": "tr-de.u20.l04.e01",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.p_gegangen",
+            "item.p_geblieben",
+            "item.war",
+            "item.urlaub",
+            "item.langweilig"
+          ],
+          "targetItemIds": [
+            "item.p_gegangen",
+            "item.p_geblieben",
+            "item.war",
+            "item.urlaub",
+            "item.langweilig"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.p_gegangen",
+              "target": "gegangen",
+              "source": "gitti"
+            },
+            {
+              "itemId": "item.p_geblieben",
+              "target": "geblieben",
+              "source": "kaldı"
+            },
+            {
+              "itemId": "item.war",
+              "target": "war",
+              "source": "idi"
+            },
+            {
+              "itemId": "item.urlaub",
+              "target": "der Urlaub",
+              "source": "tatil"
+            },
+            {
+              "itemId": "item.langweilig",
+              "target": "langweilig",
+              "source": "sıkıcı"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u20.l04.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.sein",
+            "item.wir",
+            "item.fahren",
+            "item.nach",
+            "item.p_gefahren"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toTarget",
+          "prompt": "Hamburg'a gittik.",
+          "choices": [
+            "Wir sind nach Hamburg gefahren.",
+            "Wir haben nach Hamburg gefahren.",
+            "Wir sind nach Hamburg fahren."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u20.l04.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.kein",
+            "item.zeit",
+            "item.hatte"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich hatte keine Zeit.",
+          "choices": [
+            "Vaktim yoktu.",
+            "Vaktim yok.",
+            "Vaktim olmayacak."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u20.l04.e04",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.sie",
+            "item.sie_formal",
+            "item.nach",
+            "item.gehen",
+            "item.nach_hause",
+            "item.p_gegangen"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "sentence": "Sie ___ nach Hause gegangen.",
+          "translation": "Eve gitti.",
+          "choices": [
+            "ist",
+            "hat",
+            "war"
+          ],
+          "answers": [
+            "ist"
+          ]
+        },
+        {
+          "id": "tr-de.u20.l04.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wir",
+            "item.haben",
+            "item.machen",
+            "item.p_gemacht",
+            "item.ausflug"
+          ],
+          "targetItemIds": [
+            "item.wir"
+          ],
+          "sentence": "Wir ___ einen Ausflug gemacht.",
+          "translation": "Geziye çıktık.",
+          "choices": [
+            "haben",
+            "sind",
+            "hatten"
+          ],
+          "answers": [
+            "haben"
+          ],
+          "note": "machen: haben ile."
+        },
+        {
+          "id": "tr-de.u20.l04.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.schoen",
+            "item.wetter",
+            "item.war"
+          ],
+          "targetItemIds": [
+            "item.schoen"
+          ],
+          "sentence": "Das Wetter ___ schön.",
+          "translation": "Hava güzeldi.",
+          "choices": [
+            "war",
+            "hatte",
+            "warst"
+          ],
+          "answers": [
+            "war"
+          ]
+        },
+        {
+          "id": "tr-de.u20.l04.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.du",
+            "item.haben",
+            "item.was",
+            "item.machen",
+            "item.am",
+            "item.wochenende",
+            "item.p_gemacht",
+            "item.ich",
+            "item.und",
+            "item.sein",
+            "item.zu_hause",
+            "item.zu",
+            "item.bleiben",
+            "item.p_geblieben",
+            "item.fahren",
+            "item.nach",
+            "item.p_gefahren"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Was hast du am Wochenende gemacht?",
+              "translation": "Hafta sonu ne yaptın?"
+            },
+            {
+              "speaker": "b",
+              "text": "Ich bin zu Hause geblieben. Und du?",
+              "translation": "Evde kaldım. Ya sen?"
+            }
+          ],
+          "choices": [
+            "Ich bin nach Izmir gefahren.",
+            "Ich habe nach Izmir gefahren.",
+            "Ich fahre nach Izmir gefahren."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u20.l04.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.sehr",
+            "item.frueh",
+            "item.aufstehen",
+            "item.gestern",
+            "item.p_aufgestanden",
+            "item.haben"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Dün çok erken kalktım.",
+          "answer": "Gestern bin ich sehr früh aufgestanden.",
+          "distractors": [
+            "habe",
+            "aufstehen"
+          ]
+        },
+        {
+          "id": "tr-de.u20.l04.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sehr",
+            "item.war",
+            "item.langweilig",
+            "item.urlaub",
+            "item.hatte",
+            "item.sein"
+          ],
+          "targetItemIds": [
+            "item.sehr"
+          ],
+          "direction": "toTarget",
+          "prompt": "Tatil çok sıkıcıydı.",
+          "answer": "Der Urlaub war sehr langweilig.",
+          "distractors": [
+            "hatte",
+            "ist"
+          ]
+        },
+        {
+          "id": "tr-de.u20.l04.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.du",
+            "item.wo",
+            "item.gestern",
+            "item.war",
+            "item.sein"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "answer": "Wo warst du gestern?",
+          "distractors": [
+            "war",
+            "bist"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u20.l04.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.wir",
+            "item.nach",
+            "item.fliegen",
+            "item.p_geflogen",
+            "item.haben"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "answer": "Wir sind nach Ankara geflogen.",
+          "distractors": [
+            "haben",
+            "fliegen"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u20.l04.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.nach",
+            "item.gehen",
+            "item.nach_hause",
+            "item.p_gegangen"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Eve gittim.",
+          "answers": [
+            "Ich bin nach Hause gegangen."
+          ]
+        },
+        {
+          "id": "tr-de.u20.l04.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.er",
+            "item.haben",
+            "item.uns",
+            "item.besuchen"
+          ],
+          "targetItemIds": [
+            "item.er"
+          ],
+          "direction": "toSource",
+          "prompt": "Er hat uns besucht.",
+          "answers": [
+            "Bizi ziyaret etti.",
+            "O bizi ziyaret etti."
+          ]
+        },
+        {
+          "id": "tr-de.u20.l04.e14",
+          "type": "reading",
+          "itemIds": [
+            "item.am",
+            "item.wochenende",
+            "item.meer",
+            "item.und",
+            "item.sein",
+            "item.sie",
+            "item.sie_formal",
+            "item.fahren",
+            "item.wetter",
+            "item.zug",
+            "item.mit",
+            "item.p_gefahren",
+            "item.war",
+            "item.toll",
+            "item.kommen",
+            "item.kein",
+            "item.samstag",
+            "item.sonntag",
+            "item.zeit",
+            "item.nach",
+            "item.nach_hause",
+            "item.abend",
+            "item.p_gekommen",
+            "item.hatte",
+            "item.strand"
+          ],
+          "targetItemIds": [
+            "item.am"
+          ],
+          "title": "Ein Wochenende am Meer",
+          "paragraphs": [
+            {
+              "text": "Am Wochenende sind Tom und Lena mit dem Zug gefahren. Sie waren am Meer. Das Wetter war toll.",
+              "translation": "Hafta sonu Tom ve Lena trenle gittiler. Deniz kenarındaydılar. Hava harikaydı."
+            },
+            {
+              "text": "Am Samstag waren sie am Strand. Am Sonntag hatten sie keine Zeit. Sie sind am Abend nach Hause gekommen.",
+              "translation": "Cumartesi plajdaydılar. Pazar günü vakitleri yoktu. Akşam eve geldiler."
+            }
+          ],
+          "questions": [
+            {
+              "prompt": "Hava nasıldı?",
+              "choices": [
+                "Harikaydı",
+                "Sıkıcıydı",
+                "Yağmurluydu"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "prompt": "Cumartesi neredeydiler?",
+              "choices": [
+                "Plajda",
+                "Evde",
+                "Dağda"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u20.l05",
+      "order": 5,
+      "kind": "sectionReview",
+      "newItemIds": [],
+      "exercises": [
+        {
+          "id": "tr-de.u20.l05.e01",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.bahnhof",
+            "item.umsteigen",
+            "item.kopf",
+            "item.beruf",
+            "item.p_gegessen"
+          ],
+          "targetItemIds": [
+            "item.bahnhof",
+            "item.umsteigen",
+            "item.kopf",
+            "item.beruf",
+            "item.p_gegessen"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.bahnhof",
+              "target": "der Bahnhof",
+              "source": "istasyon"
+            },
+            {
+              "itemId": "item.umsteigen",
+              "target": "umsteigen",
+              "source": "aktarma yapmak"
+            },
+            {
+              "itemId": "item.kopf",
+              "target": "der Kopf",
+              "source": "baş"
+            },
+            {
+              "itemId": "item.beruf",
+              "target": "der Beruf",
+              "source": "meslek"
+            },
+            {
+              "itemId": "item.p_gegessen",
+              "target": "gegessen",
+              "source": "yedi"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u20.l05.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.sein",
+            "item.bahnhof",
+            "item.hotel",
+            "item.neben"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toTarget",
+          "prompt": "Otel istasyonun yanında.",
+          "choices": [
+            "Das Hotel ist neben dem Bahnhof.",
+            "Das Hotel ist neben der Bahnhof.",
+            "Das Hotel ist neben den Bahnhof."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u20.l05.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.sechs",
+            "item.uhr",
+            "item.um",
+            "item.aufstehen"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich stehe um sechs Uhr auf.",
+          "choices": [
+            "Saat altıda kalkarım.",
+            "Saat altıda kalktım.",
+            "Saat altıda yatarım."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u20.l05.e04",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.sein",
+            "item.er",
+            "item.fahren",
+            "item.nach",
+            "item.p_gefahren"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toSource",
+          "prompt": "Er ist nach Berlin gefahren.",
+          "choices": [
+            "Berlin'e gitti.",
+            "Berlin'e gidiyor.",
+            "Berlin'de kaldı."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u20.l05.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.fahren",
+            "item.u_bahn",
+            "item.mit",
+            "item.abfahren"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "sentence": "Ich fahre mit ___ U-Bahn.",
+          "translation": "Metroyla gidiyorum.",
+          "choices": [
+            "der",
+            "die",
+            "dem"
+          ],
+          "answers": [
+            "der"
+          ]
+        },
+        {
+          "id": "tr-de.u20.l05.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.muessen",
+            "item.arzt",
+            "item.zu"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "sentence": "Ich muss ___ Arzt.",
+          "translation": "Doktora gitmem lazım.",
+          "choices": [
+            "zum",
+            "zur",
+            "zu"
+          ],
+          "answers": [
+            "zum"
+          ]
+        },
+        {
+          "id": "tr-de.u20.l05.e07",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.sehen",
+            "item.film",
+            "item.gestern",
+            "item.p_gesehen"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "sentence": "Gestern ___ ich einen Film gesehen.",
+          "translation": "Dün bir film izledim.",
+          "choices": [
+            "habe",
+            "bin",
+            "hatte"
+          ],
+          "answers": [
+            "habe"
+          ]
+        },
+        {
+          "id": "tr-de.u20.l05.e08",
+          "type": "dialogue",
+          "itemIds": [
+            "item.sein",
+            "item.sie_formal",
+            "item.was",
+            "item.beruf",
+            "item.von_beruf",
+            "item.ich",
+            "item.verkaeuferin"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Was sind Sie von Beruf?",
+              "translation": "Mesleğiniz ne?"
+            }
+          ],
+          "choices": [
+            "Ich bin Verkäuferin.",
+            "Ich bin eine Verkäuferin.",
+            "Ich bin Beruf."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u20.l05.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.dann",
+            "item.fruehstuecken",
+            "item.duschen",
+            "item.zuerst"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Önce duş alırım, sonra kahvaltı yaparım.",
+          "answer": "Zuerst dusche ich, dann frühstücke ich.",
+          "distractors": [
+            "ich dusche",
+            "ich frühstücke"
+          ]
+        },
+        {
+          "id": "tr-de.u20.l05.e10",
+          "type": "wordBank",
+          "itemIds": [
+            "item.acht",
+            "item.uhr",
+            "item.um",
+            "item.fahren",
+            "item.zug",
+            "item.abfahren"
+          ],
+          "targetItemIds": [
+            "item.acht"
+          ],
+          "direction": "toTarget",
+          "prompt": "Tren saat sekizde kalkıyor.",
+          "answer": "Der Zug fährt um acht Uhr ab.",
+          "distractors": [
+            "an",
+            "abfährt"
+          ]
+        },
+        {
+          "id": "tr-de.u20.l05.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.mein",
+            "item.kopf",
+            "item.wehtun"
+          ],
+          "targetItemIds": [
+            "item.mein"
+          ],
+          "answer": "Mein Kopf tut weh.",
+          "distractors": [
+            "Meine",
+            "tun"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u20.l05.e12",
+          "type": "listenTap",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.zu_hause",
+            "item.zu",
+            "item.bleiben",
+            "item.p_geblieben",
+            "item.haben"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "answer": "Ich bin zu Hause geblieben.",
+          "distractors": [
+            "habe",
+            "bleibe"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u20.l05.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sie_formal",
+            "item.gehen",
+            "item.geradeaus"
+          ],
+          "targetItemIds": [
+            "item.sie_formal"
+          ],
+          "direction": "toTarget",
+          "prompt": "Dümdüz gidin!",
+          "answers": [
+            "Gehen Sie geradeaus!"
+          ]
+        },
+        {
+          "id": "tr-de.u20.l05.e14",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.nicht",
+            "item.kennen",
+            "item.ihn"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich kenne ihn nicht.",
+          "answers": [
+            "Onu tanımıyorum."
+          ]
+        },
+        {
+          "id": "tr-de.u20.l05.e15",
+          "type": "reading",
+          "itemIds": [
+            "item.in",
+            "item.woche",
+            "item.sein",
+            "item.er",
+            "item.fahren",
+            "item.nach",
+            "item.zug",
+            "item.mit",
+            "item.student",
+            "item.letzte_woche",
+            "item.p_gefahren",
+            "item.und",
+            "item.haben",
+            "item.mittwoch",
+            "item.am",
+            "item.viel",
+            "item.fotografieren",
+            "item.im",
+            "item.hotel",
+            "item.museum",
+            "item.krank",
+            "item.fieber",
+            "item.bleiben",
+            "item.p_geblieben",
+            "item.war",
+            "item.hatte",
+            "item.besuchen"
+          ],
+          "targetItemIds": [
+            "item.in"
+          ],
+          "title": "Eine Woche in Köln",
+          "paragraphs": [
+            {
+              "text": "Emre ist Student. Letzte Woche ist er mit dem Zug nach Köln gefahren.",
+              "translation": "Emre öğrenci. Geçen hafta trenle Köln'e gitti."
+            },
+            {
+              "text": "In Köln hat er ein Museum besucht und viel fotografiert. Am Mittwoch war er krank: Er hatte Fieber und ist im Hotel geblieben.",
+              "translation": "Köln'de bir müze gezdi ve çok fotoğraf çekti. Çarşamba günü hastaydı: Ateşi vardı ve otelde kaldı."
+            }
+          ],
+          "questions": [
+            {
+              "prompt": "Emre Köln'e neyle gitti?",
+              "choices": [
+                "Trenle",
+                "Uçakla",
+                "Otobüsle"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "prompt": "Çarşamba günü ne oldu?",
+              "choices": [
+                "Hastaydı ve otelde kaldı",
+                "Müzeyi gezdi",
+                "Eve döndü"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
