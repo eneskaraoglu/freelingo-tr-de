@@ -1,0 +1,139 @@
+{
+  "id": "tr-de.sheet.pronouns",
+  "order": 5,
+  "title": "Zamirler",
+  "intro": "## Ben, beni, bana\n\nTürkçede zamir ek alır: *ben, beni, bana, benim*. Almancada her biri ayrı bir kelimedir:\n\n- **Nominativ** (özne): *Ich komme.*\n- **Akkusativ** (nesne, -i hâli): *Er ruft mich an.* = Beni arıyor.\n- **Dativ** (-e hâli): *Mir geht es gut.* = İyiyim.\n- **İyelik** (benim): *mein Hund*, *meine Katze*\n\n## Dikkat\n\n- **sie** küçük harfle \"o (kadın)\" ya da \"onlar\"; **Sie** büyük harfle resmî \"siz\".\n- **ihr** iki anlamlıdır: \"siz (arkadaşlar)\" ve \"onun (kadın)\": *Ihr Hund* = onun köpeği / sizin köpeğiniz (resmî).",
+  "columns": [
+    "Nominativ",
+    "Akkusativ",
+    "Dativ",
+    "İyelik",
+    "Anlam"
+  ],
+  "groups": [
+    {
+      "title": "Tekil",
+      "rows": [
+        {
+          "cells": [
+            "ich",
+            "mich",
+            "mir",
+            "mein",
+            "ben"
+          ],
+          "itemId": "item.ich"
+        },
+        {
+          "cells": [
+            "du",
+            "dich",
+            "dir",
+            "dein",
+            "sen"
+          ],
+          "itemId": "item.du"
+        },
+        {
+          "cells": [
+            "er",
+            "ihn",
+            "ihm",
+            "sein",
+            "o (erkek)"
+          ],
+          "itemId": "item.er"
+        },
+        {
+          "cells": [
+            "sie",
+            "sie",
+            "ihr",
+            "ihr",
+            "o (kadın)"
+          ],
+          "itemId": "item.sie"
+        },
+        {
+          "cells": [
+            "es",
+            "es",
+            "ihm",
+            "sein",
+            "o (nötr)"
+          ],
+          "itemId": "item.es"
+        }
+      ]
+    },
+    {
+      "title": "Çoğul ve resmî",
+      "rows": [
+        {
+          "cells": [
+            "wir",
+            "uns",
+            "uns",
+            "unser",
+            "biz"
+          ],
+          "itemId": "item.wir"
+        },
+        {
+          "cells": [
+            "ihr",
+            "euch",
+            "euch",
+            "euer",
+            "siz (arkadaşlar)"
+          ],
+          "itemId": "item.ihr"
+        },
+        {
+          "cells": [
+            "sie",
+            "sie",
+            "ihnen",
+            "ihr",
+            "onlar"
+          ]
+        },
+        {
+          "cells": [
+            "Sie",
+            "Sie",
+            "Ihnen",
+            "Ihr",
+            "siz (resmî)"
+          ],
+          "itemId": "item.sie_formal"
+        }
+      ]
+    }
+  ],
+  "drill": {
+    "kinds": [
+      {
+        "type": "blank",
+        "pattern": "{0} → Akkusativ: {1}",
+        "answerColumns": [
+          1
+        ],
+        "translationColumn": 4
+      },
+      {
+        "type": "blank",
+        "pattern": "{0} → iyelik: {3}",
+        "answerColumns": [
+          3
+        ],
+        "translationColumn": 4
+      }
+    ]
+  },
+  "relatedUnitIds": [
+    "tr-de.u02",
+    "tr-de.u04",
+    "tr-de.u18"
+  ]
+}

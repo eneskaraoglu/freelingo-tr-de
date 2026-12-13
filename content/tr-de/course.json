@@ -49,5 +49,13 @@
         "u20.json"
       ]
     }
+  ],
+  "sheetFiles": [
+    "articles.json",
+    "verbs.json",
+    "separable-verbs.json",
+    "question-words.json",
+    "pronouns.json",
+    "numbers.json"
   ]
 }

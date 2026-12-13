@@ -55,3 +55,4 @@ file:
 | `content/tr-de/units/u18.json` | Draft – 4 lessons + review (25 words): jobs m/f (-in), no article before a job, als, workplace, mich/dich/ihn/uns; pending native-speaker review (Phase 6) |
 | `content/tr-de/units/u19.json` | Draft – 4 lessons + review (25 words): Perfekt with haben – ge-…-t, ge-…-en, separable (ein-ge-kauft), no ge- (bezahlt, studiert), gestern, letzte Woche, schon / noch nicht; pending native-speaker review (Phase 6) |
 | `content/tr-de/units/u20.json` | Draft – 3 lessons + unit review + section 3 review (18 words): Perfekt with sein, war / hatte, weekend and holidays, besuchen; pending native-speaker review (Phase 6) |
+| `content/tr-de/sheets/*.json` | Draft – six reference sheets (articles and cases, verb conjugation, separable verbs, question words, pronouns, numbers) with drills; pending native-speaker review (Phase 6) |

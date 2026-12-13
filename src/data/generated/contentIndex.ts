@@ -2,6 +2,12 @@
 import course from '../../../content/tr-de/course.json';
 import items from '../../../content/tr-de/items.json';
 import released from '../../../content/tr-de/released.json';
+import sheetArticles from '../../../content/tr-de/sheets/articles.json';
+import sheetNumbers from '../../../content/tr-de/sheets/numbers.json';
+import sheetPronouns from '../../../content/tr-de/sheets/pronouns.json';
+import sheetQuestionWords from '../../../content/tr-de/sheets/question-words.json';
+import sheetSeparableVerbs from '../../../content/tr-de/sheets/separable-verbs.json';
+import sheetVerbs from '../../../content/tr-de/sheets/verbs.json';
 import unitU01 from '../../../content/tr-de/units/u01.json';
 import unitU02 from '../../../content/tr-de/units/u02.json';
 import unitU03 from '../../../content/tr-de/units/u03.json';
@@ -46,4 +52,11 @@ export const units: Record<string, unknown> = {
   'u19.json': unitU19,
   'u20.json': unitU20,
 };
-export const sheets: Record<string, unknown> = {};
+export const sheets: Record<string, unknown> = {
+  'articles.json': sheetArticles,
+  'numbers.json': sheetNumbers,
+  'pronouns.json': sheetPronouns,
+  'question-words.json': sheetQuestionWords,
+  'separable-verbs.json': sheetSeparableVerbs,
+  'verbs.json': sheetVerbs,
+};

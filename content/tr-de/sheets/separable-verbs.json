@@ -1,0 +1,181 @@
+{
+  "id": "tr-de.sheet.separable-verbs",
+  "order": 3,
+  "title": "Ayrılabilen fiiller",
+  "intro": "## Ön ek nereye gider?\n\nBazı fiillerin başında ayrılabilen bir **ön ek** vardır: **auf**stehen, **ein**kaufen, **an**rufen.\n\n- Çekimli fiil **ikinci** sırada, ön ek cümlenin **sonunda**: *Ich **stehe** um sieben Uhr **auf**.*\n- Modal fiille ayrılmaz, mastar sona gider: *Ich muss früh **aufstehen**.*\n- Perfekt'te **ge-** ön ekle kökün arasına girer: *auf**ge**standen, ein**ge**kauft*.\n\nHareket bildirenler Perfekt'i **sein** ile kurar: *Ich bin aufgestanden. Der Zug ist abgefahren.*\n\n**Pratik yap** ile anlamları ve örnek cümleleri çalış.",
+  "columns": [
+    "Fiil",
+    "Ön ek",
+    "Perfekt",
+    "Anlam"
+  ],
+  "groups": [
+    {
+      "title": "Günlük hayat",
+      "rows": [
+        {
+          "cells": [
+            "aufstehen",
+            "auf",
+            "ist aufgestanden",
+            "kalkmak"
+          ],
+          "itemId": "item.aufstehen",
+          "example": {
+            "target": "Ich stehe um sechs Uhr auf.",
+            "source": "Saat altıda kalkarım."
+          }
+        },
+        {
+          "cells": [
+            "einkaufen",
+            "ein",
+            "hat eingekauft",
+            "alışveriş yapmak"
+          ],
+          "itemId": "item.einkaufen",
+          "example": {
+            "target": "Am Samstag kaufe ich ein.",
+            "source": "Cumartesi alışveriş yaparım."
+          }
+        },
+        {
+          "cells": [
+            "anrufen",
+            "an",
+            "hat angerufen",
+            "telefon etmek"
+          ],
+          "itemId": "item.anrufen",
+          "example": {
+            "target": "Ich rufe meine Mutter an.",
+            "source": "Annemi arıyorum."
+          }
+        },
+        {
+          "cells": [
+            "fernsehen",
+            "fern",
+            "hat ferngesehen",
+            "televizyon izlemek"
+          ],
+          "itemId": "item.fernsehen",
+          "example": {
+            "target": "Am Abend sieht er fern.",
+            "source": "Akşam televizyon izler."
+          }
+        },
+        {
+          "cells": [
+            "aufräumen",
+            "auf",
+            "hat aufgeräumt",
+            "toplamak"
+          ],
+          "itemId": "item.aufraeumen",
+          "example": {
+            "target": "Heute räume ich mein Zimmer auf.",
+            "source": "Bugün odamı topluyorum."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Yolculuk",
+      "note": "Hareket bildirdikleri için Perfekt'te sein: ist abgefahren.",
+      "rows": [
+        {
+          "cells": [
+            "abfahren",
+            "ab",
+            "ist abgefahren",
+            "kalkmak, hareket etmek"
+          ],
+          "itemId": "item.abfahren",
+          "example": {
+            "target": "Der Zug fährt um acht Uhr ab.",
+            "source": "Tren saat sekizde kalkıyor."
+          }
+        },
+        {
+          "cells": [
+            "ankommen",
+            "an",
+            "ist angekommen",
+            "varmak"
+          ],
+          "itemId": "item.ankommen",
+          "example": {
+            "target": "Wir kommen um zehn Uhr an.",
+            "source": "Saat onda varıyoruz."
+          }
+        },
+        {
+          "cells": [
+            "umsteigen",
+            "um",
+            "ist umgestiegen",
+            "aktarma yapmak"
+          ],
+          "itemId": "item.umsteigen",
+          "example": {
+            "target": "Ich steige in Köln um.",
+            "source": "Köln'de aktarma yapıyorum."
+          }
+        },
+        {
+          "cells": [
+            "einsteigen",
+            "ein",
+            "ist eingestiegen",
+            "binmek"
+          ],
+          "itemId": "item.einsteigen",
+          "example": {
+            "target": "Bitte steigen Sie ein!",
+            "source": "Lütfen binin!"
+          }
+        },
+        {
+          "cells": [
+            "aussteigen",
+            "aus",
+            "ist ausgestiegen",
+            "inmek"
+          ],
+          "itemId": "item.aussteigen",
+          "example": {
+            "target": "Wir steigen hier aus.",
+            "source": "Burada iniyoruz."
+          }
+        }
+      ]
+    }
+  ],
+  "drill": {
+    "kinds": [
+      {
+        "type": "meaning",
+        "promptColumn": 0,
+        "answerColumn": 3
+      },
+      {
+        "type": "blank",
+        "pattern": "{0} → Perfekt: {2}",
+        "answerColumns": [
+          2
+        ],
+        "translationColumn": 3
+      },
+      {
+        "type": "sentence"
+      }
+    ]
+  },
+  "relatedUnitIds": [
+    "tr-de.u15",
+    "tr-de.u16",
+    "tr-de.u19",
+    "tr-de.u20"
+  ]
+}

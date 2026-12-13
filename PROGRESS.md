@@ -45,9 +45,9 @@ Known state after Phase 1: `content/en-tr/` is gone, so `src/data/bundledContent
 Owner answers needed first: word/sentence sources (open question 5), Perfekt in A1 (6), native reviewer (7).
 - [x] Review the interface texts that describe the course for German: Settings `contentNote` (who reviews the content), the sheets hint ("düzensiz fiiller, zamanlar, edatlar")
 - [x] `docs/curriculum-tr-de-a1.md`: sections, ~20 units, can-do goals, grammar, word lists, Turkish speakers' typical errors
-- [ ] Units, one per session (`content: …`), each passing `validate:content` and sent for review (u01 "Hallo!" is a draft written for the first phone test; it still needs the curriculum fit and the native review)
+- [x] Units, one per session (`content: …`), each passing `validate:content` and sent for review (all 20 drafted; the native German review of every unit is the release blocker, open question 7)
 - [x] Adapt or drop `scripts/import-tatoeba.ts` (English–Turkish pairs) for German–Turkish sentences (depends on open question 5)
-- [ ] Reference sheets (articles and cases, verb conjugation, separable verbs, question words, pronouns, numbers)
+- [x] Reference sheets (articles and cases, verb conjugation, separable verbs, question words, pronouns, numbers)
 
 ## Phase 7 – Brand, store and first release
 Owner answer needed first: privacy policy location (open question 8).
@@ -99,3 +99,4 @@ Owner answer needed first: privacy policy location (open question 8).
 - 2026-12-13 – Unit 18 "Arbeit und Beruf" – 25 words, 4 lessons + review (Was sind Sie von Beruf?, Ich bin Lehrerin without an article, -in / Köchin, als, suchen/kennen + Akk, mich/dich/ihn/uns).
 - 2026-12-13 – Unit 19 "Was hast du gemacht?" – 25 words, 4 lessons + review (Perfekt with haben: participles as their own items with lex.aux, regular/irregular/separable/no-ge groups, haben in V2 and the participle at the end).
 - 2026-12-13 – Unit 20 "Am Wochenende" – 18 words, 3 lessons + unit review + the section 3 review (Perfekt with sein for movement and bleiben, war/hatte, Urlaub/Meer/Ausflug, besucht). All 20 units of the first release are drafted.
+- 2026-12-13 – Reference sheets – six sheets in `content/tr-de/sheets/`: Artikeller ve haller (der/ein/kein/mein × Nom/Akk/Dat, blank drills on the masculine and feminine columns), Fiil çekimi (21 verbs in five groups, du/er drills), Ayrılabilen fiiller (10 verbs with prefix, Perfekt and example; meaning, Perfekt and sentence drills), Soru kelimeleri (11, meaning and sentence drills), Zamirler (Nom/Akk/Dat/possessive, labelled blank drills), Sayılar (0–100). Drill output previewed with `buildSheetDrill`. Phase 6 is done apart from the native review.

@@ -1,0 +1,345 @@
+{
+  "id": "tr-de.sheet.verbs",
+  "order": 2,
+  "title": "Fiil çekimi",
+  "intro": "## Şimdiki zaman (Präsens)\n\nAlmanca fiil kişiye göre ek alır, tıpkı Türkçedeki gibi: *geliyor-um, geliyor-sun*. Mastardan **-en**'i at, eki ekle:\n\n- ich **-e**, du **-st**, er / sie / es **-t**, wir **-en**, ihr **-t**, sie / Sie **-en**\n\nAlmanca Präsens hem \"geliyorum\" hem \"gelirim\" demektir; çoğu zaman gelecek için de kullanılır: *Morgen komme ich.* = Yarın geleceğim.\n\n## Dikkat edilecekler\n\n- Kökü **-t** ya da **-d** ile bitenlerde araya **e** girer: du arbeit**e**st.\n- Bazı fiillerde **du** ve **er** için kökteki ünlü değişir: sprechen → du spr**i**chst.\n- **sein** ve **haben** düzensizdir; ezberle.\n- Modal fiillerde **ich** ve **er** aynıdır: ich kann, er kann.\n\n**Pratik yap** ile du ve er biçimlerini çalış.",
+  "columns": [
+    "Fiil",
+    "ich",
+    "du",
+    "er / sie / es",
+    "wir",
+    "ihr",
+    "sie / Sie",
+    "Anlam"
+  ],
+  "groups": [
+    {
+      "title": "Düzenli fiiller",
+      "rows": [
+        {
+          "cells": [
+            "lernen",
+            "lerne",
+            "lernst",
+            "lernt",
+            "lernen",
+            "lernt",
+            "lernen",
+            "öğrenmek"
+          ],
+          "itemId": "item.lernen"
+        },
+        {
+          "cells": [
+            "kommen",
+            "komme",
+            "kommst",
+            "kommt",
+            "kommen",
+            "kommt",
+            "kommen",
+            "gelmek"
+          ],
+          "itemId": "item.kommen"
+        },
+        {
+          "cells": [
+            "wohnen",
+            "wohne",
+            "wohnst",
+            "wohnt",
+            "wohnen",
+            "wohnt",
+            "wohnen",
+            "oturmak"
+          ],
+          "itemId": "item.wohnen"
+        },
+        {
+          "cells": [
+            "spielen",
+            "spiele",
+            "spielst",
+            "spielt",
+            "spielen",
+            "spielt",
+            "spielen",
+            "oynamak"
+          ],
+          "itemId": "item.spielen"
+        },
+        {
+          "cells": [
+            "kaufen",
+            "kaufe",
+            "kaufst",
+            "kauft",
+            "kaufen",
+            "kauft",
+            "kaufen",
+            "satın almak"
+          ],
+          "itemId": "item.kaufen"
+        }
+      ]
+    },
+    {
+      "title": "Araya e girenler",
+      "note": "Kök -t ile bitiyor: du arbeitest, er arbeitet.",
+      "rows": [
+        {
+          "cells": [
+            "arbeiten",
+            "arbeite",
+            "arbeitest",
+            "arbeitet",
+            "arbeiten",
+            "arbeitet",
+            "arbeiten",
+            "çalışmak"
+          ],
+          "itemId": "item.arbeiten"
+        },
+        {
+          "cells": [
+            "warten",
+            "warte",
+            "wartest",
+            "wartet",
+            "warten",
+            "wartet",
+            "warten",
+            "beklemek"
+          ],
+          "itemId": "item.warten"
+        }
+      ]
+    },
+    {
+      "title": "Ünlüsü değişenler",
+      "note": "Değişim yalnızca du ve er / sie / es biçimlerinde olur.",
+      "rows": [
+        {
+          "cells": [
+            "sprechen",
+            "spreche",
+            "sprichst",
+            "spricht",
+            "sprechen",
+            "sprecht",
+            "sprechen",
+            "konuşmak"
+          ],
+          "itemId": "item.sprechen"
+        },
+        {
+          "cells": [
+            "essen",
+            "esse",
+            "isst",
+            "isst",
+            "essen",
+            "esst",
+            "essen",
+            "yemek"
+          ],
+          "itemId": "item.essen"
+        },
+        {
+          "cells": [
+            "nehmen",
+            "nehme",
+            "nimmst",
+            "nimmt",
+            "nehmen",
+            "nehmt",
+            "nehmen",
+            "almak"
+          ],
+          "itemId": "item.nehmen"
+        },
+        {
+          "cells": [
+            "lesen",
+            "lese",
+            "liest",
+            "liest",
+            "lesen",
+            "lest",
+            "lesen",
+            "okumak"
+          ],
+          "itemId": "item.lesen"
+        },
+        {
+          "cells": [
+            "sehen",
+            "sehe",
+            "siehst",
+            "sieht",
+            "sehen",
+            "seht",
+            "sehen",
+            "görmek"
+          ],
+          "itemId": "item.sehen"
+        },
+        {
+          "cells": [
+            "fahren",
+            "fahre",
+            "fährst",
+            "fährt",
+            "fahren",
+            "fahrt",
+            "fahren",
+            "(araçla) gitmek"
+          ],
+          "itemId": "item.fahren"
+        },
+        {
+          "cells": [
+            "schlafen",
+            "schlafe",
+            "schläfst",
+            "schläft",
+            "schlafen",
+            "schlaft",
+            "schlafen",
+            "uyumak"
+          ],
+          "itemId": "item.schlafen"
+        },
+        {
+          "cells": [
+            "laufen",
+            "laufe",
+            "läufst",
+            "läuft",
+            "laufen",
+            "lauft",
+            "laufen",
+            "koşmak"
+          ],
+          "itemId": "item.laufen"
+        }
+      ]
+    },
+    {
+      "title": "Düzensiz fiiller",
+      "rows": [
+        {
+          "cells": [
+            "sein",
+            "bin",
+            "bist",
+            "ist",
+            "sind",
+            "seid",
+            "sind",
+            "olmak"
+          ],
+          "itemId": "item.sein"
+        },
+        {
+          "cells": [
+            "haben",
+            "habe",
+            "hast",
+            "hat",
+            "haben",
+            "habt",
+            "haben",
+            "sahip olmak"
+          ],
+          "itemId": "item.haben"
+        },
+        {
+          "cells": [
+            "möchten",
+            "möchte",
+            "möchtest",
+            "möchte",
+            "möchten",
+            "möchtet",
+            "möchten",
+            "istemek (kibarca)"
+          ],
+          "itemId": "item.moechten"
+        }
+      ]
+    },
+    {
+      "title": "Modal fiiller",
+      "note": "ich ve er aynı; ikinci fiil mastar hâlinde sona gider.",
+      "rows": [
+        {
+          "cells": [
+            "können",
+            "kann",
+            "kannst",
+            "kann",
+            "können",
+            "könnt",
+            "können",
+            "-ebilmek"
+          ],
+          "itemId": "item.koennen"
+        },
+        {
+          "cells": [
+            "müssen",
+            "muss",
+            "musst",
+            "muss",
+            "müssen",
+            "müsst",
+            "müssen",
+            "-meli"
+          ],
+          "itemId": "item.muessen"
+        },
+        {
+          "cells": [
+            "wollen",
+            "will",
+            "willst",
+            "will",
+            "wollen",
+            "wollt",
+            "wollen",
+            "istemek"
+          ],
+          "itemId": "item.wollen"
+        }
+      ]
+    }
+  ],
+  "drill": {
+    "kinds": [
+      {
+        "type": "blank",
+        "pattern": "{0}: du {2}",
+        "answerColumns": [
+          2
+        ],
+        "translationColumn": 7
+      },
+      {
+        "type": "blank",
+        "pattern": "{0}: er {3}",
+        "answerColumns": [
+          3
+        ],
+        "translationColumn": 7
+      }
+    ]
+  },
+  "relatedUnitIds": [
+    "tr-de.u02",
+    "tr-de.u07",
+    "tr-de.u08",
+    "tr-de.u12"
+  ]
+}

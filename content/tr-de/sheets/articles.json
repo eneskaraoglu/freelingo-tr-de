@@ -1,0 +1,172 @@
+{
+  "id": "tr-de.sheet.articles",
+  "order": 1,
+  "title": "Artikeller ve haller",
+  "intro": "## Neden bu kadar artikel?\n\nAlmancada her ismin bir cinsiyeti vardır: **der** (eril), **die** (dişil), **das** (nötr). Çoğulda hepsi **die** olur.\n\nTürkçede ismin görevini ekler gösterir: *köpek, köpeği, köpeğe*. Almancada bu işi çoğunlukla **artikel** yapar:\n\n- **Nominativ**: özne. *Der Hund ist klein.*\n- **Akkusativ**: nesne, *haben*, *es gibt*, *brauchen*'dan sonra. *Ich habe einen Hund.*\n- **Dativ**: *mit*, *zu*, *nach*'tan sonra ve \"nerede?\" sorusunda *in*, *neben*, *vor*'dan sonra. *mit dem Bus*, *neben der Post*\n\n## Nasıl çalışılır?\n\n- Her ismi artikeli ve çoğuluyla öğren: *der Hund, die Hunde*.\n- En çok **der** kelimeleri değişir: der → den → dem. Önce bunu otur.\n- **Pratik yap** ile eril sütunundaki boşlukları doldur.",
+  "columns": [
+    "Hal",
+    "Eril (der)",
+    "Dişil (die)",
+    "Nötr (das)",
+    "Çoğul"
+  ],
+  "groups": [
+    {
+      "title": "Belirli artikel",
+      "note": "Dativ çoğulda isim de çoğunlukla -n alır: mit den Kindern.",
+      "rows": [
+        {
+          "cells": [
+            "Nominativ",
+            "der",
+            "die",
+            "das",
+            "die"
+          ]
+        },
+        {
+          "cells": [
+            "Akkusativ",
+            "den",
+            "die",
+            "das",
+            "die"
+          ]
+        },
+        {
+          "cells": [
+            "Dativ",
+            "dem",
+            "der",
+            "dem",
+            "den"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Belirsiz artikel (bir)",
+      "note": "Çoğulun belirsiz artikeli yoktur: Ich kaufe Äpfel.",
+      "rows": [
+        {
+          "cells": [
+            "Nominativ",
+            "ein",
+            "eine",
+            "ein",
+            "–"
+          ]
+        },
+        {
+          "cells": [
+            "Akkusativ",
+            "einen",
+            "eine",
+            "ein",
+            "–"
+          ]
+        },
+        {
+          "cells": [
+            "Dativ",
+            "einem",
+            "einer",
+            "einem",
+            "–"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "kein (yok, değil)",
+      "rows": [
+        {
+          "cells": [
+            "Nominativ",
+            "kein",
+            "keine",
+            "kein",
+            "keine"
+          ]
+        },
+        {
+          "cells": [
+            "Akkusativ",
+            "keinen",
+            "keine",
+            "kein",
+            "keine"
+          ]
+        },
+        {
+          "cells": [
+            "Dativ",
+            "keinem",
+            "keiner",
+            "keinem",
+            "keinen"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "mein (benim)",
+      "note": "dein, sein, unser de aynı ekleri alır: deinen, unseren.",
+      "rows": [
+        {
+          "cells": [
+            "Nominativ",
+            "mein",
+            "meine",
+            "mein",
+            "meine"
+          ]
+        },
+        {
+          "cells": [
+            "Akkusativ",
+            "meinen",
+            "meine",
+            "mein",
+            "meine"
+          ]
+        },
+        {
+          "cells": [
+            "Dativ",
+            "meinem",
+            "meiner",
+            "meinem",
+            "meinen"
+          ]
+        }
+      ]
+    }
+  ],
+  "drill": {
+    "kinds": [
+      {
+        "type": "blank",
+        "pattern": "{0}: {1} / {2} / {3}",
+        "answerColumns": [
+          1
+        ]
+      },
+      {
+        "type": "blank",
+        "pattern": "{0}: {1} / {2} / {3}",
+        "answerColumns": [
+          2
+        ]
+      }
+    ]
+  },
+  "relatedUnitIds": [
+    "tr-de.u04",
+    "tr-de.u05",
+    "tr-de.u06",
+    "tr-de.u09",
+    "tr-de.u14",
+    "tr-de.u15"
+  ]
+}

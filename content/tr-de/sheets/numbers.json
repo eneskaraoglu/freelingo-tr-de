@@ -1,0 +1,259 @@
+{
+  "id": "tr-de.sheet.numbers",
+  "order": 6,
+  "title": "Sayılar",
+  "intro": "## 0–100\n\n- **13–19**: önce birler, sonra *zehn*: drei**zehn**, vier**zehn**. Dikkat: **sech**zehn, **sieb**zehn.\n- **Onlar** -zig ile biter: zwanzig, vierzig … Dikkat: drei**ßig**, **sech**zig, **sieb**zig.\n- **21–99**: önce birler, sonra *und*, sonra onlar: **einundzwanzig** = 21, **fünfundvierzig** = 45. Türkçenin tersi!\n\n## Saat ve fiyat\n\n- *Es ist acht Uhr.* = Saat sekiz. *halb neun* = 8:30!\n- *drei Euro fünfzig* = 3,50 €",
+  "columns": [
+    "Sayı",
+    "Rakam"
+  ],
+  "groups": [
+    {
+      "title": "0–12",
+      "rows": [
+        {
+          "cells": [
+            "null",
+            "0"
+          ],
+          "itemId": "item.null"
+        },
+        {
+          "cells": [
+            "eins",
+            "1"
+          ],
+          "itemId": "item.eins"
+        },
+        {
+          "cells": [
+            "zwei",
+            "2"
+          ],
+          "itemId": "item.zwei"
+        },
+        {
+          "cells": [
+            "drei",
+            "3"
+          ],
+          "itemId": "item.drei"
+        },
+        {
+          "cells": [
+            "vier",
+            "4"
+          ],
+          "itemId": "item.vier"
+        },
+        {
+          "cells": [
+            "fünf",
+            "5"
+          ],
+          "itemId": "item.fuenf"
+        },
+        {
+          "cells": [
+            "sechs",
+            "6"
+          ],
+          "itemId": "item.sechs"
+        },
+        {
+          "cells": [
+            "sieben",
+            "7"
+          ],
+          "itemId": "item.sieben"
+        },
+        {
+          "cells": [
+            "acht",
+            "8"
+          ],
+          "itemId": "item.acht"
+        },
+        {
+          "cells": [
+            "neun",
+            "9"
+          ],
+          "itemId": "item.neun"
+        },
+        {
+          "cells": [
+            "zehn",
+            "10"
+          ],
+          "itemId": "item.zehn"
+        },
+        {
+          "cells": [
+            "elf",
+            "11"
+          ],
+          "itemId": "item.elf"
+        },
+        {
+          "cells": [
+            "zwölf",
+            "12"
+          ],
+          "itemId": "item.zwoelf"
+        }
+      ]
+    },
+    {
+      "title": "13–20",
+      "note": "sechzehn ve siebzehn kısalır.",
+      "rows": [
+        {
+          "cells": [
+            "dreizehn",
+            "13"
+          ],
+          "itemId": "item.dreizehn"
+        },
+        {
+          "cells": [
+            "vierzehn",
+            "14"
+          ],
+          "itemId": "item.vierzehn"
+        },
+        {
+          "cells": [
+            "fünfzehn",
+            "15"
+          ],
+          "itemId": "item.fuenfzehn"
+        },
+        {
+          "cells": [
+            "sechzehn",
+            "16"
+          ],
+          "itemId": "item.sechzehn"
+        },
+        {
+          "cells": [
+            "siebzehn",
+            "17"
+          ],
+          "itemId": "item.siebzehn"
+        },
+        {
+          "cells": [
+            "achtzehn",
+            "18"
+          ],
+          "itemId": "item.achtzehn"
+        },
+        {
+          "cells": [
+            "neunzehn",
+            "19"
+          ],
+          "itemId": "item.neunzehn"
+        },
+        {
+          "cells": [
+            "zwanzig",
+            "20"
+          ],
+          "itemId": "item.zwanzig"
+        }
+      ]
+    },
+    {
+      "title": "Onlar ve yüz",
+      "rows": [
+        {
+          "cells": [
+            "einundzwanzig",
+            "21"
+          ],
+          "itemId": "item.einundzwanzig"
+        },
+        {
+          "cells": [
+            "dreißig",
+            "30"
+          ],
+          "itemId": "item.dreissig"
+        },
+        {
+          "cells": [
+            "vierzig",
+            "40"
+          ],
+          "itemId": "item.vierzig"
+        },
+        {
+          "cells": [
+            "fünfzig",
+            "50"
+          ],
+          "itemId": "item.fuenfzig"
+        },
+        {
+          "cells": [
+            "sechzig",
+            "60"
+          ],
+          "itemId": "item.sechzig"
+        },
+        {
+          "cells": [
+            "siebzig",
+            "70"
+          ],
+          "itemId": "item.siebzig"
+        },
+        {
+          "cells": [
+            "achtzig",
+            "80"
+          ],
+          "itemId": "item.achtzig"
+        },
+        {
+          "cells": [
+            "neunzig",
+            "90"
+          ],
+          "itemId": "item.neunzig"
+        },
+        {
+          "cells": [
+            "hundert",
+            "100"
+          ],
+          "itemId": "item.hundert"
+        }
+      ]
+    }
+  ],
+  "drill": {
+    "kinds": [
+      {
+        "type": "meaning",
+        "promptColumn": 0,
+        "answerColumn": 1
+      },
+      {
+        "type": "blank",
+        "pattern": "{1} = {0}",
+        "answerColumns": [
+          0
+        ]
+      }
+    ]
+  },
+  "relatedUnitIds": [
+    "tr-de.u03",
+    "tr-de.u09",
+    "tr-de.u13"
+  ]
+}

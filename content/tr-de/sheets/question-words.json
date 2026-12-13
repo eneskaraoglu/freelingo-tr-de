@@ -1,0 +1,162 @@
+{
+  "id": "tr-de.sheet.question-words",
+  "order": 4,
+  "title": "Soru kelimeleri",
+  "intro": "## W-soruları\n\nAlmancada soru kelimelerinin çoğu **w** ile başlar ve **\"v\"** okunur: *wer* = \"veer\".\n\n- Soru kelimesi **başta**, çekimli fiil **ikinci** sırada: *Woher **kommst** du?*\n- Türkçedeki gibi soru kelimesi sona gitmez: *Du kommst woher?* değil, **Woher kommst du?**\n- Evet/hayır sorusunda soru kelimesi yoktur, fiil başa gelir: *Kommst du?*\n\n## Karıştırılanlar\n\n- **wo** = nerede, **woher** = nereden, **wohin** = nereye\n- **wer** = kim, **wie** = nasıl (wer ≠ İngilizce *where*!)",
+  "columns": [
+    "Soru kelimesi",
+    "Anlam"
+  ],
+  "groups": [
+    {
+      "title": "Kişi ve şey",
+      "rows": [
+        {
+          "cells": [
+            "wer",
+            "kim"
+          ],
+          "itemId": "item.wer",
+          "example": {
+            "target": "Wer ist das?",
+            "source": "Bu kim?"
+          }
+        },
+        {
+          "cells": [
+            "was",
+            "ne"
+          ],
+          "itemId": "item.was",
+          "example": {
+            "target": "Was machst du?",
+            "source": "Ne yapıyorsun?"
+          }
+        },
+        {
+          "cells": [
+            "welche",
+            "hangi"
+          ],
+          "example": {
+            "target": "Welche Farbe hat die Tür?",
+            "source": "Kapı ne renk?"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Yer",
+      "rows": [
+        {
+          "cells": [
+            "wo",
+            "nerede"
+          ],
+          "itemId": "item.wo",
+          "example": {
+            "target": "Wo wohnst du?",
+            "source": "Nerede oturuyorsun?"
+          }
+        },
+        {
+          "cells": [
+            "woher",
+            "nereden"
+          ],
+          "itemId": "item.woher",
+          "example": {
+            "target": "Woher kommst du?",
+            "source": "Nerelisin?"
+          }
+        },
+        {
+          "cells": [
+            "wohin",
+            "nereye"
+          ],
+          "example": {
+            "target": "Wohin fährst du?",
+            "source": "Nereye gidiyorsun?"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Zaman, yol ve miktar",
+      "rows": [
+        {
+          "cells": [
+            "wann",
+            "ne zaman"
+          ],
+          "itemId": "item.wann",
+          "example": {
+            "target": "Wann hast du Zeit?",
+            "source": "Ne zaman vaktin var?"
+          }
+        },
+        {
+          "cells": [
+            "wie",
+            "nasıl"
+          ],
+          "itemId": "item.wie",
+          "example": {
+            "target": "Wie heißt du?",
+            "source": "Adın ne?"
+          }
+        },
+        {
+          "cells": [
+            "wie viel",
+            "ne kadar, kaç"
+          ],
+          "itemId": "item.wie_viel",
+          "example": {
+            "target": "Wie viel kostet das?",
+            "source": "Bu ne kadar?"
+          }
+        },
+        {
+          "cells": [
+            "wie alt",
+            "kaç yaşında"
+          ],
+          "itemId": "item.wie_alt",
+          "example": {
+            "target": "Wie alt bist du?",
+            "source": "Kaç yaşındasın?"
+          }
+        },
+        {
+          "cells": [
+            "warum",
+            "neden, niçin"
+          ],
+          "example": {
+            "target": "Warum lernst du Deutsch?",
+            "source": "Neden Almanca öğreniyorsun?"
+          }
+        }
+      ]
+    }
+  ],
+  "drill": {
+    "kinds": [
+      {
+        "type": "meaning",
+        "promptColumn": 0,
+        "answerColumn": 1
+      },
+      {
+        "type": "sentence"
+      }
+    ]
+  },
+  "relatedUnitIds": [
+    "tr-de.u02",
+    "tr-de.u03",
+    "tr-de.u13"
+  ]
+}
