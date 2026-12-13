@@ -15,7 +15,7 @@ Known state after Phase 1: `content/en-tr/` is gone, so `src/data/bundledContent
 `validate:content` and the tests that load the bundled course fail until Phase 3.
 
 ## Phase 2 – Pair identity
-- [ ] `app.json` → `app.config.ts` reading `langpair.json` (name, slug, `com.freelingo.tr.de`, brand color), version 1.0.0, versionCode 1; `package.json` name/version
+- [x] `app.json` → `app.config.ts` reading `langpair.json` (name, slug, `com.freelingo.tr.de`, brand color), version 1.0.0, versionCode 1; `package.json` name/version
 - [ ] `plugins/withReleaseSigning.js` reads `keystore.properties` or `<signingPropertyPrefix>_*`; DB name and privacy URL from `langpair.json`; `release-tests/phone-smoke.yaml` appId
 - [ ] Rewrite `docs/BUILD.md` and `docs/RELEASE.md` for this app (placeholder key path, no `tr -> en` release history)
 
@@ -54,3 +54,4 @@ Owner answer needed first: privacy policy location (open question 8).
 ## Log
 
 - 2026-12-13 – Bootstrap – Plan approved by the owner (no Firebase/AdMob/IAP; code Apache-2.0, content CC BY-SA 4.0; launcher name "Freelingo", store title "Freelingo: Almanca Öğren"; repo `freelingo-tr-de`). Tracked files of the `tr -> en` code base exported with `git archive` (no `.git`, `android/`, `node_modules`, `release/`); removed `content/en-tr/`, phase docs, phone checks, store screenshots, the CEFR-J wordlist and lesson-draft scripts; added LICENSE, `content/LICENSE`, TRADEMARKS.md, `langpair.json`, `.example` templates, `.githooks/` (not enabled yet), CLAUDE.md, README.md and this file. Tests that need the bundled course fail until Phase 3.
+- 2026-12-13 – app.config.ts – `app.json` replaced by `app.config.ts`, which takes name, slug, package (`com.freelingo.tr.de`, also the iOS bundle ID) and brand color (adaptive icon, splash) from `langpair.json` and the version from `package.json`; versionCode 1, version 1.0.0; npm package renamed `freelingo-tr-de`; `eas.json` reads versions locally. `npx expo config` resolves it. appConfig tests: 9. The current icons are still the `tr -> en` blue ones on the new teal background until Phase 7; `docs/BUILD.md` still says `app.json` until its rewrite in this phase. 3 suites (513 tests pass) still fail on the missing `content/en-tr/` until Phase 3.
