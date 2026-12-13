@@ -1,6 +1,6 @@
 # Progress
 
-Current phase: **Phase 5 – Git protections**
+Current phase: **Phase 6 – German A1 course**
 
 Rule: one task per session. Tick the box, add a log line, commit.
 
@@ -39,7 +39,7 @@ Known state after Phase 1: `content/en-tr/` is gone, so `src/data/bundledContent
 ## Phase 5 – Git protections
 - [x] `package.json` `prepare` → `git config core.hooksPath .githooks`; tests for `.githooks/rules.js`
 - [x] CI: `validate:content`, commit-message lint, gitleaks
-- [ ] `.claude/settings.json`: empty attribution, ask before `git push`, deny reading keystore/env files
+- [x] `.claude/settings.json`: empty attribution, ask before `git push`, deny reading keystore/env files
 
 ## Phase 6 – German A1 course
 Owner answers needed first: word/sentence sources (open question 5), Perfekt in A1 (6), native reviewer (7).
@@ -77,3 +77,4 @@ Owner answer needed first: privacy policy location (open question 8).
 - 2026-12-13 – Voice missing card – `voiceStatus` (ok / missing / unknown; an empty voice list is unknown, so no false alarm); AppRoot checks the target voice on start and whenever the app returns to the front and exposes `voiceMissing`; lessons and practice then skip listenTap like "Şimdi dinleyemiyorum", and the path shows "Almanca ses yüklü değil" with "Ses ayarlarını aç" (Android TTS settings intent, app settings as fallback). 7 new tests. Phase 4 done.
 - 2026-12-13 – Git hooks on – `npm install` runs `scripts/install-hooks.js` (`git config core.hooksPath .githooks`, skipped outside a git checkout); the hooks are committed as executable; `tests/githooks.test.ts` covers the Conventional Commits header, AI attribution, git comment lines and the forbidden files. Hooks are active in this checkout from this commit on.
 - 2026-12-13 – CI – `.github/workflows/ci.yml` checks out the full history and adds: commit messages of the push/PR range with the hook rules (`scripts/check-commits.js`), gitleaks (`gitleaks/gitleaks-action@v2`), `npm run validate:content`. Locally all 20 commits pass the message rules and gitleaks (Docker) finds no leaks. 8 new tests.
+- 2026-12-13 – Claude settings – `.claude/settings.json` has empty `attribution` (commit, pr), asks before `git push`, and denies reading `.env*`, `keystore.properties`, `*.jks`, `*.keystore` and Firebase configs; `tests/claude-settings.test.ts` guards it. Phase 5 done.
