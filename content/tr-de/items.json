@@ -4555,6 +4555,374 @@
       },
       "pos": "noun",
       "cefr": "A1"
+    },
+    {
+      "id": "item.koennen",
+      "text": "können",
+      "translations": [
+        "-ebilmek",
+        "yapabilmek"
+      ],
+      "forms": [
+        "kann",
+        "kannst",
+        "könnt",
+        "gekonnt"
+      ],
+      "lex": {
+        "present": {
+          "ich": "kann",
+          "du": "kannst",
+          "er": "kann",
+          "wir": "können",
+          "ihr": "könnt",
+          "sie": "können"
+        },
+        "aux": "haben",
+        "partizip2": "gekonnt"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "Modal fiil: ich kann, er kann (-t yok). İkinci fiil mastar hâlinde sona gider: Ich kann schwimmen."
+    },
+    {
+      "id": "item.auto",
+      "text": "das Auto",
+      "translations": [
+        "araba",
+        "otomobil"
+      ],
+      "forms": [
+        "Auto",
+        "Autos"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Autos"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.schreiben",
+      "text": "schreiben",
+      "translations": [
+        "yazmak"
+      ],
+      "forms": [
+        "schreibe",
+        "schreibst",
+        "schreibt",
+        "geschrieben"
+      ],
+      "lex": {
+        "present": {
+          "ich": "schreibe",
+          "du": "schreibst",
+          "er": "schreibt",
+          "wir": "schreiben",
+          "ihr": "schreibt",
+          "sie": "schreiben"
+        },
+        "aux": "haben",
+        "partizip2": "geschrieben"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.klavier",
+      "text": "das Klavier",
+      "translations": [
+        "piyano"
+      ],
+      "forms": [
+        "Klavier",
+        "Klaviere"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Klaviere"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.natuerlich",
+      "text": "natürlich",
+      "translations": [
+        "tabii",
+        "elbette",
+        "doğal olarak"
+      ],
+      "pos": "adverb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.leider",
+      "text": "leider",
+      "translations": [
+        "maalesef",
+        "ne yazık ki"
+      ],
+      "pos": "adverb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.muessen",
+      "text": "müssen",
+      "translations": [
+        "-meli",
+        "-mak zorunda olmak"
+      ],
+      "forms": [
+        "muss",
+        "musst",
+        "müsst",
+        "gemusst"
+      ],
+      "lex": {
+        "present": {
+          "ich": "muss",
+          "du": "musst",
+          "er": "muss",
+          "wir": "müssen",
+          "ihr": "müsst",
+          "sie": "müssen"
+        },
+        "aux": "haben",
+        "partizip2": "gemusst"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "ich muss, er muss (-t yok). Ich muss arbeiten. = Çalışmam lazım."
+    },
+    {
+      "id": "item.warten",
+      "text": "warten",
+      "translations": [
+        "beklemek"
+      ],
+      "forms": [
+        "warte",
+        "wartest",
+        "wartet",
+        "gewartet"
+      ],
+      "lex": {
+        "present": {
+          "ich": "warte",
+          "du": "wartest",
+          "er": "wartet",
+          "wir": "warten",
+          "ihr": "wartet",
+          "sie": "warten"
+        },
+        "aux": "haben",
+        "partizip2": "gewartet"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.bezahlen",
+      "text": "bezahlen",
+      "translations": [
+        "ödemek"
+      ],
+      "forms": [
+        "bezahle",
+        "bezahlst",
+        "bezahlt"
+      ],
+      "lex": {
+        "present": {
+          "ich": "bezahle",
+          "du": "bezahlst",
+          "er": "bezahlt",
+          "wir": "bezahlen",
+          "ihr": "bezahlt",
+          "sie": "bezahlen"
+        },
+        "aux": "haben",
+        "partizip2": "bezahlt"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.hausaufgabe",
+      "text": "die Hausaufgabe",
+      "translations": [
+        "ev ödevi",
+        "ödev"
+      ],
+      "forms": [
+        "Hausaufgabe",
+        "Hausaufgaben"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Hausaufgaben"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.zeit",
+      "text": "die Zeit",
+      "translations": [
+        "zaman",
+        "vakit"
+      ],
+      "forms": [
+        "Zeit",
+        "Zeiten"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Zeiten"
+      },
+      "pos": "noun",
+      "cefr": "A1",
+      "note": "Zeit haben = vakti olmak: Hast du Zeit? = Vaktin var mı?"
+    },
+    {
+      "id": "item.heute_abend",
+      "text": "heute Abend",
+      "translations": [
+        "bu akşam"
+      ],
+      "pos": "phrase",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.wollen",
+      "text": "wollen",
+      "translations": [
+        "istemek"
+      ],
+      "forms": [
+        "will",
+        "willst",
+        "wollt",
+        "gewollt"
+      ],
+      "lex": {
+        "present": {
+          "ich": "will",
+          "du": "willst",
+          "er": "will",
+          "wir": "wollen",
+          "ihr": "wollt",
+          "sie": "wollen"
+        },
+        "aux": "haben",
+        "partizip2": "gewollt"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "ich will, er will. wollen kesin bir istek; kibar istek için möchten."
+    },
+    {
+      "id": "item.helfen",
+      "text": "helfen",
+      "translations": [
+        "yardım etmek"
+      ],
+      "forms": [
+        "helfe",
+        "hilfst",
+        "hilft",
+        "helft",
+        "geholfen"
+      ],
+      "lex": {
+        "present": {
+          "ich": "helfe",
+          "du": "hilfst",
+          "er": "hilft",
+          "wir": "helfen",
+          "ihr": "helft",
+          "sie": "helfen"
+        },
+        "aux": "haben",
+        "partizip2": "geholfen",
+        "stemChange": "e>i"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.reisen",
+      "text": "reisen",
+      "translations": [
+        "seyahat etmek",
+        "gezmek"
+      ],
+      "forms": [
+        "reise",
+        "reist",
+        "gereist"
+      ],
+      "lex": {
+        "present": {
+          "ich": "reise",
+          "du": "reist",
+          "er": "reist",
+          "wir": "reisen",
+          "ihr": "reist",
+          "sie": "reisen"
+        },
+        "aux": "sein",
+        "partizip2": "gereist"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.welt",
+      "text": "die Welt",
+      "translations": [
+        "dünya"
+      ],
+      "forms": [
+        "Welt",
+        "Welten"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Welten"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.spaeter",
+      "text": "später",
+      "translations": [
+        "sonra",
+        "daha sonra"
+      ],
+      "pos": "adverb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.idee",
+      "text": "die Idee",
+      "translations": [
+        "fikir"
+      ],
+      "forms": [
+        "Idee",
+        "Ideen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Ideen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
     }
   ]
 }

@@ -1,0 +1,1292 @@
+{
+  "id": "tr-de.u12",
+  "sectionId": "tr-de.s2",
+  "order": 7,
+  "title": "Was kannst du?",
+  "canDo": "Ne yapabildiğimi, ne yapmam gerektiğini ve ne istediğimi söyleyebilirim.",
+  "guidebook": "## Modal fiiller\n\n**können** (-ebilmek), **müssen** (-meli), **wollen** (istemek) ikinci bir fiille kullanılır:\n\n- **Ich kann schwimmen.** = Yüzebilirim.\n- **Ich muss arbeiten.** = Çalışmam lazım.\n- **Ich will reisen.** = Seyahat etmek istiyorum.\n\n## İkinci fiil sona gider\n\nTürkçeye benzer bir durum: ikinci fiil cümlenin **sonuna** gider ve **mastar** (-en) hâlinde kalır. Çekimli modal fiil yine **ikinci** sıradadır:\n\n- Ich **kann** sehr gut **schwimmen**.\n- Heute **muss** ich viel **arbeiten**.\n- **Kannst** du Auto **fahren**? = Araba kullanabiliyor musun?\n\nYanlış: *Ich kann schwimmen gut.* → Doğru: *Ich kann gut schwimmen.*\n\n## Çekim\n\nModal fiillerde ich ve er/sie **aynıdır** ve -t almaz:\n\n- **können**: ich kann, du kannst, er kann, wir können, ihr könnt, sie können\n- **müssen**: ich muss, du musst, er muss, wir müssen, ihr müsst, sie müssen\n- **wollen**: ich will, du willst, er will, wir wollen, ihr wollt, sie wollen\n\n## wollen ve möchten\n\n- **Ich will einen Kaffee.** kesin, biraz sert bir istek.\n- **Ich möchte einen Kaffee.** kibar istek. Kafede bunu kullan.\n\n## leider, natürlich\n\n- **Kannst du heute Abend helfen? – Leider nicht.** = Bu akşam yardım edebilir misin? – Maalesef hayır.\n- **Natürlich!** = Tabii ki!\n\n## Okunuş\n\n- **ö** ve **ü**: k**ö**nnen, m**ü**ssen\n- **w** = \"v\": **w**ollen, **w**arten\n- **ei** \"ay\": schr**ei**ben, l**ei**der, r**ei**sen\n- **z** = \"ts\": **Z**eit = \"tsayt\"",
+  "lessons": [
+    {
+      "id": "tr-de.u12.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": [
+        "item.koennen",
+        "item.auto",
+        "item.schreiben",
+        "item.klavier",
+        "item.natuerlich",
+        "item.leider"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u12.l01.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.schwimmen",
+            "item.koennen"
+          ],
+          "targetItemIds": [
+            "item.koennen"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich kann schwimmen.",
+          "choices": [
+            "Yüzebilirim.",
+            "Yüzmeliyim.",
+            "Yüzmek istiyorum."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u12.l01.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.leider"
+          ],
+          "targetItemIds": [
+            "item.leider"
+          ],
+          "direction": "toSource",
+          "prompt": "leider",
+          "choices": [
+            "maalesef",
+            "tabii ki",
+            "sonra"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u12.l01.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.auto"
+          ],
+          "targetItemIds": [
+            "item.auto"
+          ],
+          "direction": "toTarget",
+          "prompt": "araba",
+          "choices": [
+            "das Auto",
+            "das Fahrrad",
+            "der Auto"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u12.l01.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.koennen",
+            "item.schreiben",
+            "item.klavier",
+            "item.natuerlich",
+            "item.leider"
+          ],
+          "targetItemIds": [
+            "item.koennen",
+            "item.schreiben",
+            "item.klavier",
+            "item.natuerlich",
+            "item.leider"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.koennen",
+              "target": "können",
+              "source": "-ebilmek"
+            },
+            {
+              "itemId": "item.schreiben",
+              "target": "schreiben",
+              "source": "yazmak"
+            },
+            {
+              "itemId": "item.klavier",
+              "target": "das Klavier",
+              "source": "piyano"
+            },
+            {
+              "itemId": "item.natuerlich",
+              "target": "natürlich",
+              "source": "tabii"
+            },
+            {
+              "itemId": "item.leider",
+              "target": "leider",
+              "source": "maalesef"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u12.l01.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.er",
+            "item.gut",
+            "item.kochen",
+            "item.koennen"
+          ],
+          "targetItemIds": [
+            "item.koennen"
+          ],
+          "sentence": "Er ___ gut kochen.",
+          "translation": "O iyi yemek yapabilir.",
+          "choices": [
+            "kann",
+            "kannt",
+            "können"
+          ],
+          "answers": [
+            "kann"
+          ],
+          "note": "können: er kann (-t yok)."
+        },
+        {
+          "id": "tr-de.u12.l01.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.spielen",
+            "item.koennen",
+            "item.klavier"
+          ],
+          "targetItemIds": [
+            "item.klavier"
+          ],
+          "sentence": "Ich kann Klavier ___.",
+          "translation": "Piyano çalabilirim.",
+          "choices": [
+            "spielen",
+            "spiele",
+            "spielt"
+          ],
+          "answers": [
+            "spielen"
+          ],
+          "note": "İkinci fiil sonda ve mastar hâlinde."
+        },
+        {
+          "id": "tr-de.u12.l01.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.du",
+            "item.fahren",
+            "item.koennen",
+            "item.auto"
+          ],
+          "targetItemIds": [
+            "item.auto"
+          ],
+          "direction": "toTarget",
+          "prompt": "Araba kullanabiliyor musun?",
+          "answer": "Kannst du Auto fahren?",
+          "distractors": [
+            "fährst",
+            "kann"
+          ]
+        },
+        {
+          "id": "tr-de.u12.l01.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.gut",
+            "item.nicht",
+            "item.koennen",
+            "item.schreiben",
+            "item.leider"
+          ],
+          "targetItemIds": [
+            "item.schreiben"
+          ],
+          "direction": "toTarget",
+          "prompt": "Maalesef iyi yazamıyorum.",
+          "answer": "Leider kann ich nicht gut schreiben.",
+          "distractors": [
+            "schreibe",
+            "ich kann"
+          ],
+          "note": "leider başta, kann ikinci, schreiben sonda."
+        },
+        {
+          "id": "tr-de.u12.l01.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.ich",
+            "item.schwimmen",
+            "item.koennen",
+            "item.natuerlich"
+          ],
+          "targetItemIds": [
+            "item.natuerlich"
+          ],
+          "answer": "Natürlich kann ich schwimmen.",
+          "distractors": [
+            "ich kann",
+            "kannst"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u12.l01.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.schwimmen",
+            "item.koennen"
+          ],
+          "targetItemIds": [
+            "item.koennen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Yüzebilirim.",
+          "answers": [
+            "Ich kann schwimmen."
+          ]
+        },
+        {
+          "id": "tr-de.u12.l01.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.du",
+            "item.spielen",
+            "item.koennen",
+            "item.klavier"
+          ],
+          "targetItemIds": [
+            "item.klavier"
+          ],
+          "direction": "toSource",
+          "prompt": "Kannst du Klavier spielen?",
+          "answers": [
+            "Piyano çalabilir misin?",
+            "Piyano çalabiliyor musun?"
+          ]
+        },
+        {
+          "id": "tr-de.u12.l01.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.aber",
+            "item.gut",
+            "item.nicht",
+            "item.kochen",
+            "item.tanzen",
+            "item.koennen"
+          ],
+          "targetItemIds": [
+            "item.koennen"
+          ],
+          "text": "Ich kann gut kochen, aber ich kann nicht tanzen.",
+          "translation": "İyi yemek yapabilirim ama dans edemem."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u12.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": [
+        "item.muessen",
+        "item.warten",
+        "item.bezahlen",
+        "item.hausaufgabe",
+        "item.zeit",
+        "item.heute_abend"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u12.l02.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.arbeiten",
+            "item.muessen"
+          ],
+          "targetItemIds": [
+            "item.muessen"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich muss arbeiten.",
+          "choices": [
+            "Çalışmam lazım.",
+            "Çalışabilirim.",
+            "Çalışmak istiyorum."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u12.l02.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.warten"
+          ],
+          "targetItemIds": [
+            "item.warten"
+          ],
+          "direction": "toSource",
+          "prompt": "warten",
+          "choices": [
+            "beklemek",
+            "ödemek",
+            "yazmak"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u12.l02.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.zeit"
+          ],
+          "targetItemIds": [
+            "item.zeit"
+          ],
+          "direction": "toTarget",
+          "prompt": "zaman",
+          "choices": [
+            "die Zeit",
+            "die Uhr",
+            "das Jahr"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u12.l02.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.muessen",
+            "item.warten",
+            "item.bezahlen",
+            "item.hausaufgabe",
+            "item.heute_abend"
+          ],
+          "targetItemIds": [
+            "item.muessen",
+            "item.warten",
+            "item.bezahlen",
+            "item.hausaufgabe",
+            "item.heute_abend"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.muessen",
+              "target": "müssen",
+              "source": "-meli"
+            },
+            {
+              "itemId": "item.warten",
+              "target": "warten",
+              "source": "beklemek"
+            },
+            {
+              "itemId": "item.bezahlen",
+              "target": "bezahlen",
+              "source": "ödemek"
+            },
+            {
+              "itemId": "item.hausaufgabe",
+              "target": "die Hausaufgabe",
+              "source": "ödev"
+            },
+            {
+              "itemId": "item.heute_abend",
+              "target": "heute Abend",
+              "source": "bu akşam"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u12.l02.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.hier",
+            "item.muessen",
+            "item.warten"
+          ],
+          "targetItemIds": [
+            "item.muessen"
+          ],
+          "sentence": "Du ___ hier warten.",
+          "translation": "Burada beklemen lazım.",
+          "choices": [
+            "musst",
+            "muss",
+            "müssen"
+          ],
+          "answers": [
+            "musst"
+          ]
+        },
+        {
+          "id": "tr-de.u12.l02.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wir",
+            "item.jetzt",
+            "item.muessen",
+            "item.bezahlen"
+          ],
+          "targetItemIds": [
+            "item.bezahlen"
+          ],
+          "sentence": "Wir müssen jetzt ___.",
+          "translation": "Şimdi ödememiz lazım.",
+          "choices": [
+            "bezahlen",
+            "bezahlt",
+            "bezahle"
+          ],
+          "answers": [
+            "bezahlen"
+          ]
+        },
+        {
+          "id": "tr-de.u12.l02.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.du",
+            "item.haben",
+            "item.heute",
+            "item.zeit",
+            "item.heute_abend",
+            "item.ich",
+            "item.nicht",
+            "item.arbeiten",
+            "item.leider",
+            "item.muessen"
+          ],
+          "targetItemIds": [
+            "item.zeit"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Hast du heute Abend Zeit?",
+              "translation": "Bu akşam vaktin var mı?"
+            }
+          ],
+          "choices": [
+            "Leider nicht. Ich muss arbeiten.",
+            "Ja, ich kann nicht.",
+            "Im Sommer."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u12.l02.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.machen",
+            "item.heute",
+            "item.muessen",
+            "item.hausaufgabe",
+            "item.heute_abend"
+          ],
+          "targetItemIds": [
+            "item.hausaufgabe"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bu akşam ödev yapmam lazım.",
+          "answer": "Heute Abend muss ich Hausaufgaben machen.",
+          "distractors": [
+            "ich muss",
+            "mache"
+          ]
+        },
+        {
+          "id": "tr-de.u12.l02.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.wir",
+            "item.muessen",
+            "item.warten"
+          ],
+          "targetItemIds": [
+            "item.warten"
+          ],
+          "direction": "toTarget",
+          "prompt": "Beklemek zorunda mıyız?",
+          "answer": "Müssen wir warten?",
+          "distractors": [
+            "warten wir",
+            "muss"
+          ]
+        },
+        {
+          "id": "tr-de.u12.l02.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.kein",
+            "item.leider",
+            "item.zeit",
+            "item.nicht"
+          ],
+          "targetItemIds": [
+            "item.zeit"
+          ],
+          "answer": "Ich habe leider keine Zeit.",
+          "distractors": [
+            "nicht",
+            "Zeiten"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u12.l02.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.muessen",
+            "item.bezahlen"
+          ],
+          "targetItemIds": [
+            "item.muessen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Ödemem lazım.",
+          "answers": [
+            "Ich muss bezahlen.",
+            "Ich muss zahlen."
+          ]
+        },
+        {
+          "id": "tr-de.u12.l02.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.er",
+            "item.arbeiten",
+            "item.heute",
+            "item.muessen",
+            "item.heute_abend"
+          ],
+          "targetItemIds": [
+            "item.heute_abend"
+          ],
+          "direction": "toSource",
+          "prompt": "Heute Abend muss er arbeiten.",
+          "answers": [
+            "Bu akşam çalışması lazım.",
+            "Bu akşam çalışmak zorunda.",
+            "O bu akşam çalışmak zorunda."
+          ]
+        },
+        {
+          "id": "tr-de.u12.l02.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.machen",
+            "item.heute",
+            "item.muessen",
+            "item.hausaufgabe",
+            "item.heute_abend"
+          ],
+          "targetItemIds": [
+            "item.hausaufgabe"
+          ],
+          "text": "Ich muss heute Abend Hausaufgaben machen.",
+          "translation": "Bu akşam ödev yapmam lazım."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u12.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": [
+        "item.wollen",
+        "item.helfen",
+        "item.reisen",
+        "item.welt",
+        "item.spaeter",
+        "item.idee"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u12.l03.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.wollen",
+            "item.reisen"
+          ],
+          "targetItemIds": [
+            "item.wollen",
+            "item.reisen"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich will reisen.",
+          "choices": [
+            "Seyahat etmek istiyorum.",
+            "Seyahat edebilirim.",
+            "Seyahat etmeliyim."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u12.l03.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.spaeter"
+          ],
+          "targetItemIds": [
+            "item.spaeter"
+          ],
+          "direction": "toSource",
+          "prompt": "später",
+          "choices": [
+            "sonra",
+            "şimdi",
+            "bugün"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u12.l03.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.welt"
+          ],
+          "targetItemIds": [
+            "item.welt"
+          ],
+          "direction": "toTarget",
+          "prompt": "dünya",
+          "choices": [
+            "die Welt",
+            "die Zeit",
+            "die Idee"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u12.l03.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.wollen",
+            "item.helfen",
+            "item.reisen",
+            "item.welt",
+            "item.idee"
+          ],
+          "targetItemIds": [
+            "item.wollen",
+            "item.helfen",
+            "item.reisen",
+            "item.welt",
+            "item.idee"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.wollen",
+              "target": "wollen",
+              "source": "istemek"
+            },
+            {
+              "itemId": "item.helfen",
+              "target": "helfen",
+              "source": "yardım etmek"
+            },
+            {
+              "itemId": "item.reisen",
+              "target": "reisen",
+              "source": "seyahat etmek"
+            },
+            {
+              "itemId": "item.welt",
+              "target": "die Welt",
+              "source": "dünya"
+            },
+            {
+              "itemId": "item.idee",
+              "target": "die Idee",
+              "source": "fikir"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u12.l03.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.er",
+            "item.deutsch",
+            "item.lernen",
+            "item.wollen"
+          ],
+          "targetItemIds": [
+            "item.wollen"
+          ],
+          "sentence": "Er ___ Deutsch lernen.",
+          "translation": "Almanca öğrenmek istiyor.",
+          "choices": [
+            "will",
+            "willt",
+            "wollen"
+          ],
+          "answers": [
+            "will"
+          ]
+        },
+        {
+          "id": "tr-de.u12.l03.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.koennen",
+            "item.helfen",
+            "item.spaeter"
+          ],
+          "targetItemIds": [
+            "item.helfen"
+          ],
+          "sentence": "___ du später helfen?",
+          "translation": "Sonra yardım edebilir misin?",
+          "choices": [
+            "Kannst",
+            "Kann",
+            "Könnt"
+          ],
+          "answers": [
+            "Kannst"
+          ]
+        },
+        {
+          "id": "tr-de.u12.l03.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.wir",
+            "item.zusammen",
+            "item.kochen",
+            "item.koennen",
+            "item.idee"
+          ],
+          "targetItemIds": [
+            "item.idee"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Wir können zusammen kochen!",
+              "translation": "Birlikte yemek yapabiliriz!"
+            }
+          ],
+          "choices": [
+            "Gute Idee!",
+            "Leider ist es kalt.",
+            "Ich bin zwanzig."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u12.l03.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.wir",
+            "item.sehen",
+            "item.wollen",
+            "item.welt"
+          ],
+          "targetItemIds": [
+            "item.welt"
+          ],
+          "direction": "toTarget",
+          "prompt": "Dünyayı gezmek istiyoruz.",
+          "answer": "Wir wollen die Welt sehen.",
+          "distractors": [
+            "will",
+            "sehen wir"
+          ]
+        },
+        {
+          "id": "tr-de.u12.l03.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.koennen",
+            "item.helfen",
+            "item.spaeter"
+          ],
+          "targetItemIds": [
+            "item.spaeter"
+          ],
+          "direction": "toTarget",
+          "prompt": "Sonra yardım edebilirim.",
+          "answer": "Ich kann später helfen.",
+          "distractors": [
+            "helfe",
+            "hilft"
+          ]
+        },
+        {
+          "id": "tr-de.u12.l03.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sie",
+            "item.sie_formal",
+            "item.gern",
+            "item.helfen"
+          ],
+          "targetItemIds": [
+            "item.helfen"
+          ],
+          "answer": "Sie hilft gern.",
+          "distractors": [
+            "hilfst",
+            "helft"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u12.l03.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.wollen",
+            "item.reisen"
+          ],
+          "targetItemIds": [
+            "item.wollen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Seyahat etmek istiyorum.",
+          "answers": [
+            "Ich will reisen.",
+            "Ich möchte reisen."
+          ]
+        },
+        {
+          "id": "tr-de.u12.l03.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.du",
+            "item.kaffee",
+            "item.trinken",
+            "item.wollen",
+            "item.spaeter"
+          ],
+          "targetItemIds": [
+            "item.spaeter"
+          ],
+          "direction": "toSource",
+          "prompt": "Willst du später Kaffee trinken?",
+          "answers": [
+            "Sonra kahve içmek ister misin?",
+            "Sonra kahve içmek istiyor musun?"
+          ]
+        },
+        {
+          "id": "tr-de.u12.l03.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.und",
+            "item.viel",
+            "item.sehen",
+            "item.wollen",
+            "item.reisen",
+            "item.welt"
+          ],
+          "targetItemIds": [
+            "item.reisen"
+          ],
+          "text": "Ich will viel reisen und die Welt sehen.",
+          "translation": "Çok seyahat etmek ve dünyayı görmek istiyorum."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u12.l04",
+      "order": 4,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        {
+          "id": "tr-de.u12.l04.e01",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.koennen",
+            "item.muessen",
+            "item.wollen",
+            "item.warten",
+            "item.leider"
+          ],
+          "targetItemIds": [
+            "item.koennen",
+            "item.muessen",
+            "item.wollen",
+            "item.warten",
+            "item.leider"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.koennen",
+              "target": "können",
+              "source": "-ebilmek"
+            },
+            {
+              "itemId": "item.muessen",
+              "target": "müssen",
+              "source": "-meli"
+            },
+            {
+              "itemId": "item.wollen",
+              "target": "wollen",
+              "source": "istemek"
+            },
+            {
+              "itemId": "item.warten",
+              "target": "warten",
+              "source": "beklemek"
+            },
+            {
+              "itemId": "item.leider",
+              "target": "leider",
+              "source": "maalesef"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u12.l04.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.gut",
+            "item.schwimmen",
+            "item.koennen"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "İyi yüzebilirim.",
+          "choices": [
+            "Ich kann gut schwimmen.",
+            "Ich kann schwimmen gut.",
+            "Ich gut schwimmen kann."
+          ],
+          "answerIndex": 0,
+          "note": "İkinci fiil sonda."
+        },
+        {
+          "id": "tr-de.u12.l04.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.wir",
+            "item.muessen",
+            "item.bezahlen"
+          ],
+          "targetItemIds": [
+            "item.wir"
+          ],
+          "direction": "toSource",
+          "prompt": "Wir müssen bezahlen.",
+          "choices": [
+            "Ödememiz lazım.",
+            "Ödeyebiliriz.",
+            "Ödemek istiyoruz."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u12.l04.e04",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.hier",
+            "item.ihr",
+            "item.muessen",
+            "item.warten"
+          ],
+          "targetItemIds": [
+            "item.hier"
+          ],
+          "sentence": "Ihr ___ hier warten.",
+          "translation": "Burada beklemeniz lazım.",
+          "choices": [
+            "müsst",
+            "muss",
+            "müssen"
+          ],
+          "answers": [
+            "müsst"
+          ]
+        },
+        {
+          "id": "tr-de.u12.l04.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.fahren",
+            "item.koennen",
+            "item.auto"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "sentence": "Kannst du Auto ___?",
+          "translation": "Araba kullanabiliyor musun?",
+          "choices": [
+            "fahren",
+            "fährst",
+            "fahrt"
+          ],
+          "answers": [
+            "fahren"
+          ]
+        },
+        {
+          "id": "tr-de.u12.l04.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sie",
+            "item.sie_formal",
+            "item.wollen",
+            "item.reisen",
+            "item.spaeter"
+          ],
+          "targetItemIds": [
+            "item.sie"
+          ],
+          "sentence": "Sie ___ später reisen.",
+          "translation": "O daha sonra seyahat etmek istiyor.",
+          "choices": [
+            "will",
+            "wollen",
+            "willst"
+          ],
+          "answers": [
+            "will"
+          ]
+        },
+        {
+          "id": "tr-de.u12.l04.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.du",
+            "item.heute",
+            "item.koennen",
+            "item.heute_abend",
+            "item.helfen",
+            "item.ich",
+            "item.nicht",
+            "item.machen",
+            "item.leider",
+            "item.muessen",
+            "item.hausaufgabe",
+            "item.und",
+            "item.morgen"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Kannst du heute Abend helfen?",
+              "translation": "Bu akşam yardım edebilir misin?"
+            },
+            {
+              "speaker": "b",
+              "text": "Leider nicht. Ich muss Hausaufgaben machen.",
+              "translation": "Maalesef hayır. Ödev yapmam lazım."
+            }
+          ],
+          "choices": [
+            "Und morgen?",
+            "Gute Idee!",
+            "Ich kann schwimmen."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u12.l04.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.arbeiten",
+            "item.heute",
+            "item.viel",
+            "item.muessen"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bugün çok çalışmam lazım.",
+          "answer": "Heute muss ich viel arbeiten.",
+          "distractors": [
+            "ich muss",
+            "arbeite"
+          ]
+        },
+        {
+          "id": "tr-de.u12.l04.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ihr",
+            "item.spielen",
+            "item.koennen",
+            "item.klavier"
+          ],
+          "targetItemIds": [
+            "item.ihr"
+          ],
+          "direction": "toTarget",
+          "prompt": "Piyano çalabiliyor musunuz? (arkadaşlara)",
+          "answer": "Könnt ihr Klavier spielen?",
+          "distractors": [
+            "Kann",
+            "spielt"
+          ]
+        },
+        {
+          "id": "tr-de.u12.l04.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.ich",
+            "item.nicht",
+            "item.warten",
+            "item.wollen",
+            "item.muessen"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "answer": "Ich will nicht warten.",
+          "distractors": [
+            "muss",
+            "wartet"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u12.l04.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.er",
+            "item.koennen",
+            "item.natuerlich",
+            "item.helfen"
+          ],
+          "targetItemIds": [
+            "item.er"
+          ],
+          "answer": "Natürlich kann er helfen.",
+          "distractors": [
+            "hilft",
+            "kannst"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u12.l04.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.kein",
+            "item.zeit"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Vaktim yok.",
+          "answers": [
+            "Ich habe keine Zeit."
+          ]
+        },
+        {
+          "id": "tr-de.u12.l04.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.nicht",
+            "item.koennen",
+            "item.schreiben",
+            "item.leider"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toSource",
+          "prompt": "Leider kann ich nicht schreiben.",
+          "answers": [
+            "Maalesef yazamıyorum.",
+            "Maalesef yazamam."
+          ]
+        },
+        {
+          "id": "tr-de.u12.l04.e14",
+          "type": "reading",
+          "itemIds": [
+            "item.was",
+            "item.koennen",
+            "item.und",
+            "item.sein",
+            "item.er",
+            "item.aber",
+            "item.gut",
+            "item.nicht",
+            "item.zwanzig",
+            "item.spielen",
+            "item.kochen",
+            "item.schwimmen",
+            "item.klavier",
+            "item.haben",
+            "item.kein",
+            "item.arbeiten",
+            "item.viel",
+            "item.leider",
+            "item.muessen",
+            "item.zeit",
+            "item.wollen",
+            "item.reisen"
+          ],
+          "targetItemIds": [
+            "item.was"
+          ],
+          "title": "Was kann Paul?",
+          "paragraphs": [
+            {
+              "text": "Paul ist zwanzig. Er kann gut kochen und Klavier spielen. Er kann aber nicht schwimmen.",
+              "translation": "Paul yirmi yaşında. İyi yemek yapabilir ve piyano çalabilir. Ama yüzemez."
+            },
+            {
+              "text": "Paul will viel reisen. Aber er muss viel arbeiten und er hat leider keine Zeit.",
+              "translation": "Paul çok seyahat etmek istiyor. Ama çok çalışması lazım ve maalesef vakti yok."
+            }
+          ],
+          "questions": [
+            {
+              "prompt": "Paul ne yapamaz?",
+              "choices": [
+                "Yüzemez",
+                "Yemek yapamaz",
+                "Piyano çalamaz"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "prompt": "Paul neden seyahat edemiyor?",
+              "choices": [
+                "Vakti yok",
+                "Parası yok",
+                "Arabası yok"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
