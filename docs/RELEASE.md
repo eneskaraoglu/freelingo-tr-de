@@ -15,7 +15,7 @@ A separate app in the owner's Google Play developer account, next to the
 | Price | Free; no ads; no in-app purchases |
 | Target audience | 13 and older |
 | Data | Stays on the phone (SQLite). No account, no analytics, no network |
-| Privacy policy | `privacyPolicyUrl` in `langpair.json`; where it is hosted is still an owner decision (PROGRESS.md Phase 7) |
+| Privacy policy | `docs/privacy/index.html`, served by this repo's GitHub Pages at `privacyPolicyUrl` (Settings → Pages → Deploy from a branch: `main`, folder `/docs`; GitHub Pages needs a public repo on a free plan) |
 
 ## 1. Before the Play Console (developer side)
 

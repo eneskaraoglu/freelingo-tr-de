@@ -50,9 +50,9 @@ Owner answers needed first: word/sentence sources (open question 5), Perfekt in 
 - [x] Reference sheets (articles and cases, verb conjugation, separable verbs, question words, pronouns, numbers)
 
 ## Phase 7 – Brand, store and first release
-Owner answer needed first: privacy policy location (open question 8).
+Privacy policy location: this repo's GitHub Pages (owner, 2026-12-13).
 - [ ] Icons, splash, feature graphic (done: German flag badge on the icon, "Almanca öğren" on the feature graphic) and listing for "Freelingo: Almanca Öğren" (`store/listing.md` still has the `tr -> en` texts, contact and privacy URL); new phone screenshots
-- [ ] New upload key outside the repo; privacy policy page
+- [ ] New upload key outside the repo (owner's step, `docs/BUILD.md`); privacy policy page (done: `docs/privacy/`; the owner turns on GitHub Pages from `main` `/docs`)
 - [ ] First signed AAB 1.0.0 (versionCode 1), phone smoke test; Play Console upload is the owner's step
 
 ## Log
@@ -103,3 +103,4 @@ Owner answer needed first: privacy policy location (open question 8).
 - 2026-12-13 – Guidebook Markdown – the parser cannot nest **bold** inside *italics*, so 15 example lines showed as italic pieces without the bold; fixed in the content, and validator rule 10 now rejects it (`nestsBoldInItalic` in `core/markdown.ts`, one shared check for guidebooks and sheet intros). 1 new test.
 - 2026-12-13 – Brand color – `brandColor` is now the icon art's blue `#1A6FD8` (was teal `#0F7B6C`): the adaptive icon already draws its blue background image, so teal only showed on the splash behind the white bubble. Splash and adaptive icon now match the icon and the feature graphic.
 - 2026-12-13 – Store listing – `store/listing.md` rewritten for "Freelingo: Almanca Öğren" / "Freelingo: Learn German": German-specific points (ä ö ü ß keys, der/die/das, word order, cases, separable verbs, reference sheets), today's content (20 units, 100 lessons, about 480 words and phrases), the TTS voice note and this app's privacy URL; screenshot captions updated (5-type replaces 5-listen). `check-listing.ts`: all within limits. Phone screenshots are still to do.
+- 2026-12-13 – Privacy policy – `docs/privacy/index.html` (Turkish, then English) for GitHub Pages at `privacyPolicyUrl`, with `docs/.nojekyll` so the Markdown docs are not built: no data collected or sent; progress, settings, starting level and answer reports only in the on-device database (Android backup may include it); local reminders; the phone's TTS engine; no microphone; reset or uninstall deletes the data; 13+. `docs/RELEASE.md` says how to turn Pages on. New `tests/privacyPage.test.ts` (3): the page is where the URL points and states each Data safety fact.
