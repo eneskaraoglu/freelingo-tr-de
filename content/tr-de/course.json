@@ -17,6 +17,15 @@
         "u04.json",
         "u05.json"
       ]
+    },
+    {
+      "id": "tr-de.s2",
+      "order": 2,
+      "cefr": "A1",
+      "title": "Gündelik hayat",
+      "unitFiles": [
+        "u06.json"
+      ]
     }
   ]
 }

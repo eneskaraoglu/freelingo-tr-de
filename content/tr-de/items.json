@@ -1852,6 +1852,477 @@
       ],
       "pos": "adjective",
       "cefr": "preA1"
+    },
+    {
+      "id": "item.brot",
+      "text": "das Brot",
+      "translations": [
+        "ekmek"
+      ],
+      "forms": [
+        "Brot",
+        "Brote"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Brote"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.kaese",
+      "text": "der Käse",
+      "translations": [
+        "peynir"
+      ],
+      "forms": [
+        "Käse"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Käse"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.ei",
+      "text": "das Ei",
+      "translations": [
+        "yumurta"
+      ],
+      "forms": [
+        "Ei",
+        "Eier"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Eier"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.apfel",
+      "text": "der Apfel",
+      "translations": [
+        "elma"
+      ],
+      "forms": [
+        "Apfel",
+        "Äpfel"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Äpfel"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.essen",
+      "text": "essen",
+      "translations": [
+        "yemek",
+        "yemek yemek"
+      ],
+      "forms": [
+        "esse",
+        "isst",
+        "esst",
+        "gegessen"
+      ],
+      "lex": {
+        "present": {
+          "ich": "esse",
+          "du": "isst",
+          "er": "isst",
+          "wir": "essen",
+          "ihr": "esst",
+          "sie": "essen"
+        },
+        "aux": "haben",
+        "partizip2": "gegessen",
+        "stemChange": "e>i"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "du ve er/sie'de e → i: du isst, er isst."
+    },
+    {
+      "id": "item.fruehstueck",
+      "text": "das Frühstück",
+      "translations": [
+        "kahvaltı"
+      ],
+      "forms": [
+        "Frühstück"
+      ],
+      "lex": {
+        "gender": "n",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.gern",
+      "text": "gern",
+      "translations": [
+        "severek",
+        "seve seve"
+      ],
+      "forms": [
+        "gerne"
+      ],
+      "pos": "adverb",
+      "cefr": "A1",
+      "note": "Fiil + gern = sevmek: Ich esse gern Käse. = Peynir yemeyi severim."
+    },
+    {
+      "id": "item.kaffee",
+      "text": "der Kaffee",
+      "translations": [
+        "kahve"
+      ],
+      "forms": [
+        "Kaffee",
+        "Kaffees"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Kaffees"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.tee",
+      "text": "der Tee",
+      "translations": [
+        "çay"
+      ],
+      "forms": [
+        "Tee",
+        "Tees"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Tees"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.wasser",
+      "text": "das Wasser",
+      "translations": [
+        "su"
+      ],
+      "forms": [
+        "Wasser"
+      ],
+      "lex": {
+        "gender": "n",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.milch",
+      "text": "die Milch",
+      "translations": [
+        "süt"
+      ],
+      "forms": [
+        "Milch"
+      ],
+      "lex": {
+        "gender": "f",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.saft",
+      "text": "der Saft",
+      "translations": [
+        "meyve suyu"
+      ],
+      "forms": [
+        "Saft",
+        "Säfte"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Säfte"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.trinken",
+      "text": "trinken",
+      "translations": [
+        "içmek"
+      ],
+      "forms": [
+        "trinke",
+        "trinkst",
+        "trinkt",
+        "getrunken"
+      ],
+      "lex": {
+        "present": {
+          "ich": "trinke",
+          "du": "trinkst",
+          "er": "trinkt",
+          "wir": "trinken",
+          "ihr": "trinkt",
+          "sie": "trinken"
+        },
+        "aux": "haben",
+        "partizip2": "getrunken"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.kein",
+      "text": "kein",
+      "translations": [
+        "hiç",
+        "yok",
+        "değil"
+      ],
+      "forms": [
+        "keine",
+        "keinen"
+      ],
+      "pos": "article",
+      "cefr": "A1",
+      "note": "İsmi olumsuz yapar: Ich habe keinen Hund. = Köpeğim yok. Fiil ve sıfat için nicht."
+    },
+    {
+      "id": "item.moechten",
+      "text": "möchten",
+      "translations": [
+        "istemek (kibarca)"
+      ],
+      "forms": [
+        "möchte",
+        "möchtest",
+        "möchtet"
+      ],
+      "lex": {
+        "present": {
+          "ich": "möchte",
+          "du": "möchtest",
+          "er": "möchte",
+          "wir": "möchten",
+          "ihr": "möchtet",
+          "sie": "möchten"
+        },
+        "aux": "haben"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "Kibar istek: Ich möchte einen Tee. = Bir çay istiyorum / alabilir miyim?"
+    },
+    {
+      "id": "item.bitte_schoen",
+      "text": "bitte schön",
+      "translations": [
+        "buyurun",
+        "rica ederim"
+      ],
+      "pos": "phrase",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.cafe",
+      "text": "das Café",
+      "translations": [
+        "kafe"
+      ],
+      "forms": [
+        "Café",
+        "Cafés",
+        "Cafe"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Cafés"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.noch",
+      "text": "noch",
+      "translations": [
+        "daha",
+        "hâlâ",
+        "henüz"
+      ],
+      "pos": "adverb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.lecker",
+      "text": "lecker",
+      "translations": [
+        "lezzetli",
+        "nefis"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.suppe",
+      "text": "die Suppe",
+      "translations": [
+        "çorba"
+      ],
+      "forms": [
+        "Suppe",
+        "Suppen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Suppen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.salat",
+      "text": "der Salat",
+      "translations": [
+        "salata"
+      ],
+      "forms": [
+        "Salat",
+        "Salate"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Salate"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.kuchen",
+      "text": "der Kuchen",
+      "translations": [
+        "kek",
+        "pasta"
+      ],
+      "forms": [
+        "Kuchen"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Kuchen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.hunger",
+      "text": "der Hunger",
+      "translations": [
+        "açlık"
+      ],
+      "forms": [
+        "Hunger"
+      ],
+      "lex": {
+        "gender": "m",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1",
+      "note": "Hunger haben = acıkmak: Ich habe Hunger. = Acıktım."
+    },
+    {
+      "id": "item.durst",
+      "text": "der Durst",
+      "translations": [
+        "susuzluk"
+      ],
+      "forms": [
+        "Durst"
+      ],
+      "lex": {
+        "gender": "m",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1",
+      "note": "Durst haben = susamak: Ich habe Durst. = Susadım."
+    },
+    {
+      "id": "item.zahlen",
+      "text": "zahlen",
+      "translations": [
+        "ödemek"
+      ],
+      "forms": [
+        "zahle",
+        "zahlst",
+        "zahlt",
+        "gezahlt"
+      ],
+      "lex": {
+        "present": {
+          "ich": "zahle",
+          "du": "zahlst",
+          "er": "zahlt",
+          "wir": "zahlen",
+          "ihr": "zahlt",
+          "sie": "zahlen"
+        },
+        "aux": "haben",
+        "partizip2": "gezahlt"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "Restoranda hesap için: Ich möchte zahlen. / Zahlen, bitte!"
+    },
+    {
+      "id": "item.zusammen_getrennt",
+      "text": "getrennt",
+      "translations": [
+        "ayrı ayrı"
+      ],
+      "pos": "adverb",
+      "cefr": "A1",
+      "note": "Garson sorar: Zusammen oder getrennt? = Birlikte mi, ayrı mı?"
+    },
+    {
+      "id": "item.zum_fruehstueck",
+      "text": "zum Frühstück",
+      "translations": [
+        "kahvaltıda"
+      ],
+      "pos": "phrase",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.oder",
+      "text": "oder",
+      "translations": [
+        "veya",
+        "ya da",
+        "yoksa"
+      ],
+      "pos": "conjunction",
+      "cefr": "preA1"
     }
   ]
 }

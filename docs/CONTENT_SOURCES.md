@@ -40,3 +40,4 @@ file:
 | `content/tr-de/units/u03.json` | Draft – 5 lessons + review (34 words): numbers 0–20, age with sein, haben, simple sums; pending native-speaker review (Phase 6) |
 | `content/tr-de/units/u04.json` | Draft – 5 lessons + review (30 words): der/die/das, mein/dein/unser, family, pets, haben einen/eine/ein; pending native-speaker review (Phase 6) |
 | `content/tr-de/units/u05.json` | Draft – 5 lessons + unit review + section 1 review (32 words): objects, ein/eine vs der/die/das, plurals, colours; pending native-speaker review (Phase 6) |
+| `content/tr-de/units/u06.json` | Draft – 4 lessons + review (31 words): food and drink, Akkusativ einen/den, kein, möchten, gern, ordering and paying; pending native-speaker review (Phase 6) |

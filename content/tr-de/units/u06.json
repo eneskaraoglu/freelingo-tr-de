@@ -1,0 +1,1671 @@
+{
+  "id": "tr-de.u06",
+  "sectionId": "tr-de.s2",
+  "order": 1,
+  "title": "Essen und Trinken",
+  "canDo": "Ne yiyip içtiğimi söyleyip kafede sipariş verebilirim.",
+  "guidebook": "## Ne yiyip içiyorsun?\n\n- **Ich esse Brot.** = Ekmek yiyorum. **Ich trinke Tee.** = Çay içiyorum.\n- **essen** fiilinde du ve er/sie için e → i olur: du **isst**, er **isst**.\n\n## Akkusativ: einen, den\n\nTürkçede nesneye ek getiririz: \"elma**yı** yiyorum\". Almancada bu iş artikelle yapılır, ve **yalnızca der kelimelerinde** artikel değişir:\n\n- **der** kelimeleri: der → **den**, ein → **einen**: *der Apfel* → *Ich esse **einen** Apfel.*\n- **die**, **das** ve çoğul aynı kalır: *Ich esse **eine** Suppe. Ich esse **ein** Ei. Ich esse **die** Äpfel.*\n- *Ich trinke **den** Kaffee.* = Kahveyi içiyorum.\n\nÜnite 4'teki \"Ich habe **einen** Bruder\" de aynı kuraldı.\n\n## kein: yok, hiç\n\nİsmi olumsuz yapmak için **nicht** değil **kein** kullanılır. kein, ein gibi değişir:\n\n- *Ich habe **keinen** Hunger.* = Aç değilim.\n- *Ich trinke **keine** Milch.* = Süt içmem.\n- *Das ist **kein** Wasser.* = Bu su değil.\n\n## möchten: kibarca istemek\n\n- **Ich möchte einen Kaffee, bitte.** = Bir kahve alabilir miyim?\n- ich möchte, du möchtest, er/sie möchte, wir möchten\n- Garson: **Was möchten Sie?** = Ne alırsınız?\n\n## gern: severek\n\nFiilden sonra **gern** gelince \"severek\" anlamı olur:\n\n- *Ich esse **gern** Salat.* = Salata yemeyi severim.\n- *Ich trinke **nicht gern** Kaffee.* = Kahve içmeyi sevmem.\n\n## Acıktım, susadım\n\nAlmancada **haben** ile söylenir: **Ich habe Hunger.** = Acıktım. **Ich habe Durst.** = Susadım.\n\n## Okunuş\n\n- **ä** \"e\" gibi okunur: K**ä**se = \"keezı\"; **Ä**pfel\n- **pf** iki harf birden okunur: A**pf**el = \"apfıl\"\n- **ü** \"ü\": Fr**ü**hst**ü**ck",
+  "lessons": [
+    {
+      "id": "tr-de.u06.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": [
+        "item.brot",
+        "item.kaese",
+        "item.ei",
+        "item.apfel",
+        "item.essen",
+        "item.fruehstueck",
+        "item.zum_fruehstueck",
+        "item.gern"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u06.l01.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.brot"
+          ],
+          "targetItemIds": [
+            "item.brot"
+          ],
+          "direction": "toSource",
+          "prompt": "das Brot",
+          "choices": [
+            "ekmek",
+            "peynir",
+            "yumurta"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u06.l01.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.apfel"
+          ],
+          "targetItemIds": [
+            "item.apfel"
+          ],
+          "direction": "toSource",
+          "prompt": "der Apfel",
+          "choices": [
+            "elma",
+            "ekmek",
+            "yumurta"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u06.l01.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.kaese"
+          ],
+          "targetItemIds": [
+            "item.kaese"
+          ],
+          "direction": "toTarget",
+          "prompt": "peynir",
+          "choices": [
+            "der Käse",
+            "das Ei",
+            "das Brot"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u06.l01.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.brot",
+            "item.kaese",
+            "item.ei",
+            "item.apfel",
+            "item.fruehstueck"
+          ],
+          "targetItemIds": [
+            "item.brot",
+            "item.kaese",
+            "item.ei",
+            "item.apfel",
+            "item.fruehstueck"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.brot",
+              "target": "das Brot",
+              "source": "ekmek"
+            },
+            {
+              "itemId": "item.kaese",
+              "target": "der Käse",
+              "source": "peynir"
+            },
+            {
+              "itemId": "item.ei",
+              "target": "das Ei",
+              "source": "yumurta"
+            },
+            {
+              "itemId": "item.apfel",
+              "target": "der Apfel",
+              "source": "elma"
+            },
+            {
+              "itemId": "item.fruehstueck",
+              "target": "das Frühstück",
+              "source": "kahvaltı"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u06.l01.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.apfel",
+            "item.essen"
+          ],
+          "targetItemIds": [
+            "item.essen"
+          ],
+          "sentence": "Ich ___ einen Apfel.",
+          "translation": "Bir elma yiyorum.",
+          "choices": [
+            "esse",
+            "isst",
+            "essen"
+          ],
+          "answers": [
+            "esse"
+          ]
+        },
+        {
+          "id": "tr-de.u06.l01.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.und",
+            "item.er",
+            "item.brot",
+            "item.kaese",
+            "item.essen"
+          ],
+          "targetItemIds": [
+            "item.essen"
+          ],
+          "sentence": "Er ___ Brot und Käse.",
+          "translation": "O, ekmek ve peynir yiyor.",
+          "choices": [
+            "isst",
+            "esst",
+            "esse"
+          ],
+          "answers": [
+            "isst"
+          ],
+          "note": "essen: du isst, er isst (e → i)."
+        },
+        {
+          "id": "tr-de.u06.l01.e07",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.apfel",
+            "item.essen"
+          ],
+          "targetItemIds": [
+            "item.apfel"
+          ],
+          "sentence": "Ich esse ___ Apfel.",
+          "translation": "Bir elma yiyorum.",
+          "choices": [
+            "einen",
+            "ein",
+            "eine"
+          ],
+          "answers": [
+            "einen"
+          ],
+          "note": "der Apfel nesne olunca einen Apfel olur."
+        },
+        {
+          "id": "tr-de.u06.l01.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.ei",
+            "item.essen",
+            "item.fruehstueck",
+            "item.zum_fruehstueck"
+          ],
+          "targetItemIds": [
+            "item.fruehstueck"
+          ],
+          "direction": "toTarget",
+          "prompt": "Kahvaltıda yumurta yerim.",
+          "answer": "Zum Frühstück esse ich ein Ei.",
+          "distractors": [
+            "einen",
+            "isst"
+          ],
+          "note": "Zum Frühstück = kahvaltıda. Zaman başa gelince fiil ikinci sırada kalır: … esse ich."
+        },
+        {
+          "id": "tr-de.u06.l01.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.kaese",
+            "item.essen",
+            "item.gern"
+          ],
+          "targetItemIds": [
+            "item.gern"
+          ],
+          "direction": "toTarget",
+          "prompt": "Peynir yemeyi severim.",
+          "answer": "Ich esse gern Käse.",
+          "distractors": [
+            "isst",
+            "einen"
+          ]
+        },
+        {
+          "id": "tr-de.u06.l01.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.du",
+            "item.brot",
+            "item.essen",
+            "item.gern",
+            "item.ei"
+          ],
+          "targetItemIds": [
+            "item.gern"
+          ],
+          "answer": "Isst du gern Brot?",
+          "distractors": [
+            "esst",
+            "Ei"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u06.l01.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.ei",
+            "item.essen"
+          ],
+          "targetItemIds": [
+            "item.ei"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bir yumurta yiyorum.",
+          "answers": [
+            "Ich esse ein Ei."
+          ]
+        },
+        {
+          "id": "tr-de.u06.l01.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.wir",
+            "item.apfel",
+            "item.essen",
+            "item.gern"
+          ],
+          "targetItemIds": [
+            "item.apfel"
+          ],
+          "direction": "toSource",
+          "prompt": "Wir essen gern Äpfel.",
+          "answers": [
+            "Elma yemeyi severiz.",
+            "Biz elma yemeyi severiz.",
+            "Elma yemeyi seviyoruz."
+          ]
+        },
+        {
+          "id": "tr-de.u06.l01.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.und",
+            "item.brot",
+            "item.kaese",
+            "item.essen",
+            "item.fruehstueck",
+            "item.zum_fruehstueck"
+          ],
+          "targetItemIds": [
+            "item.kaese"
+          ],
+          "text": "Zum Frühstück esse ich Brot und Käse.",
+          "translation": "Kahvaltıda ekmek ve peynir yerim."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u06.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": [
+        "item.kaffee",
+        "item.tee",
+        "item.wasser",
+        "item.milch",
+        "item.saft",
+        "item.trinken",
+        "item.oder"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u06.l02.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.tee"
+          ],
+          "targetItemIds": [
+            "item.tee"
+          ],
+          "direction": "toSource",
+          "prompt": "der Tee",
+          "choices": [
+            "çay",
+            "kahve",
+            "süt"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u06.l02.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.milch"
+          ],
+          "targetItemIds": [
+            "item.milch"
+          ],
+          "direction": "toSource",
+          "prompt": "die Milch",
+          "choices": [
+            "süt",
+            "su",
+            "meyve suyu"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u06.l02.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.wasser"
+          ],
+          "targetItemIds": [
+            "item.wasser"
+          ],
+          "direction": "toTarget",
+          "prompt": "su",
+          "choices": [
+            "das Wasser",
+            "der Saft",
+            "die Milch"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u06.l02.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.kaffee",
+            "item.tee",
+            "item.wasser",
+            "item.milch",
+            "item.saft"
+          ],
+          "targetItemIds": [
+            "item.kaffee",
+            "item.tee",
+            "item.wasser",
+            "item.milch",
+            "item.saft"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.kaffee",
+              "target": "der Kaffee",
+              "source": "kahve"
+            },
+            {
+              "itemId": "item.tee",
+              "target": "der Tee",
+              "source": "çay"
+            },
+            {
+              "itemId": "item.wasser",
+              "target": "das Wasser",
+              "source": "su"
+            },
+            {
+              "itemId": "item.milch",
+              "target": "die Milch",
+              "source": "süt"
+            },
+            {
+              "itemId": "item.saft",
+              "target": "der Saft",
+              "source": "meyve suyu"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u06.l02.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.gern",
+            "item.tee",
+            "item.trinken"
+          ],
+          "targetItemIds": [
+            "item.tee"
+          ],
+          "sentence": "Trinkst du ___ Tee?",
+          "translation": "Çay içmeyi sever misin?",
+          "choices": [
+            "gern",
+            "gut",
+            "sehr"
+          ],
+          "answers": [
+            "gern"
+          ]
+        },
+        {
+          "id": "tr-de.u06.l02.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.kaffee",
+            "item.trinken"
+          ],
+          "targetItemIds": [
+            "item.kaffee"
+          ],
+          "sentence": "Ich trinke ___ Kaffee.",
+          "translation": "Kahveyi içiyorum.",
+          "choices": [
+            "den",
+            "der",
+            "dem"
+          ],
+          "answers": [
+            "den"
+          ],
+          "note": "der Kaffee nesne olunca den Kaffee olur."
+        },
+        {
+          "id": "tr-de.u06.l02.e07",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wir",
+            "item.wasser",
+            "item.trinken"
+          ],
+          "targetItemIds": [
+            "item.trinken"
+          ],
+          "sentence": "Wir ___ Wasser.",
+          "translation": "Su içiyoruz.",
+          "choices": [
+            "trinken",
+            "trinkt",
+            "trinkst"
+          ],
+          "answers": [
+            "trinken"
+          ]
+        },
+        {
+          "id": "tr-de.u06.l02.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.kind",
+            "item.milch",
+            "item.trinken",
+            "item.wasser"
+          ],
+          "targetItemIds": [
+            "item.milch"
+          ],
+          "direction": "toTarget",
+          "prompt": "Çocuk süt içiyor.",
+          "answer": "Das Kind trinkt Milch.",
+          "distractors": [
+            "trinkst",
+            "Wasser"
+          ]
+        },
+        {
+          "id": "tr-de.u06.l02.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.und",
+            "item.wasser",
+            "item.saft",
+            "item.trinken",
+            "item.milch"
+          ],
+          "targetItemIds": [
+            "item.saft"
+          ],
+          "direction": "toTarget",
+          "prompt": "Meyve suyu ve su içiyorum.",
+          "answer": "Ich trinke Saft und Wasser.",
+          "distractors": [
+            "Milch",
+            "trinkt"
+          ]
+        },
+        {
+          "id": "tr-de.u06.l02.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.vater",
+            "item.mein",
+            "item.gern",
+            "item.kaffee",
+            "item.trinken",
+            "item.tee"
+          ],
+          "targetItemIds": [
+            "item.kaffee"
+          ],
+          "answer": "Mein Vater trinkt gern Kaffee.",
+          "distractors": [
+            "trinkst",
+            "Tee"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u06.l02.e11",
+          "type": "wordBank",
+          "itemIds": [
+            "item.kaffee",
+            "item.tee",
+            "item.oder",
+            "item.und",
+            "item.milch"
+          ],
+          "targetItemIds": [
+            "item.oder"
+          ],
+          "direction": "toTarget",
+          "prompt": "Kahve mi, çay mı?",
+          "answer": "Kaffee oder Tee?",
+          "distractors": [
+            "und",
+            "Milch"
+          ]
+        },
+        {
+          "id": "tr-de.u06.l02.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.tee",
+            "item.trinken"
+          ],
+          "targetItemIds": [
+            "item.trinken"
+          ],
+          "direction": "toTarget",
+          "prompt": "Çay içiyorum.",
+          "answers": [
+            "Ich trinke Tee."
+          ]
+        },
+        {
+          "id": "tr-de.u06.l02.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sie",
+            "item.sie_formal",
+            "item.gern",
+            "item.saft",
+            "item.trinken"
+          ],
+          "targetItemIds": [
+            "item.saft"
+          ],
+          "direction": "toSource",
+          "prompt": "Sie trinkt gern Saft.",
+          "answers": [
+            "Meyve suyu içmeyi seviyor.",
+            "O, meyve suyu içmeyi seviyor.",
+            "Meyve suyu içmeyi sever.",
+            "O, meyve suyu içmeyi sever."
+          ]
+        },
+        {
+          "id": "tr-de.u06.l02.e14",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.fruehstueck",
+            "item.zum_fruehstueck",
+            "item.tee",
+            "item.trinken"
+          ],
+          "targetItemIds": [
+            "item.trinken"
+          ],
+          "text": "Zum Frühstück trinke ich Tee.",
+          "translation": "Kahvaltıda çay içerim."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u06.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": [
+        "item.kein",
+        "item.hunger",
+        "item.durst",
+        "item.suppe",
+        "item.salat",
+        "item.kuchen"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u06.l03.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.hunger"
+          ],
+          "targetItemIds": [
+            "item.hunger"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich habe Hunger.",
+          "choices": [
+            "Acıktım.",
+            "Susadım.",
+            "Yoruldum."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u06.l03.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.suppe"
+          ],
+          "targetItemIds": [
+            "item.suppe"
+          ],
+          "direction": "toSource",
+          "prompt": "die Suppe",
+          "choices": [
+            "çorba",
+            "salata",
+            "pasta"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u06.l03.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.durst"
+          ],
+          "targetItemIds": [
+            "item.durst"
+          ],
+          "direction": "toTarget",
+          "prompt": "Susadım.",
+          "choices": [
+            "Ich habe Durst.",
+            "Ich habe Hunger.",
+            "Ich bin Durst."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u06.l03.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.suppe",
+            "item.salat",
+            "item.kuchen",
+            "item.hunger",
+            "item.durst"
+          ],
+          "targetItemIds": [
+            "item.suppe",
+            "item.salat",
+            "item.kuchen",
+            "item.hunger",
+            "item.durst"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.suppe",
+              "target": "die Suppe",
+              "source": "çorba"
+            },
+            {
+              "itemId": "item.salat",
+              "target": "der Salat",
+              "source": "salata"
+            },
+            {
+              "itemId": "item.kuchen",
+              "target": "der Kuchen",
+              "source": "kek"
+            },
+            {
+              "itemId": "item.hunger",
+              "target": "der Hunger",
+              "source": "açlık"
+            },
+            {
+              "itemId": "item.durst",
+              "target": "der Durst",
+              "source": "susuzluk"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u06.l03.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.kein",
+            "item.hunger"
+          ],
+          "targetItemIds": [
+            "item.kein"
+          ],
+          "sentence": "Ich habe ___ Hunger.",
+          "translation": "Aç değilim.",
+          "choices": [
+            "keinen",
+            "nicht",
+            "kein"
+          ],
+          "answers": [
+            "keinen"
+          ],
+          "note": "İsim olumsuz olunca kein: keinen Hunger (der → keinen)."
+        },
+        {
+          "id": "tr-de.u06.l03.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.essen",
+            "item.kein",
+            "item.suppe"
+          ],
+          "targetItemIds": [
+            "item.kein"
+          ],
+          "sentence": "Ich esse ___ Suppe.",
+          "translation": "Çorba yemiyorum.",
+          "choices": [
+            "keine",
+            "keinen",
+            "nicht"
+          ],
+          "answers": [
+            "keine"
+          ]
+        },
+        {
+          "id": "tr-de.u06.l03.e07",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.das_ist",
+            "item.brot",
+            "item.kein",
+            "item.kuchen"
+          ],
+          "targetItemIds": [
+            "item.kuchen"
+          ],
+          "sentence": "Das ist ___ Kuchen, das ist Brot.",
+          "translation": "Bu kek değil, bu ekmek.",
+          "choices": [
+            "kein",
+            "keinen",
+            "nicht"
+          ],
+          "answers": [
+            "kein"
+          ]
+        },
+        {
+          "id": "tr-de.u06.l03.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.nicht",
+            "item.essen",
+            "item.gern",
+            "item.salat",
+            "item.kein"
+          ],
+          "targetItemIds": [
+            "item.salat"
+          ],
+          "direction": "toTarget",
+          "prompt": "Salata yemeyi sevmem.",
+          "answer": "Ich esse nicht gern Salat.",
+          "distractors": [
+            "kein",
+            "keinen"
+          ],
+          "note": "gern ile olumsuz: nicht gern."
+        },
+        {
+          "id": "tr-de.u06.l03.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.aber",
+            "item.haben",
+            "item.kein",
+            "item.hunger",
+            "item.durst",
+            "item.nicht"
+          ],
+          "targetItemIds": [
+            "item.durst"
+          ],
+          "direction": "toTarget",
+          "prompt": "Susadım ama acıkmadım.",
+          "answer": "Ich habe Durst, aber keinen Hunger.",
+          "distractors": [
+            "nicht",
+            "kein"
+          ]
+        },
+        {
+          "id": "tr-de.u06.l03.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.du",
+            "item.haben",
+            "item.hunger",
+            "item.durst"
+          ],
+          "targetItemIds": [
+            "item.hunger"
+          ],
+          "answer": "Hast du Hunger?",
+          "distractors": [
+            "Durst",
+            "hat"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u06.l03.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.milch",
+            "item.trinken",
+            "item.kein"
+          ],
+          "targetItemIds": [
+            "item.kein"
+          ],
+          "direction": "toTarget",
+          "prompt": "Süt içmem.",
+          "answers": [
+            "Ich trinke keine Milch."
+          ]
+        },
+        {
+          "id": "tr-de.u06.l03.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.wir",
+            "item.haben",
+            "item.kein",
+            "item.kuchen"
+          ],
+          "targetItemIds": [
+            "item.kuchen"
+          ],
+          "direction": "toSource",
+          "prompt": "Wir haben keinen Kuchen.",
+          "answers": [
+            "Kekimiz yok.",
+            "Bizim kekimiz yok.",
+            "Pastamız yok."
+          ]
+        },
+        {
+          "id": "tr-de.u06.l03.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.essen",
+            "item.hunger",
+            "item.suppe"
+          ],
+          "targetItemIds": [
+            "item.suppe"
+          ],
+          "text": "Ich habe Hunger. Ich esse eine Suppe.",
+          "translation": "Acıktım. Bir çorba yiyorum."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u06.l04",
+      "order": 4,
+      "kind": "learn",
+      "newItemIds": [
+        "item.moechten",
+        "item.bitte_schoen",
+        "item.cafe",
+        "item.noch",
+        "item.lecker",
+        "item.zahlen",
+        "item.zusammen_getrennt"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u06.l04.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.kaffee",
+            "item.moechten"
+          ],
+          "targetItemIds": [
+            "item.moechten"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich möchte einen Kaffee.",
+          "choices": [
+            "Bir kahve istiyorum.",
+            "Kahve içmeyi severim.",
+            "Kahvem yok."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u06.l04.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.lecker"
+          ],
+          "targetItemIds": [
+            "item.lecker"
+          ],
+          "direction": "toSource",
+          "prompt": "lecker",
+          "choices": [
+            "lezzetli",
+            "büyük",
+            "yeni"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u06.l04.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.zahlen"
+          ],
+          "targetItemIds": [
+            "item.zahlen"
+          ],
+          "direction": "toTarget",
+          "prompt": "ödemek",
+          "choices": [
+            "zahlen",
+            "essen",
+            "trinken"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u06.l04.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.cafe",
+            "item.lecker",
+            "item.noch",
+            "item.zahlen",
+            "item.zusammen_getrennt"
+          ],
+          "targetItemIds": [
+            "item.cafe",
+            "item.lecker",
+            "item.noch",
+            "item.zahlen",
+            "item.zusammen_getrennt"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.cafe",
+              "target": "das Café",
+              "source": "kafe"
+            },
+            {
+              "itemId": "item.lecker",
+              "target": "lecker",
+              "source": "lezzetli"
+            },
+            {
+              "itemId": "item.noch",
+              "target": "noch",
+              "source": "daha"
+            },
+            {
+              "itemId": "item.zahlen",
+              "target": "zahlen",
+              "source": "ödemek"
+            },
+            {
+              "itemId": "item.zusammen_getrennt",
+              "target": "getrennt",
+              "source": "ayrı ayrı"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u06.l04.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sie_formal",
+            "item.was",
+            "item.moechten"
+          ],
+          "targetItemIds": [
+            "item.moechten"
+          ],
+          "sentence": "Was ___ Sie?",
+          "translation": "Ne alırsınız?",
+          "choices": [
+            "möchten",
+            "möchtest",
+            "möchte"
+          ],
+          "answers": [
+            "möchten"
+          ]
+        },
+        {
+          "id": "tr-de.u06.l04.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.bitte",
+            "item.ich",
+            "item.tee",
+            "item.moechten"
+          ],
+          "targetItemIds": [
+            "item.moechten"
+          ],
+          "sentence": "Ich ___ einen Tee, bitte.",
+          "translation": "Bir çay lütfen.",
+          "choices": [
+            "möchte",
+            "möchtest",
+            "möchten"
+          ],
+          "answers": [
+            "möchte"
+          ]
+        },
+        {
+          "id": "tr-de.u06.l04.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.guten_tag",
+            "item.sie_formal",
+            "item.was",
+            "item.moechten",
+            "item.bitte",
+            "item.und",
+            "item.kaffee",
+            "item.kuchen",
+            "item.schoen",
+            "item.bitte_schoen",
+            "item.danke"
+          ],
+          "targetItemIds": [
+            "item.bitte_schoen"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Guten Tag! Was möchten Sie?",
+              "translation": "İyi günler! Ne alırsınız?"
+            },
+            {
+              "speaker": "b",
+              "text": "Einen Kaffee und einen Kuchen, bitte.",
+              "translation": "Bir kahve ve bir kek lütfen."
+            },
+            {
+              "speaker": "a",
+              "text": "Bitte schön.",
+              "translation": "Buyurun."
+            }
+          ],
+          "choices": [
+            "Danke!",
+            "Ich habe Durst.",
+            "Getrennt."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u06.l04.e08",
+          "type": "dialogue",
+          "itemIds": [
+            "item.sie_formal",
+            "item.moechten",
+            "item.zahlen",
+            "item.ja",
+            "item.bitte",
+            "item.zusammen",
+            "item.oder",
+            "item.zusammen_getrennt"
+          ],
+          "targetItemIds": [
+            "item.zusammen_getrennt"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Möchten Sie zahlen?",
+              "translation": "Ödemek ister misiniz?"
+            },
+            {
+              "speaker": "b",
+              "text": "Ja, bitte.",
+              "translation": "Evet, lütfen."
+            },
+            {
+              "speaker": "a",
+              "text": "Zusammen oder getrennt?",
+              "translation": "Birlikte mi, ayrı mı?"
+            }
+          ],
+          "choices": [
+            "Getrennt, bitte.",
+            "Noch einen Tee.",
+            "Bitte schön."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u06.l04.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.bitte",
+            "item.tee",
+            "item.noch",
+            "item.gern"
+          ],
+          "targetItemIds": [
+            "item.noch"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bir çay daha lütfen.",
+          "answer": "Noch einen Tee, bitte.",
+          "distractors": [
+            "ein",
+            "gern"
+          ]
+        },
+        {
+          "id": "tr-de.u06.l04.e10",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.sehr",
+            "item.kuchen",
+            "item.lecker",
+            "item.gern"
+          ],
+          "targetItemIds": [
+            "item.lecker"
+          ],
+          "direction": "toTarget",
+          "prompt": "Kek çok lezzetli!",
+          "answer": "Der Kuchen ist sehr lecker!",
+          "distractors": [
+            "Den",
+            "gern"
+          ]
+        },
+        {
+          "id": "tr-de.u06.l04.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.bitte",
+            "item.ich",
+            "item.moechten",
+            "item.zahlen",
+            "item.trinken"
+          ],
+          "targetItemIds": [
+            "item.zahlen"
+          ],
+          "answer": "Ich möchte zahlen, bitte.",
+          "distractors": [
+            "möchtest",
+            "trinken"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u06.l04.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.bitte",
+            "item.ich",
+            "item.wasser",
+            "item.moechten"
+          ],
+          "targetItemIds": [
+            "item.moechten"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bir su istiyorum, lütfen.",
+          "answers": [
+            "Ich möchte ein Wasser, bitte.",
+            "Ich möchte Wasser, bitte."
+          ]
+        },
+        {
+          "id": "tr-de.u06.l04.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.sehr",
+            "item.nett",
+            "item.cafe"
+          ],
+          "targetItemIds": [
+            "item.cafe"
+          ],
+          "direction": "toSource",
+          "prompt": "Das Café ist sehr nett.",
+          "answers": [
+            "Kafe çok hoş.",
+            "Kafe çok güzel.",
+            "Kafe çok sevimli."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u06.l05",
+      "order": 5,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        {
+          "id": "tr-de.u06.l05.e01",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.brot",
+            "item.apfel",
+            "item.milch",
+            "item.saft",
+            "item.kuchen"
+          ],
+          "targetItemIds": [
+            "item.brot",
+            "item.apfel",
+            "item.milch",
+            "item.saft",
+            "item.kuchen"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.brot",
+              "target": "das Brot",
+              "source": "ekmek"
+            },
+            {
+              "itemId": "item.apfel",
+              "target": "der Apfel",
+              "source": "elma"
+            },
+            {
+              "itemId": "item.milch",
+              "target": "die Milch",
+              "source": "süt"
+            },
+            {
+              "itemId": "item.saft",
+              "target": "der Saft",
+              "source": "meyve suyu"
+            },
+            {
+              "itemId": "item.kuchen",
+              "target": "der Kuchen",
+              "source": "kek"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u06.l05.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.hunger"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Acıktım.",
+          "choices": [
+            "Ich habe Hunger.",
+            "Ich bin Hunger.",
+            "Ich habe Durst."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u06.l05.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.kaffee",
+            "item.trinken",
+            "item.kein"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich trinke keinen Kaffee.",
+          "choices": [
+            "Kahve içmem.",
+            "Kahve içmeyi severim.",
+            "Bir kahve istiyorum."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u06.l05.e04",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.salat",
+            "item.moechten"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "sentence": "Ich möchte ___ Salat.",
+          "translation": "Bir salata istiyorum.",
+          "choices": [
+            "einen",
+            "ein",
+            "eine"
+          ],
+          "answers": [
+            "einen"
+          ],
+          "note": "der Salat → einen Salat."
+        },
+        {
+          "id": "tr-de.u06.l05.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.essen",
+            "item.gern",
+            "item.kuchen"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "sentence": "Du ___ gern Kuchen.",
+          "translation": "Kek yemeyi seviyorsun.",
+          "choices": [
+            "isst",
+            "esst",
+            "esse"
+          ],
+          "answers": [
+            "isst"
+          ]
+        },
+        {
+          "id": "tr-de.u06.l05.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wir",
+            "item.haben",
+            "item.brot",
+            "item.kein"
+          ],
+          "targetItemIds": [
+            "item.wir"
+          ],
+          "sentence": "Wir haben ___ Brot.",
+          "translation": "Ekmeğimiz yok.",
+          "choices": [
+            "kein",
+            "keinen",
+            "nicht"
+          ],
+          "answers": [
+            "kein"
+          ],
+          "note": "das Brot → kein Brot."
+        },
+        {
+          "id": "tr-de.u06.l05.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.du",
+            "item.haben",
+            "item.durst",
+            "item.ja",
+            "item.sehr",
+            "item.wasser",
+            "item.moechten"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Hast du Durst?",
+              "translation": "Susadın mı?"
+            },
+            {
+              "speaker": "b",
+              "text": "Ja, sehr!",
+              "translation": "Evet, çok!"
+            }
+          ],
+          "choices": [
+            "Möchtest du ein Wasser?",
+            "Ich habe keinen Hunger.",
+            "Zahlen, bitte!"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u06.l05.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.du",
+            "item.was",
+            "item.essen",
+            "item.fruehstueck",
+            "item.zum_fruehstueck",
+            "item.trinken"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "direction": "toTarget",
+          "prompt": "Kahvaltıda ne yersin?",
+          "answer": "Was isst du zum Frühstück?",
+          "distractors": [
+            "esst",
+            "trinkst"
+          ],
+          "note": "Soru kelimesinden sonra fiil gelir: Was isst du …?"
+        },
+        {
+          "id": "tr-de.u06.l05.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.sehr",
+            "item.suppe",
+            "item.lecker",
+            "item.gern"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toTarget",
+          "prompt": "Çorba çok lezzetli.",
+          "answer": "Die Suppe ist sehr lecker.",
+          "distractors": [
+            "Der",
+            "gern"
+          ]
+        },
+        {
+          "id": "tr-de.u06.l05.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.ich",
+            "item.nicht",
+            "item.ei",
+            "item.essen",
+            "item.gern",
+            "item.kein"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "answer": "Ich esse nicht gern Eier.",
+          "distractors": [
+            "kein",
+            "Ei"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u06.l05.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.zusammen",
+            "item.oder",
+            "item.zusammen_getrennt",
+            "item.zahlen",
+            "item.noch"
+          ],
+          "targetItemIds": [
+            "item.zusammen"
+          ],
+          "answer": "Zusammen oder getrennt?",
+          "distractors": [
+            "zahlen",
+            "noch"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u06.l05.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.bitte",
+            "item.kaffee",
+            "item.noch"
+          ],
+          "targetItemIds": [
+            "item.bitte"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bir kahve daha lütfen.",
+          "answers": [
+            "Noch einen Kaffee, bitte."
+          ]
+        },
+        {
+          "id": "tr-de.u06.l05.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.er",
+            "item.gern",
+            "item.milch",
+            "item.trinken"
+          ],
+          "targetItemIds": [
+            "item.er"
+          ],
+          "direction": "toSource",
+          "prompt": "Er trinkt gern Milch.",
+          "answers": [
+            "Süt içmeyi seviyor.",
+            "O, süt içmeyi seviyor.",
+            "Süt içmeyi sever.",
+            "O, süt içmeyi sever."
+          ]
+        },
+        {
+          "id": "tr-de.u06.l05.e14",
+          "type": "reading",
+          "itemIds": [
+            "item.cafe",
+            "item.und",
+            "item.sein",
+            "item.sie",
+            "item.hier",
+            "item.in",
+            "item.sie_formal",
+            "item.haben",
+            "item.das_ist",
+            "item.hunger",
+            "item.suppe",
+            "item.salat",
+            "item.moechten",
+            "item.er",
+            "item.aber",
+            "item.tee",
+            "item.wasser",
+            "item.trinken",
+            "item.kein",
+            "item.durst",
+            "item.zahlen",
+            "item.zusammen_getrennt"
+          ],
+          "targetItemIds": [
+            "item.cafe"
+          ],
+          "title": "Das Café",
+          "paragraphs": [
+            {
+              "text": "Das ist ein Café in Berlin. Lena und Emre sind hier. Lena hat Hunger. Sie möchte eine Suppe und einen Salat.",
+              "translation": "Bu, Berlin'de bir kafe. Lena ve Emre burada. Lena acıkmış. Bir çorba ve bir salata istiyor."
+            },
+            {
+              "text": "Emre hat keinen Hunger, aber er hat Durst. Er trinkt einen Tee und ein Wasser. Sie zahlen getrennt.",
+              "translation": "Emre aç değil ama susamış. Bir çay ve bir su içiyor. Ayrı ayrı ödüyorlar."
+            }
+          ],
+          "questions": [
+            {
+              "prompt": "Lena ne istiyor?",
+              "choices": [
+                "Çorba ve salata",
+                "Çay ve su",
+                "Kek"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "prompt": "Emre aç mı?",
+              "choices": [
+                "Hayır, susamış.",
+                "Evet, çok aç.",
+                "Evet, çorba yiyor."
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
