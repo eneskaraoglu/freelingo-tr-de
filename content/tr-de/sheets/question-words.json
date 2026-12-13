@@ -2,7 +2,7 @@
   "id": "tr-de.sheet.question-words",
   "order": 4,
   "title": "Soru kelimeleri",
-  "intro": "## W-soruları\n\nAlmancada soru kelimelerinin çoğu **w** ile başlar ve **\"v\"** okunur: *wer* = \"veer\".\n\n- Soru kelimesi **başta**, çekimli fiil **ikinci** sırada: *Woher **kommst** du?*\n- Türkçedeki gibi soru kelimesi sona gitmez: *Du kommst woher?* değil, **Woher kommst du?**\n- Evet/hayır sorusunda soru kelimesi yoktur, fiil başa gelir: *Kommst du?*\n\n## Karıştırılanlar\n\n- **wo** = nerede, **woher** = nereden, **wohin** = nereye\n- **wer** = kim, **wie** = nasıl (wer ≠ İngilizce *where*!)",
+  "intro": "## W-soruları\n\nAlmancada soru kelimelerinin çoğu **w** ile başlar ve **\"v\"** okunur: *wer* = \"veer\".\n\n- Soru kelimesi **başta**, çekimli fiil **ikinci** sırada: Woher **kommst** du?\n- Türkçedeki gibi soru kelimesi sona gitmez: *Du kommst woher?* değil, **Woher kommst du?**\n- Evet/hayır sorusunda soru kelimesi yoktur, fiil başa gelir: *Kommst du?*\n\n## Karıştırılanlar\n\n- **wo** = nerede, **woher** = nereden, **wohin** = nereye\n- **wer** = kim, **wie** = nasıl (wer ≠ İngilizce *where*!)",
   "columns": [
     "Soru kelimesi",
     "Anlam"
