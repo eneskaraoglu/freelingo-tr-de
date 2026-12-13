@@ -15,7 +15,7 @@ A separate app in the owner's Google Play developer account, next to the
 | Price | Free; no ads; no in-app purchases |
 | Target audience | 13 and older |
 | Data | Stays on the phone (SQLite). No account, no analytics, no network |
-| Privacy policy | `docs/privacy/index.html`, served by this repo's GitHub Pages at `privacyPolicyUrl` (Settings → Pages → Deploy from a branch: `main`, folder `/docs`; GitHub Pages needs a public repo on a free plan) |
+| Privacy policy | `privacyPolicyUrl`, served from the owner's site repo `eneskaraoglu/eneskaraoglu.github.io` (folder `freelingo-tr-de/privacy/`, next to the other apps' policies). `docs/privacy/index.html` here is its source: change it here, copy it there unchanged and push both. No GitHub Pages on this repo (a project site would take over the same path) |
 
 ## 1. Before the Play Console (developer side)
 
