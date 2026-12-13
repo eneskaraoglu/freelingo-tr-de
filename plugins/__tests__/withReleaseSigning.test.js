@@ -30,8 +30,12 @@ describe('addReleaseSigning', () => {
   const gradle = addReleaseSigning(TEMPLATE, PREFIX);
 
   it('signs release builds with the release config, debug builds stay on the debug key', () => {
-    expect(gradle).toMatch(/release \{\s*signingConfig signingConfigs\.release/);
+    expect(gradle).toMatch(/release \{\s*signingConfig signingConfigs\.release\.storeFile \? signingConfigs\.release : null/);
     expect(gradle).toMatch(/debug \{\s*signingConfig signingConfigs\.debug/);
+  });
+
+  it('leaves the release unsigned without a key (an empty config fails packaging)', () => {
+    expect(gradle).not.toMatch(/signingConfig signingConfigs\.release\s*$/m);
   });
 
   it('reads keystore.properties from the repo root first', () => {

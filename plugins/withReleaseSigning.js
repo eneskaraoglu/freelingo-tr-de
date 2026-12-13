@@ -9,7 +9,8 @@
 //      (signingPropertyPrefix), so the apps of different language pairs on
 //      one machine never pick up each other's key.
 // Without either (e.g. on another developer's machine) the release build is
-// left unsigned, which Google Play rejects; debug builds are unaffected.
+// left unsigned (app-release-unsigned.apk; Gradle fails on a signing config
+// without a storeFile), which Google Play rejects; debug builds are unaffected.
 const { withAppBuildGradle } = require('expo/config-plugins');
 
 const langPair = require('../langpair.json');
@@ -43,10 +44,11 @@ function addReleaseSigning(gradle, prefix) {
   if (gradle.includes(MARKER)) return gradle;
   // Add a release signing config next to the template's debug one ...
   let out = gradle.replace(/signingConfigs\s*\{/, (m) => `${m}${signingBlock(prefix)}`);
-  // ... and use it for release builds instead of the debug key.
+  // ... and use it for release builds instead of the debug key, when a key
+  // was found.
   out = out.replace(
     /(buildTypes\s*\{[\s\S]*?release\s*\{[\s\S]*?)signingConfig\s+signingConfigs\.debug/,
-    '$1signingConfig signingConfigs.release',
+    '$1signingConfig signingConfigs.release.storeFile ? signingConfigs.release : null',
   );
   return out;
 }
