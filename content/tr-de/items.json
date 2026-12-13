@@ -2323,6 +2323,433 @@
       ],
       "pos": "conjunction",
       "cefr": "preA1"
+    },
+    {
+      "id": "item.arbeiten",
+      "text": "arbeiten",
+      "translations": [
+        "çalışmak"
+      ],
+      "forms": [
+        "arbeite",
+        "arbeitest",
+        "arbeitet",
+        "gearbeitet"
+      ],
+      "lex": {
+        "present": {
+          "ich": "arbeite",
+          "du": "arbeitest",
+          "er": "arbeitet",
+          "wir": "arbeiten",
+          "ihr": "arbeitet",
+          "sie": "arbeiten"
+        },
+        "aux": "haben",
+        "partizip2": "gearbeitet"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "Kökü -t ile bittiği için araya e girer: du arbeitest, er arbeitet."
+    },
+    {
+      "id": "item.lernen",
+      "text": "lernen",
+      "translations": [
+        "öğrenmek",
+        "ders çalışmak"
+      ],
+      "forms": [
+        "lerne",
+        "lernst",
+        "lernt",
+        "gelernt"
+      ],
+      "lex": {
+        "present": {
+          "ich": "lerne",
+          "du": "lernst",
+          "er": "lernt",
+          "wir": "lernen",
+          "ihr": "lernt",
+          "sie": "lernen"
+        },
+        "aux": "haben",
+        "partizip2": "gelernt"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.spielen",
+      "text": "spielen",
+      "translations": [
+        "oynamak",
+        "çalmak (çalgı)"
+      ],
+      "forms": [
+        "spiele",
+        "spielst",
+        "spielt",
+        "gespielt"
+      ],
+      "lex": {
+        "present": {
+          "ich": "spiele",
+          "du": "spielst",
+          "er": "spielt",
+          "wir": "spielen",
+          "ihr": "spielt",
+          "sie": "spielen"
+        },
+        "aux": "haben",
+        "partizip2": "gespielt"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.kochen",
+      "text": "kochen",
+      "translations": [
+        "yemek pişirmek",
+        "pişirmek"
+      ],
+      "forms": [
+        "koche",
+        "kochst",
+        "kocht",
+        "gekocht"
+      ],
+      "lex": {
+        "present": {
+          "ich": "koche",
+          "du": "kochst",
+          "er": "kocht",
+          "wir": "kochen",
+          "ihr": "kocht",
+          "sie": "kochen"
+        },
+        "aux": "haben",
+        "partizip2": "gekocht"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.machen",
+      "text": "machen",
+      "translations": [
+        "yapmak"
+      ],
+      "forms": [
+        "mache",
+        "machst",
+        "macht",
+        "gemacht"
+      ],
+      "lex": {
+        "present": {
+          "ich": "mache",
+          "du": "machst",
+          "er": "macht",
+          "wir": "machen",
+          "ihr": "macht",
+          "sie": "machen"
+        },
+        "aux": "haben",
+        "partizip2": "gemacht"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.heute",
+      "text": "heute",
+      "translations": [
+        "bugün"
+      ],
+      "pos": "adverb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.montag",
+      "text": "der Montag",
+      "translations": [
+        "pazartesi"
+      ],
+      "forms": [
+        "Montag",
+        "Montage"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Montage"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.dienstag",
+      "text": "der Dienstag",
+      "translations": [
+        "salı"
+      ],
+      "forms": [
+        "Dienstag",
+        "Dienstage"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Dienstage"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.mittwoch",
+      "text": "der Mittwoch",
+      "translations": [
+        "çarşamba"
+      ],
+      "forms": [
+        "Mittwoch",
+        "Mittwoche"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Mittwoche"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.donnerstag",
+      "text": "der Donnerstag",
+      "translations": [
+        "perşembe"
+      ],
+      "forms": [
+        "Donnerstag",
+        "Donnerstage"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Donnerstage"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.freitag",
+      "text": "der Freitag",
+      "translations": [
+        "cuma"
+      ],
+      "forms": [
+        "Freitag",
+        "Freitage"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Freitage"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.am",
+      "text": "am",
+      "translations": [
+        "-de",
+        "-da (gün)"
+      ],
+      "lex": {
+        "governs": "dat"
+      },
+      "pos": "preposition",
+      "cefr": "A1",
+      "note": "Günlerle am kullanılır: am Montag = pazartesi günü."
+    },
+    {
+      "id": "item.samstag",
+      "text": "der Samstag",
+      "translations": [
+        "cumartesi"
+      ],
+      "forms": [
+        "Samstag",
+        "Samstage"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Samstage"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.sonntag",
+      "text": "der Sonntag",
+      "translations": [
+        "pazar"
+      ],
+      "forms": [
+        "Sonntag",
+        "Sonntage"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Sonntage"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.morgen",
+      "text": "morgen",
+      "translations": [
+        "yarın"
+      ],
+      "pos": "adverb",
+      "cefr": "A1",
+      "note": "Küçük harfle morgen = yarın."
+    },
+    {
+      "id": "item.schlafen",
+      "text": "schlafen",
+      "translations": [
+        "uyumak"
+      ],
+      "forms": [
+        "schlafe",
+        "schläfst",
+        "schläft",
+        "schlaft",
+        "geschlafen"
+      ],
+      "lex": {
+        "present": {
+          "ich": "schlafe",
+          "du": "schläfst",
+          "er": "schläft",
+          "wir": "schlafen",
+          "ihr": "schlaft",
+          "sie": "schlafen"
+        },
+        "aux": "haben",
+        "partizip2": "geschlafen",
+        "stemChange": "a>ä"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "du ve er/sie'de a → ä: du schläfst, er schläft."
+    },
+    {
+      "id": "item.frei",
+      "text": "frei",
+      "translations": [
+        "boş",
+        "serbest",
+        "tatil"
+      ],
+      "pos": "adjective",
+      "cefr": "A1",
+      "note": "frei haben = izinli olmak: Am Sonntag habe ich frei."
+    },
+    {
+      "id": "item.viel",
+      "text": "viel",
+      "translations": [
+        "çok"
+      ],
+      "pos": "adverb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.um",
+      "text": "um",
+      "translations": [
+        "saat …-de"
+      ],
+      "lex": {
+        "governs": "akk"
+      },
+      "pos": "preposition",
+      "cefr": "A1",
+      "note": "Saatle um kullanılır: um acht Uhr = saat sekizde."
+    },
+    {
+      "id": "item.wie_spaet",
+      "text": "wie spät ist es",
+      "translations": [
+        "saat kaç"
+      ],
+      "pos": "phrase",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.es",
+      "text": "es",
+      "translations": [
+        "o (nötr)",
+        "bu"
+      ],
+      "pos": "pronoun",
+      "cefr": "preA1",
+      "note": "das kelimeleri için o: das Kind → es. Saat ve hava için de: Es ist acht Uhr."
+    },
+    {
+      "id": "item.frueh",
+      "text": "früh",
+      "translations": [
+        "erken"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.spaet",
+      "text": "spät",
+      "translations": [
+        "geç"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.schule",
+      "text": "die Schule",
+      "translations": [
+        "okul"
+      ],
+      "forms": [
+        "Schule",
+        "Schulen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Schulen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.kurs",
+      "text": "der Kurs",
+      "translations": [
+        "kurs"
+      ],
+      "forms": [
+        "Kurs",
+        "Kurse"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Kurse"
+      },
+      "pos": "noun",
+      "cefr": "A1"
     }
   ]
 }

@@ -1,0 +1,1607 @@
+{
+  "id": "tr-de.u07",
+  "sectionId": "tr-de.s2",
+  "order": 2,
+  "title": "Mein Tag",
+  "canDo": "Günümü ve haftamı, saatlerle anlatabilirim.",
+  "guidebook": "## Düzenli fiiller\n\nÇoğu fiil aynı ekleri alır. Mastardan **-en**'i at, kişi ekini ekle:\n\n- **ich** lern**e**, **du** lern**st**, **er / sie / es** lern**t**\n- **wir** lern**en**, **ihr** lern**t**, **sie / Sie** lern**en**\n\nKökü **-t** ile biten fiillerde araya **e** girer: du arbeit**e**st, er arbeit**e**t.\n\n**schlafen** düzensizdir: du schl**ä**fst, er schl**ä**ft.\n\n## Fiil ikinci sırada (V2)\n\nTürkçede fiil sona gelir: \"Bugün çalışıyorum.\" Almancada çekimli fiil **her zaman ikinci sıradadır**. Cümle bir zaman kelimesiyle başlarsa özne fiilden sonraya geçer:\n\n- **Ich arbeite heute.** = Bugün çalışıyorum.\n- **Heute arbeite ich.** (Heute ich arbeite değil!)\n- **Am Montag lerne ich Deutsch.** = Pazartesi Almanca çalışırım.\n\n## Günler: am\n\n- der Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag\n- Günle **am** kullanılır: **am Freitag** = cuma günü\n\n## Saat: um\n\n- **Wie spät ist es?** = Saat kaç? **Es ist acht Uhr.** = Saat sekiz.\n- Bir şeyin saati için **um**: **Ich arbeite um neun Uhr.** = Saat dokuzda çalışırım.\n\n## es\n\n**es** \"o\" demektir, das kelimeleri için kullanılır: *das Kind → es*. Saat ve havada da öznedir: *Es ist spät.* = Geç oldu.\n\n## Okunuş\n\n- **ei** = \"ay\": arb**ei**ten, Fr**ei**tag\n- **ie** = uzun \"i\": sp**ie**len\n- **ch** a, o, u'dan sonra gırtlaktan: ko**ch**en, ma**ch**en, Mittwo**ch**\n- **sp** kelime başında \"şp\": **sp**ät, **sp**ielen",
+  "lessons": [
+    {
+      "id": "tr-de.u07.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": [
+        "item.arbeiten",
+        "item.lernen",
+        "item.spielen",
+        "item.kochen",
+        "item.machen",
+        "item.heute"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u07.l01.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.arbeiten"
+          ],
+          "targetItemIds": [
+            "item.arbeiten"
+          ],
+          "direction": "toSource",
+          "prompt": "arbeiten",
+          "choices": [
+            "çalışmak",
+            "oynamak",
+            "öğrenmek"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u07.l01.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.heute"
+          ],
+          "targetItemIds": [
+            "item.heute"
+          ],
+          "direction": "toSource",
+          "prompt": "heute",
+          "choices": [
+            "bugün",
+            "yarın",
+            "şimdi"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u07.l01.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.kochen"
+          ],
+          "targetItemIds": [
+            "item.kochen"
+          ],
+          "direction": "toTarget",
+          "prompt": "yemek pişirmek",
+          "choices": [
+            "kochen",
+            "machen",
+            "kommen"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u07.l01.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.arbeiten",
+            "item.lernen",
+            "item.spielen",
+            "item.kochen",
+            "item.machen"
+          ],
+          "targetItemIds": [
+            "item.arbeiten",
+            "item.lernen",
+            "item.spielen",
+            "item.kochen",
+            "item.machen"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.arbeiten",
+              "target": "arbeiten",
+              "source": "çalışmak"
+            },
+            {
+              "itemId": "item.lernen",
+              "target": "lernen",
+              "source": "öğrenmek"
+            },
+            {
+              "itemId": "item.spielen",
+              "target": "spielen",
+              "source": "oynamak"
+            },
+            {
+              "itemId": "item.kochen",
+              "target": "kochen",
+              "source": "pişirmek"
+            },
+            {
+              "itemId": "item.machen",
+              "target": "machen",
+              "source": "yapmak"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u07.l01.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.arbeiten",
+            "item.heute"
+          ],
+          "targetItemIds": [
+            "item.arbeiten"
+          ],
+          "sentence": "Du ___ heute.",
+          "translation": "Bugün çalışıyorsun.",
+          "choices": [
+            "arbeitest",
+            "arbeitst",
+            "arbeite"
+          ],
+          "answers": [
+            "arbeitest"
+          ],
+          "note": "arbeiten: du arbeitest (araya e girer)."
+        },
+        {
+          "id": "tr-de.u07.l01.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wir",
+            "item.deutsch",
+            "item.lernen"
+          ],
+          "targetItemIds": [
+            "item.lernen"
+          ],
+          "sentence": "Wir ___ Deutsch.",
+          "translation": "Almanca öğreniyoruz.",
+          "choices": [
+            "lernen",
+            "lernt",
+            "lernst"
+          ],
+          "answers": [
+            "lernen"
+          ]
+        },
+        {
+          "id": "tr-de.u07.l01.e07",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ihr",
+            "item.was",
+            "item.machen",
+            "item.heute"
+          ],
+          "targetItemIds": [
+            "item.machen"
+          ],
+          "sentence": "Was ___ ihr heute?",
+          "translation": "Bugün ne yapıyorsunuz?",
+          "choices": [
+            "macht",
+            "machst",
+            "machen"
+          ],
+          "answers": [
+            "macht"
+          ]
+        },
+        {
+          "id": "tr-de.u07.l01.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.kochen",
+            "item.heute"
+          ],
+          "targetItemIds": [
+            "item.heute"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bugün yemek pişiriyorum.",
+          "answer": "Heute koche ich.",
+          "distractors": [
+            "ich koche",
+            "kochst"
+          ],
+          "note": "Zaman başta, fiil ikinci sırada: Heute koche ich."
+        },
+        {
+          "id": "tr-de.u07.l01.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.kind",
+            "item.zusammen",
+            "item.spielen"
+          ],
+          "targetItemIds": [
+            "item.spielen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Çocuklar birlikte oynuyor.",
+          "answer": "Die Kinder spielen zusammen.",
+          "distractors": [
+            "spielt",
+            "Kind"
+          ]
+        },
+        {
+          "id": "tr-de.u07.l01.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.er",
+            "item.arbeiten",
+            "item.heute",
+            "item.heissen"
+          ],
+          "targetItemIds": [
+            "item.arbeiten"
+          ],
+          "answer": "Er arbeitet heute.",
+          "distractors": [
+            "arbeitest",
+            "heißt"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u07.l01.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.deutsch",
+            "item.lernen",
+            "item.heute"
+          ],
+          "targetItemIds": [
+            "item.lernen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bugün Almanca öğreniyorum.",
+          "answers": [
+            "Heute lerne ich Deutsch.",
+            "Ich lerne heute Deutsch."
+          ]
+        },
+        {
+          "id": "tr-de.u07.l01.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.du",
+            "item.was",
+            "item.machen",
+            "item.heute"
+          ],
+          "targetItemIds": [
+            "item.machen"
+          ],
+          "direction": "toSource",
+          "prompt": "Was machst du heute?",
+          "answers": [
+            "Bugün ne yapıyorsun?"
+          ]
+        },
+        {
+          "id": "tr-de.u07.l01.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.arbeiten",
+            "item.heute"
+          ],
+          "targetItemIds": [
+            "item.arbeiten"
+          ],
+          "text": "Heute arbeite ich.",
+          "translation": "Bugün çalışıyorum."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u07.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": [
+        "item.montag",
+        "item.dienstag",
+        "item.mittwoch",
+        "item.donnerstag",
+        "item.freitag",
+        "item.am"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u07.l02.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.mittwoch"
+          ],
+          "targetItemIds": [
+            "item.mittwoch"
+          ],
+          "direction": "toSource",
+          "prompt": "der Mittwoch",
+          "choices": [
+            "çarşamba",
+            "perşembe",
+            "salı"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u07.l02.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.donnerstag"
+          ],
+          "targetItemIds": [
+            "item.donnerstag"
+          ],
+          "direction": "toSource",
+          "prompt": "der Donnerstag",
+          "choices": [
+            "perşembe",
+            "cuma",
+            "pazartesi"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u07.l02.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.freitag"
+          ],
+          "targetItemIds": [
+            "item.freitag"
+          ],
+          "direction": "toTarget",
+          "prompt": "cuma",
+          "choices": [
+            "der Freitag",
+            "der Dienstag",
+            "der Montag"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u07.l02.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.montag",
+            "item.dienstag",
+            "item.mittwoch",
+            "item.donnerstag",
+            "item.freitag"
+          ],
+          "targetItemIds": [
+            "item.montag",
+            "item.dienstag",
+            "item.mittwoch",
+            "item.donnerstag",
+            "item.freitag"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.montag",
+              "target": "der Montag",
+              "source": "pazartesi"
+            },
+            {
+              "itemId": "item.dienstag",
+              "target": "der Dienstag",
+              "source": "salı"
+            },
+            {
+              "itemId": "item.mittwoch",
+              "target": "der Mittwoch",
+              "source": "çarşamba"
+            },
+            {
+              "itemId": "item.donnerstag",
+              "target": "der Donnerstag",
+              "source": "perşembe"
+            },
+            {
+              "itemId": "item.freitag",
+              "target": "der Freitag",
+              "source": "cuma"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u07.l02.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.arbeiten",
+            "item.montag",
+            "item.am"
+          ],
+          "targetItemIds": [
+            "item.am"
+          ],
+          "sentence": "___ Montag arbeite ich.",
+          "translation": "Pazartesi çalışırım.",
+          "choices": [
+            "Am",
+            "In",
+            "Es"
+          ],
+          "answers": [
+            "Am"
+          ],
+          "note": "Günlerle am: am Montag."
+        },
+        {
+          "id": "tr-de.u07.l02.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wir",
+            "item.deutsch",
+            "item.lernen",
+            "item.dienstag",
+            "item.am"
+          ],
+          "targetItemIds": [
+            "item.dienstag"
+          ],
+          "sentence": "Am Dienstag ___ wir Deutsch.",
+          "translation": "Salı günü Almanca çalışırız.",
+          "choices": [
+            "lernen",
+            "wir lernen",
+            "lernt"
+          ],
+          "answers": [
+            "lernen"
+          ],
+          "note": "Fiil ikinci sırada: Am Dienstag lernen wir."
+        },
+        {
+          "id": "tr-de.u07.l02.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.kochen",
+            "item.mittwoch",
+            "item.am",
+            "item.in"
+          ],
+          "targetItemIds": [
+            "item.mittwoch"
+          ],
+          "direction": "toTarget",
+          "prompt": "Çarşamba günü yemek pişiririm.",
+          "answer": "Am Mittwoch koche ich.",
+          "distractors": [
+            "ich koche",
+            "In"
+          ]
+        },
+        {
+          "id": "tr-de.u07.l02.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.du",
+            "item.was",
+            "item.machen",
+            "item.donnerstag",
+            "item.am",
+            "item.in"
+          ],
+          "targetItemIds": [
+            "item.donnerstag"
+          ],
+          "direction": "toTarget",
+          "prompt": "Perşembe günü ne yapıyorsun?",
+          "answer": "Was machst du am Donnerstag?",
+          "distractors": [
+            "in",
+            "machen"
+          ]
+        },
+        {
+          "id": "tr-de.u07.l02.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.er",
+            "item.kochen",
+            "item.freitag",
+            "item.am",
+            "item.montag"
+          ],
+          "targetItemIds": [
+            "item.freitag"
+          ],
+          "answer": "Am Freitag kocht er.",
+          "distractors": [
+            "kochst",
+            "Montag"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u07.l02.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.arbeiten",
+            "item.montag",
+            "item.am"
+          ],
+          "targetItemIds": [
+            "item.montag"
+          ],
+          "direction": "toTarget",
+          "prompt": "Pazartesi çalışırım.",
+          "answers": [
+            "Am Montag arbeite ich.",
+            "Ich arbeite am Montag."
+          ]
+        },
+        {
+          "id": "tr-de.u07.l02.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.vater",
+            "item.mein",
+            "item.kochen",
+            "item.dienstag",
+            "item.am"
+          ],
+          "targetItemIds": [
+            "item.dienstag"
+          ],
+          "direction": "toSource",
+          "prompt": "Am Dienstag kocht mein Vater.",
+          "answers": [
+            "Salı günü babam yemek pişirir.",
+            "Salı günü babam yemek pişiriyor.",
+            "Salı babam yemek pişirir.",
+            "Salı babam yemek pişiriyor."
+          ]
+        },
+        {
+          "id": "tr-de.u07.l02.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.deutsch",
+            "item.lernen",
+            "item.freitag",
+            "item.am"
+          ],
+          "targetItemIds": [
+            "item.freitag"
+          ],
+          "text": "Am Freitag lerne ich Deutsch.",
+          "translation": "Cuma günü Almanca çalışırım."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u07.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": [
+        "item.samstag",
+        "item.sonntag",
+        "item.morgen",
+        "item.schlafen",
+        "item.frei",
+        "item.viel"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u07.l03.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.morgen"
+          ],
+          "targetItemIds": [
+            "item.morgen"
+          ],
+          "direction": "toSource",
+          "prompt": "morgen",
+          "choices": [
+            "yarın",
+            "bugün",
+            "sabah"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u07.l03.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.sonntag"
+          ],
+          "targetItemIds": [
+            "item.sonntag"
+          ],
+          "direction": "toSource",
+          "prompt": "der Sonntag",
+          "choices": [
+            "pazar",
+            "cumartesi",
+            "cuma"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u07.l03.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.schlafen"
+          ],
+          "targetItemIds": [
+            "item.schlafen"
+          ],
+          "direction": "toTarget",
+          "prompt": "uyumak",
+          "choices": [
+            "schlafen",
+            "spielen",
+            "sprechen"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u07.l03.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.samstag",
+            "item.sonntag",
+            "item.morgen",
+            "item.schlafen",
+            "item.viel"
+          ],
+          "targetItemIds": [
+            "item.samstag",
+            "item.sonntag",
+            "item.morgen",
+            "item.schlafen",
+            "item.viel"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.samstag",
+              "target": "der Samstag",
+              "source": "cumartesi"
+            },
+            {
+              "itemId": "item.sonntag",
+              "target": "der Sonntag",
+              "source": "pazar"
+            },
+            {
+              "itemId": "item.morgen",
+              "target": "morgen",
+              "source": "yarın"
+            },
+            {
+              "itemId": "item.schlafen",
+              "target": "schlafen",
+              "source": "uyumak"
+            },
+            {
+              "itemId": "item.viel",
+              "target": "viel",
+              "source": "çok"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u07.l03.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.er",
+            "item.am",
+            "item.sonntag",
+            "item.schlafen",
+            "item.viel"
+          ],
+          "targetItemIds": [
+            "item.schlafen"
+          ],
+          "sentence": "Am Sonntag ___ er viel.",
+          "translation": "Pazar günü çok uyur.",
+          "choices": [
+            "schläft",
+            "schlaft",
+            "schläfst"
+          ],
+          "answers": [
+            "schläft"
+          ],
+          "note": "schlafen: er schläft (a → ä)."
+        },
+        {
+          "id": "tr-de.u07.l03.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.am",
+            "item.samstag",
+            "item.frei"
+          ],
+          "targetItemIds": [
+            "item.frei"
+          ],
+          "sentence": "Am Samstag habe ich ___.",
+          "translation": "Cumartesi izinliyim.",
+          "choices": [
+            "frei",
+            "viel",
+            "morgen"
+          ],
+          "answers": [
+            "frei"
+          ]
+        },
+        {
+          "id": "tr-de.u07.l03.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.du",
+            "item.was",
+            "item.machen",
+            "item.morgen",
+            "item.heute"
+          ],
+          "targetItemIds": [
+            "item.morgen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Yarın ne yapıyorsun?",
+          "answer": "Was machst du morgen?",
+          "distractors": [
+            "heute",
+            "macht"
+          ]
+        },
+        {
+          "id": "tr-de.u07.l03.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.und",
+            "item.wir",
+            "item.haben",
+            "item.am",
+            "item.samstag",
+            "item.sonntag",
+            "item.frei",
+            "item.in"
+          ],
+          "targetItemIds": [
+            "item.samstag"
+          ],
+          "direction": "toTarget",
+          "prompt": "Cumartesi ve pazar izinliyiz.",
+          "answer": "Am Samstag und am Sonntag haben wir frei.",
+          "distractors": [
+            "wir haben",
+            "in"
+          ]
+        },
+        {
+          "id": "tr-de.u07.l03.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.du",
+            "item.schlafen",
+            "item.viel",
+            "item.spielen"
+          ],
+          "targetItemIds": [
+            "item.viel"
+          ],
+          "answer": "Du schläfst viel.",
+          "distractors": [
+            "schlafst",
+            "spielst"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u07.l03.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.morgen",
+            "item.frei",
+            "item.heute"
+          ],
+          "targetItemIds": [
+            "item.frei"
+          ],
+          "answer": "Morgen habe ich frei.",
+          "distractors": [
+            "heute",
+            "hast"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u07.l03.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.am",
+            "item.sonntag",
+            "item.schlafen"
+          ],
+          "targetItemIds": [
+            "item.sonntag"
+          ],
+          "direction": "toTarget",
+          "prompt": "Pazar günü uyurum.",
+          "answers": [
+            "Am Sonntag schlafe ich.",
+            "Ich schlafe am Sonntag."
+          ]
+        },
+        {
+          "id": "tr-de.u07.l03.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sie",
+            "item.arbeiten",
+            "item.morgen",
+            "item.viel"
+          ],
+          "targetItemIds": [
+            "item.morgen"
+          ],
+          "direction": "toSource",
+          "prompt": "Morgen arbeitet sie viel.",
+          "answers": [
+            "Yarın çok çalışıyor.",
+            "Yarın çok çalışacak.",
+            "O yarın çok çalışıyor.",
+            "O yarın çok çalışacak."
+          ]
+        },
+        {
+          "id": "tr-de.u07.l03.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.am",
+            "item.sonntag",
+            "item.frei"
+          ],
+          "targetItemIds": [
+            "item.frei"
+          ],
+          "text": "Am Sonntag habe ich frei.",
+          "translation": "Pazar günü izinliyim."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u07.l04",
+      "order": 4,
+      "kind": "learn",
+      "newItemIds": [
+        "item.um",
+        "item.wie_spaet",
+        "item.es",
+        "item.frueh",
+        "item.spaet",
+        "item.schule",
+        "item.kurs"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u07.l04.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.wie",
+            "item.sein",
+            "item.wie_spaet",
+            "item.es",
+            "item.spaet"
+          ],
+          "targetItemIds": [
+            "item.wie_spaet",
+            "item.es",
+            "item.spaet"
+          ],
+          "direction": "toSource",
+          "prompt": "Wie spät ist es?",
+          "choices": [
+            "Saat kaç?",
+            "Kaç yaşındasın?",
+            "Nasılsın?"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u07.l04.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.spaet"
+          ],
+          "targetItemIds": [
+            "item.spaet"
+          ],
+          "direction": "toSource",
+          "prompt": "spät",
+          "choices": [
+            "geç",
+            "erken",
+            "yarın"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u07.l04.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.schule"
+          ],
+          "targetItemIds": [
+            "item.schule"
+          ],
+          "direction": "toTarget",
+          "prompt": "okul",
+          "choices": [
+            "die Schule",
+            "der Kurs",
+            "das Café"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u07.l04.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.frueh",
+            "item.spaet",
+            "item.schule",
+            "item.kurs",
+            "item.es"
+          ],
+          "targetItemIds": [
+            "item.frueh",
+            "item.spaet",
+            "item.schule",
+            "item.kurs",
+            "item.es"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.frueh",
+              "target": "früh",
+              "source": "erken"
+            },
+            {
+              "itemId": "item.spaet",
+              "target": "spät",
+              "source": "geç"
+            },
+            {
+              "itemId": "item.schule",
+              "target": "die Schule",
+              "source": "okul"
+            },
+            {
+              "itemId": "item.kurs",
+              "target": "der Kurs",
+              "source": "kurs"
+            },
+            {
+              "itemId": "item.es",
+              "target": "es",
+              "source": "o (nötr)"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u07.l04.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.acht",
+            "item.uhr",
+            "item.lernen",
+            "item.um"
+          ],
+          "targetItemIds": [
+            "item.um"
+          ],
+          "sentence": "Ich lerne ___ acht Uhr.",
+          "translation": "Saat sekizde ders çalışırım.",
+          "choices": [
+            "um",
+            "am",
+            "in"
+          ],
+          "answers": [
+            "um"
+          ],
+          "note": "Saatle um: um acht Uhr."
+        },
+        {
+          "id": "tr-de.u07.l04.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wie",
+            "item.sein",
+            "item.wie_spaet",
+            "item.es",
+            "item.spaet"
+          ],
+          "targetItemIds": [
+            "item.wie_spaet"
+          ],
+          "sentence": "Wie spät ist ___?",
+          "translation": "Saat kaç?",
+          "choices": [
+            "es",
+            "er",
+            "das"
+          ],
+          "answers": [
+            "es"
+          ]
+        },
+        {
+          "id": "tr-de.u07.l04.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.wie",
+            "item.sein",
+            "item.wie_spaet",
+            "item.es",
+            "item.spaet",
+            "item.zehn",
+            "item.uhr"
+          ],
+          "targetItemIds": [
+            "item.es"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Wie spät ist es?",
+              "translation": "Saat kaç?"
+            }
+          ],
+          "choices": [
+            "Es ist zehn Uhr.",
+            "Ich bin zehn.",
+            "Am Montag."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u07.l04.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.acht",
+            "item.uhr",
+            "item.um",
+            "item.schule",
+            "item.am",
+            "item.kurs"
+          ],
+          "targetItemIds": [
+            "item.schule"
+          ],
+          "direction": "toTarget",
+          "prompt": "Okul saat sekizde.",
+          "answer": "Die Schule ist um acht Uhr.",
+          "distractors": [
+            "am",
+            "Kurs"
+          ]
+        },
+        {
+          "id": "tr-de.u07.l04.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.sechs",
+            "item.uhr",
+            "item.montag",
+            "item.am",
+            "item.um",
+            "item.kurs"
+          ],
+          "targetItemIds": [
+            "item.kurs"
+          ],
+          "direction": "toTarget",
+          "prompt": "Kurs pazartesi saat altıda.",
+          "answer": "Der Kurs ist am Montag um sechs Uhr.",
+          "distractors": [
+            "um Montag",
+            "die"
+          ]
+        },
+        {
+          "id": "tr-de.u07.l04.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.es",
+            "item.spaet",
+            "item.frueh"
+          ],
+          "targetItemIds": [
+            "item.spaet"
+          ],
+          "answer": "Es ist spät.",
+          "distractors": [
+            "früh",
+            "ist es"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u07.l04.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.neun",
+            "item.uhr",
+            "item.arbeiten",
+            "item.um"
+          ],
+          "targetItemIds": [
+            "item.um"
+          ],
+          "direction": "toTarget",
+          "prompt": "Saat dokuzda çalışırım.",
+          "answers": [
+            "Ich arbeite um neun Uhr.",
+            "Um neun Uhr arbeite ich.",
+            "Ich arbeite um 9 Uhr.",
+            "Um 9 Uhr arbeite ich."
+          ]
+        },
+        {
+          "id": "tr-de.u07.l04.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.hier",
+            "item.montag",
+            "item.am",
+            "item.frueh"
+          ],
+          "targetItemIds": [
+            "item.frueh"
+          ],
+          "direction": "toSource",
+          "prompt": "Am Montag bin ich früh hier.",
+          "answers": [
+            "Pazartesi erkenden buradayım.",
+            "Pazartesi günü erkenden buradayım.",
+            "Pazartesi erken buradayım.",
+            "Pazartesi günü erken buradayım."
+          ]
+        },
+        {
+          "id": "tr-de.u07.l04.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.wie",
+            "item.sein",
+            "item.sieben",
+            "item.uhr",
+            "item.wie_spaet",
+            "item.es",
+            "item.spaet"
+          ],
+          "targetItemIds": [
+            "item.wie_spaet"
+          ],
+          "text": "Wie spät ist es? Es ist sieben Uhr.",
+          "translation": "Saat kaç? Saat yedi."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u07.l05",
+      "order": 5,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        {
+          "id": "tr-de.u07.l05.e01",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.montag",
+            "item.mittwoch",
+            "item.samstag",
+            "item.heute",
+            "item.morgen"
+          ],
+          "targetItemIds": [
+            "item.montag",
+            "item.mittwoch",
+            "item.samstag",
+            "item.heute",
+            "item.morgen"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.montag",
+              "target": "der Montag",
+              "source": "pazartesi"
+            },
+            {
+              "itemId": "item.mittwoch",
+              "target": "der Mittwoch",
+              "source": "çarşamba"
+            },
+            {
+              "itemId": "item.samstag",
+              "target": "der Samstag",
+              "source": "cumartesi"
+            },
+            {
+              "itemId": "item.heute",
+              "target": "heute",
+              "source": "bugün"
+            },
+            {
+              "itemId": "item.morgen",
+              "target": "morgen",
+              "source": "yarın"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u07.l05.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.arbeiten",
+            "item.heute"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bugün çalışıyorum.",
+          "choices": [
+            "Heute arbeite ich.",
+            "Heute ich arbeite.",
+            "Heute arbeiten ich."
+          ],
+          "answerIndex": 0,
+          "note": "Zaman başta ise fiil ikinci sırada."
+        },
+        {
+          "id": "tr-de.u07.l05.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.wir",
+            "item.haben",
+            "item.freitag",
+            "item.am",
+            "item.frei"
+          ],
+          "targetItemIds": [
+            "item.wir"
+          ],
+          "direction": "toSource",
+          "prompt": "Wir haben am Freitag frei.",
+          "choices": [
+            "Cuma günü izinliyiz.",
+            "Cuma günü çalışıyoruz.",
+            "Cuma günü okuldayız."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u07.l05.e04",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.er",
+            "item.kochen",
+            "item.heute"
+          ],
+          "targetItemIds": [
+            "item.er"
+          ],
+          "sentence": "Er ___ heute.",
+          "translation": "O bugün yemek pişiriyor.",
+          "choices": [
+            "kocht",
+            "kochst",
+            "kochen"
+          ],
+          "answers": [
+            "kocht"
+          ]
+        },
+        {
+          "id": "tr-de.u07.l05.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ihr",
+            "item.arbeiten",
+            "item.viel"
+          ],
+          "targetItemIds": [
+            "item.ihr"
+          ],
+          "sentence": "Ihr ___ viel.",
+          "translation": "Çok çalışıyorsunuz.",
+          "choices": [
+            "arbeitet",
+            "arbeitt",
+            "arbeitest"
+          ],
+          "answers": [
+            "arbeitet"
+          ]
+        },
+        {
+          "id": "tr-de.u07.l05.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.fuenf",
+            "item.uhr",
+            "item.dienstag",
+            "item.am",
+            "item.um",
+            "item.kurs"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "sentence": "Der Kurs ist ___ Dienstag um fünf Uhr.",
+          "translation": "Kurs salı günü saat beşte.",
+          "choices": [
+            "am",
+            "um",
+            "in"
+          ],
+          "answers": [
+            "am"
+          ]
+        },
+        {
+          "id": "tr-de.u07.l05.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.du",
+            "item.was",
+            "item.machen",
+            "item.am",
+            "item.samstag",
+            "item.ich",
+            "item.und",
+            "item.schlafen",
+            "item.viel",
+            "item.kochen"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Was machst du am Samstag?",
+              "translation": "Cumartesi ne yapıyorsun?"
+            },
+            {
+              "speaker": "b",
+              "text": "Ich schlafe viel. Und du?",
+              "translation": "Çok uyuyorum. Ya sen?"
+            }
+          ],
+          "choices": [
+            "Ich koche.",
+            "Es ist spät.",
+            "Am Montag."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u07.l05.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.sieben",
+            "item.uhr",
+            "item.arbeiten",
+            "item.morgen",
+            "item.um",
+            "item.am"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Yarın saat yedide çalışıyorum.",
+          "answer": "Morgen arbeite ich um sieben Uhr.",
+          "distractors": [
+            "ich arbeite",
+            "am"
+          ]
+        },
+        {
+          "id": "tr-de.u07.l05.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.frueh",
+            "item.schule",
+            "item.spaet"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toTarget",
+          "prompt": "Okul erken.",
+          "answer": "Die Schule ist früh.",
+          "distractors": [
+            "spät",
+            "Der"
+          ]
+        },
+        {
+          "id": "tr-de.u07.l05.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.wir",
+            "item.lernen",
+            "item.donnerstag",
+            "item.am",
+            "item.dienstag"
+          ],
+          "targetItemIds": [
+            "item.wir"
+          ],
+          "answer": "Am Donnerstag lernen wir.",
+          "distractors": [
+            "Dienstag",
+            "lernt"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u07.l05.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sie",
+            "item.sie_formal",
+            "item.heute",
+            "item.schlafen",
+            "item.morgen"
+          ],
+          "targetItemIds": [
+            "item.sie"
+          ],
+          "answer": "Sie schläft heute.",
+          "distractors": [
+            "schlaft",
+            "morgen"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u07.l05.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.am",
+            "item.sonntag",
+            "item.frei"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Pazar günü izinliyim.",
+          "answers": [
+            "Am Sonntag habe ich frei.",
+            "Ich habe am Sonntag frei."
+          ]
+        },
+        {
+          "id": "tr-de.u07.l05.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ihr",
+            "item.was",
+            "item.machen",
+            "item.morgen"
+          ],
+          "targetItemIds": [
+            "item.ihr"
+          ],
+          "direction": "toSource",
+          "prompt": "Was macht ihr morgen?",
+          "answers": [
+            "Yarın ne yapıyorsunuz?",
+            "Yarın ne yapacaksınız?"
+          ]
+        },
+        {
+          "id": "tr-de.u07.l05.e14",
+          "type": "reading",
+          "itemIds": [
+            "item.arbeiten",
+            "item.viel",
+            "item.und",
+            "item.sein",
+            "item.sie",
+            "item.sehr",
+            "item.sie_formal",
+            "item.acht",
+            "item.das_ist",
+            "item.uhr",
+            "item.montag",
+            "item.dienstag",
+            "item.mittwoch",
+            "item.am",
+            "item.um",
+            "item.frueh",
+            "item.deutsch",
+            "item.sechs",
+            "item.haben",
+            "item.lernen",
+            "item.kochen",
+            "item.donnerstag",
+            "item.freitag",
+            "item.samstag",
+            "item.sonntag",
+            "item.schlafen",
+            "item.frei",
+            "item.kurs"
+          ],
+          "targetItemIds": [
+            "item.arbeiten"
+          ],
+          "title": "Ayşe arbeitet viel",
+          "paragraphs": [
+            {
+              "text": "Ayşe arbeitet am Montag, am Dienstag und am Mittwoch. Sie arbeitet um acht Uhr. Das ist sehr früh!",
+              "translation": "Ayşe pazartesi, salı ve çarşamba çalışır. Saat sekizde çalışır. Bu çok erken!"
+            },
+            {
+              "text": "Am Donnerstag lernt sie Deutsch. Der Kurs ist um sechs Uhr. Am Freitag kocht sie. Am Samstag und am Sonntag hat sie frei. Sie schläft viel.",
+              "translation": "Perşembe günü Almanca öğrenir. Kurs saat altıda. Cuma günü yemek pişirir. Cumartesi ve pazar izinlidir. Çok uyur."
+            }
+          ],
+          "questions": [
+            {
+              "prompt": "Ayşe saat kaçta çalışır?",
+              "choices": [
+                "Sekizde",
+                "Altıda",
+                "Dokuzda"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "prompt": "Almanca kursu hangi gün?",
+              "choices": [
+                "Perşembe",
+                "Cuma",
+                "Pazartesi"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -85,3 +85,4 @@ Owner answer needed first: privacy policy location (open question 8).
 - 2026-12-13 – Unit 4 "Meine Familie" – 30 words, 5 lessons + review (gender and articles, mein/meine, das ist/das sind, haben einen/eine/ein as a chunk, marital status, pets, friends).
 - 2026-12-13 – Unit 5 "Was ist das?" – 32 words, 5 lessons + unit review + the section 1 review (objects, ein/eine, plurals, predicative adjectives, colours). Section 1 (Pre-A1) is complete.
 - 2026-12-13 – Unit 6 "Essen und Trinken" opens section 2 (A1) – 31 words, 4 lessons + review (Akkusativ einen/den, kein vs nicht, möchten, gern, Hunger/Durst haben, ordering and paying in a café).
+- 2026-12-13 – Unit 7 "Mein Tag" – 25 words, 4 lessons + review (regular verb endings incl. arbeitest, schlafen a>ä, V2 after time words, am + day, um + time, es).
