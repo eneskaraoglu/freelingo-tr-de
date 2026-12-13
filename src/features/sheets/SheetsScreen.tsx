@@ -16,7 +16,7 @@ export function SheetsScreen({ onOpen, onExit }: { onOpen: (sheetId: string) => 
         <Text accessibilityRole="header" style={styles.title}>
           {t.sheets.title}
         </Text>
-        <Text style={styles.muted}>{t.sheets.hint}</Text>
+        <Text style={styles.muted}>{t.sheets.hint(course.sheets.map((s) => s.title))}</Text>
         {course.sheets.length === 0 && <Text style={styles.text}>{t.sheets.empty}</Text>}
         {course.sheets.map((sheet) => (
           <Pressable

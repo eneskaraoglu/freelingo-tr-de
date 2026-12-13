@@ -46,4 +46,12 @@ describe('Turkish interface text', () => {
     expect(strings.lesson.specialSpelling('Mädchen', 'de')).toBe('Almanca harflerle: Mädchen');
     expect(strings.lesson.specialSpelling('teşekkürler', 'tr')).toBe('Türkçe harflerle: teşekkürler');
   });
+
+  it('describes the course’s own reference sheets', () => {
+    const strings = trStrings({ appName: 'Freelingo', targetLang: 'de' });
+    expect(strings.sheets.hint(['Artikeller ve haller', 'Fiil çekimi', 'Soru kelimeleri', 'Sayılar'])).toBe(
+      'Konu kartları: artikeller ve haller, fiil çekimi, soru kelimeleri…',
+    );
+    expect(strings.sheets.hint([])).toBe('Konu kartları');
+  });
 });

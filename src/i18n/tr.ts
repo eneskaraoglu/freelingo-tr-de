@@ -185,7 +185,11 @@ export function trStrings(pair: PairForStrings) {
     sheets: {
       open: 'Kaynaklar',
       title: 'Kaynaklar',
-      hint: 'Konu kartları: düzensiz fiiller, zamanlar, edatlar…',
+      // The course's own sheets, the first three by name.
+      hint: (titles: string[]) =>
+        titles.length === 0
+          ? 'Konu kartları'
+          : `Konu kartları: ${titles.slice(0, 3).join(', ').toLocaleLowerCase('tr')}${titles.length > 3 ? '…' : ''}`,
       openA11y: (title: string) => `Kaynak: ${title}`,
       rows: (n: number) => `${n} satır`,
       cell: (column: string, value: string) => `${column}: ${value}`,
@@ -246,7 +250,7 @@ export function trStrings(pair: PairForStrings) {
       theme: { system: 'Sistem', light: 'Açık', dark: 'Koyu' },
       about: 'Hakkında',
       version: (v: string) => `Sürüm ${v}`,
-      contentNote: 'İçerik bu proje tarafından yazıldı (taslak, ana dili Türkçe olan biri tarafından gözden geçirilecek).',
+      contentNote: `İçerik bu proje için özgün olarak yazıldı; ${target.name} metinleri ana dili ${target.name} olan biri gözden geçirir.`,
       licensesNote: 'Açık kaynak: Expo, React Native, ts-fsrs, zod ve diğerleri (MIT lisansları).',
       privacy: 'Gizlilik politikası',
       credits: 'Örnek cümle kaynakları',

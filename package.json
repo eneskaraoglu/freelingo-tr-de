@@ -50,7 +50,6 @@
     "validate:content": "tsx scripts/validate-content.ts",
     "e2e": "tsx scripts/e2e.ts",
     "content:release": "tsx scripts/snapshot-release.ts",
-    "tatoeba": "tsx scripts/import-tatoeba.ts",
     "review:export": "tsx scripts/review-export.ts",
     "sounds": "tsx scripts/sounds/make.ts",
     "content:index": "tsx scripts/content-index.ts",

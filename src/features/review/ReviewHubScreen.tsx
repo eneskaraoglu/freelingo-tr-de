@@ -98,7 +98,7 @@ export function ReviewHubScreen({
           </>
         )}
         {/* Sheets are useful before anything is learned, so this card always shows (SPEC §8.12). */}
-        <ChoiceCard title={t.sheets.open} hint={t.sheets.hint} onPress={onOpenSheets} />
+        <ChoiceCard title={t.sheets.open} hint={t.sheets.hint(course.sheets.map((s) => s.title))} onPress={onOpenSheets} />
         <Button label={t.lesson.back} onPress={onExit} variant="secondary" />
       </ScrollView>
     </Screen>

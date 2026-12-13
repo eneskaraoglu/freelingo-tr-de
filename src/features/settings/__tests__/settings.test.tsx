@@ -137,7 +137,7 @@ describe('Settings (SPEC §8.8)', () => {
   it('shows the version and where the content comes from', async () => {
     await openSettings();
     expect(screen.getByText(`Sürüm ${version}`, { exact: false })).toBeOnTheScreen();
-    expect(screen.getByText(/İçerik bu proje tarafından yazıldı/)).toBeOnTheScreen();
+    expect(screen.getByText('İçerik bu proje için özgün olarak yazıldı; Almanca metinleri ana dili Almanca olan biri gözden geçirir.')).toBeOnTheScreen();
   });
 
   it('credits external sentences (CC BY) only when the course uses some', async () => {

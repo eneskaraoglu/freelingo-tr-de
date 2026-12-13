@@ -100,7 +100,7 @@ describe('Kaynaklar – reference sheets (SPEC §8.12, Phase 12 K2)', () => {
   it('is reachable from the review hub', async () => {
     await renderApp({ profile, course: courseWithSheets() });
     fireEvent.press(await screen.findByRole('button', { name: 'Tekrar et, 0 kelime' }));
-    fireEvent.press(await screen.findByRole('button', { name: 'Kaynaklar, Konu kartları: düzensiz fiiller, zamanlar, edatlar…' }));
+    fireEvent.press(await screen.findByRole('button', { name: 'Kaynaklar, Konu kartları: selamlaşma, sayılar' }));
     expect(await screen.findByTestId('sheets-screen')).toBeOnTheScreen();
   });
 
