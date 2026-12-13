@@ -2750,6 +2750,531 @@
       },
       "pos": "noun",
       "cefr": "A1"
+    },
+    {
+      "id": "item.hobby",
+      "text": "das Hobby",
+      "translations": [
+        "hobi"
+      ],
+      "forms": [
+        "Hobby",
+        "Hobbys"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Hobbys"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.freizeit",
+      "text": "die Freizeit",
+      "translations": [
+        "boş zaman"
+      ],
+      "forms": [
+        "Freizeit"
+      ],
+      "lex": {
+        "gender": "f",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.lesen",
+      "text": "lesen",
+      "translations": [
+        "okumak"
+      ],
+      "forms": [
+        "lese",
+        "liest",
+        "lest",
+        "gelesen"
+      ],
+      "lex": {
+        "present": {
+          "ich": "lese",
+          "du": "liest",
+          "er": "liest",
+          "wir": "lesen",
+          "ihr": "lest",
+          "sie": "lesen"
+        },
+        "aux": "haben",
+        "partizip2": "gelesen",
+        "stemChange": "e>ie"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "du ve er/sie'de e → ie: du liest, er liest."
+    },
+    {
+      "id": "item.sehen",
+      "text": "sehen",
+      "translations": [
+        "görmek",
+        "izlemek"
+      ],
+      "forms": [
+        "sehe",
+        "siehst",
+        "sieht",
+        "seht",
+        "gesehen"
+      ],
+      "lex": {
+        "present": {
+          "ich": "sehe",
+          "du": "siehst",
+          "er": "sieht",
+          "wir": "sehen",
+          "ihr": "seht",
+          "sie": "sehen"
+        },
+        "aux": "haben",
+        "partizip2": "gesehen",
+        "stemChange": "e>ie"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "du ve er/sie'de e → ie: du siehst, er sieht."
+    },
+    {
+      "id": "item.film",
+      "text": "der Film",
+      "translations": [
+        "film"
+      ],
+      "forms": [
+        "Film",
+        "Filme"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Filme"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.zeitung",
+      "text": "die Zeitung",
+      "translations": [
+        "gazete"
+      ],
+      "forms": [
+        "Zeitung",
+        "Zeitungen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Zeitungen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.sport",
+      "text": "der Sport",
+      "translations": [
+        "spor"
+      ],
+      "forms": [
+        "Sport"
+      ],
+      "lex": {
+        "gender": "m",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.fussball",
+      "text": "der Fußball",
+      "translations": [
+        "futbol",
+        "futbol topu"
+      ],
+      "forms": [
+        "Fußball",
+        "Fußbälle",
+        "Fussball"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Fußbälle"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.schwimmen",
+      "text": "schwimmen",
+      "translations": [
+        "yüzmek"
+      ],
+      "forms": [
+        "schwimme",
+        "schwimmst",
+        "schwimmt",
+        "geschwommen"
+      ],
+      "lex": {
+        "present": {
+          "ich": "schwimme",
+          "du": "schwimmst",
+          "er": "schwimmt",
+          "wir": "schwimmen",
+          "ihr": "schwimmt",
+          "sie": "schwimmen"
+        },
+        "aux": "sein",
+        "partizip2": "geschwommen"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.fahrrad",
+      "text": "das Fahrrad",
+      "translations": [
+        "bisiklet"
+      ],
+      "forms": [
+        "Fahrrad",
+        "Fahrräder"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Fahrräder"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.fahren",
+      "text": "fahren",
+      "translations": [
+        "(araçla) gitmek",
+        "sürmek"
+      ],
+      "forms": [
+        "fahre",
+        "fährst",
+        "fährt",
+        "fahrt",
+        "gefahren"
+      ],
+      "lex": {
+        "present": {
+          "ich": "fahre",
+          "du": "fährst",
+          "er": "fährt",
+          "wir": "fahren",
+          "ihr": "fahrt",
+          "sie": "fahren"
+        },
+        "aux": "sein",
+        "partizip2": "gefahren",
+        "stemChange": "a>ä"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "du ve er/sie'de a → ä: du fährst, er fährt. Fahrrad fahren = bisiklete binmek."
+    },
+    {
+      "id": "item.laufen",
+      "text": "laufen",
+      "translations": [
+        "koşmak",
+        "yürümek"
+      ],
+      "forms": [
+        "laufe",
+        "läufst",
+        "läuft",
+        "lauft",
+        "gelaufen"
+      ],
+      "lex": {
+        "present": {
+          "ich": "laufe",
+          "du": "läufst",
+          "er": "läuft",
+          "wir": "laufen",
+          "ihr": "lauft",
+          "sie": "laufen"
+        },
+        "aux": "sein",
+        "partizip2": "gelaufen",
+        "stemChange": "au>äu"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "du ve er/sie'de au → äu: du läufst, er läuft."
+    },
+    {
+      "id": "item.musik",
+      "text": "die Musik",
+      "translations": [
+        "müzik"
+      ],
+      "forms": [
+        "Musik"
+      ],
+      "lex": {
+        "gender": "f",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.hoeren",
+      "text": "hören",
+      "translations": [
+        "duymak",
+        "dinlemek"
+      ],
+      "forms": [
+        "höre",
+        "hörst",
+        "hört",
+        "gehört"
+      ],
+      "lex": {
+        "present": {
+          "ich": "höre",
+          "du": "hörst",
+          "er": "hört",
+          "wir": "hören",
+          "ihr": "hört",
+          "sie": "hören"
+        },
+        "aux": "haben",
+        "partizip2": "gehört"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.singen",
+      "text": "singen",
+      "translations": [
+        "şarkı söylemek"
+      ],
+      "forms": [
+        "singe",
+        "singst",
+        "singt",
+        "gesungen"
+      ],
+      "lex": {
+        "present": {
+          "ich": "singe",
+          "du": "singst",
+          "er": "singt",
+          "wir": "singen",
+          "ihr": "singt",
+          "sie": "singen"
+        },
+        "aux": "haben",
+        "partizip2": "gesungen"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.tanzen",
+      "text": "tanzen",
+      "translations": [
+        "dans etmek"
+      ],
+      "forms": [
+        "tanze",
+        "tanzt",
+        "getanzt"
+      ],
+      "lex": {
+        "present": {
+          "ich": "tanze",
+          "du": "tanzt",
+          "er": "tanzt",
+          "wir": "tanzen",
+          "ihr": "tanzt",
+          "sie": "tanzen"
+        },
+        "aux": "haben",
+        "partizip2": "getanzt"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "Kök -z ile bitince du için yalnızca -t eklenir: du tanzt."
+    },
+    {
+      "id": "item.lied",
+      "text": "das Lied",
+      "translations": [
+        "şarkı"
+      ],
+      "forms": [
+        "Lied",
+        "Lieder"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Lieder"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.gitarre",
+      "text": "die Gitarre",
+      "translations": [
+        "gitar"
+      ],
+      "forms": [
+        "Gitarre",
+        "Gitarren"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Gitarren"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.zu_hause",
+      "text": "zu Hause",
+      "translations": [
+        "evde"
+      ],
+      "pos": "phrase",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.spiel",
+      "text": "das Spiel",
+      "translations": [
+        "oyun",
+        "maç"
+      ],
+      "forms": [
+        "Spiel",
+        "Spiele"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Spiele"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.malen",
+      "text": "malen",
+      "translations": [
+        "resim yapmak",
+        "boyamak"
+      ],
+      "forms": [
+        "male",
+        "malst",
+        "malt",
+        "gemalt"
+      ],
+      "lex": {
+        "present": {
+          "ich": "male",
+          "du": "malst",
+          "er": "malt",
+          "wir": "malen",
+          "ihr": "malt",
+          "sie": "malen"
+        },
+        "aux": "haben",
+        "partizip2": "gemalt"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.wandern",
+      "text": "wandern",
+      "translations": [
+        "doğa yürüyüşü yapmak"
+      ],
+      "forms": [
+        "wandere",
+        "wanderst",
+        "wandert",
+        "gewandert"
+      ],
+      "lex": {
+        "present": {
+          "ich": "wandere",
+          "du": "wanderst",
+          "er": "wandert",
+          "wir": "wandern",
+          "ihr": "wandert",
+          "sie": "wandern"
+        },
+        "aux": "sein",
+        "partizip2": "gewandert"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.kino",
+      "text": "das Kino",
+      "translations": [
+        "sinema"
+      ],
+      "forms": [
+        "Kino",
+        "Kinos"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Kinos"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.fotografieren",
+      "text": "fotografieren",
+      "translations": [
+        "fotoğraf çekmek"
+      ],
+      "forms": [
+        "fotografiere",
+        "fotografierst",
+        "fotografiert"
+      ],
+      "lex": {
+        "present": {
+          "ich": "fotografiere",
+          "du": "fotografierst",
+          "er": "fotografiert",
+          "wir": "fotografieren",
+          "ihr": "fotografiert",
+          "sie": "fotografieren"
+        },
+        "aux": "haben",
+        "partizip2": "fotografiert"
+      },
+      "pos": "verb",
+      "cefr": "A1"
     }
   ]
 }

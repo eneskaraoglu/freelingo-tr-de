@@ -1,0 +1,1580 @@
+{
+  "id": "tr-de.u08",
+  "sectionId": "tr-de.s2",
+  "order": 3,
+  "title": "Hobbys",
+  "canDo": "Boş zamanımda ne yaptığımı ve neyi sevdiğimi söyleyebilirim.",
+  "guidebook": "## Hobiler: gern\n\nBir şeyi yapmayı sevdiğini söylemek için fiilden sonra **gern** kullan:\n\n- **Ich lese gern.** = Okumayı severim.\n- **Ich schwimme nicht gern.** = Yüzmeyi sevmem.\n- **Was machst du gern?** = Ne yapmayı seversin?\n\n## Ünlüsü değişen fiiller\n\nBazı fiillerde **du** ve **er / sie / es** için kökteki ünlü değişir. Diğer kişiler düzenlidir:\n\n- e → ie: ich lese → du **liest**, er **liest**; ich sehe → du **siehst**, er **sieht**\n- e → i: ich spreche → du **sprichst**; ich esse → du **isst**\n- a → ä: ich fahre → du **fährst**, er **fährt**; ich schlafe → er **schläft**\n- au → äu: ich laufe → du **läufst**, er **läuft**\n\n## Evet/hayır soruları\n\nTürkçede soruyu \"mi\" ekiyle yaparız. Almancada **fiil başa** gelir:\n\n- *Du spielst Fußball.* → **Spielst du Fußball?** = Futbol oynuyor musun?\n- *Er liest gern.* → **Liest er gern?** = Okumayı sever mi?\n- Cevap: **Ja, gern.** / **Nein, nicht gern.**\n\n## Fahrrad fahren\n\n- **Ich fahre Fahrrad.** = Bisiklete binerim.\n- **Ich spiele Gitarre.** = Gitar çalarım (çalgı da **spielen** ile).\n\n## Okunuş\n\n- **ie** uzun \"i\": l**ie**st, s**ie**ht\n- **h** sesli harften sonra okunmaz: se**h**en = \"zeeın\", fa**h**ren\n- **äu** \"oy\" okunur: l**äu**ft = \"loyft\"\n- **ö**: h**ö**ren",
+  "lessons": [
+    {
+      "id": "tr-de.u08.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": [
+        "item.hobby",
+        "item.freizeit",
+        "item.lesen",
+        "item.sehen",
+        "item.film",
+        "item.zeitung"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u08.l01.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.lesen"
+          ],
+          "targetItemIds": [
+            "item.lesen"
+          ],
+          "direction": "toSource",
+          "prompt": "lesen",
+          "choices": [
+            "okumak",
+            "görmek",
+            "yazmak"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u08.l01.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.zeitung"
+          ],
+          "targetItemIds": [
+            "item.zeitung"
+          ],
+          "direction": "toSource",
+          "prompt": "die Zeitung",
+          "choices": [
+            "gazete",
+            "kitap",
+            "film"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u08.l01.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.hobby"
+          ],
+          "targetItemIds": [
+            "item.hobby"
+          ],
+          "direction": "toTarget",
+          "prompt": "hobi",
+          "choices": [
+            "das Hobby",
+            "der Hobby",
+            "die Hobby"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u08.l01.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.hobby",
+            "item.freizeit",
+            "item.lesen",
+            "item.sehen",
+            "item.film"
+          ],
+          "targetItemIds": [
+            "item.hobby",
+            "item.freizeit",
+            "item.lesen",
+            "item.sehen",
+            "item.film"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.hobby",
+              "target": "das Hobby",
+              "source": "hobi"
+            },
+            {
+              "itemId": "item.freizeit",
+              "target": "die Freizeit",
+              "source": "boş zaman"
+            },
+            {
+              "itemId": "item.lesen",
+              "target": "lesen",
+              "source": "okumak"
+            },
+            {
+              "itemId": "item.sehen",
+              "target": "sehen",
+              "source": "görmek"
+            },
+            {
+              "itemId": "item.film",
+              "target": "der Film",
+              "source": "film"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u08.l01.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.er",
+            "item.lesen",
+            "item.zeitung"
+          ],
+          "targetItemIds": [
+            "item.lesen"
+          ],
+          "sentence": "Er ___ die Zeitung.",
+          "translation": "O, gazeteyi okuyor.",
+          "choices": [
+            "liest",
+            "lest",
+            "lese"
+          ],
+          "answers": [
+            "liest"
+          ],
+          "note": "lesen: du liest, er liest (e → ie)."
+        },
+        {
+          "id": "tr-de.u08.l01.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.sehen",
+            "item.film"
+          ],
+          "targetItemIds": [
+            "item.sehen"
+          ],
+          "sentence": "___ du den Film?",
+          "translation": "Filmi görüyor musun?",
+          "choices": [
+            "Siehst",
+            "Sehst",
+            "Sieht"
+          ],
+          "answers": [
+            "Siehst"
+          ]
+        },
+        {
+          "id": "tr-de.u08.l01.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.in",
+            "item.buch",
+            "item.freizeit",
+            "item.lesen"
+          ],
+          "targetItemIds": [
+            "item.freizeit"
+          ],
+          "direction": "toTarget",
+          "prompt": "Boş zamanımda kitap okurum.",
+          "answer": "In der Freizeit lese ich Bücher.",
+          "distractors": [
+            "liest",
+            "Buch"
+          ],
+          "note": "Zaman bilgisi başta: In der Freizeit lese ich …"
+        },
+        {
+          "id": "tr-de.u08.l01.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.dein",
+            "item.was",
+            "item.hobby"
+          ],
+          "targetItemIds": [
+            "item.hobby"
+          ],
+          "direction": "toTarget",
+          "prompt": "Hobin ne?",
+          "answer": "Was ist dein Hobby?",
+          "distractors": [
+            "deine",
+            "Hobbys"
+          ]
+        },
+        {
+          "id": "tr-de.u08.l01.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sie",
+            "item.sie_formal",
+            "item.gern",
+            "item.sehen",
+            "item.film"
+          ],
+          "targetItemIds": [
+            "item.film"
+          ],
+          "answer": "Sie sieht gern Filme.",
+          "distractors": [
+            "siehst",
+            "Film"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u08.l01.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.mein",
+            "item.opa",
+            "item.lesen",
+            "item.zeitung"
+          ],
+          "targetItemIds": [
+            "item.zeitung"
+          ],
+          "answer": "Mein Opa liest die Zeitung.",
+          "distractors": [
+            "lest",
+            "Zeitungen"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u08.l01.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.gern",
+            "item.lesen"
+          ],
+          "targetItemIds": [
+            "item.lesen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Okumayı severim.",
+          "answers": [
+            "Ich lese gern."
+          ]
+        },
+        {
+          "id": "tr-de.u08.l01.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.du",
+            "item.gern",
+            "item.lesen"
+          ],
+          "targetItemIds": [
+            "item.lesen"
+          ],
+          "direction": "toSource",
+          "prompt": "Liest du gern?",
+          "answers": [
+            "Okumayı sever misin?",
+            "Okumayı seviyor musun?"
+          ]
+        },
+        {
+          "id": "tr-de.u08.l01.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.sehr",
+            "item.mein",
+            "item.gern",
+            "item.hobby",
+            "item.lesen"
+          ],
+          "targetItemIds": [
+            "item.hobby"
+          ],
+          "text": "Mein Hobby ist lesen. Ich lese sehr gern.",
+          "translation": "Hobim okumak. Okumayı çok severim."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u08.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": [
+        "item.sport",
+        "item.fussball",
+        "item.schwimmen",
+        "item.fahrrad",
+        "item.fahren",
+        "item.laufen"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u08.l02.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.schwimmen"
+          ],
+          "targetItemIds": [
+            "item.schwimmen"
+          ],
+          "direction": "toSource",
+          "prompt": "schwimmen",
+          "choices": [
+            "yüzmek",
+            "koşmak",
+            "oynamak"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u08.l02.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.fahrrad"
+          ],
+          "targetItemIds": [
+            "item.fahrrad"
+          ],
+          "direction": "toSource",
+          "prompt": "das Fahrrad",
+          "choices": [
+            "bisiklet",
+            "araba",
+            "futbol"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u08.l02.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.laufen"
+          ],
+          "targetItemIds": [
+            "item.laufen"
+          ],
+          "direction": "toTarget",
+          "prompt": "koşmak",
+          "choices": [
+            "laufen",
+            "lesen",
+            "lernen"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u08.l02.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.sport",
+            "item.fussball",
+            "item.schwimmen",
+            "item.fahrrad",
+            "item.laufen"
+          ],
+          "targetItemIds": [
+            "item.sport",
+            "item.fussball",
+            "item.schwimmen",
+            "item.fahrrad",
+            "item.laufen"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.sport",
+              "target": "der Sport",
+              "source": "spor"
+            },
+            {
+              "itemId": "item.fussball",
+              "target": "der Fußball",
+              "source": "futbol"
+            },
+            {
+              "itemId": "item.schwimmen",
+              "target": "schwimmen",
+              "source": "yüzmek"
+            },
+            {
+              "itemId": "item.fahrrad",
+              "target": "das Fahrrad",
+              "source": "bisiklet"
+            },
+            {
+              "itemId": "item.laufen",
+              "target": "laufen",
+              "source": "koşmak"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u08.l02.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.er",
+            "item.fahrrad",
+            "item.fahren"
+          ],
+          "targetItemIds": [
+            "item.fahren"
+          ],
+          "sentence": "Er ___ Fahrrad.",
+          "translation": "Bisiklete biniyor.",
+          "choices": [
+            "fährt",
+            "fahrt",
+            "fährst"
+          ],
+          "answers": [
+            "fährt"
+          ],
+          "note": "fahren: du fährst, er fährt (a → ä)."
+        },
+        {
+          "id": "tr-de.u08.l02.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.sehr",
+            "item.viel",
+            "item.laufen"
+          ],
+          "targetItemIds": [
+            "item.laufen"
+          ],
+          "sentence": "Du ___ sehr viel.",
+          "translation": "Çok koşuyorsun.",
+          "choices": [
+            "läufst",
+            "laufst",
+            "läuft"
+          ],
+          "answers": [
+            "läufst"
+          ]
+        },
+        {
+          "id": "tr-de.u08.l02.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.du",
+            "item.spielen",
+            "item.fussball",
+            "item.sport"
+          ],
+          "targetItemIds": [
+            "item.fussball"
+          ],
+          "direction": "toTarget",
+          "prompt": "Futbol oynuyor musun?",
+          "answer": "Spielst du Fußball?",
+          "distractors": [
+            "spielt",
+            "Sport"
+          ],
+          "note": "Evet/hayır sorusunda fiil başa gelir."
+        },
+        {
+          "id": "tr-de.u08.l02.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.nicht",
+            "item.gern",
+            "item.schwimmen",
+            "item.kein"
+          ],
+          "targetItemIds": [
+            "item.schwimmen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Yüzmeyi sevmem.",
+          "answer": "Ich schwimme nicht gern.",
+          "distractors": [
+            "kein",
+            "schwimmt"
+          ]
+        },
+        {
+          "id": "tr-de.u08.l02.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.hobby",
+            "item.sport",
+            "item.film"
+          ],
+          "targetItemIds": [
+            "item.sport"
+          ],
+          "answer": "Sport ist mein Hobby.",
+          "distractors": [
+            "Film",
+            "sind"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u08.l02.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.du",
+            "item.gern",
+            "item.fahrrad",
+            "item.fahren"
+          ],
+          "targetItemIds": [
+            "item.fahrrad"
+          ],
+          "answer": "Fährst du gern Fahrrad?",
+          "distractors": [
+            "fahrst",
+            "Fahrräder"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u08.l02.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.fahrrad",
+            "item.fahren"
+          ],
+          "targetItemIds": [
+            "item.fahren"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bisiklete binerim.",
+          "answers": [
+            "Ich fahre Fahrrad."
+          ]
+        },
+        {
+          "id": "tr-de.u08.l02.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sie",
+            "item.am",
+            "item.sonntag",
+            "item.laufen"
+          ],
+          "targetItemIds": [
+            "item.laufen"
+          ],
+          "direction": "toSource",
+          "prompt": "Am Sonntag läuft sie.",
+          "answers": [
+            "Pazar günü koşar.",
+            "Pazar günü koşuyor.",
+            "O pazar günü koşar."
+          ]
+        },
+        {
+          "id": "tr-de.u08.l02.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.und",
+            "item.gern",
+            "item.spielen",
+            "item.fussball",
+            "item.schwimmen"
+          ],
+          "targetItemIds": [
+            "item.fussball"
+          ],
+          "text": "Ich spiele gern Fußball und ich schwimme gern.",
+          "translation": "Futbol oynamayı ve yüzmeyi severim."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u08.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": [
+        "item.musik",
+        "item.hoeren",
+        "item.singen",
+        "item.tanzen",
+        "item.lied",
+        "item.gitarre"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u08.l03.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.hoeren"
+          ],
+          "targetItemIds": [
+            "item.hoeren"
+          ],
+          "direction": "toSource",
+          "prompt": "hören",
+          "choices": [
+            "dinlemek",
+            "görmek",
+            "söylemek"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u08.l03.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.lied"
+          ],
+          "targetItemIds": [
+            "item.lied"
+          ],
+          "direction": "toSource",
+          "prompt": "das Lied",
+          "choices": [
+            "şarkı",
+            "müzik",
+            "oyun"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u08.l03.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.tanzen"
+          ],
+          "targetItemIds": [
+            "item.tanzen"
+          ],
+          "direction": "toTarget",
+          "prompt": "dans etmek",
+          "choices": [
+            "tanzen",
+            "singen",
+            "spielen"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u08.l03.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.musik",
+            "item.hoeren",
+            "item.singen",
+            "item.tanzen",
+            "item.gitarre"
+          ],
+          "targetItemIds": [
+            "item.musik",
+            "item.hoeren",
+            "item.singen",
+            "item.tanzen",
+            "item.gitarre"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.musik",
+              "target": "die Musik",
+              "source": "müzik"
+            },
+            {
+              "itemId": "item.hoeren",
+              "target": "hören",
+              "source": "dinlemek"
+            },
+            {
+              "itemId": "item.singen",
+              "target": "singen",
+              "source": "şarkı söylemek"
+            },
+            {
+              "itemId": "item.tanzen",
+              "target": "tanzen",
+              "source": "dans etmek"
+            },
+            {
+              "itemId": "item.gitarre",
+              "target": "die Gitarre",
+              "source": "gitar"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u08.l03.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.gut",
+            "item.sehr",
+            "item.tanzen"
+          ],
+          "targetItemIds": [
+            "item.tanzen"
+          ],
+          "sentence": "Du ___ sehr gut.",
+          "translation": "Çok iyi dans ediyorsun.",
+          "choices": [
+            "tanzt",
+            "tanzst",
+            "tanze"
+          ],
+          "answers": [
+            "tanzt"
+          ],
+          "note": "Kök -z ile bitiyor: du tanzt."
+        },
+        {
+          "id": "tr-de.u08.l03.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wir",
+            "item.singen",
+            "item.lied"
+          ],
+          "targetItemIds": [
+            "item.lied"
+          ],
+          "sentence": "Wir ___ ein Lied.",
+          "translation": "Bir şarkı söylüyoruz.",
+          "choices": [
+            "singen",
+            "singt",
+            "singst"
+          ],
+          "answers": [
+            "singen"
+          ]
+        },
+        {
+          "id": "tr-de.u08.l03.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.gern",
+            "item.musik",
+            "item.hoeren",
+            "item.lied"
+          ],
+          "targetItemIds": [
+            "item.musik"
+          ],
+          "direction": "toTarget",
+          "prompt": "Müzik dinlemeyi severim.",
+          "answer": "Ich höre gern Musik.",
+          "distractors": [
+            "hört",
+            "Lied"
+          ]
+        },
+        {
+          "id": "tr-de.u08.l03.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.du",
+            "item.spielen",
+            "item.gitarre"
+          ],
+          "targetItemIds": [
+            "item.gitarre"
+          ],
+          "direction": "toTarget",
+          "prompt": "Gitar çalıyor musun?",
+          "answer": "Spielst du Gitarre?",
+          "distractors": [
+            "Gitarren",
+            "spielt"
+          ],
+          "note": "Çalgı çalmak da spielen ile."
+        },
+        {
+          "id": "tr-de.u08.l03.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sie",
+            "item.sehr",
+            "item.sie_formal",
+            "item.gern",
+            "item.singen",
+            "item.tanzen"
+          ],
+          "targetItemIds": [
+            "item.singen"
+          ],
+          "answer": "Sie singt sehr gern.",
+          "distractors": [
+            "singst",
+            "tanzt"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u08.l03.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.musik",
+            "item.hoeren"
+          ],
+          "targetItemIds": [
+            "item.hoeren"
+          ],
+          "direction": "toTarget",
+          "prompt": "Müzik dinliyorum.",
+          "answers": [
+            "Ich höre Musik."
+          ]
+        },
+        {
+          "id": "tr-de.u08.l03.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ihr",
+            "item.gern",
+            "item.musik",
+            "item.hoeren"
+          ],
+          "targetItemIds": [
+            "item.hoeren"
+          ],
+          "direction": "toSource",
+          "prompt": "Hört ihr gern Musik?",
+          "answers": [
+            "Müzik dinlemeyi sever misiniz?",
+            "Müzik dinlemeyi seviyor musunuz?"
+          ]
+        },
+        {
+          "id": "tr-de.u08.l03.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.und",
+            "item.gern",
+            "item.musik",
+            "item.hoeren",
+            "item.tanzen"
+          ],
+          "targetItemIds": [
+            "item.tanzen"
+          ],
+          "text": "Ich höre gern Musik und ich tanze gern.",
+          "translation": "Müzik dinlemeyi ve dans etmeyi severim."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u08.l04",
+      "order": 4,
+      "kind": "learn",
+      "newItemIds": [
+        "item.zu_hause",
+        "item.spiel",
+        "item.malen",
+        "item.wandern",
+        "item.kino",
+        "item.fotografieren"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u08.l04.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.zu_hause"
+          ],
+          "targetItemIds": [
+            "item.zu_hause"
+          ],
+          "direction": "toSource",
+          "prompt": "zu Hause",
+          "choices": [
+            "evde",
+            "sinemada",
+            "okulda"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u08.l04.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.wandern"
+          ],
+          "targetItemIds": [
+            "item.wandern"
+          ],
+          "direction": "toSource",
+          "prompt": "wandern",
+          "choices": [
+            "doğa yürüyüşü yapmak",
+            "yüzmek",
+            "dans etmek"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u08.l04.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.kino"
+          ],
+          "targetItemIds": [
+            "item.kino"
+          ],
+          "direction": "toTarget",
+          "prompt": "sinema",
+          "choices": [
+            "das Kino",
+            "das Spiel",
+            "der Film"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u08.l04.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.spiel",
+            "item.malen",
+            "item.wandern",
+            "item.kino",
+            "item.fotografieren"
+          ],
+          "targetItemIds": [
+            "item.spiel",
+            "item.malen",
+            "item.wandern",
+            "item.kino",
+            "item.fotografieren"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.spiel",
+              "target": "das Spiel",
+              "source": "oyun"
+            },
+            {
+              "itemId": "item.malen",
+              "target": "malen",
+              "source": "resim yapmak"
+            },
+            {
+              "itemId": "item.wandern",
+              "target": "wandern",
+              "source": "yürüyüş yapmak"
+            },
+            {
+              "itemId": "item.kino",
+              "target": "das Kino",
+              "source": "sinema"
+            },
+            {
+              "itemId": "item.fotografieren",
+              "target": "fotografieren",
+              "source": "fotoğraf çekmek"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u08.l04.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wir",
+            "item.am",
+            "item.sonntag",
+            "item.wandern"
+          ],
+          "targetItemIds": [
+            "item.wandern"
+          ],
+          "sentence": "Am Sonntag ___ wir.",
+          "translation": "Pazar günü doğa yürüyüşü yaparız.",
+          "choices": [
+            "wandern",
+            "wandert",
+            "wanderst"
+          ],
+          "answers": [
+            "wandern"
+          ]
+        },
+        {
+          "id": "tr-de.u08.l04.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sie",
+            "item.sie_formal",
+            "item.bild",
+            "item.malen"
+          ],
+          "targetItemIds": [
+            "item.malen"
+          ],
+          "sentence": "Sie ___ ein Bild.",
+          "translation": "O bir resim yapıyor.",
+          "choices": [
+            "malt",
+            "malst",
+            "malen"
+          ],
+          "answers": [
+            "malt"
+          ]
+        },
+        {
+          "id": "tr-de.u08.l04.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.du",
+            "item.was",
+            "item.machen",
+            "item.heute",
+            "item.ich",
+            "item.sein",
+            "item.spielen",
+            "item.zu_hause",
+            "item.spiel",
+            "item.gern",
+            "item.fotografieren",
+            "item.ja",
+            "item.sehr"
+          ],
+          "targetItemIds": [
+            "item.zu_hause"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Was machst du heute?",
+              "translation": "Bugün ne yapıyorsun?"
+            },
+            {
+              "speaker": "b",
+              "text": "Ich bin zu Hause. Ich spiele ein Spiel.",
+              "translation": "Evdeyim. Bir oyun oynuyorum."
+            },
+            {
+              "speaker": "a",
+              "text": "Fotografierst du gern?",
+              "translation": "Fotoğraf çekmeyi sever misin?"
+            }
+          ],
+          "choices": [
+            "Ja, sehr gern!",
+            "Es ist acht Uhr.",
+            "Ich habe Hunger."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u08.l04.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.sehr",
+            "item.schoen",
+            "item.kino",
+            "item.film"
+          ],
+          "targetItemIds": [
+            "item.kino"
+          ],
+          "direction": "toTarget",
+          "prompt": "Sinema çok güzel.",
+          "answer": "Das Kino ist sehr schön.",
+          "distractors": [
+            "Der",
+            "Film"
+          ]
+        },
+        {
+          "id": "tr-de.u08.l04.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.gern",
+            "item.fotografieren",
+            "item.foto"
+          ],
+          "targetItemIds": [
+            "item.fotografieren"
+          ],
+          "direction": "toTarget",
+          "prompt": "Fotoğraf çekmeyi severim.",
+          "answer": "Ich fotografiere gern.",
+          "distractors": [
+            "fotografiert",
+            "Foto"
+          ]
+        },
+        {
+          "id": "tr-de.u08.l04.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.neu",
+            "item.spiel",
+            "item.spielen",
+            "item.kino"
+          ],
+          "targetItemIds": [
+            "item.spiel"
+          ],
+          "answer": "Das Spiel ist neu.",
+          "distractors": [
+            "Spiele",
+            "Kino"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u08.l04.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.heute",
+            "item.zu_hause"
+          ],
+          "targetItemIds": [
+            "item.zu_hause"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bugün evdeyim.",
+          "answers": [
+            "Heute bin ich zu Hause.",
+            "Ich bin heute zu Hause."
+          ]
+        },
+        {
+          "id": "tr-de.u08.l04.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.du",
+            "item.gern",
+            "item.malen"
+          ],
+          "targetItemIds": [
+            "item.malen"
+          ],
+          "direction": "toSource",
+          "prompt": "Malst du gern?",
+          "answers": [
+            "Resim yapmayı sever misin?",
+            "Resim yapmayı seviyor musun?"
+          ]
+        },
+        {
+          "id": "tr-de.u08.l04.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.gern",
+            "item.am",
+            "item.sonntag",
+            "item.wandern"
+          ],
+          "targetItemIds": [
+            "item.wandern"
+          ],
+          "text": "Am Sonntag wandere ich gern.",
+          "translation": "Pazar günü doğa yürüyüşü yapmayı severim."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u08.l05",
+      "order": 5,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        {
+          "id": "tr-de.u08.l05.e01",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.lesen",
+            "item.fahren",
+            "item.hoeren",
+            "item.kino",
+            "item.fussball"
+          ],
+          "targetItemIds": [
+            "item.lesen",
+            "item.fahren",
+            "item.hoeren",
+            "item.kino",
+            "item.fussball"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.lesen",
+              "target": "lesen",
+              "source": "okumak"
+            },
+            {
+              "itemId": "item.fahren",
+              "target": "fahren",
+              "source": "gitmek (araçla)"
+            },
+            {
+              "itemId": "item.hoeren",
+              "target": "hören",
+              "source": "dinlemek"
+            },
+            {
+              "itemId": "item.kino",
+              "target": "das Kino",
+              "source": "sinema"
+            },
+            {
+              "itemId": "item.fussball",
+              "target": "der Fußball",
+              "source": "futbol"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u08.l05.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.du",
+            "item.gern",
+            "item.lesen"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "direction": "toTarget",
+          "prompt": "Okumayı sever misin?",
+          "choices": [
+            "Liest du gern?",
+            "Du liest gern?",
+            "Lest du gern?"
+          ],
+          "answerIndex": 0,
+          "note": "Soruda fiil başa gelir: Liest du …?"
+        },
+        {
+          "id": "tr-de.u08.l05.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.er",
+            "item.nicht",
+            "item.gern",
+            "item.sehen",
+            "item.film"
+          ],
+          "targetItemIds": [
+            "item.er"
+          ],
+          "direction": "toSource",
+          "prompt": "Er sieht nicht gern Filme.",
+          "choices": [
+            "Film izlemeyi sevmez.",
+            "Film izlemeyi sever.",
+            "Filmi görüyor."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u08.l05.e04",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sie",
+            "item.sie_formal",
+            "item.viel",
+            "item.lesen"
+          ],
+          "targetItemIds": [
+            "item.sie"
+          ],
+          "sentence": "Sie ___ viel.",
+          "translation": "O çok okur.",
+          "choices": [
+            "liest",
+            "lest",
+            "lesen"
+          ],
+          "answers": [
+            "liest"
+          ]
+        },
+        {
+          "id": "tr-de.u08.l05.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.fahrrad",
+            "item.fahren"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "sentence": "___ du Fahrrad?",
+          "translation": "Bisiklete biniyor musun?",
+          "choices": [
+            "Fährst",
+            "Fahrst",
+            "Fährt"
+          ],
+          "answers": [
+            "Fährst"
+          ]
+        },
+        {
+          "id": "tr-de.u08.l05.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.mein",
+            "item.bruder",
+            "item.gern",
+            "item.laufen"
+          ],
+          "targetItemIds": [
+            "item.mein"
+          ],
+          "sentence": "Mein Bruder ___ gern.",
+          "translation": "Erkek kardeşim koşmayı sever.",
+          "choices": [
+            "läuft",
+            "lauft",
+            "läufst"
+          ],
+          "answers": [
+            "läuft"
+          ]
+        },
+        {
+          "id": "tr-de.u08.l05.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.sein",
+            "item.dein",
+            "item.was",
+            "item.hobby",
+            "item.ich",
+            "item.du",
+            "item.und",
+            "item.spielen",
+            "item.gitarre",
+            "item.spiel",
+            "item.gern",
+            "item.malen"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Was ist dein Hobby?",
+              "translation": "Hobin ne?"
+            },
+            {
+              "speaker": "b",
+              "text": "Ich spiele Gitarre. Und du?",
+              "translation": "Gitar çalarım. Ya sen?"
+            }
+          ],
+          "choices": [
+            "Ich male gern.",
+            "Ich bin zwanzig.",
+            "Das ist ein Spiel."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u08.l05.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.wir",
+            "item.am",
+            "item.samstag",
+            "item.schwimmen"
+          ],
+          "targetItemIds": [
+            "item.wir"
+          ],
+          "direction": "toTarget",
+          "prompt": "Cumartesi günü yüzeriz.",
+          "answer": "Am Samstag schwimmen wir.",
+          "distractors": [
+            "wir schwimmen",
+            "schwimmt"
+          ]
+        },
+        {
+          "id": "tr-de.u08.l05.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.in",
+            "item.freizeit",
+            "item.musik",
+            "item.hoeren",
+            "item.lied"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Boş zamanımda müzik dinlerim.",
+          "answer": "In der Freizeit höre ich Musik.",
+          "distractors": [
+            "ich höre",
+            "Lied"
+          ]
+        },
+        {
+          "id": "tr-de.u08.l05.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.du",
+            "item.gern",
+            "item.sehen",
+            "item.film"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "answer": "Siehst du gern Filme?",
+          "distractors": [
+            "Sieht",
+            "Film"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u08.l05.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.und",
+            "item.wir",
+            "item.singen",
+            "item.tanzen"
+          ],
+          "targetItemIds": [
+            "item.und"
+          ],
+          "answer": "Wir singen und tanzen.",
+          "distractors": [
+            "singt",
+            "tanzt"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u08.l05.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.nicht",
+            "item.gern",
+            "item.spielen",
+            "item.fussball",
+            "item.spiel"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Futbol oynamayı sevmem.",
+          "answers": [
+            "Ich spiele nicht gern Fußball.",
+            "Ich spiele nicht gern Fussball."
+          ]
+        },
+        {
+          "id": "tr-de.u08.l05.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.er",
+            "item.gern",
+            "item.fahrrad",
+            "item.fahren"
+          ],
+          "targetItemIds": [
+            "item.er"
+          ],
+          "direction": "toSource",
+          "prompt": "Fährt er gern Fahrrad?",
+          "answers": [
+            "Bisiklete binmeyi sever mi?",
+            "O bisiklete binmeyi sever mi?"
+          ]
+        },
+        {
+          "id": "tr-de.u08.l05.e14",
+          "type": "reading",
+          "itemIds": [
+            "item.hobby",
+            "item.und",
+            "item.sein",
+            "item.er",
+            "item.in",
+            "item.nicht",
+            "item.fuenfzehn",
+            "item.gern",
+            "item.spielen",
+            "item.freizeit",
+            "item.lesen",
+            "item.fussball",
+            "item.fahrrad",
+            "item.fahren",
+            "item.sie",
+            "item.sehr",
+            "item.haben",
+            "item.schwester",
+            "item.zusammen",
+            "item.am",
+            "item.sonntag",
+            "item.sehen",
+            "item.film",
+            "item.musik",
+            "item.hoeren"
+          ],
+          "targetItemIds": [
+            "item.hobby"
+          ],
+          "title": "Hobbys",
+          "paragraphs": [
+            {
+              "text": "Tom ist fünfzehn. In der Freizeit spielt er Fußball und fährt Fahrrad. Er liest nicht gern.",
+              "translation": "Tom on beş yaşında. Boş zamanında futbol oynar ve bisiklete biner. Okumayı sevmez."
+            },
+            {
+              "text": "Tom hat eine Schwester, Sara. Sara liest sehr gern und sie hört gern Musik. Am Sonntag sehen sie zusammen einen Film.",
+              "translation": "Tom'un bir kız kardeşi var, Sara. Sara okumayı çok sever ve müzik dinlemeyi sever. Pazar günü birlikte bir film izlerler."
+            }
+          ],
+          "questions": [
+            {
+              "prompt": "Tom neyi sevmez?",
+              "choices": [
+                "Okumayı",
+                "Futbolu",
+                "Bisikleti"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "prompt": "Pazar günü ne yaparlar?",
+              "choices": [
+                "Film izlerler",
+                "Futbol oynarlar",
+                "Yüzerler"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
