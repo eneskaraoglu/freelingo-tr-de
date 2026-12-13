@@ -49,3 +49,4 @@ file:
 | `content/tr-de/units/u12.json` | Draft – 3 lessons + review (18 words): können, müssen, wollen with the infinitive at the end, leider, natürlich; pending native-speaker review (Phase 6) |
 | `content/tr-de/units/u13.json` | Draft – 3 lessons + unit review + section 2 review (18 words): appointments, wann, halb / Viertel / vor / nach, am / um / im, polite Sie; pending native-speaker review (Phase 6) |
 | `content/tr-de/units/u14.json` | Draft – 3 lessons + review (18 words): places in town, neben / vor / in + Dativ (dem / der / im), directions, Sie imperative; pending native-speaker review (Phase 6) |
+| `content/tr-de/units/u15.json` | Draft – 3 lessons + review (18 words): transport, mit + Dativ, nach, separable verbs (abfahren, ankommen, umsteigen, ein-/aussteigen); pending native-speaker review (Phase 6) |

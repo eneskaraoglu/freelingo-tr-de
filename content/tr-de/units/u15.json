@@ -1,0 +1,1315 @@
+{
+  "id": "tr-de.u15",
+  "sectionId": "tr-de.s3",
+  "order": 2,
+  "title": "Unterwegs",
+  "canDo": "Otobüs ve trenle yolculuk yapabilir, bilet alabilirim.",
+  "guidebook": "## Neyle gidiyorsun? mit + Dativ\n\nTürkçedeki **-le / -la** Almancada **mit**'tir. mit'ten sonra her zaman **Dativ** gelir:\n\n- der / das → **dem**: **mit dem Bus**, **mit dem Zug**, **mit dem Auto**\n- die → **der**: **mit der U-Bahn**\n- **Ich fahre mit dem Bus.** = Otobüsle gidiyorum.\n\n## Nereye? nach\n\n- Şehir ve ülke: **nach Berlin**, **nach Deutschland**\n- Ev: **nach Hause** = eve (evde: **zu Hause**)\n- Türkiye artikelle: **in die Türkei** (nach değil!)\n\n## Ayrılabilen fiiller\n\nBazı fiillerin başında ayrılabilen bir ön ek vardır: **ab**fahren, **an**kommen, **um**steigen, **ein**steigen, **aus**steigen.\n\nCümlede çekimli kısım **ikinci** sıraya, ön ek **en sona** gider:\n\n- abfahren → **Der Zug fährt um acht Uhr ab.** = Tren saat sekizde kalkıyor.\n- ankommen → **Wir kommen um zehn Uhr an.** = Saat onda varıyoruz.\n- umsteigen → **Ich steige in Köln um.** = Köln'de aktarma yapıyorum.\n- Soru: **Wann fährt der Bus ab?** = Otobüs ne zaman kalkıyor?\n\nModal fiille ayrılmaz, mastar olarak sona gider: *Ich muss in Köln **umsteigen**.*\n\n## Tren istasyonunda\n\n- **Eine Fahrkarte nach Hamburg, bitte.** = Hamburg'a bir bilet, lütfen.\n- **Gleis drei** = üç numaralı peron\n- **Der Zug hat Verspätung.** = Trenin rötarı var.\n- **Gute Reise!** = İyi yolculuklar!\n\n## Okunuş\n\n- **ei** \"ay\": st**ei**gen, Gl**ei**s\n- **st** kelime başında \"şt\": **st**eigen = \"ştaygın\"\n- **ü**: Z**ü**ge, **Ü** büyük harfle\n- **v**: **V**erspätung = \"ferşpeetung\"",
+  "lessons": [
+    {
+      "id": "tr-de.u15.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": [
+        "item.bus",
+        "item.zug",
+        "item.u_bahn",
+        "item.mit",
+        "item.nach_hause",
+        "item.haltestelle"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u15.l01.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.zug"
+          ],
+          "targetItemIds": [
+            "item.zug"
+          ],
+          "direction": "toSource",
+          "prompt": "der Zug",
+          "choices": [
+            "tren",
+            "otobüs",
+            "metro"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u15.l01.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.haltestelle"
+          ],
+          "targetItemIds": [
+            "item.haltestelle"
+          ],
+          "direction": "toSource",
+          "prompt": "die Haltestelle",
+          "choices": [
+            "durak",
+            "istasyon",
+            "peron"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u15.l01.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.u_bahn"
+          ],
+          "targetItemIds": [
+            "item.u_bahn"
+          ],
+          "direction": "toTarget",
+          "prompt": "metro",
+          "choices": [
+            "die U-Bahn",
+            "der Bus",
+            "der Zug"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u15.l01.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.bus",
+            "item.zug",
+            "item.u_bahn",
+            "item.mit",
+            "item.haltestelle"
+          ],
+          "targetItemIds": [
+            "item.bus",
+            "item.zug",
+            "item.u_bahn",
+            "item.mit",
+            "item.haltestelle"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.bus",
+              "target": "der Bus",
+              "source": "otobüs"
+            },
+            {
+              "itemId": "item.zug",
+              "target": "der Zug",
+              "source": "tren"
+            },
+            {
+              "itemId": "item.u_bahn",
+              "target": "die U-Bahn",
+              "source": "metro"
+            },
+            {
+              "itemId": "item.mit",
+              "target": "mit",
+              "source": "ile"
+            },
+            {
+              "itemId": "item.haltestelle",
+              "target": "die Haltestelle",
+              "source": "durak"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u15.l01.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.fahren",
+            "item.bus",
+            "item.mit"
+          ],
+          "targetItemIds": [
+            "item.mit"
+          ],
+          "sentence": "Ich fahre mit ___ Bus.",
+          "translation": "Otobüsle gidiyorum.",
+          "choices": [
+            "dem",
+            "der",
+            "den"
+          ],
+          "answers": [
+            "dem"
+          ],
+          "note": "mit + Dativ: der Bus → mit dem Bus."
+        },
+        {
+          "id": "tr-de.u15.l01.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wir",
+            "item.fahren",
+            "item.u_bahn",
+            "item.mit"
+          ],
+          "targetItemIds": [
+            "item.u_bahn"
+          ],
+          "sentence": "Wir fahren mit ___ U-Bahn.",
+          "translation": "Metroyla gidiyoruz.",
+          "choices": [
+            "der",
+            "die",
+            "dem"
+          ],
+          "answers": [
+            "der"
+          ],
+          "note": "die U-Bahn → mit der U-Bahn."
+        },
+        {
+          "id": "tr-de.u15.l01.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.fahren",
+            "item.nach",
+            "item.zug",
+            "item.mit",
+            "item.nach_hause"
+          ],
+          "targetItemIds": [
+            "item.nach_hause"
+          ],
+          "direction": "toTarget",
+          "prompt": "Trenle eve gidiyorum.",
+          "answer": "Ich fahre mit dem Zug nach Hause.",
+          "distractors": [
+            "den",
+            "zu"
+          ]
+        },
+        {
+          "id": "tr-de.u15.l01.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.wo",
+            "item.haltestelle",
+            "item.woher"
+          ],
+          "targetItemIds": [
+            "item.haltestelle"
+          ],
+          "direction": "toTarget",
+          "prompt": "Durak nerede?",
+          "answer": "Wo ist die Haltestelle?",
+          "distractors": [
+            "der",
+            "woher"
+          ]
+        },
+        {
+          "id": "tr-de.u15.l01.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.er",
+            "item.fahren",
+            "item.auto",
+            "item.mit"
+          ],
+          "targetItemIds": [
+            "item.mit"
+          ],
+          "answer": "Er fährt mit dem Auto.",
+          "distractors": [
+            "der",
+            "fahrt"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u15.l01.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.fahren",
+            "item.bus",
+            "item.mit"
+          ],
+          "targetItemIds": [
+            "item.bus"
+          ],
+          "direction": "toTarget",
+          "prompt": "Otobüsle gidiyorum.",
+          "answers": [
+            "Ich fahre mit dem Bus."
+          ]
+        },
+        {
+          "id": "tr-de.u15.l01.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.du",
+            "item.fahren",
+            "item.u_bahn",
+            "item.mit"
+          ],
+          "targetItemIds": [
+            "item.u_bahn"
+          ],
+          "direction": "toSource",
+          "prompt": "Fährst du mit der U-Bahn?",
+          "answers": [
+            "Metroyla mı gidiyorsun?",
+            "Metroyla gidiyor musun?"
+          ]
+        },
+        {
+          "id": "tr-de.u15.l01.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.fahren",
+            "item.nach",
+            "item.bus",
+            "item.mit",
+            "item.nach_hause"
+          ],
+          "targetItemIds": [
+            "item.bus"
+          ],
+          "text": "Ich fahre mit dem Bus nach Hause.",
+          "translation": "Otobüsle eve gidiyorum."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u15.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": [
+        "item.fahrkarte",
+        "item.gleis",
+        "item.flughafen",
+        "item.reise",
+        "item.koffer",
+        "item.fliegen"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u15.l02.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.fahrkarte"
+          ],
+          "targetItemIds": [
+            "item.fahrkarte"
+          ],
+          "direction": "toSource",
+          "prompt": "die Fahrkarte",
+          "choices": [
+            "bilet",
+            "bavul",
+            "peron"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u15.l02.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.flughafen"
+          ],
+          "targetItemIds": [
+            "item.flughafen"
+          ],
+          "direction": "toSource",
+          "prompt": "der Flughafen",
+          "choices": [
+            "havalimanı",
+            "istasyon",
+            "durak"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u15.l02.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.koffer"
+          ],
+          "targetItemIds": [
+            "item.koffer"
+          ],
+          "direction": "toTarget",
+          "prompt": "bavul",
+          "choices": [
+            "der Koffer",
+            "die Reise",
+            "das Gleis"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u15.l02.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.fahrkarte",
+            "item.gleis",
+            "item.flughafen",
+            "item.reise",
+            "item.fliegen"
+          ],
+          "targetItemIds": [
+            "item.fahrkarte",
+            "item.gleis",
+            "item.flughafen",
+            "item.reise",
+            "item.fliegen"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.fahrkarte",
+              "target": "die Fahrkarte",
+              "source": "bilet"
+            },
+            {
+              "itemId": "item.gleis",
+              "target": "das Gleis",
+              "source": "peron"
+            },
+            {
+              "itemId": "item.flughafen",
+              "target": "der Flughafen",
+              "source": "havalimanı"
+            },
+            {
+              "itemId": "item.reise",
+              "target": "die Reise",
+              "source": "yolculuk"
+            },
+            {
+              "itemId": "item.fliegen",
+              "target": "fliegen",
+              "source": "uçmak"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u15.l02.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.bitte",
+            "item.nach",
+            "item.fahrkarte"
+          ],
+          "targetItemIds": [
+            "item.fahrkarte"
+          ],
+          "sentence": "Eine Fahrkarte ___ Berlin, bitte.",
+          "translation": "Berlin'e bir bilet, lütfen.",
+          "choices": [
+            "nach",
+            "mit",
+            "in"
+          ],
+          "answers": [
+            "nach"
+          ]
+        },
+        {
+          "id": "tr-de.u15.l02.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wir",
+            "item.nach",
+            "item.fliegen"
+          ],
+          "targetItemIds": [
+            "item.fliegen"
+          ],
+          "sentence": "Wir ___ nach Istanbul.",
+          "translation": "İstanbul'a uçuyoruz.",
+          "choices": [
+            "fliegen",
+            "fliegt",
+            "fliegst"
+          ],
+          "answers": [
+            "fliegen"
+          ]
+        },
+        {
+          "id": "tr-de.u15.l02.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.ich",
+            "item.morgen",
+            "item.nach",
+            "item.fliegen",
+            "item.reisen",
+            "item.reise"
+          ],
+          "targetItemIds": [
+            "item.reise"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Ich fliege morgen nach Izmir.",
+              "translation": "Yarın İzmir'e uçuyorum."
+            }
+          ],
+          "choices": [
+            "Gute Reise!",
+            "Gute Nacht!",
+            "Bis halb!"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u15.l02.e08",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.dort",
+            "item.gleis",
+            "item.hier"
+          ],
+          "targetItemIds": [
+            "item.gleis"
+          ],
+          "answer": "Das Gleis ist dort.",
+          "distractors": [
+            "Gleise",
+            "hier"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u15.l02.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.sehr",
+            "item.mein",
+            "item.gross",
+            "item.koffer"
+          ],
+          "targetItemIds": [
+            "item.koffer"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bavulum çok büyük.",
+          "answer": "Mein Koffer ist sehr groß.",
+          "distractors": [
+            "meine",
+            "Koffern"
+          ]
+        },
+        {
+          "id": "tr-de.u15.l02.e10",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.weit",
+            "item.flughafen",
+            "item.nah"
+          ],
+          "targetItemIds": [
+            "item.flughafen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Havalimanı uzak mı?",
+          "answer": "Ist der Flughafen weit?",
+          "distractors": [
+            "nah",
+            "Flughäfen"
+          ]
+        },
+        {
+          "id": "tr-de.u15.l02.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.ich",
+            "item.brauchen",
+            "item.fahrkarte"
+          ],
+          "targetItemIds": [
+            "item.fahrkarte"
+          ],
+          "answer": "Ich brauche eine Fahrkarte.",
+          "distractors": [
+            "Fahrkarten",
+            "einen"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u15.l02.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.reisen",
+            "item.reise"
+          ],
+          "targetItemIds": [
+            "item.reise"
+          ],
+          "direction": "toTarget",
+          "prompt": "İyi yolculuklar!",
+          "answers": [
+            "Gute Reise!"
+          ]
+        },
+        {
+          "id": "tr-de.u15.l02.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.du",
+            "item.deutschland",
+            "item.nach",
+            "item.fliegen"
+          ],
+          "targetItemIds": [
+            "item.fliegen"
+          ],
+          "direction": "toSource",
+          "prompt": "Fliegst du nach Deutschland?",
+          "answers": [
+            "Almanya'ya mı uçuyorsun?",
+            "Almanya'ya uçuyor musun?"
+          ]
+        },
+        {
+          "id": "tr-de.u15.l02.e14",
+          "type": "speak",
+          "itemIds": [
+            "item.bitte",
+            "item.nach",
+            "item.fahrkarte"
+          ],
+          "targetItemIds": [
+            "item.fahrkarte"
+          ],
+          "text": "Eine Fahrkarte nach Hamburg, bitte.",
+          "translation": "Hamburg'a bir bilet, lütfen."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u15.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": [
+        "item.abfahren",
+        "item.ankommen",
+        "item.umsteigen",
+        "item.einsteigen",
+        "item.aussteigen",
+        "item.verspaetung"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u15.l03.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.umsteigen"
+          ],
+          "targetItemIds": [
+            "item.umsteigen"
+          ],
+          "direction": "toSource",
+          "prompt": "umsteigen",
+          "choices": [
+            "aktarma yapmak",
+            "binmek",
+            "inmek"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u15.l03.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.haben",
+            "item.zug",
+            "item.verspaetung"
+          ],
+          "targetItemIds": [
+            "item.verspaetung"
+          ],
+          "direction": "toSource",
+          "prompt": "Der Zug hat Verspätung.",
+          "choices": [
+            "Trenin rötarı var.",
+            "Tren dakik.",
+            "Tren kalkıyor."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u15.l03.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.aussteigen"
+          ],
+          "targetItemIds": [
+            "item.aussteigen"
+          ],
+          "direction": "toTarget",
+          "prompt": "inmek",
+          "choices": [
+            "aussteigen",
+            "einsteigen",
+            "umsteigen"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u15.l03.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.abfahren",
+            "item.ankommen",
+            "item.einsteigen",
+            "item.aussteigen",
+            "item.verspaetung"
+          ],
+          "targetItemIds": [
+            "item.abfahren",
+            "item.ankommen",
+            "item.einsteigen",
+            "item.aussteigen",
+            "item.verspaetung"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.abfahren",
+              "target": "abfahren",
+              "source": "kalkmak"
+            },
+            {
+              "itemId": "item.ankommen",
+              "target": "ankommen",
+              "source": "varmak"
+            },
+            {
+              "itemId": "item.einsteigen",
+              "target": "einsteigen",
+              "source": "binmek"
+            },
+            {
+              "itemId": "item.aussteigen",
+              "target": "aussteigen",
+              "source": "inmek"
+            },
+            {
+              "itemId": "item.verspaetung",
+              "target": "die Verspätung",
+              "source": "rötar"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u15.l03.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.neun",
+            "item.uhr",
+            "item.um",
+            "item.fahren",
+            "item.bus",
+            "item.abfahren"
+          ],
+          "targetItemIds": [
+            "item.abfahren"
+          ],
+          "sentence": "Der Bus fährt um neun Uhr ___.",
+          "translation": "Otobüs saat dokuzda kalkıyor.",
+          "choices": [
+            "ab",
+            "an",
+            "um"
+          ],
+          "answers": [
+            "ab"
+          ],
+          "note": "Ön ek cümlenin sonuna gider: fährt … ab."
+        },
+        {
+          "id": "tr-de.u15.l03.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.kommen",
+            "item.wann",
+            "item.zug",
+            "item.ankommen"
+          ],
+          "targetItemIds": [
+            "item.ankommen"
+          ],
+          "sentence": "Wann ___ der Zug an?",
+          "translation": "Tren ne zaman varıyor?",
+          "choices": [
+            "kommt",
+            "ankommt",
+            "kommen"
+          ],
+          "answers": [
+            "kommt"
+          ]
+        },
+        {
+          "id": "tr-de.u15.l03.e07",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.in",
+            "item.muessen",
+            "item.umsteigen"
+          ],
+          "targetItemIds": [
+            "item.umsteigen"
+          ],
+          "sentence": "Ich muss in Köln ___.",
+          "translation": "Köln'de aktarma yapmam lazım.",
+          "choices": [
+            "umsteigen",
+            "steige um",
+            "umsteige"
+          ],
+          "answers": [
+            "umsteigen"
+          ],
+          "note": "Modal fiille ayrılmaz: muss … umsteigen."
+        },
+        {
+          "id": "tr-de.u15.l03.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.hier",
+            "item.aus",
+            "item.wir",
+            "item.umsteigen",
+            "item.einsteigen",
+            "item.aussteigen"
+          ],
+          "targetItemIds": [
+            "item.aussteigen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Burada iniyoruz.",
+          "answer": "Wir steigen hier aus.",
+          "distractors": [
+            "aussteigen",
+            "ein"
+          ]
+        },
+        {
+          "id": "tr-de.u15.l03.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.bitte",
+            "item.sie_formal",
+            "item.umsteigen",
+            "item.einsteigen",
+            "item.aussteigen",
+            "item.aus"
+          ],
+          "targetItemIds": [
+            "item.einsteigen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Lütfen binin!",
+          "answer": "Bitte steigen Sie ein!",
+          "distractors": [
+            "einsteigen",
+            "aus"
+          ]
+        },
+        {
+          "id": "tr-de.u15.l03.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.kommen",
+            "item.zehn",
+            "item.uhr",
+            "item.um",
+            "item.zug",
+            "item.ankommen"
+          ],
+          "targetItemIds": [
+            "item.ankommen"
+          ],
+          "answer": "Der Zug kommt um zehn Uhr an.",
+          "distractors": [
+            "ab",
+            "ankommt"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u15.l03.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.acht",
+            "item.uhr",
+            "item.um",
+            "item.fahren",
+            "item.zug",
+            "item.abfahren"
+          ],
+          "targetItemIds": [
+            "item.abfahren"
+          ],
+          "direction": "toTarget",
+          "prompt": "Tren saat sekizde kalkıyor.",
+          "answers": [
+            "Der Zug fährt um acht Uhr ab.",
+            "Um acht Uhr fährt der Zug ab.",
+            "Der Zug fährt um 8 Uhr ab."
+          ]
+        },
+        {
+          "id": "tr-de.u15.l03.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.haben",
+            "item.bus",
+            "item.verspaetung"
+          ],
+          "targetItemIds": [
+            "item.verspaetung"
+          ],
+          "direction": "toSource",
+          "prompt": "Der Bus hat Verspätung.",
+          "answers": [
+            "Otobüsün rötarı var.",
+            "Otobüs gecikiyor.",
+            "Otobüs rötarlı."
+          ]
+        },
+        {
+          "id": "tr-de.u15.l03.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.wir",
+            "item.in",
+            "item.um",
+            "item.umsteigen",
+            "item.einsteigen",
+            "item.aussteigen"
+          ],
+          "targetItemIds": [
+            "item.umsteigen"
+          ],
+          "text": "Wir steigen in Köln um.",
+          "translation": "Köln'de aktarma yapıyoruz."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u15.l04",
+      "order": 4,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        {
+          "id": "tr-de.u15.l04.e01",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.zug",
+            "item.fahrkarte",
+            "item.flughafen",
+            "item.umsteigen",
+            "item.haltestelle"
+          ],
+          "targetItemIds": [
+            "item.zug",
+            "item.fahrkarte",
+            "item.flughafen",
+            "item.umsteigen",
+            "item.haltestelle"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.zug",
+              "target": "der Zug",
+              "source": "tren"
+            },
+            {
+              "itemId": "item.fahrkarte",
+              "target": "die Fahrkarte",
+              "source": "bilet"
+            },
+            {
+              "itemId": "item.flughafen",
+              "target": "der Flughafen",
+              "source": "havalimanı"
+            },
+            {
+              "itemId": "item.umsteigen",
+              "target": "umsteigen",
+              "source": "aktarma yapmak"
+            },
+            {
+              "itemId": "item.haltestelle",
+              "target": "die Haltestelle",
+              "source": "durak"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u15.l04.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.kommen",
+            "item.zehn",
+            "item.uhr",
+            "item.um",
+            "item.zug",
+            "item.ankommen"
+          ],
+          "targetItemIds": [
+            "item.kommen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Tren saat onda varıyor.",
+          "choices": [
+            "Der Zug kommt um zehn Uhr an.",
+            "Der Zug ankommt um zehn Uhr.",
+            "Der Zug kommt an um zehn Uhr."
+          ],
+          "answerIndex": 0,
+          "note": "Ön ek en sona: kommt … an."
+        },
+        {
+          "id": "tr-de.u15.l04.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.fahren",
+            "item.auto",
+            "item.mit",
+            "item.abfahren"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich fahre mit dem Auto.",
+          "choices": [
+            "Arabayla gidiyorum.",
+            "Otobüsle gidiyorum.",
+            "Araba alıyorum."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u15.l04.e04",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sie",
+            "item.sie_formal",
+            "item.fahren",
+            "item.nach",
+            "item.zug",
+            "item.mit",
+            "item.abfahren"
+          ],
+          "targetItemIds": [
+            "item.sie"
+          ],
+          "sentence": "Sie fährt mit ___ Zug nach Berlin.",
+          "translation": "Trenle Berlin'e gidiyor.",
+          "choices": [
+            "dem",
+            "der",
+            "den"
+          ],
+          "answers": [
+            "dem"
+          ]
+        },
+        {
+          "id": "tr-de.u15.l04.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wir",
+            "item.wo",
+            "item.um",
+            "item.umsteigen",
+            "item.einsteigen",
+            "item.aussteigen"
+          ],
+          "targetItemIds": [
+            "item.wir"
+          ],
+          "sentence": "Wo steigen wir ___?",
+          "translation": "Nerede aktarma yapıyoruz?",
+          "choices": [
+            "um",
+            "ab",
+            "an"
+          ],
+          "answers": [
+            "um"
+          ]
+        },
+        {
+          "id": "tr-de.u15.l04.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.fahren",
+            "item.wann",
+            "item.bus",
+            "item.abfahren"
+          ],
+          "targetItemIds": [
+            "item.fahren"
+          ],
+          "sentence": "Wann fährt der Bus ___?",
+          "translation": "Otobüs ne zaman kalkıyor?",
+          "choices": [
+            "ab",
+            "an",
+            "aus"
+          ],
+          "answers": [
+            "ab"
+          ]
+        },
+        {
+          "id": "tr-de.u15.l04.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.bitte",
+            "item.guten_tag",
+            "item.nach",
+            "item.fahrkarte",
+            "item.sie",
+            "item.in",
+            "item.sie_formal",
+            "item.gern",
+            "item.muessen",
+            "item.umsteigen",
+            "item.danke",
+            "item.gut",
+            "item.fahren",
+            "item.wann",
+            "item.zug",
+            "item.abfahren"
+          ],
+          "targetItemIds": [
+            "item.bitte"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Guten Tag! Eine Fahrkarte nach München, bitte.",
+              "translation": "İyi günler! Münih'e bir bilet, lütfen."
+            },
+            {
+              "speaker": "b",
+              "text": "Gern. Sie müssen in Köln umsteigen.",
+              "translation": "Tabii. Köln'de aktarma yapmanız lazım."
+            }
+          ],
+          "choices": [
+            "Gut, danke. Wann fährt der Zug ab?",
+            "Ich steige ein Bus.",
+            "Gute Reise!"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u15.l04.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.wir",
+            "item.fahren",
+            "item.nach",
+            "item.u_bahn",
+            "item.mit",
+            "item.nach_hause",
+            "item.abfahren"
+          ],
+          "targetItemIds": [
+            "item.wir"
+          ],
+          "direction": "toTarget",
+          "prompt": "Metroyla eve gidiyoruz.",
+          "answer": "Wir fahren mit der U-Bahn nach Hause.",
+          "distractors": [
+            "dem",
+            "zu"
+          ]
+        },
+        {
+          "id": "tr-de.u15.l04.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.haben",
+            "item.zug",
+            "item.verspaetung",
+            "item.sein"
+          ],
+          "targetItemIds": [
+            "item.haben"
+          ],
+          "direction": "toTarget",
+          "prompt": "Trenin rötarı var.",
+          "answer": "Der Zug hat Verspätung.",
+          "distractors": [
+            "ist",
+            "Verspätungen"
+          ]
+        },
+        {
+          "id": "tr-de.u15.l04.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.hier",
+            "item.aus",
+            "item.wir",
+            "item.umsteigen",
+            "item.einsteigen",
+            "item.aussteigen"
+          ],
+          "targetItemIds": [
+            "item.hier"
+          ],
+          "answer": "Wir steigen hier aus.",
+          "distractors": [
+            "ein",
+            "aussteigen"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u15.l04.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.im",
+            "item.bus",
+            "item.koffer",
+            "item.zug"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "answer": "Mein Koffer ist im Bus.",
+          "distractors": [
+            "Koffer sind",
+            "Zug"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u15.l04.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.nach",
+            "item.gehen",
+            "item.nach_hause"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Eve gidiyorum.",
+          "answers": [
+            "Ich gehe nach Hause.",
+            "Ich fahre nach Hause."
+          ]
+        },
+        {
+          "id": "tr-de.u15.l04.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.kommen",
+            "item.wann",
+            "item.bus",
+            "item.ankommen"
+          ],
+          "targetItemIds": [
+            "item.kommen"
+          ],
+          "direction": "toSource",
+          "prompt": "Wann kommt der Bus an?",
+          "answers": [
+            "Otobüs ne zaman varıyor?",
+            "Otobüs ne zaman geliyor?"
+          ]
+        },
+        {
+          "id": "tr-de.u15.l04.e14",
+          "type": "reading",
+          "itemIds": [
+            "item.reisen",
+            "item.nach",
+            "item.reise",
+            "item.sie",
+            "item.in",
+            "item.sie_formal",
+            "item.acht",
+            "item.uhr",
+            "item.um",
+            "item.fahren",
+            "item.muessen",
+            "item.zug",
+            "item.mit",
+            "item.abfahren",
+            "item.umsteigen",
+            "item.kommen",
+            "item.drei",
+            "item.haben",
+            "item.leider",
+            "item.halb",
+            "item.dann",
+            "item.u_bahn",
+            "item.ankommen",
+            "item.verspaetung"
+          ],
+          "targetItemIds": [
+            "item.reisen"
+          ],
+          "title": "Eine Reise nach München",
+          "paragraphs": [
+            {
+              "text": "Zeynep fährt mit dem Zug nach München. Der Zug fährt um acht Uhr ab. Sie muss in Köln umsteigen.",
+              "translation": "Zeynep trenle Münih'e gidiyor. Tren saat sekizde kalkıyor. Köln'de aktarma yapması lazım."
+            },
+            {
+              "text": "Leider hat der Zug Verspätung. Zeynep kommt um halb drei an. Dann fährt sie mit der U-Bahn.",
+              "translation": "Maalesef trenin rötarı var. Zeynep iki buçukta varıyor. Sonra metroyla gidiyor."
+            }
+          ],
+          "questions": [
+            {
+              "prompt": "Zeynep nerede aktarma yapıyor?",
+              "choices": [
+                "Köln'de",
+                "Münih'te",
+                "Berlin'de"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "prompt": "Zeynep saat kaçta varıyor?",
+              "choices": [
+                "2:30",
+                "3:30",
+                "8:00"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -5070,14 +5070,16 @@
       "text": "nach",
       "translations": [
         "sonra",
-        "geçe"
+        "geçe",
+        "-e",
+        "-a (şehir, ülke)"
       ],
       "lex": {
         "governs": "dat"
       },
       "pos": "preposition",
       "cefr": "A1",
-      "note": "Saatte: zehn nach acht = sekizi on geçe."
+      "note": "Saatte: zehn nach acht = sekizi on geçe. Şehir ve ülkeye gitmek: nach Berlin, nach Deutschland."
     },
     {
       "id": "item.mittag",
@@ -5477,6 +5479,386 @@
       ],
       "pos": "adverb",
       "cefr": "A1"
+    },
+    {
+      "id": "item.bus",
+      "text": "der Bus",
+      "translations": [
+        "otobüs"
+      ],
+      "forms": [
+        "Bus",
+        "Busse"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Busse"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.zug",
+      "text": "der Zug",
+      "translations": [
+        "tren"
+      ],
+      "forms": [
+        "Zug",
+        "Züge"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Züge"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.u_bahn",
+      "text": "die U-Bahn",
+      "translations": [
+        "metro"
+      ],
+      "forms": [
+        "U-Bahn",
+        "U-Bahnen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die U-Bahnen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.mit",
+      "text": "mit",
+      "translations": [
+        "ile",
+        "-le",
+        "-la"
+      ],
+      "lex": {
+        "governs": "dat"
+      },
+      "pos": "preposition",
+      "cefr": "A1",
+      "note": "mit + Dativ: mit dem Bus, mit der U-Bahn."
+    },
+    {
+      "id": "item.nach_hause",
+      "text": "nach Hause",
+      "translations": [
+        "eve"
+      ],
+      "pos": "phrase",
+      "cefr": "A1",
+      "note": "Eve gitmek: nach Hause; evde olmak: zu Hause."
+    },
+    {
+      "id": "item.haltestelle",
+      "text": "die Haltestelle",
+      "translations": [
+        "durak"
+      ],
+      "forms": [
+        "Haltestelle",
+        "Haltestellen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Haltestellen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.fahrkarte",
+      "text": "die Fahrkarte",
+      "translations": [
+        "bilet"
+      ],
+      "forms": [
+        "Fahrkarte",
+        "Fahrkarten"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Fahrkarten"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.gleis",
+      "text": "das Gleis",
+      "translations": [
+        "peron",
+        "hat"
+      ],
+      "forms": [
+        "Gleis",
+        "Gleise"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Gleise"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.flughafen",
+      "text": "der Flughafen",
+      "translations": [
+        "havalimanı"
+      ],
+      "forms": [
+        "Flughafen",
+        "Flughäfen"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Flughäfen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.reise",
+      "text": "die Reise",
+      "translations": [
+        "yolculuk",
+        "seyahat"
+      ],
+      "forms": [
+        "Reise",
+        "Reisen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Reisen"
+      },
+      "pos": "noun",
+      "cefr": "A1",
+      "note": "Gute Reise! = İyi yolculuklar!"
+    },
+    {
+      "id": "item.koffer",
+      "text": "der Koffer",
+      "translations": [
+        "bavul",
+        "valiz"
+      ],
+      "forms": [
+        "Koffer"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Koffer"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.fliegen",
+      "text": "fliegen",
+      "translations": [
+        "uçmak",
+        "uçakla gitmek"
+      ],
+      "forms": [
+        "fliege",
+        "fliegst",
+        "fliegt",
+        "geflogen"
+      ],
+      "lex": {
+        "present": {
+          "ich": "fliege",
+          "du": "fliegst",
+          "er": "fliegt",
+          "wir": "fliegen",
+          "ihr": "fliegt",
+          "sie": "fliegen"
+        },
+        "aux": "sein",
+        "partizip2": "geflogen"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.abfahren",
+      "text": "abfahren",
+      "translations": [
+        "kalkmak",
+        "hareket etmek"
+      ],
+      "forms": [
+        "fahre ab",
+        "fährst ab",
+        "fährt ab",
+        "fahren ab",
+        "fahrt ab",
+        "abgefahren"
+      ],
+      "lex": {
+        "present": {
+          "ich": "fahre ab",
+          "du": "fährst ab",
+          "er": "fährt ab",
+          "wir": "fahren ab",
+          "ihr": "fahrt ab",
+          "sie": "fahren ab"
+        },
+        "aux": "sein",
+        "partizip2": "abgefahren",
+        "separablePrefix": "ab",
+        "stemChange": "a>ä"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "Ayrılabilen fiil: Der Zug fährt um acht Uhr ab."
+    },
+    {
+      "id": "item.ankommen",
+      "text": "ankommen",
+      "translations": [
+        "varmak",
+        "gelmek"
+      ],
+      "forms": [
+        "komme an",
+        "kommst an",
+        "kommt an",
+        "kommen an",
+        "angekommen"
+      ],
+      "lex": {
+        "present": {
+          "ich": "komme an",
+          "du": "kommst an",
+          "er": "kommt an",
+          "wir": "kommen an",
+          "ihr": "kommt an",
+          "sie": "kommen an"
+        },
+        "aux": "sein",
+        "partizip2": "angekommen",
+        "separablePrefix": "an"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "Ayrılabilen fiil: Wir kommen um zehn Uhr an."
+    },
+    {
+      "id": "item.umsteigen",
+      "text": "umsteigen",
+      "translations": [
+        "aktarma yapmak"
+      ],
+      "forms": [
+        "steige um",
+        "steigst um",
+        "steigt um",
+        "steigen um",
+        "umgestiegen"
+      ],
+      "lex": {
+        "present": {
+          "ich": "steige um",
+          "du": "steigst um",
+          "er": "steigt um",
+          "wir": "steigen um",
+          "ihr": "steigt um",
+          "sie": "steigen um"
+        },
+        "aux": "sein",
+        "partizip2": "umgestiegen",
+        "separablePrefix": "um"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "Ayrılabilen fiil: Ich steige in Köln um."
+    },
+    {
+      "id": "item.einsteigen",
+      "text": "einsteigen",
+      "translations": [
+        "binmek"
+      ],
+      "forms": [
+        "steige ein",
+        "steigst ein",
+        "steigt ein",
+        "steigen ein",
+        "eingestiegen"
+      ],
+      "lex": {
+        "present": {
+          "ich": "steige ein",
+          "du": "steigst ein",
+          "er": "steigt ein",
+          "wir": "steigen ein",
+          "ihr": "steigt ein",
+          "sie": "steigen ein"
+        },
+        "aux": "sein",
+        "partizip2": "eingestiegen",
+        "separablePrefix": "ein"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.aussteigen",
+      "text": "aussteigen",
+      "translations": [
+        "inmek"
+      ],
+      "forms": [
+        "steige aus",
+        "steigst aus",
+        "steigt aus",
+        "steigen aus",
+        "ausgestiegen"
+      ],
+      "lex": {
+        "present": {
+          "ich": "steige aus",
+          "du": "steigst aus",
+          "er": "steigt aus",
+          "wir": "steigen aus",
+          "ihr": "steigt aus",
+          "sie": "steigen aus"
+        },
+        "aux": "sein",
+        "partizip2": "ausgestiegen",
+        "separablePrefix": "aus"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.verspaetung",
+      "text": "die Verspätung",
+      "translations": [
+        "rötar",
+        "gecikme"
+      ],
+      "forms": [
+        "Verspätung",
+        "Verspätungen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Verspätungen"
+      },
+      "pos": "noun",
+      "cefr": "A1",
+      "note": "Der Zug hat Verspätung. = Trenin rötarı var."
     }
   ]
 }
