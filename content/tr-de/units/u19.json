@@ -1,0 +1,1607 @@
+{
+  "id": "tr-de.u19",
+  "sectionId": "tr-de.s3",
+  "order": 6,
+  "title": "Was hast du gemacht?",
+  "canDo": "Dün ve geçen hafta ne yaptığımı anlatabilirim.",
+  "guidebook": "## Geçmiş zaman: Perfekt\n\nAlmancada konuşurken geçmiş zaman çoğunlukla **Perfekt** ile anlatılır. İki parçası vardır:\n\n- **haben** (çekimli, ikinci sırada) + **Partizip II** (cümlenin sonunda)\n- **Ich habe Fußball gespielt.** = Futbol oynadım.\n- **Gestern habe ich viel gearbeitet.** = Dün çok çalıştım.\n\nModal fiillerdeki gibi bir \"çerçeve\" oluşur: *Ich **habe** gestern Pizza **gegessen**.*\n\n## Düzenli fiiller: ge- … -t\n\n- machen → **ge**mach**t**, kaufen → **ge**kauf**t**, spielen → **ge**spiel**t**\n- Kök -t ile biterse: arbeiten → **ge**arbeit**et**, warten → **ge**wart**et**\n\n## Düzensiz fiiller: ge- … -en\n\nBunları ezberlemek gerekir:\n\n- essen → **gegessen**, trinken → **getrunken**\n- sehen → **gesehen**, lesen → **gelesen**\n- schreiben → **geschrieben**, sprechen → **gesprochen**\n\n## Ayrılabilen fiiller: ge- ortaya\n\n- einkaufen → ein**ge**kauft, aufräumen → auf**ge**räumt\n- anrufen → an**ge**rufen, fernsehen → fern**ge**sehen\n\n## ge- almayan fiiller\n\n- **be-** ile başlayanlar: bezahlen → **bezahlt**\n- **-ieren** ile bitenler: studieren → **studiert**, fotografieren → **fotografiert**\n\n## Zaman kelimeleri\n\n- **gestern** = dün, **letzte Woche** = geçen hafta\n- **schon** = çoktan: *Ich habe schon gegessen.* = Çoktan yedim.\n- **noch nicht** = henüz değil: *Ich habe noch nicht gegessen.* = Henüz yemedim.\n\n## Okunuş\n\n- **ge-** vurgusuzdur, kısa \"gı\": **ge**macht = \"gımaht\"\n- **ie** uzun \"i\": geschr**ie**ben, stud**ie**rt\n- **ö**: geh**ö**rt",
+  "lessons": [
+    {
+      "id": "tr-de.u19.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": [
+        "item.gestern",
+        "item.p_gemacht",
+        "item.p_gekauft",
+        "item.p_gelernt",
+        "item.p_gearbeitet",
+        "item.p_gespielt"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u19.l01.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.gestern"
+          ],
+          "targetItemIds": [
+            "item.gestern"
+          ],
+          "direction": "toSource",
+          "prompt": "gestern",
+          "choices": [
+            "dün",
+            "yarın",
+            "bugün"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u19.l01.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.spielen",
+            "item.fussball",
+            "item.p_gespielt"
+          ],
+          "targetItemIds": [
+            "item.p_gespielt"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich habe Fußball gespielt.",
+          "choices": [
+            "Futbol oynadım.",
+            "Futbol oynuyorum.",
+            "Futbol oynamak istiyorum."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u19.l01.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.arbeiten",
+            "item.p_gearbeitet"
+          ],
+          "targetItemIds": [
+            "item.p_gearbeitet"
+          ],
+          "direction": "toTarget",
+          "prompt": "çalıştı",
+          "choices": [
+            "gearbeitet",
+            "gearbeit",
+            "arbeitet"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u19.l01.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.p_gemacht",
+            "item.p_gekauft",
+            "item.p_gelernt",
+            "item.p_gespielt",
+            "item.gestern"
+          ],
+          "targetItemIds": [
+            "item.p_gemacht",
+            "item.p_gekauft",
+            "item.p_gelernt",
+            "item.p_gespielt",
+            "item.gestern"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.p_gemacht",
+              "target": "gemacht",
+              "source": "yaptı"
+            },
+            {
+              "itemId": "item.p_gekauft",
+              "target": "gekauft",
+              "source": "aldı"
+            },
+            {
+              "itemId": "item.p_gelernt",
+              "target": "gelernt",
+              "source": "öğrendi"
+            },
+            {
+              "itemId": "item.p_gespielt",
+              "target": "gespielt",
+              "source": "oynadı"
+            },
+            {
+              "itemId": "item.gestern",
+              "target": "gestern",
+              "source": "dün"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u19.l01.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.haben",
+            "item.was",
+            "item.machen",
+            "item.gestern",
+            "item.p_gemacht"
+          ],
+          "targetItemIds": [
+            "item.p_gemacht"
+          ],
+          "sentence": "Was hast du gestern ___?",
+          "translation": "Dün ne yaptın?",
+          "choices": [
+            "gemacht",
+            "machen",
+            "macht"
+          ],
+          "answers": [
+            "gemacht"
+          ],
+          "note": "Partizip II cümlenin sonunda."
+        },
+        {
+          "id": "tr-de.u19.l01.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.deutsch",
+            "item.haben",
+            "item.lernen",
+            "item.p_gelernt"
+          ],
+          "targetItemIds": [
+            "item.p_gelernt"
+          ],
+          "sentence": "Ich ___ Deutsch gelernt.",
+          "translation": "Almanca öğrendim.",
+          "choices": [
+            "habe",
+            "bin",
+            "hat"
+          ],
+          "answers": [
+            "habe"
+          ]
+        },
+        {
+          "id": "tr-de.u19.l01.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.arbeiten",
+            "item.viel",
+            "item.gestern",
+            "item.p_gearbeitet"
+          ],
+          "targetItemIds": [
+            "item.p_gearbeitet"
+          ],
+          "direction": "toTarget",
+          "prompt": "Dün çok çalıştım.",
+          "answer": "Gestern habe ich viel gearbeitet.",
+          "distractors": [
+            "ich habe",
+            "arbeite"
+          ],
+          "note": "gestern başta, habe ikinci, gearbeitet sonda."
+        },
+        {
+          "id": "tr-de.u19.l01.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.und",
+            "item.wir",
+            "item.haben",
+            "item.brot",
+            "item.kaese",
+            "item.kaufen",
+            "item.p_gekauft",
+            "item.einkaufen"
+          ],
+          "targetItemIds": [
+            "item.p_gekauft"
+          ],
+          "direction": "toTarget",
+          "prompt": "Ekmek ve peynir aldık.",
+          "answer": "Wir haben Brot und Käse gekauft.",
+          "distractors": [
+            "hat",
+            "kaufen"
+          ]
+        },
+        {
+          "id": "tr-de.u19.l01.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.er",
+            "item.haben",
+            "item.spielen",
+            "item.gitarre",
+            "item.gestern",
+            "item.p_gespielt"
+          ],
+          "targetItemIds": [
+            "item.p_gespielt"
+          ],
+          "answer": "Er hat gestern Gitarre gespielt.",
+          "distractors": [
+            "spielt",
+            "habe"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u19.l01.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.du",
+            "item.haben",
+            "item.was",
+            "item.machen",
+            "item.gestern",
+            "item.p_gemacht"
+          ],
+          "targetItemIds": [
+            "item.gestern"
+          ],
+          "direction": "toTarget",
+          "prompt": "Dün ne yaptın?",
+          "answers": [
+            "Was hast du gestern gemacht?"
+          ]
+        },
+        {
+          "id": "tr-de.u19.l01.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sie",
+            "item.sie_formal",
+            "item.haben",
+            "item.lernen",
+            "item.viel",
+            "item.p_gelernt"
+          ],
+          "targetItemIds": [
+            "item.p_gelernt"
+          ],
+          "direction": "toSource",
+          "prompt": "Sie hat viel gelernt.",
+          "answers": [
+            "Çok öğrendi.",
+            "Çok ders çalıştı.",
+            "O çok öğrendi.",
+            "O çok ders çalıştı."
+          ]
+        },
+        {
+          "id": "tr-de.u19.l01.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.spielen",
+            "item.fussball",
+            "item.gestern",
+            "item.p_gespielt"
+          ],
+          "targetItemIds": [
+            "item.p_gespielt"
+          ],
+          "text": "Gestern habe ich Fußball gespielt.",
+          "translation": "Dün futbol oynadım."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u19.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": [
+        "item.letzte_woche",
+        "item.p_gekocht",
+        "item.p_gehoert",
+        "item.p_gewartet",
+        "item.schon",
+        "item.noch_nicht"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u19.l02.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.woche",
+            "item.letzte_woche"
+          ],
+          "targetItemIds": [
+            "item.letzte_woche"
+          ],
+          "direction": "toSource",
+          "prompt": "letzte Woche",
+          "choices": [
+            "geçen hafta",
+            "gelecek hafta",
+            "bu hafta"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u19.l02.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.nicht",
+            "item.noch",
+            "item.noch_nicht"
+          ],
+          "targetItemIds": [
+            "item.noch_nicht"
+          ],
+          "direction": "toSource",
+          "prompt": "noch nicht",
+          "choices": [
+            "henüz değil",
+            "çoktan",
+            "asla"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u19.l02.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.warten",
+            "item.p_gewartet"
+          ],
+          "targetItemIds": [
+            "item.p_gewartet"
+          ],
+          "direction": "toTarget",
+          "prompt": "bekledi",
+          "choices": [
+            "gewartet",
+            "gewart",
+            "wartet"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u19.l02.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.letzte_woche",
+            "item.p_gekocht",
+            "item.p_gehoert",
+            "item.schon",
+            "item.noch_nicht"
+          ],
+          "targetItemIds": [
+            "item.letzte_woche",
+            "item.p_gekocht",
+            "item.p_gehoert",
+            "item.schon",
+            "item.noch_nicht"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.letzte_woche",
+              "target": "letzte Woche",
+              "source": "geçen hafta"
+            },
+            {
+              "itemId": "item.p_gekocht",
+              "target": "gekocht",
+              "source": "pişirdi"
+            },
+            {
+              "itemId": "item.p_gehoert",
+              "target": "gehört",
+              "source": "dinledi"
+            },
+            {
+              "itemId": "item.schon",
+              "target": "schon",
+              "source": "çoktan"
+            },
+            {
+              "itemId": "item.noch_nicht",
+              "target": "noch nicht",
+              "source": "henüz değil"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u19.l02.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wir",
+            "item.haben",
+            "item.warten",
+            "item.stunde",
+            "item.p_gewartet"
+          ],
+          "targetItemIds": [
+            "item.p_gewartet"
+          ],
+          "sentence": "Wir haben eine Stunde ___.",
+          "translation": "Bir saat bekledik.",
+          "choices": [
+            "gewartet",
+            "gewartt",
+            "warten"
+          ],
+          "answers": [
+            "gewartet"
+          ],
+          "note": "warten → gewartet (araya e girer)."
+        },
+        {
+          "id": "tr-de.u19.l02.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.haben",
+            "item.kochen",
+            "item.p_gekocht",
+            "item.schon"
+          ],
+          "targetItemIds": [
+            "item.schon"
+          ],
+          "sentence": "Hast du ___ gekocht?",
+          "translation": "Yemeği çoktan pişirdin mi?",
+          "choices": [
+            "schon",
+            "noch",
+            "nie"
+          ],
+          "answers": [
+            "schon"
+          ]
+        },
+        {
+          "id": "tr-de.u19.l02.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.viel",
+            "item.musik",
+            "item.hoeren",
+            "item.woche",
+            "item.letzte_woche",
+            "item.p_gehoert"
+          ],
+          "targetItemIds": [
+            "item.p_gehoert"
+          ],
+          "direction": "toTarget",
+          "prompt": "Geçen hafta çok müzik dinledim.",
+          "answer": "Letzte Woche habe ich viel Musik gehört.",
+          "distractors": [
+            "ich habe",
+            "höre"
+          ]
+        },
+        {
+          "id": "tr-de.u19.l02.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.nicht",
+            "item.haben",
+            "item.noch",
+            "item.kochen",
+            "item.p_gekocht",
+            "item.noch_nicht"
+          ],
+          "targetItemIds": [
+            "item.noch_nicht"
+          ],
+          "direction": "toTarget",
+          "prompt": "Henüz yemek pişirmedim.",
+          "answer": "Ich habe noch nicht gekocht.",
+          "distractors": [
+            "nicht noch",
+            "koche"
+          ]
+        },
+        {
+          "id": "tr-de.u19.l02.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.haben",
+            "item.vater",
+            "item.mein",
+            "item.kochen",
+            "item.gestern",
+            "item.p_gekocht"
+          ],
+          "targetItemIds": [
+            "item.p_gekocht"
+          ],
+          "answer": "Mein Vater hat gestern gekocht.",
+          "distractors": [
+            "kocht",
+            "habe"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u19.l02.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.warten",
+            "item.woche",
+            "item.letzte_woche",
+            "item.p_gewartet"
+          ],
+          "targetItemIds": [
+            "item.letzte_woche"
+          ],
+          "direction": "toTarget",
+          "prompt": "Geçen hafta bekledim.",
+          "answers": [
+            "Letzte Woche habe ich gewartet.",
+            "Ich habe letzte Woche gewartet."
+          ]
+        },
+        {
+          "id": "tr-de.u19.l02.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.kochen",
+            "item.p_gekocht",
+            "item.schon"
+          ],
+          "targetItemIds": [
+            "item.schon"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich habe schon gekocht.",
+          "answers": [
+            "Çoktan yemek pişirdim.",
+            "Yemeği zaten pişirdim.",
+            "Yemek pişirdim bile.",
+            "Zaten yemek pişirdim."
+          ]
+        },
+        {
+          "id": "tr-de.u19.l02.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.arbeiten",
+            "item.viel",
+            "item.woche",
+            "item.p_gearbeitet",
+            "item.letzte_woche"
+          ],
+          "targetItemIds": [
+            "item.letzte_woche"
+          ],
+          "text": "Letzte Woche habe ich viel gearbeitet.",
+          "translation": "Geçen hafta çok çalıştım."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u19.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": [
+        "item.p_gegessen",
+        "item.p_getrunken",
+        "item.p_gesehen",
+        "item.p_gelesen",
+        "item.p_geschrieben",
+        "item.p_gesprochen"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u19.l03.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.essen",
+            "item.p_gegessen"
+          ],
+          "targetItemIds": [
+            "item.p_gegessen"
+          ],
+          "direction": "toSource",
+          "prompt": "gegessen",
+          "choices": [
+            "yedi",
+            "içti",
+            "gördü"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u19.l03.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.buch",
+            "item.lesen",
+            "item.p_gelesen"
+          ],
+          "targetItemIds": [
+            "item.p_gelesen"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich habe ein Buch gelesen.",
+          "choices": [
+            "Bir kitap okudum.",
+            "Bir kitap okuyorum.",
+            "Bir kitap yazdım."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u19.l03.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.trinken",
+            "item.p_getrunken"
+          ],
+          "targetItemIds": [
+            "item.p_getrunken"
+          ],
+          "direction": "toTarget",
+          "prompt": "içti",
+          "choices": [
+            "getrunken",
+            "getrinkt",
+            "trinkt"
+          ],
+          "answerIndex": 0,
+          "note": "trinken düzensiz: getrunken."
+        },
+        {
+          "id": "tr-de.u19.l03.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.p_gegessen",
+            "item.p_getrunken",
+            "item.p_gesehen",
+            "item.p_gelesen",
+            "item.p_geschrieben"
+          ],
+          "targetItemIds": [
+            "item.p_gegessen",
+            "item.p_getrunken",
+            "item.p_gesehen",
+            "item.p_gelesen",
+            "item.p_geschrieben"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.p_gegessen",
+              "target": "gegessen",
+              "source": "yedi"
+            },
+            {
+              "itemId": "item.p_getrunken",
+              "target": "getrunken",
+              "source": "içti"
+            },
+            {
+              "itemId": "item.p_gesehen",
+              "target": "gesehen",
+              "source": "gördü"
+            },
+            {
+              "itemId": "item.p_gelesen",
+              "target": "gelesen",
+              "source": "okudu"
+            },
+            {
+              "itemId": "item.p_geschrieben",
+              "target": "geschrieben",
+              "source": "yazdı"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u19.l03.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.sehen",
+            "item.film",
+            "item.p_gesehen"
+          ],
+          "targetItemIds": [
+            "item.p_gesehen"
+          ],
+          "sentence": "Ich habe einen Film ___.",
+          "translation": "Bir film izledim.",
+          "choices": [
+            "gesehen",
+            "geseht",
+            "gesieht"
+          ],
+          "answers": [
+            "gesehen"
+          ]
+        },
+        {
+          "id": "tr-de.u19.l03.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wir",
+            "item.sprechen",
+            "item.deutsch",
+            "item.haben",
+            "item.p_gesprochen"
+          ],
+          "targetItemIds": [
+            "item.p_gesprochen"
+          ],
+          "sentence": "Wir haben Deutsch ___.",
+          "translation": "Almanca konuştuk.",
+          "choices": [
+            "gesprochen",
+            "gesprecht",
+            "gesprichen"
+          ],
+          "answers": [
+            "gesprochen"
+          ]
+        },
+        {
+          "id": "tr-de.u19.l03.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.essen",
+            "item.fisch",
+            "item.gestern",
+            "item.p_gegessen"
+          ],
+          "targetItemIds": [
+            "item.p_gegessen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Dün balık yedim.",
+          "answer": "Gestern habe ich Fisch gegessen.",
+          "distractors": [
+            "esse",
+            "ich habe"
+          ]
+        },
+        {
+          "id": "tr-de.u19.l03.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sie",
+            "item.sie_formal",
+            "item.haben",
+            "item.kaffee",
+            "item.trinken",
+            "item.p_getrunken"
+          ],
+          "targetItemIds": [
+            "item.p_getrunken"
+          ],
+          "direction": "toTarget",
+          "prompt": "O bir kahve içti.",
+          "answer": "Sie hat einen Kaffee getrunken.",
+          "distractors": [
+            "trinkt",
+            "getrinkt"
+          ]
+        },
+        {
+          "id": "tr-de.u19.l03.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.du",
+            "item.haben",
+            "item.lesen",
+            "item.zeitung",
+            "item.p_gelesen"
+          ],
+          "targetItemIds": [
+            "item.p_gelesen"
+          ],
+          "answer": "Hast du die Zeitung gelesen?",
+          "distractors": [
+            "gelest",
+            "liest"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u19.l03.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.buch",
+            "item.lesen",
+            "item.p_gelesen"
+          ],
+          "targetItemIds": [
+            "item.p_gelesen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bir kitap okudum.",
+          "answers": [
+            "Ich habe ein Buch gelesen."
+          ]
+        },
+        {
+          "id": "tr-de.u19.l03.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.er",
+            "item.haben",
+            "item.viel",
+            "item.schreiben",
+            "item.p_geschrieben"
+          ],
+          "targetItemIds": [
+            "item.p_geschrieben"
+          ],
+          "direction": "toSource",
+          "prompt": "Er hat viel geschrieben.",
+          "answers": [
+            "Çok yazdı.",
+            "O çok yazdı."
+          ]
+        },
+        {
+          "id": "tr-de.u19.l03.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.sehen",
+            "item.film",
+            "item.gestern",
+            "item.p_gesehen"
+          ],
+          "targetItemIds": [
+            "item.p_gesehen"
+          ],
+          "text": "Gestern habe ich einen Film gesehen.",
+          "translation": "Dün bir film izledim."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u19.l04",
+      "order": 4,
+      "kind": "learn",
+      "newItemIds": [
+        "item.p_eingekauft",
+        "item.p_aufgeraeumt",
+        "item.p_angerufen",
+        "item.p_ferngesehen",
+        "item.p_bezahlt",
+        "item.p_studiert"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u19.l04.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.anrufen",
+            "item.p_angerufen"
+          ],
+          "targetItemIds": [
+            "item.p_angerufen"
+          ],
+          "direction": "toSource",
+          "prompt": "angerufen",
+          "choices": [
+            "aradı",
+            "vardı",
+            "topladı"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u19.l04.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.bezahlen",
+            "item.schon",
+            "item.p_bezahlt"
+          ],
+          "targetItemIds": [
+            "item.p_bezahlt"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich habe schon bezahlt.",
+          "choices": [
+            "Çoktan ödedim.",
+            "Henüz ödemedim.",
+            "Ödemem lazım."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u19.l04.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.einkaufen",
+            "item.p_eingekauft"
+          ],
+          "targetItemIds": [
+            "item.p_eingekauft"
+          ],
+          "direction": "toTarget",
+          "prompt": "alışveriş yaptı",
+          "choices": [
+            "eingekauft",
+            "geeinkauft",
+            "eingekaufen"
+          ],
+          "answerIndex": 0,
+          "note": "ein-ge-kauft: ge- ortaya."
+        },
+        {
+          "id": "tr-de.u19.l04.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.p_eingekauft",
+            "item.p_aufgeraeumt",
+            "item.p_angerufen",
+            "item.p_bezahlt",
+            "item.p_studiert"
+          ],
+          "targetItemIds": [
+            "item.p_eingekauft",
+            "item.p_aufgeraeumt",
+            "item.p_angerufen",
+            "item.p_bezahlt",
+            "item.p_studiert"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.p_eingekauft",
+              "target": "eingekauft",
+              "source": "alışveriş yaptı"
+            },
+            {
+              "itemId": "item.p_aufgeraeumt",
+              "target": "aufgeräumt",
+              "source": "topladı"
+            },
+            {
+              "itemId": "item.p_angerufen",
+              "target": "angerufen",
+              "source": "aradı"
+            },
+            {
+              "itemId": "item.p_bezahlt",
+              "target": "bezahlt",
+              "source": "ödedi"
+            },
+            {
+              "itemId": "item.p_studiert",
+              "target": "studiert",
+              "source": "okudu"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u19.l04.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.mein",
+            "item.zimmer",
+            "item.aufraeumen",
+            "item.p_aufgeraeumt"
+          ],
+          "targetItemIds": [
+            "item.p_aufgeraeumt"
+          ],
+          "sentence": "Ich habe mein Zimmer ___.",
+          "translation": "Odamı topladım.",
+          "choices": [
+            "aufgeräumt",
+            "geaufräumt",
+            "aufräumt"
+          ],
+          "answers": [
+            "aufgeräumt"
+          ]
+        },
+        {
+          "id": "tr-de.u19.l04.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.er",
+            "item.in",
+            "item.haben",
+            "item.studieren",
+            "item.p_studiert"
+          ],
+          "targetItemIds": [
+            "item.p_studiert"
+          ],
+          "sentence": "Er hat in Berlin ___.",
+          "translation": "Berlin'de üniversite okudu.",
+          "choices": [
+            "studiert",
+            "gestudiert",
+            "studieren"
+          ],
+          "answers": [
+            "studiert"
+          ],
+          "note": "-ieren fiilleri ge- almaz."
+        },
+        {
+          "id": "tr-de.u19.l04.e07",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wir",
+            "item.haben",
+            "item.bezahlen",
+            "item.schon",
+            "item.p_bezahlt"
+          ],
+          "targetItemIds": [
+            "item.p_bezahlt"
+          ],
+          "sentence": "Wir haben schon ___.",
+          "translation": "Çoktan ödedik.",
+          "choices": [
+            "bezahlt",
+            "gebezahlt",
+            "bezahlen"
+          ],
+          "answers": [
+            "bezahlt"
+          ],
+          "note": "be- ile başlayan fiiller ge- almaz."
+        },
+        {
+          "id": "tr-de.u19.l04.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.fernsehen",
+            "item.abend",
+            "item.gestern",
+            "item.p_ferngesehen",
+            "item.sehen"
+          ],
+          "targetItemIds": [
+            "item.p_ferngesehen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Dün akşam televizyon izledim.",
+          "answer": "Gestern Abend habe ich ferngesehen.",
+          "distractors": [
+            "gefernsehen",
+            "sehe"
+          ]
+        },
+        {
+          "id": "tr-de.u19.l04.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.du",
+            "item.haben",
+            "item.mutter",
+            "item.dein",
+            "item.anrufen",
+            "item.p_angerufen"
+          ],
+          "targetItemIds": [
+            "item.p_angerufen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Annemi aradın mı?",
+          "answer": "Hast du deine Mutter angerufen?",
+          "distractors": [
+            "geanrufen",
+            "rufst"
+          ]
+        },
+        {
+          "id": "tr-de.u19.l04.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.wir",
+            "item.haben",
+            "item.am",
+            "item.samstag",
+            "item.einkaufen",
+            "item.p_eingekauft",
+            "item.kaufen"
+          ],
+          "targetItemIds": [
+            "item.p_eingekauft"
+          ],
+          "answer": "Wir haben am Samstag eingekauft.",
+          "distractors": [
+            "kaufen",
+            "hat"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u19.l04.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.mein",
+            "item.zimmer",
+            "item.aufraeumen",
+            "item.p_aufgeraeumt"
+          ],
+          "targetItemIds": [
+            "item.p_aufgeraeumt"
+          ],
+          "direction": "toTarget",
+          "prompt": "Odamı topladım.",
+          "answers": [
+            "Ich habe mein Zimmer aufgeräumt."
+          ]
+        },
+        {
+          "id": "tr-de.u19.l04.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.du",
+            "item.haben",
+            "item.einkaufen",
+            "item.schon",
+            "item.p_eingekauft"
+          ],
+          "targetItemIds": [
+            "item.p_eingekauft"
+          ],
+          "direction": "toSource",
+          "prompt": "Hast du schon eingekauft?",
+          "answers": [
+            "Alışverişi yaptın mı?",
+            "Alışveriş yaptın mı?",
+            "Çoktan alışveriş yaptın mı?",
+            "Alışverişi çoktan yaptın mı?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u19.l05",
+      "order": 5,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        {
+          "id": "tr-de.u19.l05.e01",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.p_gegessen",
+            "item.p_gekauft",
+            "item.p_angerufen",
+            "item.gestern",
+            "item.noch_nicht"
+          ],
+          "targetItemIds": [
+            "item.p_gegessen",
+            "item.p_gekauft",
+            "item.p_angerufen",
+            "item.gestern",
+            "item.noch_nicht"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.p_gegessen",
+              "target": "gegessen",
+              "source": "yedi"
+            },
+            {
+              "itemId": "item.p_gekauft",
+              "target": "gekauft",
+              "source": "aldı"
+            },
+            {
+              "itemId": "item.p_angerufen",
+              "target": "angerufen",
+              "source": "aradı"
+            },
+            {
+              "itemId": "item.gestern",
+              "target": "gestern",
+              "source": "dün"
+            },
+            {
+              "itemId": "item.noch_nicht",
+              "target": "noch nicht",
+              "source": "henüz değil"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u19.l05.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.arbeiten",
+            "item.gestern",
+            "item.p_gearbeitet"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Dün çalıştım.",
+          "choices": [
+            "Gestern habe ich gearbeitet.",
+            "Gestern ich habe gearbeitet.",
+            "Gestern habe gearbeitet ich."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u19.l05.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.nicht",
+            "item.haben",
+            "item.essen",
+            "item.noch",
+            "item.noch_nicht",
+            "item.p_gegessen"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich habe noch nicht gegessen.",
+          "choices": [
+            "Henüz yemedim.",
+            "Çoktan yedim.",
+            "Hiç yemem."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u19.l05.e04",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.haben",
+            "item.was",
+            "item.essen",
+            "item.gestern",
+            "item.p_gegessen"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "sentence": "Was hast du gestern ___?",
+          "translation": "Dün ne yedin?",
+          "choices": [
+            "gegessen",
+            "geesst",
+            "isst"
+          ],
+          "answers": [
+            "gegessen"
+          ]
+        },
+        {
+          "id": "tr-de.u19.l05.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.anrufen",
+            "item.dich",
+            "item.gestern",
+            "item.p_angerufen"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "sentence": "Ich habe dich gestern ___.",
+          "translation": "Seni dün aradım.",
+          "choices": [
+            "angerufen",
+            "geanrufen",
+            "anrufen"
+          ],
+          "answers": [
+            "angerufen"
+          ]
+        },
+        {
+          "id": "tr-de.u19.l05.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.er",
+            "item.haben",
+            "item.viel",
+            "item.lesen",
+            "item.p_gelesen"
+          ],
+          "targetItemIds": [
+            "item.er"
+          ],
+          "sentence": "Er ___ viel gelesen.",
+          "translation": "O çok okudu.",
+          "choices": [
+            "hat",
+            "habe",
+            "ist"
+          ],
+          "answers": [
+            "hat"
+          ]
+        },
+        {
+          "id": "tr-de.u19.l05.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.du",
+            "item.haben",
+            "item.was",
+            "item.machen",
+            "item.am",
+            "item.wochenende",
+            "item.p_gemacht",
+            "item.ich",
+            "item.und",
+            "item.kochen",
+            "item.einkaufen",
+            "item.p_gekocht",
+            "item.p_eingekauft",
+            "item.sehen",
+            "item.film",
+            "item.p_gesehen"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Was hast du am Wochenende gemacht?",
+              "translation": "Hafta sonu ne yaptın?"
+            },
+            {
+              "speaker": "b",
+              "text": "Ich habe eingekauft und gekocht. Und du?",
+              "translation": "Alışveriş yaptım ve yemek pişirdim. Ya sen?"
+            }
+          ],
+          "choices": [
+            "Ich habe einen Film gesehen.",
+            "Ich sehe einen Film.",
+            "Ich habe einen Film sehen."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u19.l05.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.wir",
+            "item.sprechen",
+            "item.deutsch",
+            "item.haben",
+            "item.woche",
+            "item.letzte_woche",
+            "item.p_gesprochen"
+          ],
+          "targetItemIds": [
+            "item.wir"
+          ],
+          "direction": "toTarget",
+          "prompt": "Geçen hafta Almanca konuştuk.",
+          "answer": "Letzte Woche haben wir Deutsch gesprochen.",
+          "distractors": [
+            "wir haben",
+            "sprechen"
+          ]
+        },
+        {
+          "id": "tr-de.u19.l05.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.tee",
+            "item.trinken",
+            "item.p_getrunken"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bir çay içtim.",
+          "answer": "Ich habe einen Tee getrunken.",
+          "distractors": [
+            "trinke",
+            "getrinkt"
+          ]
+        },
+        {
+          "id": "tr-de.u19.l05.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.du",
+            "item.haben",
+            "item.bezahlen",
+            "item.schon",
+            "item.p_bezahlt"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "answer": "Hast du schon bezahlt?",
+          "distractors": [
+            "gebezahlt",
+            "bezahlst"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u19.l05.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.wir",
+            "item.haben",
+            "item.fernsehen",
+            "item.gestern",
+            "item.p_ferngesehen"
+          ],
+          "targetItemIds": [
+            "item.wir"
+          ],
+          "answer": "Wir haben gestern ferngesehen.",
+          "distractors": [
+            "fernsehen",
+            "gefernsehen"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u19.l05.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.du",
+            "item.haben",
+            "item.was",
+            "item.machen",
+            "item.gestern",
+            "item.p_gemacht"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "direction": "toTarget",
+          "prompt": "Dün ne yaptın?",
+          "answers": [
+            "Was hast du gestern gemacht?"
+          ]
+        },
+        {
+          "id": "tr-de.u19.l05.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sie",
+            "item.in",
+            "item.sie_formal",
+            "item.haben",
+            "item.studieren",
+            "item.p_studiert"
+          ],
+          "targetItemIds": [
+            "item.sie"
+          ],
+          "direction": "toSource",
+          "prompt": "Sie hat in Istanbul studiert.",
+          "answers": [
+            "İstanbul'da üniversite okudu.",
+            "O İstanbul'da üniversite okudu.",
+            "İstanbul'da okudu."
+          ]
+        },
+        {
+          "id": "tr-de.u19.l05.e14",
+          "type": "reading",
+          "itemIds": [
+            "item.gestern",
+            "item.und",
+            "item.sie",
+            "item.haben",
+            "item.brot",
+            "item.kaese",
+            "item.arbeiten",
+            "item.machen",
+            "item.viel",
+            "item.obst",
+            "item.dann",
+            "item.zuerst",
+            "item.einkaufen",
+            "item.p_gemacht",
+            "item.p_gearbeitet",
+            "item.p_eingekauft",
+            "item.nicht",
+            "item.sie_formal",
+            "item.buch",
+            "item.kochen",
+            "item.am",
+            "item.lesen",
+            "item.danach",
+            "item.fernsehen",
+            "item.abend",
+            "item.p_gekocht",
+            "item.p_gelesen",
+            "item.p_ferngesehen"
+          ],
+          "targetItemIds": [
+            "item.gestern"
+          ],
+          "title": "Gestern",
+          "paragraphs": [
+            {
+              "text": "Gestern hat Ayşe viel gemacht. Zuerst hat sie gearbeitet. Dann hat sie eingekauft: Brot, Käse und Obst.",
+              "translation": "Dün Ayşe çok şey yaptı. Önce çalıştı. Sonra alışveriş yaptı: ekmek, peynir ve meyve."
+            },
+            {
+              "text": "Am Abend hat sie gekocht. Danach hat sie ein Buch gelesen. Sie hat nicht ferngesehen.",
+              "translation": "Akşam yemek pişirdi. Ondan sonra bir kitap okudu. Televizyon izlemedi."
+            }
+          ],
+          "questions": [
+            {
+              "prompt": "Ayşe önce ne yaptı?",
+              "choices": [
+                "Çalıştı",
+                "Alışveriş yaptı",
+                "Kitap okudu"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "prompt": "Akşam ne yapmadı?",
+              "choices": [
+                "Televizyon izlemedi",
+                "Yemek pişirmedi",
+                "Kitap okumadı"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

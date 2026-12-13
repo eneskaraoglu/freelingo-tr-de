@@ -6996,6 +6996,314 @@
       "pos": "phrase",
       "cefr": "A1",
       "note": "Was sind Sie von Beruf? = Mesleğiniz ne?"
+    },
+    {
+      "id": "item.gestern",
+      "text": "gestern",
+      "translations": [
+        "dün"
+      ],
+      "pos": "adverb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.p_gemacht",
+      "text": "gemacht",
+      "translations": [
+        "yaptı",
+        "yapmış"
+      ],
+      "lex": {
+        "aux": "haben"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "machen fiilinin Perfekt hâli: haben + gemacht."
+    },
+    {
+      "id": "item.p_gekauft",
+      "text": "gekauft",
+      "translations": [
+        "aldı",
+        "satın aldı"
+      ],
+      "lex": {
+        "aux": "haben"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "kaufen fiilinin Perfekt hâli: haben + gekauft."
+    },
+    {
+      "id": "item.p_gelernt",
+      "text": "gelernt",
+      "translations": [
+        "öğrendi",
+        "ders çalıştı"
+      ],
+      "lex": {
+        "aux": "haben"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "lernen fiilinin Perfekt hâli: haben + gelernt."
+    },
+    {
+      "id": "item.p_gearbeitet",
+      "text": "gearbeitet",
+      "translations": [
+        "çalıştı"
+      ],
+      "lex": {
+        "aux": "haben"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "arbeiten → gearbeitet: kök -t ile bitince araya e girer."
+    },
+    {
+      "id": "item.p_gespielt",
+      "text": "gespielt",
+      "translations": [
+        "oynadı",
+        "çaldı"
+      ],
+      "lex": {
+        "aux": "haben"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "spielen fiilinin Perfekt hâli: haben + gespielt."
+    },
+    {
+      "id": "item.letzte_woche",
+      "text": "letzte Woche",
+      "translations": [
+        "geçen hafta"
+      ],
+      "pos": "phrase",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.p_gekocht",
+      "text": "gekocht",
+      "translations": [
+        "pişirdi",
+        "yemek yaptı"
+      ],
+      "lex": {
+        "aux": "haben"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "kochen fiilinin Perfekt hâli: haben + gekocht."
+    },
+    {
+      "id": "item.p_gehoert",
+      "text": "gehört",
+      "translations": [
+        "dinledi",
+        "duydu"
+      ],
+      "lex": {
+        "aux": "haben"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "hören fiilinin Perfekt hâli: haben + gehört."
+    },
+    {
+      "id": "item.p_gewartet",
+      "text": "gewartet",
+      "translations": [
+        "bekledi"
+      ],
+      "lex": {
+        "aux": "haben"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "warten fiilinin Perfekt hâli: haben + gewartet."
+    },
+    {
+      "id": "item.schon",
+      "text": "schon",
+      "translations": [
+        "zaten",
+        "çoktan",
+        "artık"
+      ],
+      "pos": "adverb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.noch_nicht",
+      "text": "noch nicht",
+      "translations": [
+        "henüz değil",
+        "daha değil"
+      ],
+      "pos": "phrase",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.p_gegessen",
+      "text": "gegessen",
+      "translations": [
+        "yedi"
+      ],
+      "lex": {
+        "aux": "haben"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "Düzensiz: essen → gegessen (-en ile biter)."
+    },
+    {
+      "id": "item.p_getrunken",
+      "text": "getrunken",
+      "translations": [
+        "içti"
+      ],
+      "lex": {
+        "aux": "haben"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "Düzensiz: trinken → getrunken."
+    },
+    {
+      "id": "item.p_gesehen",
+      "text": "gesehen",
+      "translations": [
+        "gördü",
+        "izledi"
+      ],
+      "lex": {
+        "aux": "haben"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "Düzensiz: sehen → gesehen."
+    },
+    {
+      "id": "item.p_gelesen",
+      "text": "gelesen",
+      "translations": [
+        "okudu"
+      ],
+      "lex": {
+        "aux": "haben"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "Düzensiz: lesen → gelesen."
+    },
+    {
+      "id": "item.p_geschrieben",
+      "text": "geschrieben",
+      "translations": [
+        "yazdı"
+      ],
+      "lex": {
+        "aux": "haben"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "Düzensiz: schreiben → geschrieben (ei → ie)."
+    },
+    {
+      "id": "item.p_gesprochen",
+      "text": "gesprochen",
+      "translations": [
+        "konuştu"
+      ],
+      "lex": {
+        "aux": "haben"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "Düzensiz: sprechen → gesprochen (e → o)."
+    },
+    {
+      "id": "item.p_eingekauft",
+      "text": "eingekauft",
+      "translations": [
+        "alışveriş yaptı"
+      ],
+      "lex": {
+        "aux": "haben"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "Ayrılabilen fiil: ge- ortaya girer: ein-ge-kauft."
+    },
+    {
+      "id": "item.p_aufgeraeumt",
+      "text": "aufgeräumt",
+      "translations": [
+        "topladı",
+        "toparladı"
+      ],
+      "lex": {
+        "aux": "haben"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "auf-ge-räumt: ge- ortaya girer."
+    },
+    {
+      "id": "item.p_angerufen",
+      "text": "angerufen",
+      "translations": [
+        "aradı",
+        "telefon etti"
+      ],
+      "lex": {
+        "aux": "haben"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "an-ge-rufen: ge- ortaya girer."
+    },
+    {
+      "id": "item.p_ferngesehen",
+      "text": "ferngesehen",
+      "translations": [
+        "televizyon izledi"
+      ],
+      "lex": {
+        "aux": "haben"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "fern-ge-sehen: ge- ortaya girer."
+    },
+    {
+      "id": "item.p_bezahlt",
+      "text": "bezahlt",
+      "translations": [
+        "ödedi"
+      ],
+      "lex": {
+        "aux": "haben"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "be- ile başlayan fiiller ge- almaz: bezahlt."
+    },
+    {
+      "id": "item.p_studiert",
+      "text": "studiert",
+      "translations": [
+        "okudu (üniversitede)"
+      ],
+      "lex": {
+        "aux": "haben"
+      },
+      "pos": "participle",
+      "cefr": "A1",
+      "note": "-ieren ile biten fiiller ge- almaz: studiert."
     }
   ]
 }
