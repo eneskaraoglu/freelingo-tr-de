@@ -91,3 +91,4 @@ Owner answer needed first: privacy policy location (open question 8).
 - 2026-12-13 – Unit 10 "Einkaufen" – 27 words, 4 lessons + review (kaufen, brauchen + Akk, Wie viel kostet/kosten …?, Euro/Cent/Kilo stay singular after numbers, plural patterns, shop dialogues).
 - 2026-12-13 – Unit 11 "Wetter und Jahreszeiten" – 31 words, 5 lessons + review (es regnet / es schneit, Heute regnet es, im + season and month vs am + day vs um + time, all twelve months, Geburtstag).
 - 2026-12-13 – Unit 12 "Was kannst du?" – 18 words, 3 lessons + review (können/müssen/wollen with ich = er forms, infinitive at the end, wollen vs möchten, Zeit haben, leider/natürlich).
+- 2026-12-13 – Unit 13 "Termine" – 18 words, 3 lessons + unit review + the section 2 review (halb drei = 2:30 drilled against Turkish "üç buçuk", Viertel vor/nach, making appointments with Sie, passen, Das geht, bis Montag). Section 2 (A1) is complete.

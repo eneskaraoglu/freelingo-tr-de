@@ -1,0 +1,1687 @@
+{
+  "id": "tr-de.u13",
+  "sectionId": "tr-de.s2",
+  "order": 8,
+  "title": "Termine",
+  "canDo": "Randevu alıp saat ve gün konuşabilirim.",
+  "guidebook": "## Ne zaman?\n\n- **Wann hast du Zeit?** = Ne zaman vaktin var?\n- **Am Montag um drei Uhr.** = Pazartesi saat üçte.\n- Gün **am**, saat **um**, ay ve mevsim **im**: *am Freitag, um acht Uhr, im Mai*\n- **am Wochenende** = hafta sonu, **am Nachmittag** = öğleden sonra\n\n## Saat\n\nResmî saat kolay: **Es ist acht Uhr dreißig.** (8:30)\n\nGünlük konuşmada:\n\n- **Viertel nach acht** = sekizi çeyrek geçe (8:15)\n- **Viertel vor neun** = dokuza çeyrek var (8:45)\n- **zehn nach acht** = sekizi on geçe, **fünf vor neun** = dokuza beş var\n- **halb neun** = **sekiz buçuk** (8:30)!\n\n**halb** Türkçeden farklıdır: bir **sonraki** saate göre söylenir. *halb drei* = 2:30, üç buçuk değil!\n\n## Uhr ve Stunde\n\n- **Uhr**: saat kaç? *Es ist zehn Uhr.*\n- **Stunde**: süre. *eine Stunde* = bir saat, *zwei Stunden* = iki saat. *Der Kurs ist zwei Stunden.* = Kurs iki saat.\n\n## Randevu almak (Sie ile)\n\n- **Haben Sie am Dienstag Zeit?** = Salı günü vaktiniz var mı?\n- **Geht es um zehn Uhr?** = Saat onda olur mu?\n- **Ja, das passt gut.** = Evet, bu uygun.\n- **Leider nicht. Vielleicht am Mittwoch?** = Maalesef hayır. Belki çarşamba?\n- **Bis Mittwoch!** = Çarşamba görüşürüz!\n\n## Okunuş\n\n- **V** \"f\": **V**iertel = \"firtıl\", **v**ielleicht = \"filayht\"\n- **ü**: p**ü**nktlich\n- **ch** i'den sonra yumuşak: pünktli**ch**, vielleich**t**",
+  "lessons": [
+    {
+      "id": "tr-de.u13.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": [
+        "item.wann",
+        "item.termin",
+        "item.woche",
+        "item.wochenende",
+        "item.stunde",
+        "item.minute"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u13.l01.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.wann"
+          ],
+          "targetItemIds": [
+            "item.wann"
+          ],
+          "direction": "toSource",
+          "prompt": "wann",
+          "choices": [
+            "ne zaman",
+            "nerede",
+            "ne kadar"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u13.l01.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.wochenende"
+          ],
+          "targetItemIds": [
+            "item.wochenende"
+          ],
+          "direction": "toSource",
+          "prompt": "das Wochenende",
+          "choices": [
+            "hafta sonu",
+            "hafta",
+            "pazar"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u13.l01.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.termin"
+          ],
+          "targetItemIds": [
+            "item.termin"
+          ],
+          "direction": "toTarget",
+          "prompt": "randevu",
+          "choices": [
+            "der Termin",
+            "die Stunde",
+            "die Woche"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u13.l01.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.termin",
+            "item.woche",
+            "item.wochenende",
+            "item.stunde",
+            "item.minute"
+          ],
+          "targetItemIds": [
+            "item.termin",
+            "item.woche",
+            "item.wochenende",
+            "item.stunde",
+            "item.minute"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.termin",
+              "target": "der Termin",
+              "source": "randevu"
+            },
+            {
+              "itemId": "item.woche",
+              "target": "die Woche",
+              "source": "hafta"
+            },
+            {
+              "itemId": "item.wochenende",
+              "target": "das Wochenende",
+              "source": "hafta sonu"
+            },
+            {
+              "itemId": "item.stunde",
+              "target": "die Stunde",
+              "source": "saat (süre)"
+            },
+            {
+              "itemId": "item.minute",
+              "target": "die Minute",
+              "source": "dakika"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u13.l01.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.haben",
+            "item.zeit",
+            "item.wann"
+          ],
+          "targetItemIds": [
+            "item.wann"
+          ],
+          "sentence": "___ hast du Zeit?",
+          "translation": "Ne zaman vaktin var?",
+          "choices": [
+            "Wann",
+            "Wo",
+            "Wer"
+          ],
+          "answers": [
+            "Wann"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l01.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.haben",
+            "item.sechzig",
+            "item.stunde",
+            "item.minute"
+          ],
+          "targetItemIds": [
+            "item.minute"
+          ],
+          "sentence": "Eine Stunde hat sechzig ___.",
+          "translation": "Bir saatte altmış dakika var.",
+          "choices": [
+            "Minuten",
+            "Minute",
+            "Stunden"
+          ],
+          "answers": [
+            "Minuten"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l01.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.am",
+            "item.zeit",
+            "item.wochenende",
+            "item.im"
+          ],
+          "targetItemIds": [
+            "item.wochenende"
+          ],
+          "direction": "toTarget",
+          "prompt": "Hafta sonu vaktim var.",
+          "answer": "Am Wochenende habe ich Zeit.",
+          "distractors": [
+            "ich habe",
+            "Im"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l01.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.wann",
+            "item.termin",
+            "item.wo"
+          ],
+          "targetItemIds": [
+            "item.termin"
+          ],
+          "direction": "toTarget",
+          "prompt": "Randevu ne zaman?",
+          "answer": "Wann ist der Termin?",
+          "distractors": [
+            "wo",
+            "Termine"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l01.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.zwei",
+            "item.kurs",
+            "item.stunde",
+            "item.uhr"
+          ],
+          "targetItemIds": [
+            "item.stunde"
+          ],
+          "answer": "Der Kurs ist zwei Stunden.",
+          "distractors": [
+            "Stunde",
+            "Uhr"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u13.l01.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.du",
+            "item.haben",
+            "item.zeit",
+            "item.wann"
+          ],
+          "targetItemIds": [
+            "item.wann"
+          ],
+          "direction": "toTarget",
+          "prompt": "Ne zaman vaktin var?",
+          "answers": [
+            "Wann hast du Zeit?"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l01.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.montag",
+            "item.am",
+            "item.termin"
+          ],
+          "targetItemIds": [
+            "item.termin"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich habe am Montag einen Termin.",
+          "answers": [
+            "Pazartesi bir randevum var.",
+            "Pazartesi günü bir randevum var."
+          ]
+        },
+        {
+          "id": "tr-de.u13.l01.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.du",
+            "item.haben",
+            "item.am",
+            "item.zeit",
+            "item.wann",
+            "item.wochenende"
+          ],
+          "targetItemIds": [
+            "item.wann"
+          ],
+          "text": "Wann hast du am Wochenende Zeit?",
+          "translation": "Hafta sonu ne zaman vaktin var?"
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u13.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": [
+        "item.halb",
+        "item.viertel",
+        "item.vor",
+        "item.nach",
+        "item.mittag",
+        "item.nachmittag"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u13.l02.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.drei",
+            "item.halb"
+          ],
+          "targetItemIds": [
+            "item.halb"
+          ],
+          "direction": "toSource",
+          "prompt": "halb drei",
+          "choices": [
+            "iki buçuk (2:30)",
+            "üç buçuk (3:30)",
+            "üçü çeyrek geçe (3:15)"
+          ],
+          "answerIndex": 0,
+          "note": "halb drei = 2:30: bir sonraki saate göre!"
+        },
+        {
+          "id": "tr-de.u13.l02.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.acht",
+            "item.viertel",
+            "item.nach"
+          ],
+          "targetItemIds": [
+            "item.viertel",
+            "item.nach"
+          ],
+          "direction": "toSource",
+          "prompt": "Viertel nach acht",
+          "choices": [
+            "sekizi çeyrek geçe (8:15)",
+            "sekize çeyrek var (7:45)",
+            "sekiz buçuk (8:30)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u13.l02.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.nachmittag"
+          ],
+          "targetItemIds": [
+            "item.nachmittag"
+          ],
+          "direction": "toTarget",
+          "prompt": "öğleden sonra",
+          "choices": [
+            "der Nachmittag",
+            "der Mittag",
+            "der Abend"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u13.l02.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.halb",
+            "item.viertel",
+            "item.vor",
+            "item.nach",
+            "item.mittag"
+          ],
+          "targetItemIds": [
+            "item.halb",
+            "item.viertel",
+            "item.vor",
+            "item.nach",
+            "item.mittag"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.halb",
+              "target": "halb",
+              "source": "buçuk"
+            },
+            {
+              "itemId": "item.viertel",
+              "target": "das Viertel",
+              "source": "çeyrek"
+            },
+            {
+              "itemId": "item.vor",
+              "target": "vor",
+              "source": "kala"
+            },
+            {
+              "itemId": "item.nach",
+              "target": "nach",
+              "source": "geçe"
+            },
+            {
+              "itemId": "item.mittag",
+              "target": "der Mittag",
+              "source": "öğle"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u13.l02.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.acht",
+            "item.halb"
+          ],
+          "targetItemIds": [
+            "item.halb"
+          ],
+          "sentence": "7:30 = halb ___",
+          "choices": [
+            "acht",
+            "sieben",
+            "neun"
+          ],
+          "answers": [
+            "acht"
+          ],
+          "note": "halb acht = 7:30."
+        },
+        {
+          "id": "tr-de.u13.l02.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.zehn",
+            "item.viertel",
+            "item.vor"
+          ],
+          "targetItemIds": [
+            "item.viertel"
+          ],
+          "sentence": "9:45 = Viertel ___ zehn",
+          "choices": [
+            "vor",
+            "nach",
+            "halb"
+          ],
+          "answers": [
+            "vor"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l02.e07",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sechs",
+            "item.zehn",
+            "item.nach"
+          ],
+          "targetItemIds": [
+            "item.nach"
+          ],
+          "sentence": "6:10 = zehn ___ sechs",
+          "choices": [
+            "nach",
+            "vor",
+            "um"
+          ],
+          "answers": [
+            "nach"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l02.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.fuenf",
+            "item.arbeiten",
+            "item.um",
+            "item.halb",
+            "item.vier",
+            "item.am"
+          ],
+          "targetItemIds": [
+            "item.halb"
+          ],
+          "direction": "toTarget",
+          "prompt": "Saat dört buçukta çalışırım.",
+          "answer": "Ich arbeite um halb fünf.",
+          "distractors": [
+            "vier",
+            "am"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l02.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.kein",
+            "item.am",
+            "item.zeit",
+            "item.nachmittag",
+            "item.um"
+          ],
+          "targetItemIds": [
+            "item.nachmittag"
+          ],
+          "direction": "toTarget",
+          "prompt": "Öğleden sonra vaktim yok.",
+          "answer": "Am Nachmittag habe ich keine Zeit.",
+          "distractors": [
+            "ich habe",
+            "Um"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l02.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.fuenf",
+            "item.zwoelf",
+            "item.es",
+            "item.vor",
+            "item.nach",
+            "item.zwei"
+          ],
+          "targetItemIds": [
+            "item.vor"
+          ],
+          "answer": "Es ist fünf vor zwölf.",
+          "distractors": [
+            "nach",
+            "zwei"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u13.l02.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.drei",
+            "item.halb"
+          ],
+          "targetItemIds": [
+            "item.halb"
+          ],
+          "direction": "toTarget",
+          "prompt": "saat iki buçuk",
+          "answers": [
+            "halb drei"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l02.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.essen",
+            "item.suppe",
+            "item.am",
+            "item.mittag"
+          ],
+          "targetItemIds": [
+            "item.mittag"
+          ],
+          "direction": "toSource",
+          "prompt": "Am Mittag esse ich eine Suppe.",
+          "answers": [
+            "Öğlen bir çorba yerim.",
+            "Öğle yemeğinde bir çorba yerim.",
+            "Öğlen çorba yerim."
+          ]
+        },
+        {
+          "id": "tr-de.u13.l02.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.sein",
+            "item.drei",
+            "item.es",
+            "item.viertel",
+            "item.nach"
+          ],
+          "targetItemIds": [
+            "item.viertel"
+          ],
+          "text": "Es ist Viertel nach drei.",
+          "translation": "Saat üçü çeyrek geçiyor."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u13.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": [
+        "item.gehen",
+        "item.passen",
+        "item.puenktlich",
+        "item.vielleicht",
+        "item.zu_spaet",
+        "item.bis"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u13.l03.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.vielleicht"
+          ],
+          "targetItemIds": [
+            "item.vielleicht"
+          ],
+          "direction": "toSource",
+          "prompt": "vielleicht",
+          "choices": [
+            "belki",
+            "maalesef",
+            "tabii"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u13.l03.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.spaet",
+            "item.zu_spaet"
+          ],
+          "targetItemIds": [
+            "item.zu_spaet"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich bin zu spät.",
+          "choices": [
+            "Geç kaldım.",
+            "Erken geldim.",
+            "Vaktim yok."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u13.l03.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.puenktlich"
+          ],
+          "targetItemIds": [
+            "item.puenktlich"
+          ],
+          "direction": "toTarget",
+          "prompt": "dakik",
+          "choices": [
+            "pünktlich",
+            "spät",
+            "früh"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u13.l03.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.gehen",
+            "item.passen",
+            "item.puenktlich",
+            "item.vielleicht",
+            "item.bis"
+          ],
+          "targetItemIds": [
+            "item.gehen",
+            "item.passen",
+            "item.puenktlich",
+            "item.vielleicht",
+            "item.bis"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.gehen",
+              "target": "gehen",
+              "source": "gitmek"
+            },
+            {
+              "itemId": "item.passen",
+              "target": "passen",
+              "source": "uymak"
+            },
+            {
+              "itemId": "item.puenktlich",
+              "target": "pünktlich",
+              "source": "dakik"
+            },
+            {
+              "itemId": "item.vielleicht",
+              "target": "vielleicht",
+              "source": "belki"
+            },
+            {
+              "itemId": "item.bis",
+              "target": "bis",
+              "source": "-e kadar"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u13.l03.e05",
+          "type": "dialogue",
+          "itemIds": [
+            "item.sie_formal",
+            "item.zehn",
+            "item.haben",
+            "item.uhr",
+            "item.dienstag",
+            "item.am",
+            "item.um",
+            "item.zeit",
+            "item.ja",
+            "item.gut",
+            "item.passen"
+          ],
+          "targetItemIds": [
+            "item.passen"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Haben Sie am Dienstag um zehn Uhr Zeit?",
+              "translation": "Salı günü saat onda vaktiniz var mı?"
+            }
+          ],
+          "choices": [
+            "Ja, das passt gut.",
+            "Ja, ich bin pünktlich.",
+            "Es ist halb zehn."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u13.l03.e06",
+          "type": "dialogue",
+          "itemIds": [
+            "item.freitag",
+            "item.am",
+            "item.es",
+            "item.gehen",
+            "item.nicht",
+            "item.montag",
+            "item.leider",
+            "item.vielleicht",
+            "item.gut",
+            "item.bis"
+          ],
+          "targetItemIds": [
+            "item.bis"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Geht es am Freitag?",
+              "translation": "Cuma olur mu?"
+            },
+            {
+              "speaker": "b",
+              "text": "Leider nicht. Vielleicht am Montag?",
+              "translation": "Maalesef hayır. Belki pazartesi?"
+            }
+          ],
+          "choices": [
+            "Gut, bis Montag!",
+            "Ich bin zu spät.",
+            "Ja, um halb."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u13.l03.e07",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.heute",
+            "item.spaet",
+            "item.zu_spaet"
+          ],
+          "targetItemIds": [
+            "item.zu_spaet"
+          ],
+          "sentence": "Ich ___ heute zu spät.",
+          "translation": "Bugün geç kaldım.",
+          "choices": [
+            "bin",
+            "habe",
+            "gehe"
+          ],
+          "answers": [
+            "bin"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l03.e08",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.gut",
+            "item.passen"
+          ],
+          "targetItemIds": [
+            "item.passen"
+          ],
+          "sentence": "Das ___ gut.",
+          "translation": "Bu uygun.",
+          "choices": [
+            "passt",
+            "passe",
+            "passen"
+          ],
+          "answers": [
+            "passt"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l03.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.am",
+            "item.wochenende",
+            "item.vielleicht",
+            "item.im",
+            "item.woche"
+          ],
+          "targetItemIds": [
+            "item.vielleicht"
+          ],
+          "direction": "toTarget",
+          "prompt": "Belki hafta sonu?",
+          "answer": "Vielleicht am Wochenende?",
+          "distractors": [
+            "im",
+            "Woche"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l03.e10",
+          "type": "wordBank",
+          "itemIds": [
+            "item.montag",
+            "item.bis",
+            "item.am",
+            "item.um"
+          ],
+          "targetItemIds": [
+            "item.bis"
+          ],
+          "direction": "toTarget",
+          "prompt": "Pazartesi görüşürüz!",
+          "answer": "Bis Montag!",
+          "distractors": [
+            "am",
+            "Um"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l03.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.er",
+            "item.puenktlich",
+            "item.spaet"
+          ],
+          "targetItemIds": [
+            "item.puenktlich"
+          ],
+          "answer": "Er ist pünktlich.",
+          "distractors": [
+            "spät",
+            "bin"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u13.l03.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.gehen"
+          ],
+          "targetItemIds": [
+            "item.gehen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Olur mu?",
+          "answers": [
+            "Geht das?",
+            "Geht es?",
+            "Passt das?"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l03.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.wir",
+            "item.acht",
+            "item.uhr",
+            "item.um",
+            "item.gehen"
+          ],
+          "targetItemIds": [
+            "item.gehen"
+          ],
+          "direction": "toSource",
+          "prompt": "Wir gehen um acht Uhr.",
+          "answers": [
+            "Saat sekizde gidiyoruz.",
+            "Sekizde gidiyoruz.",
+            "Saat sekizde gideriz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u13.l04",
+      "order": 4,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        {
+          "id": "tr-de.u13.l04.e01",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.wann",
+            "item.termin",
+            "item.halb",
+            "item.vielleicht",
+            "item.wochenende"
+          ],
+          "targetItemIds": [
+            "item.wann",
+            "item.termin",
+            "item.halb",
+            "item.vielleicht",
+            "item.wochenende"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.wann",
+              "target": "wann",
+              "source": "ne zaman"
+            },
+            {
+              "itemId": "item.termin",
+              "target": "der Termin",
+              "source": "randevu"
+            },
+            {
+              "itemId": "item.halb",
+              "target": "halb",
+              "source": "buçuk"
+            },
+            {
+              "itemId": "item.vielleicht",
+              "target": "vielleicht",
+              "source": "belki"
+            },
+            {
+              "itemId": "item.wochenende",
+              "target": "das Wochenende",
+              "source": "hafta sonu"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u13.l04.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.sechs",
+            "item.halb"
+          ],
+          "targetItemIds": [
+            "item.sechs"
+          ],
+          "direction": "toTarget",
+          "prompt": "saat beş buçuk (5:30)",
+          "choices": [
+            "halb sechs",
+            "halb fünf",
+            "fünf nach halb"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u13.l04.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.elf",
+            "item.viertel",
+            "item.vor"
+          ],
+          "targetItemIds": [
+            "item.elf"
+          ],
+          "direction": "toSource",
+          "prompt": "Viertel vor elf",
+          "choices": [
+            "on bire çeyrek var (10:45)",
+            "on biri çeyrek geçe (11:15)",
+            "on bir buçuk (11:30)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u13.l04.e04",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.sieben",
+            "item.montag",
+            "item.am",
+            "item.um",
+            "item.kurs",
+            "item.halb"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "sentence": "Der Kurs ist ___ Montag um halb sieben.",
+          "translation": "Kurs pazartesi altı buçukta.",
+          "choices": [
+            "am",
+            "um",
+            "im"
+          ],
+          "answers": [
+            "am"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l04.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.im",
+            "item.mai",
+            "item.termin"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "sentence": "___ Mai habe ich einen Termin.",
+          "translation": "Mayısta bir randevum var.",
+          "choices": [
+            "Im",
+            "Am",
+            "Um"
+          ],
+          "answers": [
+            "Im"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l04.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.zehn",
+            "item.uhr",
+            "item.um",
+            "item.es",
+            "item.gehen"
+          ],
+          "targetItemIds": [
+            "item.zehn"
+          ],
+          "sentence": "Geht es ___ zehn Uhr?",
+          "translation": "Saat onda olur mu?",
+          "choices": [
+            "um",
+            "am",
+            "im"
+          ],
+          "answers": [
+            "um"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l04.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.sie_formal",
+            "item.haben",
+            "item.zeit",
+            "item.wann",
+            "item.donnerstag",
+            "item.am",
+            "item.nachmittag",
+            "item.drei",
+            "item.um",
+            "item.es",
+            "item.viertel",
+            "item.nach",
+            "item.passen",
+            "item.ja"
+          ],
+          "targetItemIds": [
+            "item.sie_formal"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Wann haben Sie Zeit?",
+              "translation": "Ne zaman vaktiniz var?"
+            },
+            {
+              "speaker": "b",
+              "text": "Am Donnerstag am Nachmittag.",
+              "translation": "Perşembe öğleden sonra."
+            },
+            {
+              "speaker": "a",
+              "text": "Passt es um Viertel nach drei?",
+              "translation": "Saat üçü çeyrek geçe uygun mu?"
+            }
+          ],
+          "choices": [
+            "Ja, das passt.",
+            "Nein, ich bin pünktlich.",
+            "Bis halb."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u13.l04.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.neun",
+            "item.zehn",
+            "item.mein",
+            "item.um",
+            "item.termin",
+            "item.nach",
+            "item.vor",
+            "item.am"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toTarget",
+          "prompt": "Randevum saat dokuzu on geçe.",
+          "answer": "Mein Termin ist um zehn nach neun.",
+          "distractors": [
+            "vor",
+            "am"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l04.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.spaet",
+            "item.leider",
+            "item.zu_spaet",
+            "item.haben"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Maalesef geç kaldım.",
+          "answer": "Leider bin ich zu spät.",
+          "distractors": [
+            "ich bin",
+            "habe"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l04.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.wann",
+            "item.termin",
+            "item.wo"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "answer": "Wann ist der Termin?",
+          "distractors": [
+            "Wo",
+            "Termine"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u13.l04.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.acht",
+            "item.es",
+            "item.halb",
+            "item.uhr",
+            "item.neun"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "answer": "Es ist halb acht.",
+          "distractors": [
+            "acht Uhr",
+            "halb neun"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u13.l04.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sie_formal",
+            "item.haben",
+            "item.zeit",
+            "item.wann"
+          ],
+          "targetItemIds": [
+            "item.sie_formal"
+          ],
+          "direction": "toTarget",
+          "prompt": "Ne zaman vaktiniz var? (resmî)",
+          "answers": [
+            "Wann haben Sie Zeit?"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l04.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.freitag",
+            "item.bis"
+          ],
+          "targetItemIds": [
+            "item.freitag"
+          ],
+          "direction": "toSource",
+          "prompt": "Bis Freitag!",
+          "answers": [
+            "Cuma görüşürüz!",
+            "Cumaya kadar!",
+            "Cuma günü görüşürüz!"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l04.e14",
+          "type": "speak",
+          "itemIds": [
+            "item.sie_formal",
+            "item.zehn",
+            "item.haben",
+            "item.montag",
+            "item.am",
+            "item.um",
+            "item.zeit",
+            "item.halb"
+          ],
+          "targetItemIds": [
+            "item.sie_formal"
+          ],
+          "text": "Haben Sie am Montag um halb zehn Zeit?",
+          "translation": "Pazartesi saat dokuz buçukta vaktiniz var mı?"
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u13.l05",
+      "order": 5,
+      "kind": "sectionReview",
+      "newItemIds": [],
+      "exercises": [
+        {
+          "id": "tr-de.u13.l05.e01",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.essen",
+            "item.arbeiten",
+            "item.wohnung",
+            "item.kaufen",
+            "item.koennen"
+          ],
+          "targetItemIds": [
+            "item.essen",
+            "item.arbeiten",
+            "item.wohnung",
+            "item.kaufen",
+            "item.koennen"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.essen",
+              "target": "essen",
+              "source": "yemek"
+            },
+            {
+              "itemId": "item.arbeiten",
+              "target": "arbeiten",
+              "source": "çalışmak"
+            },
+            {
+              "itemId": "item.wohnung",
+              "target": "die Wohnung",
+              "source": "daire"
+            },
+            {
+              "itemId": "item.kaufen",
+              "target": "kaufen",
+              "source": "satın almak"
+            },
+            {
+              "itemId": "item.koennen",
+              "target": "können",
+              "source": "-ebilmek"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u13.l05.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.arbeiten",
+            "item.heute"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bugün çalışıyorum.",
+          "choices": [
+            "Heute arbeite ich.",
+            "Heute ich arbeite.",
+            "Ich heute arbeite."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u13.l05.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.kein",
+            "item.hunger"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich habe keinen Hunger.",
+          "choices": [
+            "Aç değilim.",
+            "Acıktım.",
+            "Susadım."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u13.l05.e04",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.er",
+            "item.gern",
+            "item.lesen"
+          ],
+          "targetItemIds": [
+            "item.er"
+          ],
+          "direction": "toSource",
+          "prompt": "Er liest gern.",
+          "choices": [
+            "Okumayı sever.",
+            "Okumak zorunda.",
+            "Okuyabilir."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u13.l05.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.bitte",
+            "item.ich",
+            "item.kaffee",
+            "item.moechten"
+          ],
+          "targetItemIds": [
+            "item.bitte"
+          ],
+          "sentence": "Ich möchte ___ Kaffee, bitte.",
+          "translation": "Bir kahve lütfen.",
+          "choices": [
+            "einen",
+            "ein",
+            "eine"
+          ],
+          "answers": [
+            "einen"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l05.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.gut",
+            "item.fahrrad",
+            "item.fahren"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "sentence": "Du ___ gut Fahrrad.",
+          "translation": "İyi bisiklet sürüyorsun.",
+          "choices": [
+            "fährst",
+            "fahrst",
+            "fährt"
+          ],
+          "answers": [
+            "fährst"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l05.e07",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.kein",
+            "item.es",
+            "item.es_gibt",
+            "item.garten"
+          ],
+          "targetItemIds": [
+            "item.kein"
+          ],
+          "sentence": "Es gibt ___ Garten.",
+          "translation": "Bahçe yok.",
+          "choices": [
+            "keinen",
+            "kein",
+            "nicht"
+          ],
+          "answers": [
+            "keinen"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l05.e08",
+          "type": "dialogue",
+          "itemIds": [
+            "item.wie",
+            "item.wie_viel",
+            "item.apfel",
+            "item.viel",
+            "item.kosten",
+            "item.wie_viel_kostet",
+            "item.zwei",
+            "item.euro",
+            "item.kilo"
+          ],
+          "targetItemIds": [
+            "item.wie"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Wie viel kosten die Äpfel?",
+              "translation": "Elmalar ne kadar?"
+            }
+          ],
+          "choices": [
+            "Zwei Euro das Kilo.",
+            "Im Winter.",
+            "Ich kann schwimmen."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u13.l05.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.es",
+            "item.im",
+            "item.es_schneit",
+            "item.winter",
+            "item.am"
+          ],
+          "targetItemIds": [
+            "item.es"
+          ],
+          "direction": "toTarget",
+          "prompt": "Kışın kar yağar.",
+          "answer": "Im Winter schneit es.",
+          "distractors": [
+            "es schneit",
+            "Am"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l05.e10",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.machen",
+            "item.heute",
+            "item.muessen",
+            "item.hausaufgabe",
+            "item.heute_abend"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bu akşam ödev yapmam lazım.",
+          "answer": "Heute Abend muss ich Hausaufgaben machen.",
+          "distractors": [
+            "ich muss",
+            "mache"
+          ]
+        },
+        {
+          "id": "tr-de.u13.l05.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.wir",
+            "item.spielen",
+            "item.am",
+            "item.samstag",
+            "item.fussball",
+            "item.sonntag"
+          ],
+          "targetItemIds": [
+            "item.wir"
+          ],
+          "answer": "Am Samstag spielen wir Fußball.",
+          "distractors": [
+            "spielt",
+            "Sonntag"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u13.l05.e12",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.vier",
+            "item.mein",
+            "item.um",
+            "item.termin",
+            "item.halb",
+            "item.vor",
+            "item.drei"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "answer": "Mein Termin ist um halb vier.",
+          "distractors": [
+            "vor",
+            "drei"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u13.l05.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.bitte",
+            "item.ich",
+            "item.wasser",
+            "item.moechten"
+          ],
+          "targetItemIds": [
+            "item.bitte"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bir su istiyorum, lütfen.",
+          "answers": [
+            "Ich möchte ein Wasser, bitte.",
+            "Ich möchte Wasser, bitte."
+          ]
+        },
+        {
+          "id": "tr-de.u13.l05.e14",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.wir",
+            "item.acht",
+            "item.uhr",
+            "item.arbeiten",
+            "item.um",
+            "item.muessen"
+          ],
+          "targetItemIds": [
+            "item.wir"
+          ],
+          "direction": "toSource",
+          "prompt": "Wir müssen um acht Uhr arbeiten.",
+          "answers": [
+            "Saat sekizde çalışmamız lazım.",
+            "Saat sekizde çalışmak zorundayız.",
+            "Sekizde çalışmamız lazım."
+          ]
+        },
+        {
+          "id": "tr-de.u13.l05.e15",
+          "type": "reading",
+          "itemIds": [
+            "item.woche",
+            "item.und",
+            "item.er",
+            "item.acht",
+            "item.uhr",
+            "item.brot",
+            "item.essen",
+            "item.suppe",
+            "item.arbeiten",
+            "item.montag",
+            "item.am",
+            "item.um",
+            "item.kaufen",
+            "item.obst",
+            "item.muessen",
+            "item.mittag",
+            "item.nachmittag",
+            "item.aber",
+            "item.fuenf",
+            "item.haben",
+            "item.mittwoch",
+            "item.frei",
+            "item.es",
+            "item.fahrrad",
+            "item.fahren",
+            "item.es_regnet",
+            "item.wollen",
+            "item.termin",
+            "item.wochenende",
+            "item.halb",
+            "item.vielleicht"
+          ],
+          "targetItemIds": [
+            "item.woche"
+          ],
+          "title": "Eine Woche",
+          "paragraphs": [
+            {
+              "text": "Am Montag arbeitet Emre um acht Uhr. Am Mittag isst er eine Suppe. Am Nachmittag muss er Brot und Obst kaufen.",
+              "translation": "Pazartesi Emre saat sekizde çalışır. Öğlen bir çorba yer. Öğleden sonra ekmek ve meyve alması lazım."
+            },
+            {
+              "text": "Am Mittwoch hat er um halb fünf einen Termin. Am Wochenende hat er frei. Er will Fahrrad fahren, aber vielleicht regnet es.",
+              "translation": "Çarşamba günü saat dört buçukta bir randevusu var. Hafta sonu izinli. Bisiklete binmek istiyor ama belki yağmur yağar."
+            }
+          ],
+          "questions": [
+            {
+              "prompt": "Emre'nin randevusu saat kaçta?",
+              "choices": [
+                "4:30",
+                "5:30",
+                "8:00"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "prompt": "Hafta sonu ne yapmak istiyor?",
+              "choices": [
+                "Bisiklete binmek",
+                "Çalışmak",
+                "Alışveriş yapmak"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

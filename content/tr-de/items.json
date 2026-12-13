@@ -4923,6 +4923,296 @@
       },
       "pos": "noun",
       "cefr": "A1"
+    },
+    {
+      "id": "item.wann",
+      "text": "wann",
+      "translations": [
+        "ne zaman"
+      ],
+      "pos": "question word",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.termin",
+      "text": "der Termin",
+      "translations": [
+        "randevu"
+      ],
+      "forms": [
+        "Termin",
+        "Termine"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Termine"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.woche",
+      "text": "die Woche",
+      "translations": [
+        "hafta"
+      ],
+      "forms": [
+        "Woche",
+        "Wochen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Wochen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.wochenende",
+      "text": "das Wochenende",
+      "translations": [
+        "hafta sonu"
+      ],
+      "forms": [
+        "Wochenende",
+        "Wochenenden"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Wochenenden"
+      },
+      "pos": "noun",
+      "cefr": "A1",
+      "note": "am Wochenende = hafta sonu"
+    },
+    {
+      "id": "item.stunde",
+      "text": "die Stunde",
+      "translations": [
+        "saat (süre)",
+        "ders saati"
+      ],
+      "forms": [
+        "Stunde",
+        "Stunden"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Stunden"
+      },
+      "pos": "noun",
+      "cefr": "A1",
+      "note": "Süre için Stunde: eine Stunde = bir saat. Saat kaç: Uhr."
+    },
+    {
+      "id": "item.minute",
+      "text": "die Minute",
+      "translations": [
+        "dakika"
+      ],
+      "forms": [
+        "Minute",
+        "Minuten"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Minuten"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.halb",
+      "text": "halb",
+      "translations": [
+        "yarım",
+        "buçuk"
+      ],
+      "pos": "adjective",
+      "cefr": "A1",
+      "note": "Dikkat: halb drei = 2:30! Bir sonraki saate göre söylenir."
+    },
+    {
+      "id": "item.viertel",
+      "text": "das Viertel",
+      "translations": [
+        "çeyrek"
+      ],
+      "forms": [
+        "Viertel"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Viertel"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.vor",
+      "text": "vor",
+      "translations": [
+        "önce",
+        "kala"
+      ],
+      "lex": {
+        "governs": "wechsel"
+      },
+      "pos": "preposition",
+      "cefr": "A1",
+      "note": "Saatte: zehn vor acht = sekize on var."
+    },
+    {
+      "id": "item.nach",
+      "text": "nach",
+      "translations": [
+        "sonra",
+        "geçe"
+      ],
+      "lex": {
+        "governs": "dat"
+      },
+      "pos": "preposition",
+      "cefr": "A1",
+      "note": "Saatte: zehn nach acht = sekizi on geçe."
+    },
+    {
+      "id": "item.mittag",
+      "text": "der Mittag",
+      "translations": [
+        "öğle"
+      ],
+      "forms": [
+        "Mittag",
+        "Mittage"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Mittage"
+      },
+      "pos": "noun",
+      "cefr": "A1",
+      "note": "am Mittag = öğlen"
+    },
+    {
+      "id": "item.nachmittag",
+      "text": "der Nachmittag",
+      "translations": [
+        "öğleden sonra"
+      ],
+      "forms": [
+        "Nachmittag",
+        "Nachmittage"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Nachmittage"
+      },
+      "pos": "noun",
+      "cefr": "A1",
+      "note": "am Nachmittag = öğleden sonra"
+    },
+    {
+      "id": "item.gehen",
+      "text": "gehen",
+      "translations": [
+        "gitmek",
+        "yürümek",
+        "olmak (uygun)"
+      ],
+      "forms": [
+        "gehe",
+        "gehst",
+        "geht",
+        "gegangen"
+      ],
+      "lex": {
+        "present": {
+          "ich": "gehe",
+          "du": "gehst",
+          "er": "geht",
+          "wir": "gehen",
+          "ihr": "geht",
+          "sie": "gehen"
+        },
+        "aux": "sein",
+        "partizip2": "gegangen"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "Randevuda: Geht das? = Olur mu? Das geht. = Olur."
+    },
+    {
+      "id": "item.passen",
+      "text": "passen",
+      "translations": [
+        "uymak",
+        "uygun olmak"
+      ],
+      "forms": [
+        "passe",
+        "passt",
+        "gepasst"
+      ],
+      "lex": {
+        "present": {
+          "ich": "passe",
+          "du": "passt",
+          "er": "passt",
+          "wir": "passen",
+          "ihr": "passt",
+          "sie": "passen"
+        },
+        "aux": "haben",
+        "partizip2": "gepasst"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "Das passt gut. = Bu uygun."
+    },
+    {
+      "id": "item.puenktlich",
+      "text": "pünktlich",
+      "translations": [
+        "dakik",
+        "tam zamanında"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.vielleicht",
+      "text": "vielleicht",
+      "translations": [
+        "belki"
+      ],
+      "pos": "adverb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.zu_spaet",
+      "text": "zu spät",
+      "translations": [
+        "geç (kalmış)",
+        "çok geç"
+      ],
+      "pos": "phrase",
+      "cefr": "A1",
+      "note": "Ich bin zu spät. = Geç kaldım."
+    },
+    {
+      "id": "item.bis",
+      "text": "bis",
+      "translations": [
+        "-e kadar",
+        "görüşürüz"
+      ],
+      "lex": {
+        "governs": "akk"
+      },
+      "pos": "preposition",
+      "cefr": "A1",
+      "note": "Bis Montag! = Pazartesi görüşürüz!"
     }
   ]
 }
