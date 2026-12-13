@@ -39,7 +39,9 @@ key.
      The prefix keeps the apps of different pairs on one machine apart.
 3. `plugins/withReleaseSigning.js` (an Expo config plugin) makes release
    builds use the key, `keystore.properties` first. Without either, the
-   release is left unsigned, which Google Play rejects; debug builds are
+   release is left unsigned (`app-release-unsigned.apk`; the plugin then sets
+   no signing config, as Gradle fails on one without a `storeFile`), which
+   Google Play rejects; debug builds are
    unaffected. Check which key a build uses with
    `cd android` then `gradlew.bat :app:signingReport` (section "Variant: release").
 
@@ -88,7 +90,13 @@ that runs prebuild (e.g. PowerShell: `$env:ANDROID_HOME =
 The AAB cannot be installed directly. For a phone test build a release APK
 with the same key: `cd android` then `gradlew.bat assembleRelease`, and
 install `android/app/build/outputs/apk/release/app-release.apk` with
-`adb install -r`. `release-tests/phone-smoke.yaml` (Maestro, appId
+`adb install -r`. Before the upload key exists, a release build can still be
+checked on a phone: sign `app-release-unsigned.apk` with the standard debug
+key (`apksigner sign --ks %USERPROFILE%\.android\debug.keystore --ks-pass
+pass:android --out app-release-debugsigned.apk app-release-unsigned.apk`;
+`apksigner` is in the SDK's `build-tools`), and uninstall it before
+installing a build signed with the upload key (different signatures).
+`release-tests/phone-smoke.yaml` (Maestro, appId
 `com.freelingo.tr.de`) plays onboarding, lesson 1 and turns reminders on.
 Check:
 
