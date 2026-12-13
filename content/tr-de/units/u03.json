@@ -1,0 +1,1809 @@
+{
+  "id": "tr-de.u03",
+  "sectionId": "tr-de.s1",
+  "order": 3,
+  "title": "Zahlen",
+  "canDo": "0–20 arası sayıları söyleyip yaşımı ve telefon numaramı verebilirim.",
+  "guidebook": "## Sayılar 0–20\n\n- **0** null, **1** eins, **2** zwei, **3** drei, **4** vier, **5** fünf\n- **6** sechs, **7** sieben, **8** acht, **9** neun, **10** zehn\n- **11** elf, **12** zwölf\n- **13–19**: önce birler, sonra \"zehn\": drei**zehn**, vier**zehn**, fünf**zehn**…\n- Dikkat: **sech**zehn (s düşer), **sieb**zehn (en düşer)\n- **20** zwanzig\n\n## Kaç yaşındasın?\n\nTürkçede \"yirmi yaşındayım\" deriz. Almancada **sein** fiili kullanılır:\n\n- **Wie alt bist du?** = Kaç yaşındasın?\n- **Ich bin zwanzig Jahre alt.** = Yirmi yaşındayım.\n- Kısaca: **Ich bin zwanzig.**\n\n## haben: sahip olmak\n\nTürkçedeki \"var\" Almancada çoğu zaman **haben** ile söylenir:\n\n- **ich habe**, **du hast**, **er / sie hat**, **wir haben**, **ihr habt**, **sie / Sie haben**\n- **Hast du eine Telefonnummer?** = Telefon numaran var mı?\n\n## Hesap\n\n- **Wie viel ist zwei plus drei?** = İki artı üç kaç eder?\n- **Zwei plus drei ist fünf.** = İki artı üç beş eder.\n- **Das ist richtig.** = Bu doğru. **Das ist falsch.** = Bu yanlış.\n\n## Okunuş\n\n- **z** \"ts\" okunur: **z**wei = \"tsvay\", **z**ehn = \"tseen\"\n- **ei** \"ay\", **ie** uzun \"i\" okunur: dr**ei** = \"dray\", v**ie**r = \"fiir\"\n- **v** çoğu zaman \"f\" okunur: **v**ier\n- **ch** a, o, u'dan sonra gırtlaktan: a**ch**t\n- **ö** ve **ü** Türkçedeki gibidir: zw**ö**lf, f**ü**nf",
+  "lessons": [
+    {
+      "id": "tr-de.u03.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": [
+        "item.eins",
+        "item.zwei",
+        "item.drei",
+        "item.vier",
+        "item.fuenf",
+        "item.sprache"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u03.l01.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.drei"
+          ],
+          "targetItemIds": [
+            "item.drei"
+          ],
+          "direction": "toSource",
+          "prompt": "drei",
+          "choices": [
+            "üç",
+            "iki",
+            "dört"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u03.l01.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.fuenf"
+          ],
+          "targetItemIds": [
+            "item.fuenf"
+          ],
+          "direction": "toSource",
+          "prompt": "fünf",
+          "choices": [
+            "beş",
+            "dört",
+            "bir"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u03.l01.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.vier"
+          ],
+          "targetItemIds": [
+            "item.vier"
+          ],
+          "direction": "toTarget",
+          "prompt": "dört",
+          "choices": [
+            "vier",
+            "fünf",
+            "drei"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u03.l01.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.eins",
+            "item.zwei",
+            "item.drei",
+            "item.vier",
+            "item.fuenf"
+          ],
+          "targetItemIds": [
+            "item.eins",
+            "item.zwei",
+            "item.drei",
+            "item.vier",
+            "item.fuenf"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.eins",
+              "target": "eins",
+              "source": "bir"
+            },
+            {
+              "itemId": "item.zwei",
+              "target": "zwei",
+              "source": "iki"
+            },
+            {
+              "itemId": "item.drei",
+              "target": "drei",
+              "source": "üç"
+            },
+            {
+              "itemId": "item.vier",
+              "target": "vier",
+              "source": "dört"
+            },
+            {
+              "itemId": "item.fuenf",
+              "target": "fünf",
+              "source": "beş"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u03.l01.e05",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.sprache"
+          ],
+          "targetItemIds": [
+            "item.sprache"
+          ],
+          "direction": "toSource",
+          "prompt": "die Sprache",
+          "choices": [
+            "dil",
+            "yıl",
+            "numara"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u03.l01.e06",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.sprechen",
+            "item.zwei",
+            "item.sprache",
+            "item.drei"
+          ],
+          "targetItemIds": [
+            "item.sprache"
+          ],
+          "direction": "toTarget",
+          "prompt": "İki dil konuşuyorum.",
+          "answer": "Ich spreche zwei Sprachen.",
+          "distractors": [
+            "drei",
+            "Sprache"
+          ],
+          "note": "Çoğul: die Sprache → die Sprachen."
+        },
+        {
+          "id": "tr-de.u03.l01.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.eins",
+            "item.zwei",
+            "item.drei",
+            "item.vier",
+            "item.fuenf"
+          ],
+          "targetItemIds": [
+            "item.eins"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bir, iki, üç!",
+          "answer": "Eins, zwei, drei!",
+          "distractors": [
+            "vier",
+            "fünf"
+          ]
+        },
+        {
+          "id": "tr-de.u03.l01.e08",
+          "type": "listenTap",
+          "itemIds": [
+            "item.er",
+            "item.sprechen",
+            "item.vier",
+            "item.sprache",
+            "item.fuenf"
+          ],
+          "targetItemIds": [
+            "item.vier"
+          ],
+          "answer": "Er spricht vier Sprachen.",
+          "distractors": [
+            "fünf",
+            "sprichst"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u03.l01.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.drei",
+            "item.vier",
+            "item.fuenf",
+            "item.zwei",
+            "item.eins"
+          ],
+          "targetItemIds": [
+            "item.fuenf"
+          ],
+          "answer": "Drei, vier, fünf.",
+          "distractors": [
+            "zwei",
+            "eins"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u03.l01.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.fuenf"
+          ],
+          "targetItemIds": [
+            "item.fuenf"
+          ],
+          "direction": "toTarget",
+          "prompt": "beş",
+          "answers": [
+            "fünf",
+            "fuenf"
+          ]
+        },
+        {
+          "id": "tr-de.u03.l01.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.wir",
+            "item.sprechen",
+            "item.drei",
+            "item.sprache"
+          ],
+          "targetItemIds": [
+            "item.drei"
+          ],
+          "direction": "toSource",
+          "prompt": "Wir sprechen drei Sprachen.",
+          "answers": [
+            "Üç dil konuşuyoruz.",
+            "Biz üç dil konuşuyoruz."
+          ]
+        },
+        {
+          "id": "tr-de.u03.l01.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.und",
+            "item.sprechen",
+            "item.deutsch",
+            "item.tuerkisch",
+            "item.zwei",
+            "item.sprache"
+          ],
+          "targetItemIds": [
+            "item.sprache"
+          ],
+          "text": "Ich spreche zwei Sprachen: Türkisch und Deutsch.",
+          "translation": "İki dil konuşuyorum: Türkçe ve Almanca."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u03.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": [
+        "item.null",
+        "item.sechs",
+        "item.sieben",
+        "item.acht",
+        "item.neun",
+        "item.zehn",
+        "item.nummer"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u03.l02.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.sieben"
+          ],
+          "targetItemIds": [
+            "item.sieben"
+          ],
+          "direction": "toSource",
+          "prompt": "sieben",
+          "choices": [
+            "yedi",
+            "altı",
+            "dokuz"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u03.l02.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.acht"
+          ],
+          "targetItemIds": [
+            "item.acht"
+          ],
+          "direction": "toSource",
+          "prompt": "acht",
+          "choices": [
+            "sekiz",
+            "üç",
+            "on"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u03.l02.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.neun"
+          ],
+          "targetItemIds": [
+            "item.neun"
+          ],
+          "direction": "toTarget",
+          "prompt": "dokuz",
+          "choices": [
+            "neun",
+            "null",
+            "zehn"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u03.l02.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.null",
+            "item.sechs",
+            "item.sieben",
+            "item.acht",
+            "item.zehn"
+          ],
+          "targetItemIds": [
+            "item.null",
+            "item.sechs",
+            "item.sieben",
+            "item.acht",
+            "item.zehn"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.null",
+              "target": "null",
+              "source": "sıfır"
+            },
+            {
+              "itemId": "item.sechs",
+              "target": "sechs",
+              "source": "altı"
+            },
+            {
+              "itemId": "item.sieben",
+              "target": "sieben",
+              "source": "yedi"
+            },
+            {
+              "itemId": "item.acht",
+              "target": "acht",
+              "source": "sekiz"
+            },
+            {
+              "itemId": "item.zehn",
+              "target": "zehn",
+              "source": "on"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u03.l02.e05",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.nummer"
+          ],
+          "targetItemIds": [
+            "item.nummer"
+          ],
+          "direction": "toSource",
+          "prompt": "die Nummer",
+          "choices": [
+            "numara",
+            "dil",
+            "sayı"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u03.l02.e06",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.null",
+            "item.sechs",
+            "item.sieben",
+            "item.nummer",
+            "item.acht",
+            "item.neun"
+          ],
+          "targetItemIds": [
+            "item.nummer"
+          ],
+          "direction": "toTarget",
+          "prompt": "Numara: sıfır, altı, yedi.",
+          "answer": "Die Nummer ist null, sechs, sieben.",
+          "distractors": [
+            "acht",
+            "neun"
+          ]
+        },
+        {
+          "id": "tr-de.u03.l02.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.acht",
+            "item.neun",
+            "item.zehn",
+            "item.sechs",
+            "item.null"
+          ],
+          "targetItemIds": [
+            "item.acht"
+          ],
+          "direction": "toTarget",
+          "prompt": "Sekiz, dokuz, on.",
+          "answer": "Acht, neun, zehn.",
+          "distractors": [
+            "sechs",
+            "null"
+          ]
+        },
+        {
+          "id": "tr-de.u03.l02.e08",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sechs",
+            "item.sieben",
+            "item.acht",
+            "item.neun",
+            "item.zehn"
+          ],
+          "targetItemIds": [
+            "item.sechs"
+          ],
+          "answer": "Sechs, sieben, acht.",
+          "distractors": [
+            "neun",
+            "zehn"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u03.l02.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.null",
+            "item.neun",
+            "item.zehn",
+            "item.nummer",
+            "item.sieben",
+            "item.sechs"
+          ],
+          "targetItemIds": [
+            "item.neun"
+          ],
+          "answer": "Die Nummer ist neun, null, zehn.",
+          "distractors": [
+            "sieben",
+            "sechs"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u03.l02.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.zehn"
+          ],
+          "targetItemIds": [
+            "item.zehn"
+          ],
+          "direction": "toTarget",
+          "prompt": "on",
+          "answers": [
+            "zehn"
+          ]
+        },
+        {
+          "id": "tr-de.u03.l02.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sieben"
+          ],
+          "targetItemIds": [
+            "item.sieben"
+          ],
+          "direction": "toTarget",
+          "prompt": "yedi",
+          "answers": [
+            "sieben"
+          ]
+        },
+        {
+          "id": "tr-de.u03.l02.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.null"
+          ],
+          "targetItemIds": [
+            "item.null"
+          ],
+          "direction": "toSource",
+          "prompt": "null",
+          "answers": [
+            "sıfır"
+          ]
+        },
+        {
+          "id": "tr-de.u03.l02.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.sein",
+            "item.null",
+            "item.sieben",
+            "item.acht",
+            "item.neun",
+            "item.nummer"
+          ],
+          "targetItemIds": [
+            "item.nummer"
+          ],
+          "text": "Die Nummer ist null, sieben, acht, neun.",
+          "translation": "Numara sıfır, yedi, sekiz, dokuz."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u03.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": [
+        "item.wie_alt",
+        "item.alt",
+        "item.jahr",
+        "item.elf",
+        "item.zwoelf",
+        "item.dreizehn",
+        "item.vierzehn"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u03.l03.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.du",
+            "item.wie",
+            "item.sein",
+            "item.wie_alt",
+            "item.alt"
+          ],
+          "targetItemIds": [
+            "item.wie_alt",
+            "item.alt"
+          ],
+          "direction": "toSource",
+          "prompt": "Wie alt bist du?",
+          "choices": [
+            "Kaç yaşındasın?",
+            "Nerelisin?",
+            "Nasılsın?"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u03.l03.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.zwoelf"
+          ],
+          "targetItemIds": [
+            "item.zwoelf"
+          ],
+          "direction": "toSource",
+          "prompt": "zwölf",
+          "choices": [
+            "on iki",
+            "on bir",
+            "iki"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u03.l03.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.dreizehn"
+          ],
+          "targetItemIds": [
+            "item.dreizehn"
+          ],
+          "direction": "toTarget",
+          "prompt": "on üç",
+          "choices": [
+            "dreizehn",
+            "drei",
+            "dreißig"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u03.l03.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.elf",
+            "item.zwoelf",
+            "item.dreizehn",
+            "item.vierzehn",
+            "item.jahr"
+          ],
+          "targetItemIds": [
+            "item.elf",
+            "item.zwoelf",
+            "item.dreizehn",
+            "item.vierzehn",
+            "item.jahr"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.elf",
+              "target": "elf",
+              "source": "on bir"
+            },
+            {
+              "itemId": "item.zwoelf",
+              "target": "zwölf",
+              "source": "on iki"
+            },
+            {
+              "itemId": "item.dreizehn",
+              "target": "dreizehn",
+              "source": "on üç"
+            },
+            {
+              "itemId": "item.vierzehn",
+              "target": "vierzehn",
+              "source": "on dört"
+            },
+            {
+              "itemId": "item.jahr",
+              "target": "das Jahr",
+              "source": "yıl"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u03.l03.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.alt",
+            "item.jahr",
+            "item.elf"
+          ],
+          "targetItemIds": [
+            "item.alt"
+          ],
+          "sentence": "Ich bin elf Jahre ___.",
+          "translation": "On bir yaşındayım.",
+          "choices": [
+            "alt",
+            "Jahr",
+            "wie"
+          ],
+          "answers": [
+            "alt"
+          ]
+        },
+        {
+          "id": "tr-de.u03.l03.e06",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.alt",
+            "item.jahr",
+            "item.zwoelf"
+          ],
+          "targetItemIds": [
+            "item.jahr"
+          ],
+          "direction": "toTarget",
+          "prompt": "On iki yaşındayım.",
+          "answer": "Ich bin zwölf Jahre alt.",
+          "distractors": [
+            "Jahr",
+            "bist"
+          ],
+          "note": "Almancada yaş \"sein\" ile söylenir: Ich bin … Jahre alt."
+        },
+        {
+          "id": "tr-de.u03.l03.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.wie",
+            "item.sein",
+            "item.er",
+            "item.wie_alt",
+            "item.alt",
+            "item.jahr"
+          ],
+          "targetItemIds": [
+            "item.wie_alt"
+          ],
+          "direction": "toTarget",
+          "prompt": "O kaç yaşında?",
+          "answer": "Wie alt ist er?",
+          "distractors": [
+            "bist",
+            "Jahre"
+          ]
+        },
+        {
+          "id": "tr-de.u03.l03.e08",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.sie",
+            "item.sie_formal",
+            "item.alt",
+            "item.jahr",
+            "item.vierzehn",
+            "item.elf"
+          ],
+          "targetItemIds": [
+            "item.vierzehn"
+          ],
+          "answer": "Sie ist vierzehn Jahre alt.",
+          "distractors": [
+            "elf",
+            "bin"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u03.l03.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.dreizehn",
+            "item.zwoelf"
+          ],
+          "targetItemIds": [
+            "item.dreizehn"
+          ],
+          "answer": "Ich bin dreizehn.",
+          "distractors": [
+            "zwölf",
+            "bist"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u03.l03.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.du",
+            "item.wie",
+            "item.sein",
+            "item.wie_alt",
+            "item.alt"
+          ],
+          "targetItemIds": [
+            "item.wie_alt"
+          ],
+          "direction": "toTarget",
+          "prompt": "Kaç yaşındasın?",
+          "answers": [
+            "Wie alt bist du?"
+          ]
+        },
+        {
+          "id": "tr-de.u03.l03.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.er",
+            "item.alt",
+            "item.jahr",
+            "item.elf"
+          ],
+          "targetItemIds": [
+            "item.elf"
+          ],
+          "direction": "toSource",
+          "prompt": "Er ist elf Jahre alt.",
+          "answers": [
+            "O on bir yaşında.",
+            "On bir yaşında."
+          ]
+        },
+        {
+          "id": "tr-de.u03.l03.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.du",
+            "item.wie",
+            "item.sein",
+            "item.wie_alt",
+            "item.alt",
+            "item.jahr",
+            "item.vierzehn"
+          ],
+          "targetItemIds": [
+            "item.jahr"
+          ],
+          "text": "Wie alt bist du? Ich bin vierzehn Jahre alt.",
+          "translation": "Kaç yaşındasın? On dört yaşındayım."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u03.l04",
+      "order": 4,
+      "kind": "learn",
+      "newItemIds": [
+        "item.fuenfzehn",
+        "item.sechzehn",
+        "item.siebzehn",
+        "item.achtzehn",
+        "item.neunzehn",
+        "item.zwanzig"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u03.l04.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.sechzehn"
+          ],
+          "targetItemIds": [
+            "item.sechzehn"
+          ],
+          "direction": "toSource",
+          "prompt": "sechzehn",
+          "choices": [
+            "on altı",
+            "altı",
+            "on yedi"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u03.l04.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.zwanzig"
+          ],
+          "targetItemIds": [
+            "item.zwanzig"
+          ],
+          "direction": "toSource",
+          "prompt": "zwanzig",
+          "choices": [
+            "yirmi",
+            "iki",
+            "on iki"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u03.l04.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.siebzehn"
+          ],
+          "targetItemIds": [
+            "item.siebzehn"
+          ],
+          "direction": "toTarget",
+          "prompt": "on yedi",
+          "choices": [
+            "siebzehn",
+            "siebenzehn",
+            "sieben"
+          ],
+          "answerIndex": 0,
+          "note": "siebzehn: \"en\" düşer."
+        },
+        {
+          "id": "tr-de.u03.l04.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.fuenfzehn",
+            "item.sechzehn",
+            "item.achtzehn",
+            "item.neunzehn",
+            "item.zwanzig"
+          ],
+          "targetItemIds": [
+            "item.fuenfzehn",
+            "item.sechzehn",
+            "item.achtzehn",
+            "item.neunzehn",
+            "item.zwanzig"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.fuenfzehn",
+              "target": "fünfzehn",
+              "source": "on beş"
+            },
+            {
+              "itemId": "item.sechzehn",
+              "target": "sechzehn",
+              "source": "on altı"
+            },
+            {
+              "itemId": "item.achtzehn",
+              "target": "achtzehn",
+              "source": "on sekiz"
+            },
+            {
+              "itemId": "item.neunzehn",
+              "target": "neunzehn",
+              "source": "on dokuz"
+            },
+            {
+              "itemId": "item.zwanzig",
+              "target": "zwanzig",
+              "source": "yirmi"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u03.l04.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sechzehn"
+          ],
+          "targetItemIds": [
+            "item.sechzehn"
+          ],
+          "sentence": "16 = ___",
+          "choices": [
+            "sechzehn",
+            "sechszehn",
+            "sechs"
+          ],
+          "answers": [
+            "sechzehn"
+          ],
+          "note": "sechzehn: \"s\" düşer."
+        },
+        {
+          "id": "tr-de.u03.l04.e06",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.sie",
+            "item.sie_formal",
+            "item.alt",
+            "item.jahr",
+            "item.zwanzig",
+            "item.zwoelf"
+          ],
+          "targetItemIds": [
+            "item.zwanzig"
+          ],
+          "direction": "toTarget",
+          "prompt": "O yirmi yaşında.",
+          "answer": "Sie ist zwanzig Jahre alt.",
+          "distractors": [
+            "zwölf",
+            "bin"
+          ]
+        },
+        {
+          "id": "tr-de.u03.l04.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.alt",
+            "item.jahr",
+            "item.achtzehn",
+            "item.acht"
+          ],
+          "targetItemIds": [
+            "item.achtzehn"
+          ],
+          "direction": "toTarget",
+          "prompt": "On sekiz yaşındayım.",
+          "answer": "Ich bin achtzehn Jahre alt.",
+          "distractors": [
+            "acht",
+            "ist"
+          ]
+        },
+        {
+          "id": "tr-de.u03.l04.e08",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.wir",
+            "item.neunzehn",
+            "item.neun"
+          ],
+          "targetItemIds": [
+            "item.neunzehn"
+          ],
+          "answer": "Wir sind neunzehn.",
+          "distractors": [
+            "neun",
+            "seid"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u03.l04.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.er",
+            "item.alt",
+            "item.jahr",
+            "item.fuenfzehn",
+            "item.fuenf"
+          ],
+          "targetItemIds": [
+            "item.fuenfzehn"
+          ],
+          "answer": "Er ist fünfzehn Jahre alt.",
+          "distractors": [
+            "fünf",
+            "bist"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u03.l04.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.neunzehn"
+          ],
+          "targetItemIds": [
+            "item.neunzehn"
+          ],
+          "direction": "toTarget",
+          "prompt": "on dokuz",
+          "answers": [
+            "neunzehn"
+          ]
+        },
+        {
+          "id": "tr-de.u03.l04.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.alt",
+            "item.jahr",
+            "item.zwanzig"
+          ],
+          "targetItemIds": [
+            "item.zwanzig"
+          ],
+          "direction": "toTarget",
+          "prompt": "Yirmi yaşındayım.",
+          "answers": [
+            "Ich bin zwanzig Jahre alt.",
+            "Ich bin zwanzig."
+          ]
+        },
+        {
+          "id": "tr-de.u03.l04.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.alt",
+            "item.jahr",
+            "item.siebzehn"
+          ],
+          "targetItemIds": [
+            "item.siebzehn"
+          ],
+          "text": "Ich bin siebzehn Jahre alt.",
+          "translation": "On yedi yaşındayım."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u03.l05",
+      "order": 5,
+      "kind": "learn",
+      "newItemIds": [
+        "item.haben",
+        "item.telefonnummer",
+        "item.wie_viel",
+        "item.plus",
+        "item.minus",
+        "item.richtig",
+        "item.falsch"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u03.l05.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.richtig"
+          ],
+          "targetItemIds": [
+            "item.richtig"
+          ],
+          "direction": "toSource",
+          "prompt": "richtig",
+          "choices": [
+            "doğru",
+            "yanlış",
+            "iyi"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u03.l05.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.falsch"
+          ],
+          "targetItemIds": [
+            "item.falsch"
+          ],
+          "direction": "toSource",
+          "prompt": "falsch",
+          "choices": [
+            "yanlış",
+            "doğru",
+            "kötü"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u03.l05.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.telefonnummer"
+          ],
+          "targetItemIds": [
+            "item.telefonnummer"
+          ],
+          "direction": "toTarget",
+          "prompt": "telefon numarası",
+          "choices": [
+            "die Telefonnummer",
+            "die Nummer",
+            "die Sprache"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u03.l05.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.haben",
+            "item.plus",
+            "item.minus",
+            "item.wie_viel"
+          ],
+          "targetItemIds": [
+            "item.haben",
+            "item.plus",
+            "item.minus",
+            "item.wie_viel"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.haben",
+              "target": "haben",
+              "source": "sahip olmak"
+            },
+            {
+              "itemId": "item.plus",
+              "target": "plus",
+              "source": "artı"
+            },
+            {
+              "itemId": "item.minus",
+              "target": "minus",
+              "source": "eksi"
+            },
+            {
+              "itemId": "item.wie_viel",
+              "target": "wie viel",
+              "source": "ne kadar"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u03.l05.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.haben",
+            "item.telefonnummer"
+          ],
+          "targetItemIds": [
+            "item.haben"
+          ],
+          "sentence": "___ du eine Telefonnummer?",
+          "translation": "Telefon numaran var mı?",
+          "choices": [
+            "Hast",
+            "Habe",
+            "Hat"
+          ],
+          "answers": [
+            "Hast"
+          ],
+          "note": "haben: ich habe, du hast, er hat."
+        },
+        {
+          "id": "tr-de.u03.l05.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.er",
+            "item.zwei",
+            "item.nummer",
+            "item.haben"
+          ],
+          "targetItemIds": [
+            "item.haben"
+          ],
+          "sentence": "Er ___ zwei Nummern.",
+          "translation": "Onun iki numarası var.",
+          "choices": [
+            "hat",
+            "hast",
+            "habt"
+          ],
+          "answers": [
+            "hat"
+          ]
+        },
+        {
+          "id": "tr-de.u03.l05.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.wie",
+            "item.sein",
+            "item.zwei",
+            "item.drei",
+            "item.wie_viel",
+            "item.plus",
+            "item.minus",
+            "item.alt"
+          ],
+          "targetItemIds": [
+            "item.wie_viel"
+          ],
+          "direction": "toTarget",
+          "prompt": "İki artı üç kaç eder?",
+          "answer": "Wie viel ist zwei plus drei?",
+          "distractors": [
+            "minus",
+            "alt"
+          ]
+        },
+        {
+          "id": "tr-de.u03.l05.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.vier",
+            "item.sechs",
+            "item.zehn",
+            "item.minus",
+            "item.plus",
+            "item.sieben"
+          ],
+          "targetItemIds": [
+            "item.minus"
+          ],
+          "direction": "toTarget",
+          "prompt": "On eksi dört altı eder.",
+          "answer": "Zehn minus vier ist sechs.",
+          "distractors": [
+            "plus",
+            "sieben"
+          ]
+        },
+        {
+          "id": "tr-de.u03.l05.e09",
+          "type": "dialogue",
+          "itemIds": [
+            "item.wie",
+            "item.sein",
+            "item.acht",
+            "item.zwoelf",
+            "item.wie_viel",
+            "item.plus",
+            "item.zwanzig",
+            "item.richtig"
+          ],
+          "targetItemIds": [
+            "item.richtig"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Wie viel ist acht plus zwölf?",
+              "translation": "Sekiz artı on iki kaç eder?"
+            },
+            {
+              "speaker": "b",
+              "text": "Acht plus zwölf ist zwanzig.",
+              "translation": "Sekiz artı on iki yirmi eder."
+            }
+          ],
+          "choices": [
+            "Richtig!",
+            "Falsch!",
+            "Tschüss!"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u03.l05.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.falsch",
+            "item.richtig",
+            "item.plus"
+          ],
+          "targetItemIds": [
+            "item.falsch"
+          ],
+          "answer": "Das ist falsch.",
+          "distractors": [
+            "richtig",
+            "plus"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u03.l05.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.du",
+            "item.haben",
+            "item.telefonnummer"
+          ],
+          "targetItemIds": [
+            "item.telefonnummer"
+          ],
+          "direction": "toTarget",
+          "prompt": "Telefon numaran var mı?",
+          "answers": [
+            "Hast du eine Telefonnummer?"
+          ]
+        },
+        {
+          "id": "tr-de.u03.l05.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.wir",
+            "item.nummer",
+            "item.haben"
+          ],
+          "targetItemIds": [
+            "item.haben"
+          ],
+          "direction": "toSource",
+          "prompt": "Wir haben eine Nummer.",
+          "answers": [
+            "Bir numaramız var.",
+            "Bizim bir numaramız var."
+          ]
+        },
+        {
+          "id": "tr-de.u03.l05.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.sein",
+            "item.fuenf",
+            "item.zehn",
+            "item.plus",
+            "item.richtig"
+          ],
+          "targetItemIds": [
+            "item.plus"
+          ],
+          "text": "Fünf plus fünf ist zehn. Richtig!",
+          "translation": "Beş artı beş on eder. Doğru!"
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u03.l06",
+      "order": 6,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        {
+          "id": "tr-de.u03.l06.e01",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.sechs",
+            "item.elf",
+            "item.sechzehn",
+            "item.zwanzig",
+            "item.null"
+          ],
+          "targetItemIds": [
+            "item.sechs",
+            "item.elf",
+            "item.sechzehn",
+            "item.zwanzig",
+            "item.null"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.sechs",
+              "target": "sechs",
+              "source": "altı"
+            },
+            {
+              "itemId": "item.elf",
+              "target": "elf",
+              "source": "on bir"
+            },
+            {
+              "itemId": "item.sechzehn",
+              "target": "sechzehn",
+              "source": "on altı"
+            },
+            {
+              "itemId": "item.zwanzig",
+              "target": "zwanzig",
+              "source": "yirmi"
+            },
+            {
+              "itemId": "item.null",
+              "target": "null",
+              "source": "sıfır"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u03.l06.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.neunzehn"
+          ],
+          "targetItemIds": [
+            "item.neunzehn"
+          ],
+          "direction": "toSource",
+          "prompt": "neunzehn",
+          "choices": [
+            "on dokuz",
+            "dokuz",
+            "doksan"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u03.l06.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.wie",
+            "item.sein",
+            "item.sie_formal",
+            "item.wie_alt",
+            "item.alt"
+          ],
+          "targetItemIds": [
+            "item.wie"
+          ],
+          "direction": "toTarget",
+          "prompt": "Kaç yaşındasınız? (resmî)",
+          "choices": [
+            "Wie alt sind Sie?",
+            "Wie alt bist du?",
+            "Woher kommen Sie?"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u03.l06.e04",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ihr",
+            "item.zwei",
+            "item.sprache",
+            "item.haben"
+          ],
+          "targetItemIds": [
+            "item.ihr"
+          ],
+          "sentence": "Ihr ___ zwei Sprachen.",
+          "translation": "İki diliniz var.",
+          "choices": [
+            "habt",
+            "hat",
+            "haben"
+          ],
+          "answers": [
+            "habt"
+          ]
+        },
+        {
+          "id": "tr-de.u03.l06.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.wie",
+            "item.sein",
+            "item.wie_alt",
+            "item.alt"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "sentence": "Wie alt ___ du?",
+          "translation": "Kaç yaşındasın?",
+          "choices": [
+            "bist",
+            "hast",
+            "ist"
+          ],
+          "answers": [
+            "bist"
+          ],
+          "note": "Yaş \"sein\" ile sorulur."
+        },
+        {
+          "id": "tr-de.u03.l06.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.sieben",
+            "item.acht",
+            "item.fuenfzehn",
+            "item.plus"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "sentence": "Sieben plus acht ist ___.",
+          "translation": "Yedi artı sekiz on beş eder.",
+          "choices": [
+            "fünfzehn",
+            "fünfzig",
+            "fünf"
+          ],
+          "answers": [
+            "fünfzehn"
+          ]
+        },
+        {
+          "id": "tr-de.u03.l06.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.hallo",
+            "item.du",
+            "item.wie",
+            "item.sein",
+            "item.wie_alt",
+            "item.alt",
+            "item.ich",
+            "item.und",
+            "item.sechzehn",
+            "item.jahr",
+            "item.achtzehn"
+          ],
+          "targetItemIds": [
+            "item.hallo"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Hallo! Wie alt bist du?",
+              "translation": "Merhaba! Kaç yaşındasın?"
+            },
+            {
+              "speaker": "b",
+              "text": "Ich bin sechzehn. Und du?",
+              "translation": "On altı yaşındayım. Ya sen?"
+            }
+          ],
+          "choices": [
+            "Ich bin achtzehn Jahre alt.",
+            "Ich komme aus Berlin.",
+            "Die Nummer ist richtig."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u03.l06.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.null",
+            "item.acht",
+            "item.neun",
+            "item.telefonnummer",
+            "item.zehn",
+            "item.haben"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toTarget",
+          "prompt": "Telefon numaram sıfır, dokuz, sekiz.",
+          "answer": "Die Telefonnummer ist null, neun, acht.",
+          "distractors": [
+            "zehn",
+            "hat"
+          ]
+        },
+        {
+          "id": "tr-de.u03.l06.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.alt",
+            "item.jahr",
+            "item.dreizehn",
+            "item.drei",
+            "item.haben"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toTarget",
+          "prompt": "Elif on üç yaşında.",
+          "answer": "Elif ist dreizehn Jahre alt.",
+          "distractors": [
+            "drei",
+            "hat"
+          ],
+          "note": "Yaş için haben değil, sein: Elif ist …"
+        },
+        {
+          "id": "tr-de.u03.l06.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.neun",
+            "item.elf",
+            "item.zwanzig",
+            "item.minus",
+            "item.zwoelf",
+            "item.plus"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "answer": "Zwanzig minus elf ist neun.",
+          "distractors": [
+            "zwölf",
+            "plus"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u03.l06.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.wie",
+            "item.sein",
+            "item.sie_formal",
+            "item.wie_alt",
+            "item.alt"
+          ],
+          "targetItemIds": [
+            "item.wie"
+          ],
+          "answer": "Wie alt sind Sie?",
+          "distractors": [
+            "seid",
+            "bist"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u03.l06.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.alt",
+            "item.jahr",
+            "item.vierzehn"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "On dört yaşındayım.",
+          "answers": [
+            "Ich bin vierzehn Jahre alt.",
+            "Ich bin vierzehn."
+          ]
+        },
+        {
+          "id": "tr-de.u03.l06.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sie",
+            "item.sie_formal",
+            "item.zwei",
+            "item.haben",
+            "item.telefonnummer"
+          ],
+          "targetItemIds": [
+            "item.sie"
+          ],
+          "direction": "toSource",
+          "prompt": "Sie hat zwei Telefonnummern.",
+          "answers": [
+            "Onun iki telefon numarası var.",
+            "İki telefon numarası var."
+          ]
+        },
+        {
+          "id": "tr-de.u03.l06.e14",
+          "type": "reading",
+          "itemIds": [
+            "item.und",
+            "item.sein",
+            "item.er",
+            "item.sprechen",
+            "item.deutsch",
+            "item.englisch",
+            "item.zwei",
+            "item.sprache",
+            "item.alt",
+            "item.jahr",
+            "item.zwoelf",
+            "item.sie",
+            "item.sie_formal",
+            "item.drei",
+            "item.fuenfzehn"
+          ],
+          "targetItemIds": [
+            "item.und"
+          ],
+          "title": "Max und Lena",
+          "paragraphs": [
+            {
+              "text": "Max ist zwölf Jahre alt. Er spricht zwei Sprachen: Deutsch und Englisch.",
+              "translation": "Max on iki yaşında. İki dil konuşuyor: Almanca ve İngilizce."
+            },
+            {
+              "text": "Lena ist fünfzehn. Sie spricht drei Sprachen.",
+              "translation": "Lena on beş yaşında. Üç dil konuşuyor."
+            }
+          ],
+          "questions": [
+            {
+              "prompt": "Max kaç yaşında?",
+              "choices": [
+                "On iki",
+                "On beş",
+                "İki"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "prompt": "Lena kaç dil konuşuyor?",
+              "choices": [
+                "Üç",
+                "İki",
+                "Beş"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

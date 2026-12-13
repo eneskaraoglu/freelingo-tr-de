@@ -586,6 +586,364 @@
       ],
       "pos": "adjective",
       "cefr": "preA1"
+    },
+    {
+      "id": "item.eins",
+      "text": "eins",
+      "translations": [
+        "bir"
+      ],
+      "pos": "number",
+      "cefr": "preA1",
+      "note": "Sayarken eins; bir isimden önce ein / eine: ein Jahr."
+    },
+    {
+      "id": "item.zwei",
+      "text": "zwei",
+      "translations": [
+        "iki"
+      ],
+      "pos": "number",
+      "cefr": "preA1",
+      "note": "Telefonda drei ile karışmasın diye zwei yerine çoğu zaman \"zwo\" denir."
+    },
+    {
+      "id": "item.drei",
+      "text": "drei",
+      "translations": [
+        "üç"
+      ],
+      "pos": "number",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.vier",
+      "text": "vier",
+      "translations": [
+        "dört"
+      ],
+      "pos": "number",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.fuenf",
+      "text": "fünf",
+      "translations": [
+        "beş"
+      ],
+      "pos": "number",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.null",
+      "text": "null",
+      "translations": [
+        "sıfır"
+      ],
+      "pos": "number",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.sechs",
+      "text": "sechs",
+      "translations": [
+        "altı"
+      ],
+      "pos": "number",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.sieben",
+      "text": "sieben",
+      "translations": [
+        "yedi"
+      ],
+      "pos": "number",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.acht",
+      "text": "acht",
+      "translations": [
+        "sekiz"
+      ],
+      "pos": "number",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.neun",
+      "text": "neun",
+      "translations": [
+        "dokuz"
+      ],
+      "pos": "number",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.zehn",
+      "text": "zehn",
+      "translations": [
+        "on"
+      ],
+      "pos": "number",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.elf",
+      "text": "elf",
+      "translations": [
+        "on bir"
+      ],
+      "pos": "number",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.zwoelf",
+      "text": "zwölf",
+      "translations": [
+        "on iki"
+      ],
+      "pos": "number",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.dreizehn",
+      "text": "dreizehn",
+      "translations": [
+        "on üç"
+      ],
+      "pos": "number",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.vierzehn",
+      "text": "vierzehn",
+      "translations": [
+        "on dört"
+      ],
+      "pos": "number",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.fuenfzehn",
+      "text": "fünfzehn",
+      "translations": [
+        "on beş"
+      ],
+      "pos": "number",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.sechzehn",
+      "text": "sechzehn",
+      "translations": [
+        "on altı"
+      ],
+      "pos": "number",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.siebzehn",
+      "text": "siebzehn",
+      "translations": [
+        "on yedi"
+      ],
+      "pos": "number",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.achtzehn",
+      "text": "achtzehn",
+      "translations": [
+        "on sekiz"
+      ],
+      "pos": "number",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.neunzehn",
+      "text": "neunzehn",
+      "translations": [
+        "on dokuz"
+      ],
+      "pos": "number",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.zwanzig",
+      "text": "zwanzig",
+      "translations": [
+        "yirmi"
+      ],
+      "pos": "number",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.sprache",
+      "text": "die Sprache",
+      "translations": [
+        "dil",
+        "lisan"
+      ],
+      "forms": [
+        "Sprache",
+        "Sprachen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Sprachen"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.nummer",
+      "text": "die Nummer",
+      "translations": [
+        "numara"
+      ],
+      "forms": [
+        "Nummer",
+        "Nummern"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Nummern"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.wie_alt",
+      "text": "wie alt",
+      "translations": [
+        "kaç yaşında"
+      ],
+      "pos": "phrase",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.alt",
+      "text": "alt",
+      "translations": [
+        "yaşlı",
+        "eski",
+        "yaşında"
+      ],
+      "pos": "adjective",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.jahr",
+      "text": "das Jahr",
+      "translations": [
+        "yıl",
+        "sene",
+        "yaş"
+      ],
+      "forms": [
+        "Jahr",
+        "Jahre"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Jahre"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.haben",
+      "text": "haben",
+      "translations": [
+        "sahip olmak",
+        "…-si olmak"
+      ],
+      "forms": [
+        "habe",
+        "hast",
+        "hat",
+        "habt",
+        "gehabt"
+      ],
+      "lex": {
+        "present": {
+          "ich": "habe",
+          "du": "hast",
+          "er": "hat",
+          "wir": "haben",
+          "ihr": "habt",
+          "sie": "haben"
+        },
+        "aux": "haben",
+        "partizip2": "gehabt"
+      },
+      "pos": "verb",
+      "cefr": "preA1",
+      "note": "haben = sahip olmak: Ich habe eine Nummer. = Bir numaram var."
+    },
+    {
+      "id": "item.telefonnummer",
+      "text": "die Telefonnummer",
+      "translations": [
+        "telefon numarası"
+      ],
+      "forms": [
+        "Telefonnummer",
+        "Telefonnummern"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Telefonnummern"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.wie_viel",
+      "text": "wie viel",
+      "translations": [
+        "ne kadar",
+        "kaç"
+      ],
+      "pos": "question word",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.plus",
+      "text": "plus",
+      "translations": [
+        "artı"
+      ],
+      "pos": "other",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.minus",
+      "text": "minus",
+      "translations": [
+        "eksi"
+      ],
+      "pos": "other",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.richtig",
+      "text": "richtig",
+      "translations": [
+        "doğru"
+      ],
+      "pos": "adjective",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.falsch",
+      "text": "falsch",
+      "translations": [
+        "yanlış"
+      ],
+      "pos": "adjective",
+      "cefr": "preA1"
     }
   ]
 }
