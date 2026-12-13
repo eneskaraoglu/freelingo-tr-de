@@ -1,0 +1,2155 @@
+{
+  "id": "tr-de.u05",
+  "sectionId": "tr-de.s1",
+  "order": 5,
+  "title": "Was ist das?",
+  "canDo": "Eşyaları adıyla, artikeliyle ve rengiyle söyleyebilirim.",
+  "guidebook": "## Bu ne?\n\n- **Was ist das?** = Bu ne?\n- **Das ist ein Tisch.** = Bu bir masa.\n- **Das ist eine Lampe.** = Bu bir lamba.\n- **Das ist ein Buch.** = Bu bir kitap.\n\n## ein / eine ve der / die / das\n\nTürkçedeki \"bir\" Almancada cinsiyete göre değişir:\n\n- der → **ein**: ein Stuhl, ein Schlüssel\n- die → **eine**: eine Tasche, eine Uhr\n- das → **ein**: ein Handy, ein Fenster\n\nİlk kez söylerken **ein / eine**, sonra bildiğimiz şey için **der / die / das**:\n\n- *Das ist **eine** Lampe. **Die** Lampe ist neu.* = Bu bir lamba. Lamba yeni.\n\n## Çoğul\n\nÇoğul artikeli her zaman **die**'dır, ama sonu kelimeye göre değişir. Her ismi çoğuluyla öğren:\n\n- der Tisch → die Tisch**e**, das Buch → die B**ü**ch**er**, die Lampe → die Lampe**n**\n- der Schlüssel → die Schlüssel (aynı kalır), das Handy → die Handy**s**\n\n## Renkler ve sıfatlar\n\nSıfat **sein**'dan sonra gelince hiç değişmez:\n\n- **Die Tasche ist rot.** = Çanta kırmızı.\n- **Die Bücher sind neu.** = Kitaplar yeni.\n- **Welche Farbe hat die Tür?** = Kapı ne renk? (Kelimesi kelimesine: Kapının hangi rengi var?)\n\nRenkler: rot, blau, grün, gelb, schwarz, weiß, braun, grau.\n\n## Okunuş\n\n- **ß** \"ss\" okunur: wei**ß**, gro**ß**\n- **st** kelime başında \"şt\": **St**uhl = \"ştuul\", **St**ift\n- **ü** Türkçedeki gibi: T**ü**r, gr**ü**n, Schl**ü**ssel\n- **h** sesli harften sonra okunmaz, harfi uzatır: Stu**h**l, U**h**r",
+  "lessons": [
+    {
+      "id": "tr-de.u05.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": [
+        "item.was",
+        "item.tisch",
+        "item.stuhl",
+        "item.lampe",
+        "item.buch",
+        "item.heft"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u05.l01.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.sein",
+            "item.was"
+          ],
+          "targetItemIds": [
+            "item.was"
+          ],
+          "direction": "toSource",
+          "prompt": "Was ist das?",
+          "choices": [
+            "Bu ne?",
+            "Bu kim?",
+            "Nerede?"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u05.l01.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.stuhl"
+          ],
+          "targetItemIds": [
+            "item.stuhl"
+          ],
+          "direction": "toSource",
+          "prompt": "der Stuhl",
+          "choices": [
+            "sandalye",
+            "masa",
+            "lamba"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u05.l01.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.buch"
+          ],
+          "targetItemIds": [
+            "item.buch"
+          ],
+          "direction": "toTarget",
+          "prompt": "kitap",
+          "choices": [
+            "das Buch",
+            "der Buch",
+            "die Buch"
+          ],
+          "answerIndex": 0,
+          "note": "Buch nötrdür: das Buch."
+        },
+        {
+          "id": "tr-de.u05.l01.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.tisch",
+            "item.stuhl",
+            "item.lampe",
+            "item.buch",
+            "item.heft"
+          ],
+          "targetItemIds": [
+            "item.tisch",
+            "item.stuhl",
+            "item.lampe",
+            "item.buch",
+            "item.heft"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.tisch",
+              "target": "der Tisch",
+              "source": "masa"
+            },
+            {
+              "itemId": "item.stuhl",
+              "target": "der Stuhl",
+              "source": "sandalye"
+            },
+            {
+              "itemId": "item.lampe",
+              "target": "die Lampe",
+              "source": "lamba"
+            },
+            {
+              "itemId": "item.buch",
+              "target": "das Buch",
+              "source": "kitap"
+            },
+            {
+              "itemId": "item.heft",
+              "target": "das Heft",
+              "source": "defter"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u05.l01.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.das_ist",
+            "item.tisch"
+          ],
+          "targetItemIds": [
+            "item.tisch"
+          ],
+          "sentence": "Das ist ___ Tisch.",
+          "translation": "Bu bir masa.",
+          "choices": [
+            "ein",
+            "eine",
+            "einen"
+          ],
+          "answers": [
+            "ein"
+          ],
+          "note": "der Tisch → ein Tisch."
+        },
+        {
+          "id": "tr-de.u05.l01.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.das_ist",
+            "item.lampe"
+          ],
+          "targetItemIds": [
+            "item.lampe"
+          ],
+          "sentence": "Das ist ___ Lampe.",
+          "translation": "Bu bir lamba.",
+          "choices": [
+            "eine",
+            "ein",
+            "einen"
+          ],
+          "answers": [
+            "eine"
+          ],
+          "note": "die Lampe → eine Lampe."
+        },
+        {
+          "id": "tr-de.u05.l01.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.das_ist",
+            "item.was",
+            "item.heft",
+            "item.wer"
+          ],
+          "targetItemIds": [
+            "item.was"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bu ne? Bu bir defter.",
+          "answer": "Was ist das? Das ist ein Heft.",
+          "distractors": [
+            "eine",
+            "wer"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l01.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.das_ist",
+            "item.buch"
+          ],
+          "targetItemIds": [
+            "item.buch"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bunlar kitap.",
+          "answer": "Das sind Bücher.",
+          "distractors": [
+            "ist",
+            "Buch"
+          ],
+          "note": "das Buch → die Bücher."
+        },
+        {
+          "id": "tr-de.u05.l01.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.das_ist",
+            "item.stuhl",
+            "item.tisch"
+          ],
+          "targetItemIds": [
+            "item.stuhl"
+          ],
+          "answer": "Das ist ein Stuhl.",
+          "distractors": [
+            "eine",
+            "Tisch"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u05.l01.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.das_ist",
+            "item.buch"
+          ],
+          "targetItemIds": [
+            "item.buch"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bu bir kitap.",
+          "answers": [
+            "Das ist ein Buch."
+          ]
+        },
+        {
+          "id": "tr-de.u05.l01.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.das_ist",
+            "item.was",
+            "item.lampe"
+          ],
+          "targetItemIds": [
+            "item.lampe"
+          ],
+          "direction": "toSource",
+          "prompt": "Was ist das? Das ist eine Lampe.",
+          "answers": [
+            "Bu ne? Bu bir lamba."
+          ]
+        },
+        {
+          "id": "tr-de.u05.l01.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.sein",
+            "item.das_ist",
+            "item.was",
+            "item.tisch"
+          ],
+          "targetItemIds": [
+            "item.tisch"
+          ],
+          "text": "Was ist das? Das ist ein Tisch.",
+          "translation": "Bu ne? Bu bir masa."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u05.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": [
+        "item.handy",
+        "item.tasche",
+        "item.schluessel",
+        "item.uhr",
+        "item.stift",
+        "item.computer"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u05.l02.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.schluessel"
+          ],
+          "targetItemIds": [
+            "item.schluessel"
+          ],
+          "direction": "toSource",
+          "prompt": "der Schlüssel",
+          "choices": [
+            "anahtar",
+            "saat",
+            "çanta"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u05.l02.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.uhr"
+          ],
+          "targetItemIds": [
+            "item.uhr"
+          ],
+          "direction": "toSource",
+          "prompt": "die Uhr",
+          "choices": [
+            "saat",
+            "kalem",
+            "kapı"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u05.l02.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.tasche"
+          ],
+          "targetItemIds": [
+            "item.tasche"
+          ],
+          "direction": "toTarget",
+          "prompt": "çanta",
+          "choices": [
+            "die Tasche",
+            "das Handy",
+            "der Stift"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u05.l02.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.handy",
+            "item.tasche",
+            "item.schluessel",
+            "item.stift",
+            "item.computer"
+          ],
+          "targetItemIds": [
+            "item.handy",
+            "item.tasche",
+            "item.schluessel",
+            "item.stift",
+            "item.computer"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.handy",
+              "target": "das Handy",
+              "source": "cep telefonu"
+            },
+            {
+              "itemId": "item.tasche",
+              "target": "die Tasche",
+              "source": "çanta"
+            },
+            {
+              "itemId": "item.schluessel",
+              "target": "der Schlüssel",
+              "source": "anahtar"
+            },
+            {
+              "itemId": "item.stift",
+              "target": "der Stift",
+              "source": "kalem"
+            },
+            {
+              "itemId": "item.computer",
+              "target": "der Computer",
+              "source": "bilgisayar"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u05.l02.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.das_ist",
+            "item.handy"
+          ],
+          "targetItemIds": [
+            "item.handy"
+          ],
+          "sentence": "Das ist ___ Handy.",
+          "translation": "Bu benim cep telefonum.",
+          "choices": [
+            "mein",
+            "meine",
+            "meinen"
+          ],
+          "answers": [
+            "mein"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l02.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.das_ist",
+            "item.dein",
+            "item.schluessel"
+          ],
+          "targetItemIds": [
+            "item.schluessel"
+          ],
+          "sentence": "Das ist ___ Schlüssel.",
+          "translation": "Bu senin anahtarın.",
+          "choices": [
+            "dein",
+            "deine",
+            "deinen"
+          ],
+          "answers": [
+            "dein"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l02.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.das_ist",
+            "item.tasche",
+            "item.uhr"
+          ],
+          "targetItemIds": [
+            "item.tasche"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bu benim çantam.",
+          "answer": "Das ist meine Tasche.",
+          "distractors": [
+            "mein",
+            "Uhr"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l02.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.und",
+            "item.haben",
+            "item.handy",
+            "item.computer",
+            "item.stift"
+          ],
+          "targetItemIds": [
+            "item.computer"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bir bilgisayarım ve bir cep telefonum var.",
+          "answer": "Ich habe einen Computer und ein Handy.",
+          "distractors": [
+            "eine",
+            "Stift"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l02.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.du",
+            "item.haben",
+            "item.stift",
+            "item.heft"
+          ],
+          "targetItemIds": [
+            "item.stift"
+          ],
+          "answer": "Hast du einen Stift?",
+          "distractors": [
+            "eine",
+            "Heft"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u05.l02.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.das_ist",
+            "item.uhr"
+          ],
+          "targetItemIds": [
+            "item.uhr"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bu benim saatim.",
+          "answers": [
+            "Das ist meine Uhr."
+          ]
+        },
+        {
+          "id": "tr-de.u05.l02.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.das_ist",
+            "item.schluessel"
+          ],
+          "targetItemIds": [
+            "item.schluessel"
+          ],
+          "direction": "toSource",
+          "prompt": "Das sind meine Schlüssel.",
+          "answers": [
+            "Bunlar benim anahtarlarım.",
+            "Bunlar anahtarlarım."
+          ]
+        },
+        {
+          "id": "tr-de.u05.l02.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.und",
+            "item.sein",
+            "item.mein",
+            "item.das_ist",
+            "item.handy",
+            "item.schluessel"
+          ],
+          "targetItemIds": [
+            "item.handy"
+          ],
+          "text": "Das ist mein Handy und das ist mein Schlüssel.",
+          "translation": "Bu benim telefonum, bu da benim anahtarım."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u05.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": [
+        "item.fenster",
+        "item.tuer",
+        "item.gross",
+        "item.klein",
+        "item.neu",
+        "item.kaputt"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u05.l03.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.gross"
+          ],
+          "targetItemIds": [
+            "item.gross"
+          ],
+          "direction": "toSource",
+          "prompt": "groß",
+          "choices": [
+            "büyük",
+            "küçük",
+            "yeni"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u05.l03.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.kaputt"
+          ],
+          "targetItemIds": [
+            "item.kaputt"
+          ],
+          "direction": "toSource",
+          "prompt": "kaputt",
+          "choices": [
+            "bozuk",
+            "yeni",
+            "küçük"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u05.l03.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.tuer"
+          ],
+          "targetItemIds": [
+            "item.tuer"
+          ],
+          "direction": "toTarget",
+          "prompt": "kapı",
+          "choices": [
+            "die Tür",
+            "das Fenster",
+            "der Tisch"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u05.l03.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.fenster",
+            "item.tuer",
+            "item.gross",
+            "item.klein",
+            "item.neu"
+          ],
+          "targetItemIds": [
+            "item.fenster",
+            "item.tuer",
+            "item.gross",
+            "item.klein",
+            "item.neu"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.fenster",
+              "target": "das Fenster",
+              "source": "pencere"
+            },
+            {
+              "itemId": "item.tuer",
+              "target": "die Tür",
+              "source": "kapı"
+            },
+            {
+              "itemId": "item.gross",
+              "target": "groß",
+              "source": "büyük"
+            },
+            {
+              "itemId": "item.klein",
+              "target": "klein",
+              "source": "küçük"
+            },
+            {
+              "itemId": "item.neu",
+              "target": "neu",
+              "source": "yeni"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u05.l03.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.aber",
+            "item.fenster",
+            "item.tuer",
+            "item.gross",
+            "item.klein"
+          ],
+          "targetItemIds": [
+            "item.klein"
+          ],
+          "sentence": "Das Fenster ist groß, aber die Tür ist ___.",
+          "translation": "Pencere büyük ama kapı küçük.",
+          "choices": [
+            "klein",
+            "groß",
+            "Tür"
+          ],
+          "answers": [
+            "klein"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l03.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.computer",
+            "item.kaputt"
+          ],
+          "targetItemIds": [
+            "item.kaputt"
+          ],
+          "sentence": "___ Computer ist kaputt.",
+          "translation": "Bilgisayar bozuk.",
+          "choices": [
+            "Der",
+            "Die",
+            "Das"
+          ],
+          "answers": [
+            "Der"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l03.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.tisch",
+            "item.neu",
+            "item.alt"
+          ],
+          "targetItemIds": [
+            "item.neu"
+          ],
+          "direction": "toTarget",
+          "prompt": "Masa yeni.",
+          "answer": "Der Tisch ist neu.",
+          "distractors": [
+            "Die",
+            "alt"
+          ],
+          "note": "Sıfat sein'dan sonra değişmez: Der Tisch ist neu."
+        },
+        {
+          "id": "tr-de.u05.l03.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.tuer",
+            "item.kaputt",
+            "item.fenster"
+          ],
+          "targetItemIds": [
+            "item.tuer"
+          ],
+          "direction": "toTarget",
+          "prompt": "Kapı bozuk.",
+          "answer": "Die Tür ist kaputt.",
+          "distractors": [
+            "Der",
+            "Fenster"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l03.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.fenster",
+            "item.klein",
+            "item.gross"
+          ],
+          "targetItemIds": [
+            "item.fenster"
+          ],
+          "answer": "Das Fenster ist klein.",
+          "distractors": [
+            "Die",
+            "groß"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u05.l03.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.lampe",
+            "item.gross"
+          ],
+          "targetItemIds": [
+            "item.gross"
+          ],
+          "direction": "toTarget",
+          "prompt": "Lamba büyük.",
+          "answers": [
+            "Die Lampe ist groß.",
+            "Die Lampe ist gross."
+          ]
+        },
+        {
+          "id": "tr-de.u05.l03.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.aber",
+            "item.nicht",
+            "item.alt",
+            "item.mein",
+            "item.handy",
+            "item.kaputt"
+          ],
+          "targetItemIds": [
+            "item.kaputt"
+          ],
+          "direction": "toSource",
+          "prompt": "Mein Handy ist alt, aber nicht kaputt.",
+          "answers": [
+            "Telefonum eski ama bozuk değil.",
+            "Cep telefonum eski ama bozuk değil."
+          ]
+        },
+        {
+          "id": "tr-de.u05.l03.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.sein",
+            "item.aber",
+            "item.alt",
+            "item.buch",
+            "item.heft",
+            "item.neu"
+          ],
+          "targetItemIds": [
+            "item.neu"
+          ],
+          "text": "Das Buch ist neu, aber das Heft ist alt.",
+          "translation": "Kitap yeni ama defter eski."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u05.l04",
+      "order": 4,
+      "kind": "learn",
+      "newItemIds": [
+        "item.farbe",
+        "item.welche_farbe",
+        "item.rot",
+        "item.blau",
+        "item.gruen",
+        "item.gelb",
+        "item.schwarz",
+        "item.weiss"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u05.l04.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.blau"
+          ],
+          "targetItemIds": [
+            "item.blau"
+          ],
+          "direction": "toSource",
+          "prompt": "blau",
+          "choices": [
+            "mavi",
+            "yeşil",
+            "sarı"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u05.l04.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.schwarz"
+          ],
+          "targetItemIds": [
+            "item.schwarz"
+          ],
+          "direction": "toSource",
+          "prompt": "schwarz",
+          "choices": [
+            "siyah",
+            "beyaz",
+            "kırmızı"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u05.l04.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.gruen"
+          ],
+          "targetItemIds": [
+            "item.gruen"
+          ],
+          "direction": "toTarget",
+          "prompt": "yeşil",
+          "choices": [
+            "grün",
+            "gelb",
+            "grau"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u05.l04.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.rot",
+            "item.blau",
+            "item.gelb",
+            "item.weiss",
+            "item.farbe"
+          ],
+          "targetItemIds": [
+            "item.rot",
+            "item.blau",
+            "item.gelb",
+            "item.weiss",
+            "item.farbe"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.rot",
+              "target": "rot",
+              "source": "kırmızı"
+            },
+            {
+              "itemId": "item.blau",
+              "target": "blau",
+              "source": "mavi"
+            },
+            {
+              "itemId": "item.gelb",
+              "target": "gelb",
+              "source": "sarı"
+            },
+            {
+              "itemId": "item.weiss",
+              "target": "weiß",
+              "source": "beyaz"
+            },
+            {
+              "itemId": "item.farbe",
+              "target": "die Farbe",
+              "source": "renk"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u05.l04.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.tasche",
+            "item.rot"
+          ],
+          "targetItemIds": [
+            "item.rot"
+          ],
+          "sentence": "Die Tasche ist ___.",
+          "translation": "Çanta kırmızı.",
+          "choices": [
+            "rot",
+            "Farbe",
+            "rote"
+          ],
+          "answers": [
+            "rot"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l04.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.haben",
+            "item.tuer",
+            "item.farbe",
+            "item.welche_farbe"
+          ],
+          "targetItemIds": [
+            "item.farbe"
+          ],
+          "sentence": "Welche ___ hat die Tür?",
+          "translation": "Kapı ne renk?",
+          "choices": [
+            "Farbe",
+            "Farben",
+            "rot"
+          ],
+          "answers": [
+            "Farbe"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l04.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.haben",
+            "item.heft",
+            "item.farbe",
+            "item.welche_farbe",
+            "item.sein"
+          ],
+          "targetItemIds": [
+            "item.welche_farbe"
+          ],
+          "direction": "toTarget",
+          "prompt": "Defter ne renk?",
+          "answer": "Welche Farbe hat das Heft?",
+          "distractors": [
+            "ist",
+            "Farben"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l04.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.tisch",
+            "item.stuhl",
+            "item.schwarz",
+            "item.weiss",
+            "item.gruen"
+          ],
+          "targetItemIds": [
+            "item.schwarz"
+          ],
+          "direction": "toTarget",
+          "prompt": "Masa siyah, sandalye beyaz.",
+          "answer": "Der Tisch ist schwarz, der Stuhl ist weiß.",
+          "distractors": [
+            "Die",
+            "grün"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l04.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.lampe",
+            "item.gelb",
+            "item.blau"
+          ],
+          "targetItemIds": [
+            "item.gelb"
+          ],
+          "answer": "Die Lampe ist gelb.",
+          "distractors": [
+            "blau",
+            "Der"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u05.l04.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.handy",
+            "item.gruen",
+            "item.rot"
+          ],
+          "targetItemIds": [
+            "item.gruen"
+          ],
+          "answer": "Mein Handy ist grün.",
+          "distractors": [
+            "meine",
+            "rot"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u05.l04.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.tuer",
+            "item.blau"
+          ],
+          "targetItemIds": [
+            "item.blau"
+          ],
+          "direction": "toTarget",
+          "prompt": "Kapı mavi.",
+          "answers": [
+            "Die Tür ist blau."
+          ]
+        },
+        {
+          "id": "tr-de.u05.l04.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.uhr",
+            "item.weiss"
+          ],
+          "targetItemIds": [
+            "item.weiss"
+          ],
+          "direction": "toSource",
+          "prompt": "Die Uhr ist weiß.",
+          "answers": [
+            "Saat beyaz."
+          ]
+        },
+        {
+          "id": "tr-de.u05.l04.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.und",
+            "item.sein",
+            "item.mein",
+            "item.tasche",
+            "item.rot",
+            "item.schwarz"
+          ],
+          "targetItemIds": [
+            "item.rot"
+          ],
+          "text": "Meine Tasche ist rot und schwarz.",
+          "translation": "Çantam kırmızı ve siyah."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u05.l05",
+      "order": 5,
+      "kind": "learn",
+      "newItemIds": [
+        "item.brille",
+        "item.bild",
+        "item.braun",
+        "item.grau",
+        "item.dort",
+        "item.schoen"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u05.l05.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.brille"
+          ],
+          "targetItemIds": [
+            "item.brille"
+          ],
+          "direction": "toSource",
+          "prompt": "die Brille",
+          "choices": [
+            "gözlük",
+            "resim",
+            "saat"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u05.l05.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.dort"
+          ],
+          "targetItemIds": [
+            "item.dort"
+          ],
+          "direction": "toSource",
+          "prompt": "dort",
+          "choices": [
+            "orada",
+            "burada",
+            "şimdi"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u05.l05.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.grau"
+          ],
+          "targetItemIds": [
+            "item.grau"
+          ],
+          "direction": "toTarget",
+          "prompt": "gri",
+          "choices": [
+            "grau",
+            "braun",
+            "grün"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u05.l05.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.brille",
+            "item.bild",
+            "item.braun",
+            "item.grau",
+            "item.dort"
+          ],
+          "targetItemIds": [
+            "item.brille",
+            "item.bild",
+            "item.braun",
+            "item.grau",
+            "item.dort"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.brille",
+              "target": "die Brille",
+              "source": "gözlük"
+            },
+            {
+              "itemId": "item.bild",
+              "target": "das Bild",
+              "source": "resim"
+            },
+            {
+              "itemId": "item.braun",
+              "target": "braun",
+              "source": "kahverengi"
+            },
+            {
+              "itemId": "item.grau",
+              "target": "grau",
+              "source": "gri"
+            },
+            {
+              "itemId": "item.dort",
+              "target": "dort",
+              "source": "orada"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u05.l05.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.brille",
+            "item.braun"
+          ],
+          "targetItemIds": [
+            "item.braun"
+          ],
+          "sentence": "Die Brille ist ___.",
+          "translation": "Gözlük kahverengi.",
+          "choices": [
+            "braun",
+            "Brille",
+            "braune"
+          ],
+          "answers": [
+            "braun"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l05.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.wo",
+            "item.mein",
+            "item.schluessel",
+            "item.dort"
+          ],
+          "targetItemIds": [
+            "item.dort"
+          ],
+          "sentence": "Wo ist mein Schlüssel? – ___!",
+          "translation": "Anahtarım nerede? – Orada!",
+          "choices": [
+            "Dort",
+            "Wo",
+            "Was"
+          ],
+          "answers": [
+            "Dort"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l05.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.wo",
+            "item.mein",
+            "item.brille",
+            "item.dort",
+            "item.hier"
+          ],
+          "targetItemIds": [
+            "item.brille"
+          ],
+          "direction": "toTarget",
+          "prompt": "Gözlüğüm nerede? Orada.",
+          "answer": "Wo ist meine Brille? Dort.",
+          "distractors": [
+            "mein",
+            "hier"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l05.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.sehr",
+            "item.bild",
+            "item.schoen",
+            "item.braun"
+          ],
+          "targetItemIds": [
+            "item.schoen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Resim çok güzel.",
+          "answer": "Das Bild ist sehr schön.",
+          "distractors": [
+            "Bilder",
+            "braun"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l05.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.und",
+            "item.sein",
+            "item.gross",
+            "item.bild",
+            "item.braun",
+            "item.klein",
+            "item.grau"
+          ],
+          "targetItemIds": [
+            "item.bild"
+          ],
+          "answer": "Das Bild ist groß und braun.",
+          "distractors": [
+            "klein",
+            "grau"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u05.l05.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.stuhl",
+            "item.braun"
+          ],
+          "targetItemIds": [
+            "item.braun"
+          ],
+          "direction": "toTarget",
+          "prompt": "Sandalye kahverengi.",
+          "answers": [
+            "Der Stuhl ist braun."
+          ]
+        },
+        {
+          "id": "tr-de.u05.l05.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.bild",
+            "item.dort"
+          ],
+          "targetItemIds": [
+            "item.dort"
+          ],
+          "direction": "toSource",
+          "prompt": "Dort ist ein Bild.",
+          "answers": [
+            "Orada bir resim var.",
+            "Şurada bir resim var."
+          ]
+        },
+        {
+          "id": "tr-de.u05.l05.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.brille",
+            "item.grau"
+          ],
+          "targetItemIds": [
+            "item.grau"
+          ],
+          "text": "Meine Brille ist grau.",
+          "translation": "Gözlüğüm gri."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u05.l06",
+      "order": 6,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        {
+          "id": "tr-de.u05.l06.e01",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.schluessel",
+            "item.tasche",
+            "item.fenster",
+            "item.uhr",
+            "item.stuhl"
+          ],
+          "targetItemIds": [
+            "item.schluessel",
+            "item.tasche",
+            "item.fenster",
+            "item.uhr",
+            "item.stuhl"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.schluessel",
+              "target": "der Schlüssel",
+              "source": "anahtar"
+            },
+            {
+              "itemId": "item.tasche",
+              "target": "die Tasche",
+              "source": "çanta"
+            },
+            {
+              "itemId": "item.fenster",
+              "target": "das Fenster",
+              "source": "pencere"
+            },
+            {
+              "itemId": "item.uhr",
+              "target": "die Uhr",
+              "source": "saat"
+            },
+            {
+              "itemId": "item.stuhl",
+              "target": "der Stuhl",
+              "source": "sandalye"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u05.l06.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.tisch"
+          ],
+          "targetItemIds": [
+            "item.tisch"
+          ],
+          "direction": "toTarget",
+          "prompt": "masa",
+          "choices": [
+            "der Tisch",
+            "die Tisch",
+            "das Tisch"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u05.l06.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.sein",
+            "item.buch",
+            "item.neu"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toSource",
+          "prompt": "Die Bücher sind neu.",
+          "choices": [
+            "Kitaplar yeni.",
+            "Kitap yeni.",
+            "Defterler eski."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u05.l06.e04",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.das_ist",
+            "item.handy"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "sentence": "Das ist ___ Handy.",
+          "translation": "Bu bir cep telefonu.",
+          "choices": [
+            "ein",
+            "eine",
+            "einen"
+          ],
+          "answers": [
+            "ein"
+          ],
+          "note": "das Handy → ein Handy."
+        },
+        {
+          "id": "tr-de.u05.l06.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.das_ist",
+            "item.tuer"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "sentence": "Das ist ___ Tür.",
+          "translation": "Bu bir kapı.",
+          "choices": [
+            "eine",
+            "ein",
+            "einen"
+          ],
+          "answers": [
+            "eine"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l06.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.das_ist",
+            "item.stift"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "sentence": "Das sind ___ Stifte.",
+          "translation": "Bunlar benim kalemlerim.",
+          "choices": [
+            "meine",
+            "mein",
+            "meinen"
+          ],
+          "answers": [
+            "meine"
+          ],
+          "note": "Çoğulda meine."
+        },
+        {
+          "id": "tr-de.u05.l06.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.sein",
+            "item.was",
+            "item.das_ist",
+            "item.uhr",
+            "item.haben",
+            "item.farbe",
+            "item.welche_farbe",
+            "item.sie",
+            "item.sie_formal",
+            "item.schwarz"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Was ist das?",
+              "translation": "Bu ne?"
+            },
+            {
+              "speaker": "b",
+              "text": "Das ist eine Uhr.",
+              "translation": "Bu bir saat."
+            },
+            {
+              "speaker": "a",
+              "text": "Welche Farbe hat die Uhr?",
+              "translation": "Saat ne renk?"
+            }
+          ],
+          "choices": [
+            "Sie ist schwarz.",
+            "Sie ist neu.",
+            "Das ist ein Stuhl."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u05.l06.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.aber",
+            "item.computer",
+            "item.neu",
+            "item.kaputt",
+            "item.alt"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bilgisayar yeni ama bozuk.",
+          "answer": "Der Computer ist neu, aber kaputt.",
+          "distractors": [
+            "alt",
+            "Die"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l06.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.haben",
+            "item.mein",
+            "item.tasche",
+            "item.farbe",
+            "item.welche_farbe",
+            "item.sein"
+          ],
+          "targetItemIds": [
+            "item.haben"
+          ],
+          "direction": "toTarget",
+          "prompt": "Çantam ne renk?",
+          "answer": "Welche Farbe hat meine Tasche?",
+          "distractors": [
+            "mein",
+            "ist"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l06.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.lampe",
+            "item.gelb"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "answer": "Die Lampen sind gelb.",
+          "distractors": [
+            "Lampe",
+            "ist"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u05.l06.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.das_ist",
+            "item.bild",
+            "item.brille"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "answer": "Das ist ein Bild.",
+          "distractors": [
+            "eine",
+            "Brille"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u05.l06.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.das_ist",
+            "item.heft"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bu bir defter.",
+          "answers": [
+            "Das ist ein Heft."
+          ]
+        },
+        {
+          "id": "tr-de.u05.l06.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.schluessel",
+            "item.dort"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toSource",
+          "prompt": "Der Schlüssel ist dort.",
+          "answers": [
+            "Anahtar orada.",
+            "Anahtar şurada."
+          ]
+        },
+        {
+          "id": "tr-de.u05.l06.e14",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.fenster",
+            "item.gross"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toTarget",
+          "prompt": "Pencere büyük.",
+          "answers": [
+            "Das Fenster ist groß.",
+            "Das Fenster ist gross."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u05.l07",
+      "order": 7,
+      "kind": "sectionReview",
+      "newItemIds": [],
+      "exercises": [
+        {
+          "id": "tr-de.u05.l07.e01",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.hallo",
+            "item.danke",
+            "item.woher",
+            "item.zwanzig",
+            "item.familie"
+          ],
+          "targetItemIds": [
+            "item.hallo",
+            "item.danke",
+            "item.woher",
+            "item.zwanzig",
+            "item.familie"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.hallo",
+              "target": "hallo",
+              "source": "merhaba"
+            },
+            {
+              "itemId": "item.danke",
+              "target": "danke",
+              "source": "teşekkürler"
+            },
+            {
+              "itemId": "item.woher",
+              "target": "woher",
+              "source": "nereden"
+            },
+            {
+              "itemId": "item.zwanzig",
+              "target": "zwanzig",
+              "source": "yirmi"
+            },
+            {
+              "itemId": "item.familie",
+              "target": "die Familie",
+              "source": "aile"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u05.l07.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.du",
+            "item.heissen",
+            "item.wie"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "direction": "toSource",
+          "prompt": "Wie heißt du?",
+          "choices": [
+            "Adın ne?",
+            "Nerelisin?",
+            "Kaç yaşındasın?"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u05.l07.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.du",
+            "item.wohnen",
+            "item.wo"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "direction": "toTarget",
+          "prompt": "Nerede oturuyorsun?",
+          "choices": [
+            "Wo wohnst du?",
+            "Woher kommst du?",
+            "Wie geht es dir?"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u05.l07.e04",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.das_ist",
+            "item.schwester"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toSource",
+          "prompt": "Das ist meine Schwester.",
+          "choices": [
+            "Bu benim kız kardeşim.",
+            "Bu benim annem.",
+            "Bu benim kızım."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u05.l07.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.kommen",
+            "item.aus",
+            "item.tuerkei"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "sentence": "Ich ___ aus der Türkei.",
+          "translation": "Türkiye'den geliyorum.",
+          "choices": [
+            "komme",
+            "kommst",
+            "kommt"
+          ],
+          "answers": [
+            "komme"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l07.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.er",
+            "item.alt",
+            "item.jahr",
+            "item.achtzehn"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "sentence": "Er ___ achtzehn Jahre alt.",
+          "translation": "O on sekiz yaşında.",
+          "choices": [
+            "ist",
+            "hat",
+            "sind"
+          ],
+          "answers": [
+            "ist"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l07.e07",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.bruder"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "sentence": "Ich habe ___ Bruder.",
+          "translation": "Bir erkek kardeşim var.",
+          "choices": [
+            "einen",
+            "ein",
+            "eine"
+          ],
+          "answers": [
+            "einen"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l07.e08",
+          "type": "dialogue",
+          "itemIds": [
+            "item.guten_morgen",
+            "item.wie",
+            "item.wie_geht_es_ihnen",
+            "item.danke",
+            "item.und",
+            "item.gut",
+            "item.auch",
+            "item.mir_geht_es_gut"
+          ],
+          "targetItemIds": [
+            "item.guten_morgen"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Guten Morgen! Wie geht es Ihnen?",
+              "translation": "Günaydın! Nasılsınız?"
+            },
+            {
+              "speaker": "b",
+              "text": "Danke, gut. Und Ihnen?",
+              "translation": "Teşekkürler, iyiyim. Ya siz?"
+            }
+          ],
+          "choices": [
+            "Mir geht es auch gut.",
+            "Ich bin zwanzig.",
+            "Das ist ein Tisch."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u05.l07.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.und",
+            "item.sprechen",
+            "item.deutsch",
+            "item.tuerkisch",
+            "item.ein_bisschen",
+            "item.sehr"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Türkçe ve biraz Almanca konuşuyorum.",
+          "answer": "Ich spreche Türkisch und ein bisschen Deutsch.",
+          "distractors": [
+            "sprichst",
+            "sehr"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l07.e10",
+          "type": "wordBank",
+          "itemIds": [
+            "item.wohnen",
+            "item.in",
+            "item.eltern",
+            "item.mein",
+            "item.aus"
+          ],
+          "targetItemIds": [
+            "item.wohnen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Annemle babam Berlin'de oturuyor.",
+          "answer": "Meine Eltern wohnen in Berlin.",
+          "distractors": [
+            "wohnt",
+            "aus"
+          ]
+        },
+        {
+          "id": "tr-de.u05.l07.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.und",
+            "item.wir",
+            "item.haben",
+            "item.hund",
+            "item.katze"
+          ],
+          "targetItemIds": [
+            "item.und"
+          ],
+          "answer": "Wir haben eine Katze und einen Hund.",
+          "distractors": [
+            "ein",
+            "Hunde"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u05.l07.e12",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.tasche",
+            "item.schwarz",
+            "item.weiss"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "answer": "Die Tasche ist schwarz.",
+          "distractors": [
+            "Der",
+            "weiß"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u05.l07.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.hallo",
+            "item.ich",
+            "item.heissen"
+          ],
+          "targetItemIds": [
+            "item.hallo"
+          ],
+          "direction": "toTarget",
+          "prompt": "Merhaba, adım Ali.",
+          "answers": [
+            "Hallo, ich heiße Ali.",
+            "Hallo, ich bin Ali."
+          ]
+        },
+        {
+          "id": "tr-de.u05.l07.e14",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.alt",
+            "item.jahr",
+            "item.zwoelf",
+            "item.mein",
+            "item.tochter"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toSource",
+          "prompt": "Meine Tochter ist zwölf Jahre alt.",
+          "answers": [
+            "Kızım on iki yaşında."
+          ]
+        },
+        {
+          "id": "tr-de.u05.l07.e15",
+          "type": "reading",
+          "itemIds": [
+            "item.hallo",
+            "item.ich",
+            "item.sein",
+            "item.heissen",
+            "item.und",
+            "item.kommen",
+            "item.aus",
+            "item.tuerkei",
+            "item.wohnen",
+            "item.in",
+            "item.jetzt",
+            "item.aber",
+            "item.alt",
+            "item.jahr",
+            "item.neunzehn",
+            "item.sie",
+            "item.sprechen",
+            "item.deutsch",
+            "item.tuerkisch",
+            "item.englisch",
+            "item.ein_bisschen",
+            "item.sie_formal",
+            "item.haben",
+            "item.eltern",
+            "item.schwester",
+            "item.unser"
+          ],
+          "targetItemIds": [
+            "item.hallo"
+          ],
+          "title": "Hallo, ich bin Murat!",
+          "paragraphs": [
+            {
+              "text": "Hallo! Ich heiße Murat und ich bin neunzehn Jahre alt. Ich komme aus der Türkei, aber ich wohne jetzt in Hamburg.",
+              "translation": "Merhaba! Adım Murat ve on dokuz yaşındayım. Türkiye'den geliyorum ama şimdi Hamburg'da oturuyorum."
+            },
+            {
+              "text": "Ich habe eine Schwester. Sie heißt Elif. Unsere Eltern wohnen in Izmir. Ich spreche Türkisch, Englisch und ein bisschen Deutsch.",
+              "translation": "Bir kız kardeşim var. Adı Elif. Annemizle babamız İzmir'de oturuyor. Türkçe, İngilizce ve biraz Almanca konuşuyorum."
+            }
+          ],
+          "questions": [
+            {
+              "prompt": "Murat şimdi nerede oturuyor?",
+              "choices": [
+                "Hamburg'da",
+                "İzmir'de",
+                "Türkiye'de"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "prompt": "Murat'ın kız kardeşinin adı ne?",
+              "choices": [
+                "Elif",
+                "Lena",
+                "Zeynep"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "prompt": "Murat kaç yaşında?",
+              "choices": [
+                "On dokuz",
+                "On sekiz",
+                "Yirmi"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

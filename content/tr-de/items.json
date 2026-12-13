@@ -1429,6 +1429,429 @@
       },
       "pos": "noun",
       "cefr": "A1"
+    },
+    {
+      "id": "item.was",
+      "text": "was",
+      "translations": [
+        "ne"
+      ],
+      "pos": "question word",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.tisch",
+      "text": "der Tisch",
+      "translations": [
+        "masa"
+      ],
+      "forms": [
+        "Tisch",
+        "Tische"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Tische"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.stuhl",
+      "text": "der Stuhl",
+      "translations": [
+        "sandalye"
+      ],
+      "forms": [
+        "Stuhl",
+        "Stühle"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Stühle"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.lampe",
+      "text": "die Lampe",
+      "translations": [
+        "lamba"
+      ],
+      "forms": [
+        "Lampe",
+        "Lampen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Lampen"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.buch",
+      "text": "das Buch",
+      "translations": [
+        "kitap"
+      ],
+      "forms": [
+        "Buch",
+        "Bücher"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Bücher"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.heft",
+      "text": "das Heft",
+      "translations": [
+        "defter"
+      ],
+      "forms": [
+        "Heft",
+        "Hefte"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Hefte"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.handy",
+      "text": "das Handy",
+      "translations": [
+        "cep telefonu",
+        "telefon",
+        "cep"
+      ],
+      "forms": [
+        "Handy",
+        "Handys"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Handys"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.tasche",
+      "text": "die Tasche",
+      "translations": [
+        "çanta"
+      ],
+      "forms": [
+        "Tasche",
+        "Taschen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Taschen"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.schluessel",
+      "text": "der Schlüssel",
+      "translations": [
+        "anahtar"
+      ],
+      "forms": [
+        "Schlüssel"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Schlüssel"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.uhr",
+      "text": "die Uhr",
+      "translations": [
+        "saat"
+      ],
+      "forms": [
+        "Uhr",
+        "Uhren"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Uhren"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.stift",
+      "text": "der Stift",
+      "translations": [
+        "kalem"
+      ],
+      "forms": [
+        "Stift",
+        "Stifte"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Stifte"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.computer",
+      "text": "der Computer",
+      "translations": [
+        "bilgisayar"
+      ],
+      "forms": [
+        "Computer"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Computer"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.fenster",
+      "text": "das Fenster",
+      "translations": [
+        "pencere"
+      ],
+      "forms": [
+        "Fenster"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Fenster"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.tuer",
+      "text": "die Tür",
+      "translations": [
+        "kapı"
+      ],
+      "forms": [
+        "Tür",
+        "Türen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Türen"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.gross",
+      "text": "groß",
+      "translations": [
+        "büyük",
+        "uzun"
+      ],
+      "pos": "adjective",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.klein",
+      "text": "klein",
+      "translations": [
+        "küçük",
+        "kısa"
+      ],
+      "pos": "adjective",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.neu",
+      "text": "neu",
+      "translations": [
+        "yeni"
+      ],
+      "pos": "adjective",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.kaputt",
+      "text": "kaputt",
+      "translations": [
+        "bozuk",
+        "kırık"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.farbe",
+      "text": "die Farbe",
+      "translations": [
+        "renk"
+      ],
+      "forms": [
+        "Farbe",
+        "Farben"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Farben"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.rot",
+      "text": "rot",
+      "translations": [
+        "kırmızı"
+      ],
+      "pos": "adjective",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.blau",
+      "text": "blau",
+      "translations": [
+        "mavi"
+      ],
+      "pos": "adjective",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.gruen",
+      "text": "grün",
+      "translations": [
+        "yeşil"
+      ],
+      "pos": "adjective",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.gelb",
+      "text": "gelb",
+      "translations": [
+        "sarı"
+      ],
+      "pos": "adjective",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.schwarz",
+      "text": "schwarz",
+      "translations": [
+        "siyah",
+        "kara"
+      ],
+      "pos": "adjective",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.weiss",
+      "text": "weiß",
+      "translations": [
+        "beyaz"
+      ],
+      "pos": "adjective",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.brille",
+      "text": "die Brille",
+      "translations": [
+        "gözlük"
+      ],
+      "forms": [
+        "Brille",
+        "Brillen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Brillen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.bild",
+      "text": "das Bild",
+      "translations": [
+        "resim",
+        "tablo"
+      ],
+      "forms": [
+        "Bild",
+        "Bilder"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Bilder"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.braun",
+      "text": "braun",
+      "translations": [
+        "kahverengi"
+      ],
+      "pos": "adjective",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.grau",
+      "text": "grau",
+      "translations": [
+        "gri"
+      ],
+      "pos": "adjective",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.dort",
+      "text": "dort",
+      "translations": [
+        "orada",
+        "şurada"
+      ],
+      "pos": "adverb",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.welche_farbe",
+      "text": "welche Farbe",
+      "translations": [
+        "hangi renk",
+        "ne renk"
+      ],
+      "pos": "phrase",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.schoen",
+      "text": "schön",
+      "translations": [
+        "güzel",
+        "hoş"
+      ],
+      "pos": "adjective",
+      "cefr": "preA1"
     }
   ]
 }
