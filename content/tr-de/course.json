@@ -1,0 +1,18 @@
+{
+  "id": "tr-de",
+  "sourceLang": "tr",
+  "targetLang": "de",
+  "title": "Almanca",
+  "contentVersion": 1,
+  "sections": [
+    {
+      "id": "tr-de.s1",
+      "order": 1,
+      "cefr": "preA1",
+      "title": "Başlangıç",
+      "unitFiles": [
+        "u01.json"
+      ]
+    }
+  ]
+}

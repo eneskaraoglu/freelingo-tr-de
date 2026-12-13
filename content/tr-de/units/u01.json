@@ -1,0 +1,1011 @@
+{
+  "id": "tr-de.u01",
+  "sectionId": "tr-de.s1",
+  "order": 1,
+  "title": "Hallo!",
+  "canDo": "Selamlaşıp vedalaşabilir, kendimi tanıtıp adını sorabilirim.",
+  "guidebook": "## Selamlaşma\n\n- **hallo** = merhaba, **tschüss** = hoşça kal\n- **ja** = evet, **nein** = hayır\n- **bitte** = lütfen, **danke** = teşekkürler\n- *Danke! – Bitte!* = Teşekkürler! – Rica ederim!\n\n## Günün selamları\n\n- **guten Morgen** = günaydın, **guten Tag** = iyi günler, **guten Abend** = iyi akşamlar\n- **gute Nacht** = iyi geceler\n- **auf Wiedersehen** = hoşça kalın (resmî), **tschüss** = hoşça kal (samimi)\n- **willkommen** = hoş geldin\n\nAlmancada bütün isimler büyük harfle başlar: **M**orgen, **T**ag, **A**bend, **N**acht. Türkçede böyle bir kural yok; yazarken buna dikkat et.\n\n## Adın ne?\n\n- **Wie heißt du?** = Adın ne? (kelime kelime: \"Nasıl adlandırılırsın?\")\n- **Ich heiße** Ali. = Benim adım Ali.\n- **Und du?** = Ya sen?\n- **Freut mich!** = Memnun oldum!\n\nFiilin sonu kişiye göre değişir, Türkçedeki kişi ekleri gibi:\n\n- ich heiß**e** = (benim adım …)\n- du heiß**t** = (senin adın …)\n\n## Okunuş\n\n- **ß** \"ss\" gibi okunur: heißen = \"hay-sın\"\n- **ei** \"ay\" gibi okunur: n**ei**n = \"nayn\"\n- **ü** ve **ö** Türkçedeki gibidir: tsch**ü**ss\n- **sch** = \"ş\", **tsch** = \"ç\": tschüss = \"çüs\"\n- **w** = \"v\", **ie** = uzun \"i\": Wiedersehen = \"vi:dırze:ın\"\n- **z** = \"ts\", **v** = \"f\" (sonraki ünitelerde)",
+  "lessons": [
+    {
+      "id": "tr-de.u01.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": [
+        "item.hallo",
+        "item.ja",
+        "item.nein",
+        "item.bitte",
+        "item.danke",
+        "item.tschuess"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u01.l01.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.hallo"
+          ],
+          "targetItemIds": [
+            "item.hallo"
+          ],
+          "direction": "toSource",
+          "prompt": "hallo",
+          "choices": [
+            "merhaba",
+            "evet",
+            "teşekkürler"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u01.l01.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ja"
+          ],
+          "targetItemIds": [
+            "item.ja"
+          ],
+          "direction": "toSource",
+          "prompt": "ja",
+          "choices": [
+            "evet",
+            "hayır",
+            "lütfen"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u01.l01.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.nein"
+          ],
+          "targetItemIds": [
+            "item.nein"
+          ],
+          "direction": "toTarget",
+          "prompt": "hayır",
+          "choices": [
+            "nein",
+            "ja",
+            "danke"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u01.l01.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.hallo",
+            "item.ja",
+            "item.nein",
+            "item.bitte"
+          ],
+          "targetItemIds": [
+            "item.hallo",
+            "item.ja",
+            "item.nein",
+            "item.bitte"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.hallo",
+              "target": "hallo",
+              "source": "merhaba"
+            },
+            {
+              "itemId": "item.ja",
+              "target": "ja",
+              "source": "evet"
+            },
+            {
+              "itemId": "item.nein",
+              "target": "nein",
+              "source": "hayır"
+            },
+            {
+              "itemId": "item.bitte",
+              "target": "bitte",
+              "source": "lütfen"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u01.l01.e05",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.danke"
+          ],
+          "targetItemIds": [
+            "item.danke"
+          ],
+          "direction": "toSource",
+          "prompt": "danke",
+          "choices": [
+            "teşekkürler",
+            "lütfen",
+            "hoşça kal"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u01.l01.e06",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.tschuess"
+          ],
+          "targetItemIds": [
+            "item.tschuess"
+          ],
+          "direction": "toSource",
+          "prompt": "tschüss",
+          "choices": [
+            "hoşça kal",
+            "merhaba",
+            "evet"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u01.l01.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ja",
+            "item.bitte"
+          ],
+          "targetItemIds": [
+            "item.bitte"
+          ],
+          "direction": "toTarget",
+          "prompt": "Evet, lütfen.",
+          "answer": "Ja, bitte.",
+          "distractors": [
+            "nein",
+            "danke"
+          ]
+        },
+        {
+          "id": "tr-de.u01.l01.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.nein",
+            "item.danke"
+          ],
+          "targetItemIds": [
+            "item.danke"
+          ],
+          "direction": "toTarget",
+          "prompt": "Hayır, teşekkürler.",
+          "answer": "Nein, danke.",
+          "distractors": [
+            "ja",
+            "bitte"
+          ]
+        },
+        {
+          "id": "tr-de.u01.l01.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.danke",
+            "item.tschuess"
+          ],
+          "targetItemIds": [
+            "item.tschuess"
+          ],
+          "answer": "Danke, tschüss!",
+          "distractors": [
+            "bitte",
+            "nein"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u01.l01.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.hallo"
+          ],
+          "targetItemIds": [
+            "item.hallo"
+          ],
+          "direction": "toTarget",
+          "prompt": "Merhaba!",
+          "answers": [
+            "Hallo!"
+          ]
+        },
+        {
+          "id": "tr-de.u01.l01.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.tschuess"
+          ],
+          "targetItemIds": [
+            "item.tschuess"
+          ],
+          "direction": "toSource",
+          "prompt": "Tschüss!",
+          "answers": [
+            "Hoşça kal!",
+            "Güle güle!"
+          ]
+        },
+        {
+          "id": "tr-de.u01.l01.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.ja",
+            "item.bitte"
+          ],
+          "targetItemIds": [
+            "item.bitte"
+          ],
+          "text": "Ja, bitte.",
+          "translation": "Evet, lütfen."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u01.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": [
+        "item.guten_morgen",
+        "item.guten_tag",
+        "item.guten_abend",
+        "item.gute_nacht",
+        "item.auf_wiedersehen",
+        "item.willkommen"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u01.l02.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.guten_morgen"
+          ],
+          "targetItemIds": [
+            "item.guten_morgen"
+          ],
+          "direction": "toSource",
+          "prompt": "guten Morgen",
+          "choices": [
+            "günaydın",
+            "iyi akşamlar",
+            "iyi geceler"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u01.l02.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.guten_abend"
+          ],
+          "targetItemIds": [
+            "item.guten_abend"
+          ],
+          "direction": "toSource",
+          "prompt": "guten Abend",
+          "choices": [
+            "iyi akşamlar",
+            "günaydın",
+            "hoş geldin"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u01.l02.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.gute_nacht"
+          ],
+          "targetItemIds": [
+            "item.gute_nacht"
+          ],
+          "direction": "toTarget",
+          "prompt": "iyi geceler",
+          "choices": [
+            "gute Nacht",
+            "guten Tag",
+            "guten Morgen"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u01.l02.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.guten_morgen",
+            "item.guten_tag",
+            "item.guten_abend",
+            "item.gute_nacht"
+          ],
+          "targetItemIds": [
+            "item.guten_morgen",
+            "item.guten_tag",
+            "item.guten_abend",
+            "item.gute_nacht"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.guten_morgen",
+              "target": "guten Morgen",
+              "source": "günaydın"
+            },
+            {
+              "itemId": "item.guten_tag",
+              "target": "guten Tag",
+              "source": "iyi günler"
+            },
+            {
+              "itemId": "item.guten_abend",
+              "target": "guten Abend",
+              "source": "iyi akşamlar"
+            },
+            {
+              "itemId": "item.gute_nacht",
+              "target": "gute Nacht",
+              "source": "iyi geceler"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u01.l02.e05",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.auf_wiedersehen"
+          ],
+          "targetItemIds": [
+            "item.auf_wiedersehen"
+          ],
+          "direction": "toSource",
+          "prompt": "auf Wiedersehen",
+          "choices": [
+            "hoşça kalın",
+            "hoş geldiniz",
+            "teşekkürler"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u01.l02.e06",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.willkommen"
+          ],
+          "targetItemIds": [
+            "item.willkommen"
+          ],
+          "direction": "toTarget",
+          "prompt": "hoş geldin",
+          "choices": [
+            "willkommen",
+            "auf Wiedersehen",
+            "tschüss"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u01.l02.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.guten_morgen",
+            "item.willkommen"
+          ],
+          "targetItemIds": [
+            "item.willkommen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Günaydın! Hoş geldin!",
+          "answer": "Guten Morgen! Willkommen!",
+          "distractors": [
+            "Abend",
+            "Nacht"
+          ]
+        },
+        {
+          "id": "tr-de.u01.l02.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.gute_nacht",
+            "item.tschuess"
+          ],
+          "targetItemIds": [
+            "item.gute_nacht"
+          ],
+          "direction": "toTarget",
+          "prompt": "İyi geceler, hoşça kal!",
+          "answer": "Gute Nacht, tschüss!",
+          "distractors": [
+            "Morgen",
+            "Tag"
+          ]
+        },
+        {
+          "id": "tr-de.u01.l02.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.guten_abend"
+          ],
+          "targetItemIds": [
+            "item.guten_abend"
+          ],
+          "answer": "Guten Abend!",
+          "distractors": [
+            "Morgen",
+            "Nacht"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u01.l02.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.guten_tag"
+          ],
+          "targetItemIds": [
+            "item.guten_tag"
+          ],
+          "direction": "toTarget",
+          "prompt": "İyi günler!",
+          "answers": [
+            "Guten Tag!"
+          ]
+        },
+        {
+          "id": "tr-de.u01.l02.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.auf_wiedersehen"
+          ],
+          "targetItemIds": [
+            "item.auf_wiedersehen"
+          ],
+          "direction": "toSource",
+          "prompt": "Auf Wiedersehen!",
+          "answers": [
+            "Hoşça kalın!",
+            "Görüşmek üzere!",
+            "Hoşça kal!"
+          ]
+        },
+        {
+          "id": "tr-de.u01.l02.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.guten_morgen"
+          ],
+          "targetItemIds": [
+            "item.guten_morgen"
+          ],
+          "text": "Guten Morgen!",
+          "translation": "Günaydın!"
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u01.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": [
+        "item.ich",
+        "item.du",
+        "item.heissen",
+        "item.wie",
+        "item.und",
+        "item.freut_mich"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u01.l03.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toSource",
+          "prompt": "ich",
+          "choices": [
+            "ben",
+            "sen",
+            "ve"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u01.l03.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.du"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "direction": "toSource",
+          "prompt": "du",
+          "choices": [
+            "sen",
+            "ben",
+            "nasıl"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u01.l03.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.und"
+          ],
+          "targetItemIds": [
+            "item.und"
+          ],
+          "direction": "toTarget",
+          "prompt": "ve",
+          "choices": [
+            "und",
+            "wie",
+            "ich"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u01.l03.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.ich",
+            "item.du",
+            "item.wie",
+            "item.und"
+          ],
+          "targetItemIds": [
+            "item.ich",
+            "item.du",
+            "item.wie",
+            "item.und"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.ich",
+              "target": "ich",
+              "source": "ben"
+            },
+            {
+              "itemId": "item.du",
+              "target": "du",
+              "source": "sen"
+            },
+            {
+              "itemId": "item.wie",
+              "target": "wie",
+              "source": "nasıl"
+            },
+            {
+              "itemId": "item.und",
+              "target": "und",
+              "source": "ve"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u01.l03.e05",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.freut_mich"
+          ],
+          "targetItemIds": [
+            "item.freut_mich"
+          ],
+          "direction": "toSource",
+          "prompt": "freut mich",
+          "choices": [
+            "memnun oldum",
+            "hoş geldin",
+            "teşekkürler"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u01.l03.e06",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.heissen"
+          ],
+          "targetItemIds": [
+            "item.heissen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Benim adım Ali.",
+          "answer": "Ich heiße Ali.",
+          "distractors": [
+            "du",
+            "heißt"
+          ]
+        },
+        {
+          "id": "tr-de.u01.l03.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.wie",
+            "item.heissen",
+            "item.du"
+          ],
+          "targetItemIds": [
+            "item.wie"
+          ],
+          "direction": "toTarget",
+          "prompt": "Adın ne?",
+          "answer": "Wie heißt du?",
+          "distractors": [
+            "ich",
+            "heiße"
+          ]
+        },
+        {
+          "id": "tr-de.u01.l03.e08",
+          "type": "listenTap",
+          "itemIds": [
+            "item.ich",
+            "item.heissen"
+          ],
+          "targetItemIds": [
+            "item.heissen"
+          ],
+          "answer": "Ich heiße Anna.",
+          "distractors": [
+            "du",
+            "wie"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u01.l03.e09",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.und",
+            "item.du"
+          ],
+          "targetItemIds": [
+            "item.und"
+          ],
+          "direction": "toTarget",
+          "prompt": "Ya sen?",
+          "answers": [
+            "Und du?"
+          ]
+        },
+        {
+          "id": "tr-de.u01.l03.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.wie",
+            "item.heissen",
+            "item.du"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "direction": "toSource",
+          "prompt": "Wie heißt du?",
+          "answers": [
+            "Adın ne?",
+            "Senin adın ne?",
+            "İsmin ne?"
+          ]
+        },
+        {
+          "id": "tr-de.u01.l03.e11",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.heissen"
+          ],
+          "targetItemIds": [
+            "item.heissen"
+          ],
+          "sentence": "Ich ___ Ali.",
+          "translation": "Benim adım Ali.",
+          "choices": [
+            "heiße",
+            "heißt",
+            "heißen"
+          ],
+          "answers": [
+            "heiße"
+          ]
+        },
+        {
+          "id": "tr-de.u01.l03.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.hallo",
+            "item.ich",
+            "item.heissen",
+            "item.freut_mich"
+          ],
+          "targetItemIds": [
+            "item.freut_mich"
+          ],
+          "text": "Hallo, ich heiße Ali. Freut mich!",
+          "translation": "Merhaba, benim adım Ali. Memnun oldum!"
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u01.l04",
+      "order": 4,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        {
+          "id": "tr-de.u01.l04.e01",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.hallo",
+            "item.danke",
+            "item.tschuess",
+            "item.willkommen"
+          ],
+          "targetItemIds": [
+            "item.hallo",
+            "item.danke",
+            "item.tschuess",
+            "item.willkommen"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.hallo",
+              "target": "hallo",
+              "source": "merhaba"
+            },
+            {
+              "itemId": "item.danke",
+              "target": "danke",
+              "source": "teşekkürler"
+            },
+            {
+              "itemId": "item.tschuess",
+              "target": "tschüss",
+              "source": "hoşça kal"
+            },
+            {
+              "itemId": "item.willkommen",
+              "target": "willkommen",
+              "source": "hoş geldin"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u01.l04.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.gute_nacht"
+          ],
+          "targetItemIds": [
+            "item.gute_nacht"
+          ],
+          "direction": "toSource",
+          "prompt": "gute Nacht",
+          "choices": [
+            "iyi geceler",
+            "iyi günler",
+            "günaydın"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u01.l04.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.danke"
+          ],
+          "targetItemIds": [
+            "item.danke"
+          ],
+          "direction": "toTarget",
+          "prompt": "teşekkürler",
+          "choices": [
+            "danke",
+            "bitte",
+            "nein"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u01.l04.e04",
+          "type": "wordBank",
+          "itemIds": [
+            "item.hallo",
+            "item.ich",
+            "item.heissen"
+          ],
+          "targetItemIds": [
+            "item.heissen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Merhaba, benim adım Anna.",
+          "answer": "Hallo, ich heiße Anna.",
+          "distractors": [
+            "du",
+            "Tag"
+          ]
+        },
+        {
+          "id": "tr-de.u01.l04.e05",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ja",
+            "item.danke"
+          ],
+          "targetItemIds": [
+            "item.danke"
+          ],
+          "direction": "toTarget",
+          "prompt": "Evet, teşekkürler.",
+          "answer": "Ja, danke.",
+          "distractors": [
+            "bitte",
+            "nein"
+          ]
+        },
+        {
+          "id": "tr-de.u01.l04.e06",
+          "type": "listenTap",
+          "itemIds": [
+            "item.guten_tag",
+            "item.wie",
+            "item.heissen",
+            "item.du"
+          ],
+          "targetItemIds": [
+            "item.wie"
+          ],
+          "answer": "Guten Tag! Wie heißt du?",
+          "distractors": [
+            "ich",
+            "Abend"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u01.l04.e07",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.guten_morgen"
+          ],
+          "targetItemIds": [
+            "item.guten_morgen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Günaydın!",
+          "answers": [
+            "Guten Morgen!"
+          ]
+        },
+        {
+          "id": "tr-de.u01.l04.e08",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.heissen"
+          ],
+          "targetItemIds": [
+            "item.heissen"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich heiße Ali.",
+          "answers": [
+            "Benim adım Ali.",
+            "Adım Ali.",
+            "İsmim Ali."
+          ]
+        },
+        {
+          "id": "tr-de.u01.l04.e09",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wie",
+            "item.heissen",
+            "item.du"
+          ],
+          "targetItemIds": [
+            "item.heissen"
+          ],
+          "sentence": "Wie ___ du?",
+          "translation": "Adın ne?",
+          "choices": [
+            "heißt",
+            "heiße",
+            "heißen"
+          ],
+          "answers": [
+            "heißt"
+          ]
+        },
+        {
+          "id": "tr-de.u01.l04.e10",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.und"
+          ],
+          "targetItemIds": [
+            "item.und"
+          ],
+          "direction": "toSource",
+          "prompt": "und",
+          "choices": [
+            "ve",
+            "nasıl",
+            "sen"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u01.l04.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.tschuess"
+          ],
+          "targetItemIds": [
+            "item.tschuess"
+          ],
+          "direction": "toTarget",
+          "prompt": "Hoşça kal!",
+          "answers": [
+            "Tschüss!",
+            "Auf Wiedersehen!"
+          ]
+        },
+        {
+          "id": "tr-de.u01.l04.e12",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.ich",
+            "item.du",
+            "item.ja",
+            "item.nein",
+            "item.bitte"
+          ],
+          "targetItemIds": [
+            "item.ich",
+            "item.du",
+            "item.ja",
+            "item.nein",
+            "item.bitte"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.ich",
+              "target": "ich",
+              "source": "ben"
+            },
+            {
+              "itemId": "item.du",
+              "target": "du",
+              "source": "sen"
+            },
+            {
+              "itemId": "item.ja",
+              "target": "ja",
+              "source": "evet"
+            },
+            {
+              "itemId": "item.nein",
+              "target": "nein",
+              "source": "hayır"
+            },
+            {
+              "itemId": "item.bitte",
+              "target": "bitte",
+              "source": "lütfen"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

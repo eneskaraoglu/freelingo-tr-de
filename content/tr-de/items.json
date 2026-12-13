@@ -1,0 +1,195 @@
+{
+  "items": [
+    {
+      "id": "item.hallo",
+      "text": "hallo",
+      "translations": [
+        "merhaba",
+        "selam"
+      ],
+      "pos": "interjection",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.ja",
+      "text": "ja",
+      "translations": [
+        "evet"
+      ],
+      "pos": "adverb",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.nein",
+      "text": "nein",
+      "translations": [
+        "hayır"
+      ],
+      "pos": "adverb",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.bitte",
+      "text": "bitte",
+      "translations": [
+        "lütfen",
+        "rica ederim"
+      ],
+      "pos": "adverb",
+      "cefr": "preA1",
+      "note": "Teşekküre cevap olarak \"rica ederim\" demektir: Danke! – Bitte!"
+    },
+    {
+      "id": "item.danke",
+      "text": "danke",
+      "translations": [
+        "teşekkürler",
+        "teşekkür ederim",
+        "sağ ol"
+      ],
+      "pos": "interjection",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.tschuess",
+      "text": "tschüss",
+      "translations": [
+        "hoşça kal",
+        "güle güle"
+      ],
+      "pos": "interjection",
+      "cefr": "preA1",
+      "note": "Arkadaşlar arasında söylenir. Resmî ortamda: auf Wiedersehen."
+    },
+    {
+      "id": "item.guten_morgen",
+      "text": "guten Morgen",
+      "translations": [
+        "günaydın"
+      ],
+      "pos": "phrase",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.guten_tag",
+      "text": "guten Tag",
+      "translations": [
+        "iyi günler",
+        "merhaba"
+      ],
+      "pos": "phrase",
+      "cefr": "preA1",
+      "note": "Gün içinde, özellikle tanımadığın birine söylenen selam."
+    },
+    {
+      "id": "item.guten_abend",
+      "text": "guten Abend",
+      "translations": [
+        "iyi akşamlar"
+      ],
+      "pos": "phrase",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.gute_nacht",
+      "text": "gute Nacht",
+      "translations": [
+        "iyi geceler"
+      ],
+      "pos": "phrase",
+      "cefr": "preA1",
+      "note": "Nacht dişildir (die Nacht), bu yüzden \"gute\" olur; diğer selamlarda \"guten\"."
+    },
+    {
+      "id": "item.auf_wiedersehen",
+      "text": "auf Wiedersehen",
+      "translations": [
+        "hoşça kalın",
+        "görüşmek üzere"
+      ],
+      "pos": "phrase",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.willkommen",
+      "text": "willkommen",
+      "translations": [
+        "hoş geldin",
+        "hoş geldiniz"
+      ],
+      "pos": "interjection",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.ich",
+      "text": "ich",
+      "translations": [
+        "ben"
+      ],
+      "pos": "pronoun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.du",
+      "text": "du",
+      "translations": [
+        "sen"
+      ],
+      "pos": "pronoun",
+      "cefr": "preA1",
+      "note": "Arkadaşa, aileye, çocuğa söylenir. Resmî \"siz\" için Sie kullanılır."
+    },
+    {
+      "id": "item.heissen",
+      "text": "heißen",
+      "translations": [
+        "adı … olmak"
+      ],
+      "pos": "verb",
+      "cefr": "preA1",
+      "forms": [
+        "heiße",
+        "heißt"
+      ],
+      "lex": {
+        "present": {
+          "ich": "heiße",
+          "du": "heißt",
+          "er": "heißt",
+          "wir": "heißen",
+          "ihr": "heißt",
+          "sie": "heißen"
+        },
+        "aux": "haben",
+        "partizip2": "geheißen"
+      }
+    },
+    {
+      "id": "item.wie",
+      "text": "wie",
+      "translations": [
+        "nasıl"
+      ],
+      "pos": "adverb",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.und",
+      "text": "und",
+      "translations": [
+        "ve"
+      ],
+      "pos": "conjunction",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.freut_mich",
+      "text": "freut mich",
+      "translations": [
+        "memnun oldum"
+      ],
+      "pos": "phrase",
+      "cefr": "preA1"
+    }
+  ]
+}

@@ -7,6 +7,7 @@ import { join } from 'node:path';
 import type { CourseFiles } from '../src/core/content/schema';
 import { loadCourseFilesFromDisk } from './contentFiles';
 import { reviewSheet } from './review/reviewSheet';
+import { langPair } from '../src/config/langPair';
 
 const units = process.argv.slice(2);
 if (units.length === 0) {
@@ -14,7 +15,7 @@ if (units.length === 0) {
   process.exit(1);
 }
 const root = join(__dirname, '..');
-const files = loadCourseFilesFromDisk(join(root, 'content', 'en-tr')) as CourseFiles;
+const files = loadCourseFilesFromDisk(join(root, 'content', langPair.pairId)) as CourseFiles;
 const outDir = join(root, '.generated', 'review');
 mkdirSync(outDir, { recursive: true });
 for (const unit of units) {

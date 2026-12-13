@@ -1,6 +1,6 @@
 // npm run content:release -- <version> <versionCode>
 // Records the lessons and items of the release being uploaded to Google
-// Play in content/en-tr/released.json (docs/RELEASE.md §5). From then on
+// Play in content/<pair>/released.json (docs/RELEASE.md §5). From then on
 // tests fail if a later change removes one of them or changes a word's text.
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -12,6 +12,7 @@ import { validateCourse } from '../src/core/content/validate';
 import { localDateString } from '../src/core/dates';
 import { SCHEMA_VERSION } from '../src/data/migrations';
 import { loadCourseFilesFromDisk } from './contentFiles';
+import { langPair } from '../src/config/langPair';
 
 const [version, versionCodeArg] = process.argv.slice(2);
 const versionCode = Number(versionCodeArg);
@@ -20,7 +21,7 @@ if (!version || !Number.isInteger(versionCode) || versionCode < 1) {
   process.exit(1);
 }
 
-const dir = join(__dirname, '..', 'content', 'en-tr');
+const dir = join(__dirname, '..', 'content', langPair.pairId);
 const files = loadCourseFilesFromDisk(dir);
 const { errors } = validateCourse(files);
 if (errors.length) {
