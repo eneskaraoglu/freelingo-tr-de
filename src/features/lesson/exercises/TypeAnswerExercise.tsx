@@ -1,12 +1,14 @@
 import { useMemo, useState } from 'react';
-import { StyleSheet, Text, TextInput, View } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
 
 import { useApp } from '../../../app/AppContext';
 import type { CourseExercise } from '../../../core/content/buildCourse';
 import { courseWords as wordsOfCourse } from '../../../core/content/courseWords';
+import { answerSide } from '../../../core/content/direction';
 import { gradeTypeAnswer, type CourseWords } from '../../../core/grading/typeAnswer';
 import { t } from '../../../i18n';
-import { space, useTheme, useThemedStyles, type Palette } from '../../ui/theme';
+import { AnswerInput } from '../../ui/AnswerInput';
+import { space, useThemedStyles, type Palette } from '../../ui/theme';
 import { PromptWithHints } from './PromptWithHints';
 import type { ExerciseDefinition, ExerciseProps } from './registry';
 
@@ -16,7 +18,6 @@ type Answer = { text: string; usedHint: boolean; courseWords: CourseWords };
 
 function TypeAnswerExercise({ exercise, onAnswer, locked }: ExerciseProps<TypeAnswer, Answer>) {
   const styles = useThemedStyles(makeStyles);
-  const colors = useTheme();
   const { course } = useApp();
   const courseWords = useMemo(() => wordsOfCourse(course), [course]);
   const [text, setText] = useState('');
@@ -39,19 +40,15 @@ function TypeAnswerExercise({ exercise, onAnswer, locked }: ExerciseProps<TypeAn
           report(text, true);
         }}
       />
-      <TextInput
-        accessibilityLabel={t.lesson.typeHere}
-        placeholderTextColor={colors.muted}
-        placeholder={t.lesson.typeHere}
+      <AnswerInput
+        label={t.lesson.typeHere}
         value={text}
         editable={!locked}
         onChangeText={(value) => {
           setText(value);
           report(value, usedHint);
         }}
-        autoCorrect={false}
-        autoCapitalize="none"
-        spellCheck={false}
+        letters={course.languages[answerSide(exercise.direction)].keyboardLetters}
         multiline
         style={styles.input}
       />

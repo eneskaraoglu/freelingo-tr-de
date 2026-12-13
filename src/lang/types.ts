@@ -17,6 +17,8 @@ export type LanguageProfile = {
   // is not itself another word of the course ("schon" ≠ "schön").
   looseFoldLetters?: (normalized: string) => string;
   specialLetters?: RegExp;
+  // Letters phone keyboards may lack, offered above typing fields (§6.4).
+  keyboardLetters?: readonly string[];
   // Learning targets: never accepted as a typo, typed or expected (§6.4).
   strictWords: ReadonlySet<string>;
   // Two words that differ only in their endings, where each ending is one

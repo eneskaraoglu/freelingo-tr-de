@@ -85,6 +85,7 @@ export const de: LanguageProfile = {
   foldLetters: (s) => s.replace(SPECIAL, (c) => STANDARD[c] ?? c),
   looseFoldLetters: (s) => s.replace(SPECIAL, (c) => PLAIN[c] ?? c),
   specialLetters: SPECIAL,
+  keyboardLetters: ['ä', 'ö', 'ü', 'ß', 'Ä', 'Ö', 'Ü'],
   strictWords,
   // Inflection endings: two words that differ only here are never a typo
   // (kleine/kleinen, spielst/spielt).

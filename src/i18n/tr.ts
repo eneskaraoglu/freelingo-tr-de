@@ -115,6 +115,7 @@ export function trStrings(pair: PairForStrings) {
       typoFixed: (words: string) => `Düzeltilen: ${words}`,
       // Nouns typed in lower case (SPEC §6.4), only in languages that capitalise them.
       capitalNouns: (words: string) => `İsimler büyük harfle başlar: ${words}`,
+      insertLetter: (letter: string) => `${letter} harfini ekle`,
       // An answer typed without the special letters of its language (SPEC §6.4).
       specialSpelling: (answer: string, lang: string) => `${languageName(lang).name} harflerle: ${answer}`,
       report: 'Cevabım doğru olmalı',

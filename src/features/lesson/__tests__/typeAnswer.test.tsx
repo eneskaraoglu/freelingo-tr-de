@@ -122,6 +122,31 @@ describe('typeAnswer exercise', () => {
     expect(screen.getByText('İsimler büyük harfle başlar: Morgen')).toBeOnTheScreen();
   });
 
+  it('shows the special-letter bar for German answers only, and types the letter (SPEC §6.4)', async () => {
+    const files = validCourse();
+    files.course.targetLang = 'de';
+    const unit = files.units['u01.json']!;
+    files.items.items.push({ id: 'item.schoen', text: 'schön', translations: ['güzel'], cefr: 'preA1' });
+    unit.lessons[0]!.newItemIds = ['item.hello', 'item.yes', 'item.schoen'];
+    unit.lessons[0]!.exercises = [
+      { id: 'test.u01.l01.e01', type: 'typeAnswer', itemIds: ['item.schoen'], targetItemIds: ['item.schoen'], direction: 'toTarget', prompt: 'güzel', answers: ['schön'] },
+      { id: 'test.u01.l01.e02', type: 'typeAnswer', itemIds: ['item.schoen'], targetItemIds: ['item.schoen'], direction: 'toSource', prompt: 'schön', answers: ['güzel'] },
+    ];
+    await renderApp({ profile, course: buildCourse(files) });
+    fireEvent.press(await screen.findByRole('button', { name: 'Ders 1, şimdi' }));
+    await screen.findByTestId('lesson-screen');
+    type('sch');
+    fireEvent.press(screen.getByRole('button', { name: 'ö harfini ekle' }));
+    fireEvent.press(screen.getByRole('button', { name: 'Ü harfini ekle' }));
+    expect(screen.getByLabelText('Cevabını yaz').props.value).toBe('schöÜ');
+    type('schön');
+    check();
+    expect(await screen.findByText('Doğru!')).toBeOnTheScreen();
+    fireEvent.press(await screen.findByRole('button', { name: 'Devam' }));
+    await screen.findByText('schön');
+    expect(screen.queryByRole('button', { name: 'ö harfini ekle' })).toBeNull();
+  });
+
   it('lets the learner report a rejected answer, saved on the device', async () => {
     const { db } = await openLesson();
     type('Thanks');

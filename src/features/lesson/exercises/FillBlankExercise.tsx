@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { StyleSheet, Text, TextInput, View } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
 
 import { useApp } from '../../../app/AppContext';
 import type { CourseExercise } from '../../../core/content/buildCourse';
@@ -10,7 +10,8 @@ import { seededShuffle } from '../../../core/shuffle';
 import { t } from '../../../i18n';
 import { choiceStatus } from '../../../core/choiceStatus';
 import { ChoiceCard } from '../../ui/ChoiceCard';
-import { space, useTheme, useThemedStyles, type Palette } from '../../ui/theme';
+import { AnswerInput } from '../../ui/AnswerInput';
+import { space, useThemedStyles, type Palette } from '../../ui/theme';
 import type { ExerciseDefinition, ExerciseProps } from './registry';
 
 type FillBlank = Extract<CourseExercise, { type: 'fillBlank' }>;
@@ -23,7 +24,6 @@ const BLANK = '____';
 // exercise has no choices. The chosen word is shown in the sentence.
 function FillBlankExercise({ exercise, answer, onAnswer, locked, outcome }: ExerciseProps<FillBlank, Answer>) {
   const styles = useThemedStyles(makeStyles);
-  const colors = useTheme();
   const { course } = useApp();
   const courseWords = useMemo(() => wordsOfCourse(course), [course]);
   const [text, setText] = useState('');
@@ -57,19 +57,15 @@ function FillBlankExercise({ exercise, answer, onAnswer, locked, outcome }: Exer
           ))}
         </View>
       ) : (
-        <TextInput
-          accessibilityLabel={t.lesson.fillBlankType}
-          placeholderTextColor={colors.muted}
-          placeholder={t.lesson.fillBlankType}
+        <AnswerInput
+          label={t.lesson.fillBlankType}
           value={text}
           editable={!locked}
           onChangeText={(value) => {
             setText(value);
             onAnswer(value.trim() ? { text: value, courseWords } : null);
           }}
-          autoCorrect={false}
-          autoCapitalize="none"
-          spellCheck={false}
+          letters={course.languages.target.keyboardLetters}
           style={styles.input}
         />
       )}
