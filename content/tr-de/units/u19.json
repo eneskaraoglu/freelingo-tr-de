@@ -194,7 +194,10 @@
             "ich habe",
             "arbeite"
           ],
-          "note": "gestern başta, habe ikinci, gearbeitet sonda."
+          "note": "gestern başta, habe ikinci, gearbeitet sonda.",
+          "alternatives": [
+            "Ich habe gestern viel gearbeitet."
+          ]
         },
         {
           "id": "tr-de.u19.l01.e08",
@@ -458,7 +461,7 @@
             "item.schon"
           ],
           "sentence": "Hast du ___ gekocht?",
-          "translation": "Yemeği çoktan pişirdin mi?",
+          "translation": "Yemeği pişirdin mi?",
           "choices": [
             "schon",
             "noch",
@@ -490,6 +493,9 @@
           "distractors": [
             "ich habe",
             "höre"
+          ],
+          "alternatives": [
+            "Ich habe letzte Woche viel Musik gehört."
           ]
         },
         {
@@ -786,6 +792,9 @@
           "distractors": [
             "esse",
             "ich habe"
+          ],
+          "alternatives": [
+            "Ich habe gestern Fisch gegessen."
           ]
         },
         {
@@ -803,7 +812,7 @@
             "item.p_getrunken"
           ],
           "direction": "toTarget",
-          "prompt": "O bir kahve içti.",
+          "prompt": "O (kadın) bir kahve içti.",
           "answer": "Sie hat einen Kaffee getrunken.",
           "distractors": [
             "trinkt",
@@ -1103,6 +1112,9 @@
           "distractors": [
             "gefernsehen",
             "sehe"
+          ],
+          "alternatives": [
+            "Ich habe gestern Abend ferngesehen."
           ]
         },
         {
@@ -1428,6 +1440,9 @@
           "distractors": [
             "wir haben",
             "sprechen"
+          ],
+          "alternatives": [
+            "Wir haben letzte Woche Deutsch gesprochen."
           ]
         },
         {

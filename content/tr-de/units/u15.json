@@ -825,6 +825,9 @@
           "distractors": [
             "einsteigen",
             "aus"
+          ],
+          "alternatives": [
+            "Steigen Sie bitte ein!"
           ]
         },
         {

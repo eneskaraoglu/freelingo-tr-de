@@ -210,7 +210,10 @@
             "einen",
             "isst"
           ],
-          "note": "Zum Frühstück = kahvaltıda. Zaman başa gelince fiil ikinci sırada kalır: … esse ich."
+          "note": "Zum Frühstück = kahvaltıda. Zaman başa gelince fiil ikinci sırada kalır: … esse ich.",
+          "alternatives": [
+            "Ich esse zum Frühstück ein Ei."
+          ]
         },
         {
           "id": "tr-de.u06.l01.e09",

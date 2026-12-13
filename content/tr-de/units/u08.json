@@ -183,7 +183,10 @@
             "liest",
             "Buch"
           ],
-          "note": "Zaman bilgisi başta: In der Freizeit lese ich …"
+          "note": "Zaman bilgisi başta: In der Freizeit lese ich …",
+          "alternatives": [
+            "Ich lese in der Freizeit Bücher."
+          ]
         },
         {
           "id": "tr-de.u08.l01.e08",
@@ -294,7 +297,7 @@
           "targetItemIds": [
             "item.hobby"
           ],
-          "text": "Mein Hobby ist lesen. Ich lese sehr gern.",
+          "text": "Mein Hobby ist Lesen. Ich lese sehr gern.",
           "translation": "Hobim okumak. Okumayı çok severim."
         }
       ]
@@ -1407,6 +1410,9 @@
           "distractors": [
             "wir schwimmen",
             "schwimmt"
+          ],
+          "alternatives": [
+            "Wir schwimmen am Samstag."
           ]
         },
         {
@@ -1429,6 +1435,9 @@
           "distractors": [
             "ich höre",
             "Lied"
+          ],
+          "alternatives": [
+            "Ich höre in der Freizeit Musik."
           ]
         },
         {

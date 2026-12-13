@@ -4,7 +4,7 @@
   "order": 8,
   "title": "Termine",
   "canDo": "Randevu alıp saat ve gün konuşabilirim.",
-  "guidebook": "## Ne zaman?\n\n- **Wann hast du Zeit?** = Ne zaman vaktin var?\n- **Am Montag um drei Uhr.** = Pazartesi saat üçte.\n- Gün **am**, saat **um**, ay ve mevsim **im**: *am Freitag, um acht Uhr, im Mai*\n- **am Wochenende** = hafta sonu, **am Nachmittag** = öğleden sonra\n\n## Saat\n\nResmî saat kolay: **Es ist acht Uhr dreißig.** (8:30)\n\nGünlük konuşmada:\n\n- **Viertel nach acht** = sekizi çeyrek geçe (8:15)\n- **Viertel vor neun** = dokuza çeyrek var (8:45)\n- **zehn nach acht** = sekizi on geçe, **fünf vor neun** = dokuza beş var\n- **halb neun** = **sekiz buçuk** (8:30)!\n\n**halb** Türkçeden farklıdır: bir **sonraki** saate göre söylenir. *halb drei* = 2:30, üç buçuk değil!\n\n## Uhr ve Stunde\n\n- **Uhr**: saat kaç? *Es ist zehn Uhr.*\n- **Stunde**: süre. *eine Stunde* = bir saat, *zwei Stunden* = iki saat. *Der Kurs ist zwei Stunden.* = Kurs iki saat.\n\n## Randevu almak (Sie ile)\n\n- **Haben Sie am Dienstag Zeit?** = Salı günü vaktiniz var mı?\n- **Geht es um zehn Uhr?** = Saat onda olur mu?\n- **Ja, das passt gut.** = Evet, bu uygun.\n- **Leider nicht. Vielleicht am Mittwoch?** = Maalesef hayır. Belki çarşamba?\n- **Bis Mittwoch!** = Çarşamba görüşürüz!\n\n## Okunuş\n\n- **V** \"f\": **V**iertel = \"firtıl\", **v**ielleicht = \"filayht\"\n- **ü**: p**ü**nktlich\n- **ch** i'den sonra yumuşak: pünktli**ch**, vielleich**t**",
+  "guidebook": "## Ne zaman?\n\n- **Wann hast du Zeit?** = Ne zaman vaktin var?\n- **Am Montag um drei Uhr.** = Pazartesi saat üçte.\n- Gün **am**, saat **um**, ay ve mevsim **im**: *am Freitag, um acht Uhr, im Mai*\n- **am Wochenende** = hafta sonu, **am Nachmittag** = öğleden sonra\n\n## Saat\n\nResmî saat kolay: **Es ist acht Uhr dreißig.** (8:30)\n\nGünlük konuşmada:\n\n- **Viertel nach acht** = sekizi çeyrek geçe (8:15)\n- **Viertel vor neun** = dokuza çeyrek var (8:45)\n- **zehn nach acht** = sekizi on geçe, **fünf vor neun** = dokuza beş var\n- **halb neun** = **sekiz buçuk** (8:30)!\n\n**halb** Türkçeden farklıdır: bir **sonraki** saate göre söylenir. *halb drei* = 2:30, üç buçuk değil!\n\n## Uhr ve Stunde\n\n- **Uhr**: saat kaç? *Es ist zehn Uhr.*\n- **Stunde**: süre. *eine Stunde* = bir saat, *zwei Stunden* = iki saat. *Ich habe zwei Stunden Zeit.* = İki saat vaktim var.\n\n## Randevu almak (Sie ile)\n\n- **Haben Sie am Dienstag Zeit?** = Salı günü vaktiniz var mı?\n- **Geht es um zehn Uhr?** = Saat onda olur mu?\n- **Ja, das passt gut.** = Evet, bu uygun.\n- **Leider nicht. Vielleicht am Mittwoch?** = Maalesef hayır. Belki çarşamba?\n- **Bis Mittwoch!** = Çarşamba görüşürüz!\n\n## Okunuş\n\n- **V** \"f\": **V**iertel = \"firtıl\", **v**ielleicht = \"filayht\"\n- **ü**: p**ü**nktlich\n- **ch** i'den sonra yumuşak: pünktli**ch**, vielleich**t**",
   "lessons": [
     {
       "id": "tr-de.u13.l01",
@@ -184,6 +184,9 @@
           "distractors": [
             "ich habe",
             "Im"
+          ],
+          "alternatives": [
+            "Ich habe am Wochenende Zeit."
           ]
         },
         {
@@ -210,16 +213,16 @@
           "id": "tr-de.u13.l01.e09",
           "type": "listenTap",
           "itemIds": [
-            "item.sein",
+            "item.haben",
             "item.zwei",
-            "item.kurs",
             "item.stunde",
+            "item.zeit",
             "item.uhr"
           ],
           "targetItemIds": [
             "item.stunde"
           ],
-          "answer": "Der Kurs ist zwei Stunden.",
+          "answer": "Ich habe zwei Stunden Zeit.",
           "distractors": [
             "Stunde",
             "Uhr"
@@ -507,6 +510,9 @@
           "distractors": [
             "ich habe",
             "Um"
+          ],
+          "alternatives": [
+            "Ich habe am Nachmittag keine Zeit."
           ]
         },
         {
@@ -1171,6 +1177,9 @@
           "distractors": [
             "ich bin",
             "habe"
+          ],
+          "alternatives": [
+            "Ich bin leider zu spät."
           ]
         },
         {
@@ -1501,6 +1510,9 @@
           "distractors": [
             "es schneit",
             "Am"
+          ],
+          "alternatives": [
+            "Es schneit im Winter."
           ]
         },
         {
@@ -1523,6 +1535,9 @@
           "distractors": [
             "ich muss",
             "mache"
+          ],
+          "alternatives": [
+            "Ich muss heute Abend Hausaufgaben machen."
           ]
         },
         {

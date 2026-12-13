@@ -175,7 +175,10 @@
             "es ist",
             "kalt"
           ],
-          "note": "Zaman başta: Heute ist es …"
+          "note": "Zaman başta: Heute ist es …",
+          "alternatives": [
+            "Es ist heute warm."
+          ]
         },
         {
           "id": "tr-de.u11.l01.e08",
@@ -737,6 +740,9 @@
           "distractors": [
             "es schneit",
             "Am"
+          ],
+          "alternatives": [
+            "Es schneit im Winter."
           ]
         },
         {
@@ -759,6 +765,9 @@
           "distractors": [
             "es regnet",
             "Um"
+          ],
+          "alternatives": [
+            "Es regnet im Herbst viel."
           ]
         },
         {
@@ -1018,6 +1027,9 @@
           "distractors": [
             "es regnet",
             "Am"
+          ],
+          "alternatives": [
+            "Es regnet im April viel."
           ]
         },
         {
@@ -1029,6 +1041,7 @@
             "item.im",
             "item.fruehling",
             "item.maerz",
+            "item.april",
             "item.mai",
             "item.am"
           ],
@@ -1036,8 +1049,8 @@
             "item.mai"
           ],
           "direction": "toTarget",
-          "prompt": "Mart ve mayıs ilkbaharda.",
-          "answer": "Der März und der Mai sind im Frühling.",
+          "prompt": "Mart, nisan ve mayıs ilkbaharda.",
+          "answer": "März, April und Mai sind im Frühling.",
           "distractors": [
             "ist",
             "am"
@@ -1659,6 +1672,9 @@
           "distractors": [
             "es schneit",
             "Am"
+          ],
+          "alternatives": [
+            "Es schneit im Winter und es ist sehr kalt."
           ]
         },
         {

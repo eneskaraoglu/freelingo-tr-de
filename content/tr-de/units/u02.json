@@ -179,17 +179,18 @@
           "itemIds": [
             "item.sein",
             "item.wer",
-            "item.er",
+            "item.du",
+            "item.ich",
             "item.sie"
           ],
           "targetItemIds": [
             "item.wer"
           ],
           "direction": "toTarget",
-          "prompt": "Kim o? O, Tom.",
-          "answer": "Wer ist er? Er ist Tom.",
+          "prompt": "Sen kimsin? Ben Tom'um.",
+          "answer": "Wer bist du? Ich bin Tom.",
           "distractors": [
-            "bin",
+            "ist",
             "sie"
           ]
         },
@@ -1050,7 +1051,7 @@
             "item.sehr"
           ],
           "direction": "toTarget",
-          "prompt": "Çok iyi Türkçe konuşuyor.",
+          "prompt": "O (kadın) çok iyi Türkçe konuşuyor.",
           "answer": "Sie spricht sehr gut Türkisch.",
           "distractors": [
             "ein",
@@ -1331,7 +1332,10 @@
             "schlecht",
             "sehr"
           ],
-          "note": "nicht, olumsuz yaptığı kelimenin önüne gelir: nicht gut."
+          "note": "nicht, olumsuz yaptığı kelimenin önüne gelir: nicht gut.",
+          "alternatives": [
+            "Es geht mir nicht gut."
+          ]
         },
         {
           "id": "tr-de.u02.l05.e09",
@@ -1618,7 +1622,7 @@
             "item.er"
           ],
           "direction": "toTarget",
-          "prompt": "O İngilizce konuşmuyor.",
+          "prompt": "O (erkek) İngilizce konuşmuyor.",
           "answer": "Er spricht nicht Englisch.",
           "distractors": [
             "schlecht",

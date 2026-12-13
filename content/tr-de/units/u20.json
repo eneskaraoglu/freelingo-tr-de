@@ -223,6 +223,9 @@
           "distractors": [
             "habe",
             "gehe"
+          ],
+          "alternatives": [
+            "Ich bin gestern nach Hause gegangen."
           ]
         },
         {
@@ -241,7 +244,7 @@
             "item.p_geflogen"
           ],
           "direction": "toTarget",
-          "prompt": "O İstanbul'a uçtu.",
+          "prompt": "O (kadın) İstanbul'a uçtu.",
           "answer": "Sie ist nach Istanbul geflogen.",
           "distractors": [
             "hat",
@@ -797,6 +800,9 @@
           "distractors": [
             "sind",
             "machen"
+          ],
+          "alternatives": [
+            "Wir haben am Wochenende einen Ausflug gemacht."
           ]
         },
         {
@@ -1017,7 +1023,7 @@
           "choices": [
             "ist",
             "hat",
-            "war"
+            "bist"
           ],
           "answers": [
             "ist"
@@ -1041,7 +1047,7 @@
           "choices": [
             "haben",
             "sind",
-            "hatten"
+            "habt"
           ],
           "answers": [
             "haben"
@@ -1136,6 +1142,9 @@
           "distractors": [
             "habe",
             "aufstehen"
+          ],
+          "alternatives": [
+            "Ich bin gestern sehr früh aufgestanden."
           ]
         },
         {
@@ -1276,8 +1285,8 @@
           "title": "Ein Wochenende am Meer",
           "paragraphs": [
             {
-              "text": "Am Wochenende sind Tom und Lena mit dem Zug gefahren. Sie waren am Meer. Das Wetter war toll.",
-              "translation": "Hafta sonu Tom ve Lena trenle gittiler. Deniz kenarındaydılar. Hava harikaydı."
+              "text": "Am Wochenende sind Tom und Lena mit dem Zug nach Kiel gefahren. Sie waren am Meer. Das Wetter war toll.",
+              "translation": "Hafta sonu Tom ve Lena trenle Kiel'e gittiler. Deniz kenarındaydılar. Hava harikaydı."
             },
             {
               "text": "Am Samstag waren sie am Strand. Am Sonntag hatten sie keine Zeit. Sie sind am Abend nach Hause gekommen.",
@@ -1489,7 +1498,7 @@
           "choices": [
             "habe",
             "bin",
-            "hatte"
+            "hast"
           ],
           "answers": [
             "habe"

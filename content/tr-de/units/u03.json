@@ -734,7 +734,7 @@
             "item.wie_alt"
           ],
           "direction": "toTarget",
-          "prompt": "O kaç yaşında?",
+          "prompt": "O (erkek) kaç yaşında?",
           "answer": "Wie alt ist er?",
           "distractors": [
             "bist",
@@ -991,7 +991,7 @@
             "item.zwanzig"
           ],
           "direction": "toTarget",
-          "prompt": "O yirmi yaşında.",
+          "prompt": "O (kadın) yirmi yaşında.",
           "answer": "Sie ist zwanzig Jahre alt.",
           "distractors": [
             "zwölf",
@@ -1517,20 +1517,20 @@
             "item.ihr",
             "item.zwei",
             "item.sprache",
-            "item.haben"
+            "item.sprechen"
           ],
           "targetItemIds": [
             "item.ihr"
           ],
           "sentence": "Ihr ___ zwei Sprachen.",
-          "translation": "İki diliniz var.",
+          "translation": "İki dil konuşuyorsunuz.",
           "choices": [
-            "habt",
-            "hat",
-            "haben"
+            "sprecht",
+            "spricht",
+            "sprechen"
           ],
           "answers": [
-            "habt"
+            "sprecht"
           ]
         },
         {
@@ -1636,7 +1636,7 @@
             "item.sein"
           ],
           "direction": "toTarget",
-          "prompt": "Telefon numaram sıfır, dokuz, sekiz.",
+          "prompt": "Telefon numarası sıfır, dokuz, sekiz.",
           "answer": "Die Telefonnummer ist null, neun, acht.",
           "distractors": [
             "zehn",

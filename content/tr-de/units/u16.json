@@ -4,7 +4,7 @@
   "order": 3,
   "title": "Mein Alltag",
   "canDo": "Günlük işlerimi sırasıyla anlatabilirim.",
-  "guidebook": "## Günüm\n\n- **Ich stehe um sechs Uhr auf.** = Saat altıda kalkarım.\n- **Zuerst dusche ich, dann frühstücke ich.** = Önce duş alırım, sonra kahvaltı yaparım.\n- **Danach rufe ich meine Mutter an.** = Ondan sonra annemi ararım.\n- **Am Abend sehe ich fern.** = Akşam televizyon izlerim.\n\n## Ayrılabilen fiiller ve V2\n\nÜnite 15'teki kural burada da geçerli: çekimli kısım **ikinci** sırada, ön ek **en sonda**:\n\n- auf|stehen → Ich **stehe** um sieben Uhr **auf**.\n- ein|kaufen → Am Samstag **kaufe** ich **ein**.\n- fern|sehen → Am Abend **sieht** er **fern**. (e → ie!)\n- an|rufen → **Rufst** du mich **an**? = Beni arar mısın?\n\nCümle **zuerst, dann, danach** ya da bir zaman ifadesiyle başlarsa, özne fiilden sonra gelir:\n\n- **Dann frühstücke ich.** (Dann ich frühstücke değil!)\n\n## Ne sıklıkla?\n\n**immer** (her zaman) → **oft** (sık sık) → **manchmal** (bazen) → **nie** (asla)\n\n- *Ich frühstücke immer um sieben Uhr.*\n- *Manchmal sehe ich fern.*\n- *Ich räume nie auf.* = Hiç toparlamam.\n\nTürkçede \"hiç\" fiili olumsuz yapar (*hiç toparlamam*). Almancada **nie** tek başına yeter; fiil olumlu kalır.\n\n## Okunuş\n\n- **äu** \"oy\": r**äu**men = \"roymın\"\n- **sch** = \"ş\": du**sch**en\n- **ü**: fr**üh**st**ü**cken, m**ü**de\n- **f** ve **v** ikisi de \"f\": **f**ern, **V**ater",
+  "guidebook": "## Günüm\n\n- **Ich stehe um sechs Uhr auf.** = Saat altıda kalkarım.\n- **Zuerst dusche ich, dann frühstücke ich.** = Önce duş alırım, sonra kahvaltı yaparım.\n- **Danach rufe ich meine Mutter an.** = Ondan sonra annemi ararım.\n- **Am Abend sehe ich fern.** = Akşam televizyon izlerim.\n\n## Ayrılabilen fiiller ve V2\n\nÜnite 15'teki kural burada da geçerli: çekimli kısım **ikinci** sırada, ön ek **en sonda**:\n\n- auf|stehen → Ich **stehe** um sieben Uhr **auf**.\n- ein|kaufen → Am Samstag **kaufe** ich **ein**.\n- fern|sehen → Am Abend **sieht** er **fern**. (e → ie!)\n- an|rufen → **Rufst** du mich **an**? = Beni arar mısın?\n\nCümle **zuerst, dann, danach** ya da bir zaman ifadesiyle başlarsa, özne fiilden sonra gelir:\n\n- **Dann frühstücke ich.** (Dann ich frühstücke değil!)\n\n## Ne sıklıkla?\n\n**immer** (her zaman) → **oft** (sık sık) → **manchmal** (bazen) → **nie** (asla)\n\n- *Ich frühstücke immer um sieben Uhr.*\n- *Manchmal sehe ich fern.*\n- *Ich räume nie auf.* = Hiç toparlamam.\n\nTürkçede \"hiç\" ile fiil de olumsuz olur (hiç toparla**ma**m). Almancada **nie** tek başına yeter; fiil olumlu kalır.\n\n## Okunuş\n\n- **äu** \"oy\": r**äu**men = \"roymın\"\n- **sch** = \"ş\": du**sch**en\n- **ü**: fr**üh**st**ü**cken, m**ü**de\n- **f** ve **v** ikisi de \"f\": **f**ern, **V**ater",
   "lessons": [
     {
       "id": "tr-de.u16.l01",
@@ -207,6 +207,9 @@
           "distractors": [
             "ich stehe",
             "ab"
+          ],
+          "alternatives": [
+            "Ich stehe normalerweise um sieben Uhr auf."
           ]
         },
         {
@@ -487,6 +490,9 @@
           "distractors": [
             "ich räume",
             "an"
+          ],
+          "alternatives": [
+            "Ich räume heute mein Zimmer auf."
           ]
         },
         {
@@ -766,6 +772,9 @@
           "distractors": [
             "ich lerne",
             "nie"
+          ],
+          "alternatives": [
+            "Ich lerne jeden Tag Deutsch."
           ]
         },
         {
@@ -1078,6 +1087,9 @@
           "distractors": [
             "ich koche",
             "früh"
+          ],
+          "alternatives": [
+            "Ich koche manchmal am Abend."
           ]
         },
         {
@@ -1099,6 +1111,9 @@
           "distractors": [
             "aufräume",
             "an"
+          ],
+          "alternatives": [
+            "Ich räume jeden Tag mein Zimmer auf."
           ]
         },
         {

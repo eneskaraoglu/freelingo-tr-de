@@ -209,7 +209,10 @@
             "schreibe",
             "ich kann"
           ],
-          "note": "leider başta, kann ikinci, schreiben sonda."
+          "note": "leider başta, kann ikinci, schreiben sonda.",
+          "alternatives": [
+            "Ich kann leider nicht gut schreiben."
+          ]
         },
         {
           "id": "tr-de.u12.l01.e09",
@@ -498,6 +501,9 @@
           "distractors": [
             "ich muss",
             "mache"
+          ],
+          "alternatives": [
+            "Ich muss heute Abend Hausaufgaben machen."
           ]
         },
         {
@@ -799,7 +805,7 @@
             "item.welt"
           ],
           "direction": "toTarget",
-          "prompt": "Dünyayı gezmek istiyoruz.",
+          "prompt": "Dünyayı görmek istiyoruz.",
           "answer": "Wir wollen die Welt sehen.",
           "distractors": [
             "will",
@@ -1125,6 +1131,9 @@
           "distractors": [
             "ich muss",
             "arbeite"
+          ],
+          "alternatives": [
+            "Ich muss heute viel arbeiten."
           ]
         },
         {

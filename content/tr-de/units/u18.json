@@ -214,7 +214,7 @@
             "item.verkaeufer"
           ],
           "direction": "toTarget",
-          "prompt": "O satıcı olarak çalışıyor.",
+          "prompt": "O (erkek) satıcı olarak çalışıyor.",
           "answer": "Er arbeitet als Verkäufer.",
           "distractors": [
             "ein",
@@ -792,7 +792,7 @@
             "item.verdienen"
           ],
           "direction": "toTarget",
-          "prompt": "O çok para kazanıyor.",
+          "prompt": "O (erkek) çok para kazanıyor.",
           "answer": "Er verdient viel Geld.",
           "distractors": [
             "verdienst",
@@ -1071,7 +1071,7 @@
             "item.uns"
           ],
           "direction": "toTarget",
-          "prompt": "Arkadaşımız bizi arıyor.",
+          "prompt": "Arkadaşımız bize telefon ediyor.",
           "answer": "Unser Freund ruft uns an.",
           "distractors": [
             "wir",

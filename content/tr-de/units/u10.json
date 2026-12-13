@@ -478,6 +478,9 @@
           "distractors": [
             "ich koche",
             "Fische"
+          ],
+          "alternatives": [
+            "Ich koche heute Fisch und Reis."
           ]
         },
         {

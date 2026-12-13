@@ -204,7 +204,10 @@
             "ich koche",
             "kochst"
           ],
-          "note": "Zaman başta, fiil ikinci sırada: Heute koche ich."
+          "note": "Zaman başta, fiil ikinci sırada: Heute koche ich.",
+          "alternatives": [
+            "Ich koche heute."
+          ]
         },
         {
           "id": "tr-de.u07.l01.e09",
@@ -477,6 +480,9 @@
           "distractors": [
             "ich koche",
             "In"
+          ],
+          "alternatives": [
+            "Ich koche am Mittwoch."
           ]
         },
         {
@@ -784,6 +790,9 @@
           "distractors": [
             "wir haben",
             "in"
+          ],
+          "alternatives": [
+            "Wir haben am Samstag und am Sonntag frei."
           ]
         },
         {
@@ -1432,26 +1441,29 @@
           "distractors": [
             "ich arbeite",
             "am"
+          ],
+          "alternatives": [
+            "Ich arbeite morgen um sieben Uhr."
           ]
         },
         {
           "id": "tr-de.u07.l05.e09",
           "type": "wordBank",
           "itemIds": [
+            "item.es",
             "item.sein",
-            "item.frueh",
-            "item.schule",
-            "item.spaet"
+            "item.spaet",
+            "item.frueh"
           ],
           "targetItemIds": [
-            "item.sein"
+            "item.spaet"
           ],
           "direction": "toTarget",
-          "prompt": "Okul erken.",
-          "answer": "Die Schule ist früh.",
+          "prompt": "Geç oldu.",
+          "answer": "Es ist spät.",
           "distractors": [
-            "spät",
-            "Der"
+            "früh",
+            "sind"
           ]
         },
         {
