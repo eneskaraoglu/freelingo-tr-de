@@ -113,6 +113,8 @@ export function trStrings(pair: PairForStrings) {
       typeAnswer: { toTarget: `Bunu ${target.name} yaz`, toSource: 'Bunu Türkçe yaz' },
       typeHere: 'Cevabını yaz',
       typoFixed: (words: string) => `Düzeltilen: ${words}`,
+      // Nouns typed in lower case (SPEC §6.4), only in languages that capitalise them.
+      capitalNouns: (words: string) => `İsimler büyük harfle başlar: ${words}`,
       // An answer typed without the special letters of its language (SPEC §6.4).
       specialSpelling: (answer: string, lang: string) => `${languageName(lang).name} harflerle: ${answer}`,
       report: 'Cevabım doğru olmalı',

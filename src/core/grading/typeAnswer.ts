@@ -45,11 +45,43 @@ function isLetterFix(typed: string, expected: string, lang: LanguageProfile, kno
   return !!loose && loose(typed) === loose(expected) && !knownWords.has(typed);
 }
 
+// Words of `answer` that must start with a capital (not a sentence's first
+// word, not an exempt word) but were typed in lower case (SPEC §6.4).
+function lowerCaseNouns(answer: string, typedText: string, lang: LanguageProfile, firstWordStartsSentence: boolean): string[] {
+  if (!lang.capitalNouns) return [];
+  const { exempt } = lang.capitalNouns;
+  const expected = answer
+    .split(/(?<=[.!?:])\s+/)
+    .flatMap((sentence, s) => normalizeAnswer(sentence, lang, { keepCase: true }).split(' ').map((word, i) => ({ word, starts: i === 0 && (s > 0 || firstWordStartsSentence) })));
+  const typed = normalizeAnswer(typedText, lang, { keepCase: true }).split(' ');
+  if (typed.length !== expected.length) return [];
+  const isUpper = (c: string) => c !== c.toLocaleLowerCase(lang.locale);
+  return expected
+    .filter(({ word, starts }, i) => !starts && isUpper(word[0] ?? '') && !exempt.has(word.toLocaleLowerCase(lang.locale)) && !isUpper(typed[i]?.[0] ?? ''))
+    .map(({ word }) => word);
+}
+
 export function gradeTypeAnswer(
   exercise: TypeAnswer,
   typedText: string,
-  options: { courseWords: CourseWords; usedHint: boolean; languages: PairLanguages },
+  options: { courseWords: CourseWords; usedHint: boolean; languages: PairLanguages; firstWordStartsSentence?: boolean },
 ): GradeOutcome {
+  const outcome = gradeWords(exercise, typedText, options);
+  if (outcome.result === 'wrong') return outcome;
+  const lang = options.languages[answerSide(exercise.direction)];
+  const answer = outcome.fixedAnswer ?? outcome.matchedAnswer ?? '';
+  const caseWords = lowerCaseNouns(answer, typedText, lang, options.firstWordStartsSentence ?? true);
+  const { matchedAnswer: _matched, ...rest } = outcome;
+  if (!caseWords.length) return rest;
+  return { ...rest, caseWords, ...(exercise.caseStrict ? { result: 'wrong' } : {}) };
+}
+
+// Letters, words and typos (SPEC §6.3, §6.4), before capitals.
+function gradeWords(
+  exercise: TypeAnswer,
+  typedText: string,
+  options: { courseWords: CourseWords; usedHint: boolean; languages: PairLanguages },
+): GradeOutcome & { matchedAnswer?: string } {
   const side = answerSide(exercise.direction);
   const lang = options.languages[side];
   const base = { usedHint: options.usedHint, correctAnswer: exercise.answers[0], answerLang: lang.code };
@@ -57,7 +89,8 @@ export function gradeTypeAnswer(
   if (!typed) return { ...base, result: 'wrong' };
 
   const accepted = exercise.answers.map((original) => ({ original, norm: normalizeAnswer(original, lang) }));
-  if (accepted.some((a) => a.norm === typed)) return { ...base, result: 'correct' };
+  const exact = accepted.find((a) => a.norm === typed);
+  if (exact) return { ...base, result: 'correct', matchedAnswer: exact.original };
 
   // Word by word against each accepted answer with as many words: missing
   // special letters are fixed silently, other differences must be typos;
@@ -82,7 +115,7 @@ export function gradeTypeAnswer(
       best = { ...a, typoWords, letterFixes };
     }
   }
-  if (best && best.typoWords.length === 0) return { ...base, result: 'correct', asciiFallback: true };
+  if (best && best.typoWords.length === 0) return { ...base, result: 'correct', asciiFallback: true, matchedAnswer: best.original };
   if (best) {
     return {
       ...base,

@@ -64,6 +64,7 @@ export function FeedbackPanel({
           <Text style={styles.bold}>{outcome.typoWords.join(', ')}</Text>
         </Text>
       ) : null}
+      {outcome.caseWords?.length ? <Text style={styles.text}>{t.lesson.capitalNouns(outcome.caseWords.join(', '))}</Text> : null}
       {outcome.message ? <Text style={styles.text}>{t.lesson.pairsRight(outcome.message)}</Text> : null}
       {outcome.questionsRight ? <Text style={styles.text}>{t.lesson.questionsRight(outcome.questionsRight)}</Text> : null}
       {wrong && note ? <Text style={styles.text}>{note}</Text> : null}

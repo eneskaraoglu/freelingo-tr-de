@@ -64,4 +64,40 @@ describe('gradeTypeAnswer – German answers (SPEC §6.4)', () => {
   it('keeps word order strict (V2)', () => {
     expect(grade(['Heute spiele ich Fußball.'], 'Heute ich spiele Fußball')).toMatchObject({ result: 'wrong' });
   });
+
+  describe('capitals (SPEC §6.4)', () => {
+    const strict = (answers: string[], typed: string) =>
+      gradeTypeAnswer({ ...toGerman(answers), caseStrict: true }, typed, { courseWords, usedHint: false, languages: { source: tr, target: de } });
+
+    it('accepts a noun typed in lower case, naming the words to capitalise', () => {
+      expect(grade(['Ich habe einen Hund.'], 'ich habe einen hund')).toMatchObject({ result: 'correct', caseWords: ['Hund'] });
+      expect(grade(['Guten Morgen!'], 'guten morgen')).toMatchObject({ result: 'correct', caseWords: ['Morgen'] });
+    });
+
+    it('does not check the first word of a sentence, or a correctly written answer', () => {
+      expect(grade(['Hallo! Wie heißt du?'], 'hallo wie heißt du').caseWords).toBeUndefined();
+      expect(grade(['Ich habe einen Hund.'], 'ich habe einen Hund').caseWords).toBeUndefined();
+    });
+
+    it('does not check the polite Sie, Ihnen and Ihr', () => {
+      expect(grade(['Wie heißen Sie?'], 'wie heißen sie').caseWords).toBeUndefined();
+    });
+
+    it('combines with a typo and with missing special letters', () => {
+      expect(grade(['Das ist ein Mädchen.'], 'das ist ein maedchen')).toMatchObject({ result: 'correct', asciiFallback: true, caseWords: ['Mädchen'] });
+      expect(grade(['Guten Abend!'], 'guten abent')).toMatchObject({ result: 'correctWithTypo', caseWords: ['Abend'] });
+    });
+
+    it('is wrong in an exercise that grades capitals strictly', () => {
+      expect(strict(['Ich habe einen Hund.'], 'ich habe einen hund')).toMatchObject({ result: 'wrong', caseWords: ['Hund'] });
+      expect(strict(['Ich habe einen Hund.'], 'Ich habe einen Hund')).toMatchObject({ result: 'correct' });
+    });
+
+    it('can treat the first word as part of a sentence (fill in the blank)', () => {
+      const outcome = gradeTypeAnswer(toGerman(['Hund']), 'hund', {
+        courseWords, usedHint: false, languages: { source: tr, target: de }, firstWordStartsSentence: false,
+      });
+      expect(outcome).toMatchObject({ result: 'correct', caseWords: ['Hund'] });
+    });
+  });
 });

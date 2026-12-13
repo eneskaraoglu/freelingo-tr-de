@@ -382,11 +382,13 @@ number of words.
     (`schon` ≠ `schön`, `Mutter` ≠ `Mütter`, `zahlen` ≠ `zählen`).
   A special-letter bar (`ä ö ü ß`, with capitals) sits above every German
   text input, so the learner can always type the real letters.
-- **Capitals** (German answers): a noun typed in lower case is graded
-  `correctWithCase`, which counts as correct and shows the capitalised
-  answer with a note "Almancada isimler büyük harfle başlar". Exercises
-  with `caseStrict: true` (from the unit that teaches it) grade it `wrong`.
-  Capitals of other words (sentence start, `Sie`) are not checked.
+- **Capitals** (German answers): a noun typed in lower case keeps its
+  result (`correct` or `correctWithTypo`, so the memory rating is not
+  lowered) and the feedback names the words with the note "İsimler büyük
+  harfle başlar: Hund" (`caseWords`). Exercises with `caseStrict: true`
+  grade it `wrong`. The first word of a sentence and the polite `Sie`
+  (`Ihnen`, `Ihr`…) are not checked; nothing checks a capital typed where
+  none belongs.
 - Implementation: `src/core/grading/typeAnswer.ts` with the profiles in
   `src/lang/`. "A different valid word in the course" means any word of
   any item's `text` or `forms` (target language) or `translations` (source

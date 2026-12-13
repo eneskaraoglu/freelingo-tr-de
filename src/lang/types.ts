@@ -22,6 +22,9 @@ export type LanguageProfile = {
   // Two words that differ only in their endings, where each ending is one
   // of these or nothing (dog/dogs, spielst/spielt), are never a typo.
   strictSuffixes: readonly string[];
+  // Nouns start with a capital (German). Words in `exempt` (lower case: the
+  // polite "Sie") are not checked (SPEC §6.4 "Capitals").
+  capitalNouns?: { exempt: ReadonlySet<string> };
   // The shape of an item's `lex` word details in this language (content
   // rule 14). Without it, items in this language cannot have `lex`.
   lexSchema?: z.ZodType;

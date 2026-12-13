@@ -13,6 +13,7 @@ export type GradeOutcome = {
   typoWords?: string[]; // correctWithTypo: the corrected words (§6.5)
   asciiFallback?: boolean; // typed without the language's special letters (§6.4)
   answerLang?: string; // language code of a typed answer, for that notice
+  caseWords?: string[]; // nouns typed in lower case, as they should be written (§6.4)
   // The learner's own rating of a speaking exercise (§6.9). Practice only:
   // no memory rating, no accuracy or XP effect, never repeated.
   selfCheck?: 'good' | 'retry';

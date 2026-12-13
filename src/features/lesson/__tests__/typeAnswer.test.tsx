@@ -104,6 +104,24 @@ describe('typeAnswer exercise', () => {
     expect(screen.getByText('Türkçe harflerle: teşekkürler')).toBeOnTheScreen();
   });
 
+  it('accepts a German noun typed in lower case and says how to write it (SPEC §6.4)', async () => {
+    const files = validCourse();
+    files.course.targetLang = 'de';
+    const unit = files.units['u01.json']!;
+    files.items.items.push({ id: 'item.guten_morgen', text: 'guten Morgen', translations: ['günaydın'], cefr: 'preA1' });
+    unit.lessons[0]!.newItemIds = ['item.hello', 'item.yes', 'item.guten_morgen'];
+    unit.lessons[0]!.exercises = [
+      { id: 'test.u01.l01.e01', type: 'typeAnswer', itemIds: ['item.guten_morgen'], targetItemIds: ['item.guten_morgen'], direction: 'toTarget', prompt: 'Günaydın!', answers: ['Guten Morgen!'] },
+    ];
+    await renderApp({ profile, course: buildCourse(files) });
+    fireEvent.press(await screen.findByRole('button', { name: 'Ders 1, şimdi' }));
+    await screen.findByTestId('lesson-screen');
+    type('guten morgen');
+    check();
+    expect(await screen.findByText('Doğru!')).toBeOnTheScreen();
+    expect(screen.getByText('İsimler büyük harfle başlar: Morgen')).toBeOnTheScreen();
+  });
+
   it('lets the learner report a rejected answer, saved on the device', async () => {
     const { db } = await openLesson();
     type('Thanks');

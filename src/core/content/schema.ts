@@ -102,6 +102,8 @@ const TypeAnswer = z.strictObject({
   direction: Direction,
   prompt: Text,
   answers: z.array(Text),
+  // A noun typed in lower case is wrong, not just noted (SPEC §6.4).
+  caseStrict: z.literal(true).optional(),
 });
 
 // Say a target-language sentence aloud, hear the model, rate yourself (SPEC §6.9).
@@ -122,6 +124,7 @@ const FillBlank = z.strictObject({
   translation: z.string().optional(),
   choices: z.array(Text).optional(),
   answers: z.array(Text),
+  caseStrict: z.literal(true).optional(),
 });
 
 // Dialogue (SPEC §6.11): a short target-language conversation; the learner picks the

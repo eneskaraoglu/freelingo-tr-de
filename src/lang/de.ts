@@ -55,5 +55,7 @@ export const de: LanguageProfile = {
   // Inflection endings: two words that differ only here are never a typo
   // (kleine/kleinen, spielst/spielt).
   strictSuffixes: ['e', 'en', 'er', 'es', 'em', 'n', 's', 'st', 't'],
+  // Polite "Sie" and its forms are capitalised but not nouns.
+  capitalNouns: { exempt: new Set(['sie', 'ihnen', 'ihr', 'ihre', 'ihren', 'ihrem', 'ihrer', 'ihres']) },
   lexSchema,
 };

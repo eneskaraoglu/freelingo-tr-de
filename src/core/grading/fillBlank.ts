@@ -28,7 +28,7 @@ export function gradeFillBlank(
   const outcome = gradeTypeAnswer(
     { ...exercise, type: 'typeAnswer', direction: 'toTarget', prompt: exercise.sentence, answers: exercise.answers },
     answer.text ?? '',
-    options,
+    { ...options, firstWordStartsSentence: exercise.sentence.trimStart().startsWith('___') },
   );
   return {
     ...outcome,
