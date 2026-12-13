@@ -1,0 +1,1604 @@
+{
+  "id": "tr-de.u10",
+  "sectionId": "tr-de.s2",
+  "order": 5,
+  "title": "Einkaufen",
+  "canDo": "Fiyat sorup alışveriş yapabilirim.",
+  "guidebook": "## Alışveriş\n\n- **Ich kaufe Obst und Gemüse.** = Meyve ve sebze alıyorum.\n- **brauchen** + Akkusativ: **Ich brauche einen Stift.** = Bir kaleme ihtiyacım var.\n- **Was brauchen wir?** = Neye ihtiyacımız var?\n\n## Ne kadar?\n\n- **Wie viel kostet das?** = Bu ne kadar?\n- **Das kostet zwei Euro.** = İki avro.\n- Çoğulda fiil de çoğul olur: **Wie viel kosten die Tomaten?** = Domatesler ne kadar?\n- Fiyat: **drei Euro fünfzig** (3,50 €), **neunzig Cent**\n- Kasada: **Das macht zehn Euro.** = On avro tutuyor.\n\nSayıdan sonra **Euro, Cent, Kilo** tekil kalır: *zwei Euro*, *drei Kilo*.\n\n## Çoğul\n\nÇoğul artikeli her zaman **die**'dir. Sonu birkaç şekilde olur; her ismi çoğuluyla öğren:\n\n- **-n / -en**: die Tomate → die Tomate**n**, die Flasche → die Flasche**n**\n- **-e** (bazen ünlü değişir): der Fisch → die Fisch**e**, der Supermarkt → die Superm**ä**rkt**e**\n- **-er** (ünlü değişir): das Haus → die H**ä**us**er**\n- **-s**: das Kilo → die Kilo**s**, das Handy → die Handy**s**\n- değişmez: das Zimmer → die Zimmer\n\nBazı isimler hep tekildir: **das Obst**, **das Gemüse**, **das Fleisch**, **das Geld**.\n\n## Kibar alışveriş\n\n- Satıcı: **Sonst noch etwas?** = Başka bir şey?\n- Sen: **Nein, danke. Das ist alles.** = Hayır, teşekkürler. Hepsi bu.\n\n## Okunuş\n\n- **eu** \"oy\": **Eu**ro = \"oyro\"\n- **ü**: Gem**ü**se, St**ü**ck\n- **sch** = \"ş\": Fi**sch**, Fla**sch**e\n- **ei** \"ay\": Fl**ei**sch, R**ei**s",
+  "lessons": [
+    {
+      "id": "tr-de.u10.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": [
+        "item.kaufen",
+        "item.brauchen",
+        "item.supermarkt",
+        "item.obst",
+        "item.gemuese",
+        "item.banane"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u10.l01.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.kaufen"
+          ],
+          "targetItemIds": [
+            "item.kaufen"
+          ],
+          "direction": "toSource",
+          "prompt": "kaufen",
+          "choices": [
+            "satın almak",
+            "pişirmek",
+            "yemek"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u10.l01.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.gemuese"
+          ],
+          "targetItemIds": [
+            "item.gemuese"
+          ],
+          "direction": "toSource",
+          "prompt": "das Gemüse",
+          "choices": [
+            "sebze",
+            "meyve",
+            "et"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u10.l01.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.obst"
+          ],
+          "targetItemIds": [
+            "item.obst"
+          ],
+          "direction": "toTarget",
+          "prompt": "meyve",
+          "choices": [
+            "das Obst",
+            "das Gemüse",
+            "die Banane"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u10.l01.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.kaufen",
+            "item.brauchen",
+            "item.supermarkt",
+            "item.obst",
+            "item.banane"
+          ],
+          "targetItemIds": [
+            "item.kaufen",
+            "item.brauchen",
+            "item.supermarkt",
+            "item.obst",
+            "item.banane"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.kaufen",
+              "target": "kaufen",
+              "source": "satın almak"
+            },
+            {
+              "itemId": "item.brauchen",
+              "target": "brauchen",
+              "source": "ihtiyacı olmak"
+            },
+            {
+              "itemId": "item.supermarkt",
+              "target": "der Supermarkt",
+              "source": "süpermarket"
+            },
+            {
+              "itemId": "item.obst",
+              "target": "das Obst",
+              "source": "meyve"
+            },
+            {
+              "itemId": "item.banane",
+              "target": "die Banane",
+              "source": "muz"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u10.l01.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.und",
+            "item.kaufen",
+            "item.obst",
+            "item.gemuese"
+          ],
+          "targetItemIds": [
+            "item.kaufen"
+          ],
+          "sentence": "Ich ___ Obst und Gemüse.",
+          "translation": "Meyve ve sebze alıyorum.",
+          "choices": [
+            "kaufe",
+            "kaufst",
+            "kauft"
+          ],
+          "answers": [
+            "kaufe"
+          ]
+        },
+        {
+          "id": "tr-de.u10.l01.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wir",
+            "item.brauchen",
+            "item.supermarkt"
+          ],
+          "targetItemIds": [
+            "item.supermarkt"
+          ],
+          "sentence": "Wir brauchen ___ Supermarkt.",
+          "translation": "Bir süpermarkete ihtiyacımız var.",
+          "choices": [
+            "einen",
+            "ein",
+            "eine"
+          ],
+          "answers": [
+            "einen"
+          ],
+          "note": "brauchen + Akkusativ: der Supermarkt → einen Supermarkt."
+        },
+        {
+          "id": "tr-de.u10.l01.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.du",
+            "item.was",
+            "item.brauchen",
+            "item.kaufen"
+          ],
+          "targetItemIds": [
+            "item.brauchen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Neye ihtiyacın var?",
+          "answer": "Was brauchst du?",
+          "distractors": [
+            "braucht",
+            "kaufst"
+          ]
+        },
+        {
+          "id": "tr-de.u10.l01.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.essen",
+            "item.gern",
+            "item.banane"
+          ],
+          "targetItemIds": [
+            "item.banane"
+          ],
+          "direction": "toTarget",
+          "prompt": "Muz yemeyi severim.",
+          "answer": "Ich esse gern Bananen.",
+          "distractors": [
+            "Banane",
+            "isst"
+          ]
+        },
+        {
+          "id": "tr-de.u10.l01.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.gross",
+            "item.supermarkt"
+          ],
+          "targetItemIds": [
+            "item.supermarkt"
+          ],
+          "answer": "Der Supermarkt ist groß.",
+          "distractors": [
+            "Supermärkte",
+            "Die"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u10.l01.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.kaufen",
+            "item.gemuese"
+          ],
+          "targetItemIds": [
+            "item.gemuese"
+          ],
+          "direction": "toTarget",
+          "prompt": "Sebze alıyorum.",
+          "answers": [
+            "Ich kaufe Gemüse."
+          ]
+        },
+        {
+          "id": "tr-de.u10.l01.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.er",
+            "item.kaufen",
+            "item.obst"
+          ],
+          "targetItemIds": [
+            "item.obst"
+          ],
+          "direction": "toSource",
+          "prompt": "Er kauft Obst.",
+          "answers": [
+            "Meyve alıyor.",
+            "O meyve alıyor.",
+            "Meyve satın alıyor."
+          ]
+        },
+        {
+          "id": "tr-de.u10.l01.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.und",
+            "item.brauchen",
+            "item.obst",
+            "item.gemuese"
+          ],
+          "targetItemIds": [
+            "item.brauchen"
+          ],
+          "text": "Ich brauche Obst und Gemüse.",
+          "translation": "Meyve ve sebzeye ihtiyacım var."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u10.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": [
+        "item.kartoffel",
+        "item.tomate",
+        "item.zwiebel",
+        "item.fleisch",
+        "item.fisch",
+        "item.reis"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u10.l02.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.zwiebel"
+          ],
+          "targetItemIds": [
+            "item.zwiebel"
+          ],
+          "direction": "toSource",
+          "prompt": "die Zwiebel",
+          "choices": [
+            "soğan",
+            "patates",
+            "domates"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u10.l02.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.fisch"
+          ],
+          "targetItemIds": [
+            "item.fisch"
+          ],
+          "direction": "toSource",
+          "prompt": "der Fisch",
+          "choices": [
+            "balık",
+            "et",
+            "pirinç"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u10.l02.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.fleisch"
+          ],
+          "targetItemIds": [
+            "item.fleisch"
+          ],
+          "direction": "toTarget",
+          "prompt": "et",
+          "choices": [
+            "das Fleisch",
+            "der Fisch",
+            "der Reis"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u10.l02.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.kartoffel",
+            "item.tomate",
+            "item.zwiebel",
+            "item.fleisch",
+            "item.reis"
+          ],
+          "targetItemIds": [
+            "item.kartoffel",
+            "item.tomate",
+            "item.zwiebel",
+            "item.fleisch",
+            "item.reis"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.kartoffel",
+              "target": "die Kartoffel",
+              "source": "patates"
+            },
+            {
+              "itemId": "item.tomate",
+              "target": "die Tomate",
+              "source": "domates"
+            },
+            {
+              "itemId": "item.zwiebel",
+              "target": "die Zwiebel",
+              "source": "soğan"
+            },
+            {
+              "itemId": "item.fleisch",
+              "target": "das Fleisch",
+              "source": "et"
+            },
+            {
+              "itemId": "item.reis",
+              "target": "der Reis",
+              "source": "pirinç"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u10.l02.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.drei",
+            "item.kaufen",
+            "item.tomate"
+          ],
+          "targetItemIds": [
+            "item.tomate"
+          ],
+          "sentence": "Ich kaufe drei ___.",
+          "translation": "Üç domates alıyorum.",
+          "choices": [
+            "Tomaten",
+            "Tomate",
+            "Tomates"
+          ],
+          "answers": [
+            "Tomaten"
+          ],
+          "note": "die Tomate → die Tomaten."
+        },
+        {
+          "id": "tr-de.u10.l02.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wir",
+            "item.kein",
+            "item.brauchen",
+            "item.kartoffel"
+          ],
+          "targetItemIds": [
+            "item.kartoffel"
+          ],
+          "sentence": "Wir brauchen ___ Kartoffeln.",
+          "translation": "Patatese ihtiyacımız yok.",
+          "choices": [
+            "keine",
+            "keinen",
+            "nicht"
+          ],
+          "answers": [
+            "keine"
+          ],
+          "note": "Çoğulda kein → keine."
+        },
+        {
+          "id": "tr-de.u10.l02.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.essen",
+            "item.kein",
+            "item.fleisch",
+            "item.nicht"
+          ],
+          "targetItemIds": [
+            "item.fleisch"
+          ],
+          "direction": "toTarget",
+          "prompt": "Et yemem.",
+          "answer": "Ich esse kein Fleisch.",
+          "distractors": [
+            "keinen",
+            "nicht"
+          ]
+        },
+        {
+          "id": "tr-de.u10.l02.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.und",
+            "item.kochen",
+            "item.heute",
+            "item.fisch",
+            "item.reis"
+          ],
+          "targetItemIds": [
+            "item.reis"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bugün balık ve pilav pişiriyorum.",
+          "answer": "Heute koche ich Fisch und Reis.",
+          "distractors": [
+            "ich koche",
+            "Fische"
+          ]
+        },
+        {
+          "id": "tr-de.u10.l02.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.wir",
+            "item.brauchen",
+            "item.zwiebel"
+          ],
+          "targetItemIds": [
+            "item.zwiebel"
+          ],
+          "answer": "Wir brauchen Zwiebeln.",
+          "distractors": [
+            "Zwiebel",
+            "braucht"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u10.l02.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.du",
+            "item.essen",
+            "item.gern",
+            "item.fisch",
+            "item.fleisch"
+          ],
+          "targetItemIds": [
+            "item.fisch"
+          ],
+          "answer": "Isst du gern Fisch?",
+          "distractors": [
+            "Fleisch",
+            "esst"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u10.l02.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.kaufen",
+            "item.kartoffel"
+          ],
+          "targetItemIds": [
+            "item.kartoffel"
+          ],
+          "direction": "toTarget",
+          "prompt": "Patates alıyorum.",
+          "answers": [
+            "Ich kaufe Kartoffeln."
+          ]
+        },
+        {
+          "id": "tr-de.u10.l02.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.rot",
+            "item.tomate"
+          ],
+          "targetItemIds": [
+            "item.tomate"
+          ],
+          "direction": "toSource",
+          "prompt": "Die Tomaten sind rot.",
+          "answers": [
+            "Domatesler kırmızı."
+          ]
+        },
+        {
+          "id": "tr-de.u10.l02.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.und",
+            "item.brauchen",
+            "item.kartoffel",
+            "item.tomate",
+            "item.zwiebel"
+          ],
+          "targetItemIds": [
+            "item.kartoffel"
+          ],
+          "text": "Ich brauche Kartoffeln, Tomaten und Zwiebeln.",
+          "translation": "Patatese, domatese ve soğana ihtiyacım var."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u10.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": [
+        "item.kosten",
+        "item.wie_viel_kostet",
+        "item.euro",
+        "item.cent",
+        "item.kilo",
+        "item.flasche"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u10.l03.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.wie",
+            "item.wie_viel",
+            "item.viel",
+            "item.kosten",
+            "item.wie_viel_kostet"
+          ],
+          "targetItemIds": [
+            "item.kosten",
+            "item.wie_viel_kostet"
+          ],
+          "direction": "toSource",
+          "prompt": "Wie viel kostet das?",
+          "choices": [
+            "Bu ne kadar?",
+            "Bu ne?",
+            "Saat kaç?"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u10.l03.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.flasche"
+          ],
+          "targetItemIds": [
+            "item.flasche"
+          ],
+          "direction": "toSource",
+          "prompt": "die Flasche",
+          "choices": [
+            "şişe",
+            "kilo",
+            "paket"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u10.l03.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.zwei",
+            "item.euro"
+          ],
+          "targetItemIds": [
+            "item.euro"
+          ],
+          "direction": "toTarget",
+          "prompt": "İki avro.",
+          "choices": [
+            "Zwei Euro.",
+            "Zwei Euros.",
+            "Zwei Cent."
+          ],
+          "answerIndex": 0,
+          "note": "Sayıdan sonra Euro tekil kalır."
+        },
+        {
+          "id": "tr-de.u10.l03.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.kosten",
+            "item.euro",
+            "item.cent",
+            "item.kilo",
+            "item.flasche"
+          ],
+          "targetItemIds": [
+            "item.kosten",
+            "item.euro",
+            "item.cent",
+            "item.kilo",
+            "item.flasche"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.kosten",
+              "target": "kosten",
+              "source": "tutmak"
+            },
+            {
+              "itemId": "item.euro",
+              "target": "der Euro",
+              "source": "avro"
+            },
+            {
+              "itemId": "item.cent",
+              "target": "der Cent",
+              "source": "sent"
+            },
+            {
+              "itemId": "item.kilo",
+              "target": "das Kilo",
+              "source": "kilo"
+            },
+            {
+              "itemId": "item.flasche",
+              "target": "die Flasche",
+              "source": "şişe"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u10.l03.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wie",
+            "item.wie_viel",
+            "item.apfel",
+            "item.viel",
+            "item.kosten",
+            "item.wie_viel_kostet"
+          ],
+          "targetItemIds": [
+            "item.kosten"
+          ],
+          "sentence": "Wie viel ___ die Äpfel?",
+          "translation": "Elmalar ne kadar?",
+          "choices": [
+            "kosten",
+            "kostet",
+            "kostest"
+          ],
+          "answers": [
+            "kosten"
+          ],
+          "note": "die Äpfel çoğul → kosten."
+        },
+        {
+          "id": "tr-de.u10.l03.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.zwei",
+            "item.brot",
+            "item.kosten",
+            "item.euro"
+          ],
+          "targetItemIds": [
+            "item.kosten"
+          ],
+          "sentence": "Das Brot ___ zwei Euro.",
+          "translation": "Ekmek iki avro.",
+          "choices": [
+            "kostet",
+            "kosten",
+            "kostst"
+          ],
+          "answers": [
+            "kostet"
+          ]
+        },
+        {
+          "id": "tr-de.u10.l03.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.wie",
+            "item.wie_viel",
+            "item.viel",
+            "item.tomate",
+            "item.kosten",
+            "item.wie_viel_kostet",
+            "item.kilo",
+            "item.drei",
+            "item.euro"
+          ],
+          "targetItemIds": [
+            "item.wie_viel_kostet"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Wie viel kostet ein Kilo Tomaten?",
+              "translation": "Bir kilo domates ne kadar?"
+            }
+          ],
+          "choices": [
+            "Drei Euro.",
+            "Drei Kilo.",
+            "Drei Tomaten."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u10.l03.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.zwei",
+            "item.wasser",
+            "item.kaufen",
+            "item.flasche",
+            "item.kilo"
+          ],
+          "targetItemIds": [
+            "item.flasche"
+          ],
+          "direction": "toTarget",
+          "prompt": "İki şişe su alıyorum.",
+          "answer": "Ich kaufe zwei Flaschen Wasser.",
+          "distractors": [
+            "Flasche",
+            "Kilo"
+          ]
+        },
+        {
+          "id": "tr-de.u10.l03.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.vier",
+            "item.kaese",
+            "item.fuenfzig",
+            "item.kosten",
+            "item.euro"
+          ],
+          "targetItemIds": [
+            "item.euro"
+          ],
+          "direction": "toTarget",
+          "prompt": "Peynir dört avro elli sent.",
+          "answer": "Der Käse kostet vier Euro fünfzig.",
+          "distractors": [
+            "kosten",
+            "Euros"
+          ]
+        },
+        {
+          "id": "tr-de.u10.l03.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.neunzig",
+            "item.kosten",
+            "item.cent",
+            "item.neunzehn",
+            "item.euro"
+          ],
+          "targetItemIds": [
+            "item.cent"
+          ],
+          "answer": "Das kostet neunzig Cent.",
+          "distractors": [
+            "neunzehn",
+            "Euro"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u10.l03.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.wie",
+            "item.wie_viel",
+            "item.viel",
+            "item.kosten",
+            "item.wie_viel_kostet"
+          ],
+          "targetItemIds": [
+            "item.wie_viel_kostet"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bu ne kadar?",
+          "answers": [
+            "Wie viel kostet das?"
+          ]
+        },
+        {
+          "id": "tr-de.u10.l03.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.bitte",
+            "item.zwei",
+            "item.kartoffel",
+            "item.kilo"
+          ],
+          "targetItemIds": [
+            "item.kilo"
+          ],
+          "direction": "toSource",
+          "prompt": "Zwei Kilo Kartoffeln, bitte.",
+          "answers": [
+            "İki kilo patates, lütfen."
+          ]
+        },
+        {
+          "id": "tr-de.u10.l03.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.wie",
+            "item.wie_viel",
+            "item.milch",
+            "item.viel",
+            "item.kosten",
+            "item.wie_viel_kostet",
+            "item.flasche"
+          ],
+          "targetItemIds": [
+            "item.wie_viel_kostet"
+          ],
+          "text": "Wie viel kostet eine Flasche Milch?",
+          "translation": "Bir şişe süt ne kadar?"
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u10.l04",
+      "order": 4,
+      "kind": "learn",
+      "newItemIds": [
+        "item.geld",
+        "item.kasse",
+        "item.packung",
+        "item.stueck",
+        "item.sonst_noch_etwas",
+        "item.das_ist_alles",
+        "item.das_macht"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u10.l04.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.geld"
+          ],
+          "targetItemIds": [
+            "item.geld"
+          ],
+          "direction": "toSource",
+          "prompt": "das Geld",
+          "choices": [
+            "para",
+            "kasa",
+            "fiyat"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u10.l04.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.noch",
+            "item.sonst_noch_etwas"
+          ],
+          "targetItemIds": [
+            "item.sonst_noch_etwas"
+          ],
+          "direction": "toSource",
+          "prompt": "Sonst noch etwas?",
+          "choices": [
+            "Başka bir şey?",
+            "Ne kadar?",
+            "Ne istiyorsunuz?"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u10.l04.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.kasse"
+          ],
+          "targetItemIds": [
+            "item.kasse"
+          ],
+          "direction": "toTarget",
+          "prompt": "kasa",
+          "choices": [
+            "die Kasse",
+            "die Packung",
+            "das Geld"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u10.l04.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.geld",
+            "item.kasse",
+            "item.packung",
+            "item.stueck"
+          ],
+          "targetItemIds": [
+            "item.geld",
+            "item.kasse",
+            "item.packung",
+            "item.stueck"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.geld",
+              "target": "das Geld",
+              "source": "para"
+            },
+            {
+              "itemId": "item.kasse",
+              "target": "die Kasse",
+              "source": "kasa"
+            },
+            {
+              "itemId": "item.packung",
+              "target": "die Packung",
+              "source": "paket"
+            },
+            {
+              "itemId": "item.stueck",
+              "target": "das Stück",
+              "source": "parça"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u10.l04.e05",
+          "type": "dialogue",
+          "itemIds": [
+            "item.guten_tag",
+            "item.sie_formal",
+            "item.was",
+            "item.moechten",
+            "item.bitte",
+            "item.kaese",
+            "item.stueck",
+            "item.gern",
+            "item.noch",
+            "item.sonst_noch_etwas",
+            "item.nein",
+            "item.danke",
+            "item.sein",
+            "item.das_ist",
+            "item.das_ist_alles"
+          ],
+          "targetItemIds": [
+            "item.sonst_noch_etwas"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Guten Tag! Was möchten Sie?",
+              "translation": "İyi günler! Ne almak istersiniz?"
+            },
+            {
+              "speaker": "b",
+              "text": "Ein Stück Käse, bitte.",
+              "translation": "Bir parça peynir, lütfen."
+            },
+            {
+              "speaker": "a",
+              "text": "Gern. Sonst noch etwas?",
+              "translation": "Tabii. Başka bir şey?"
+            }
+          ],
+          "choices": [
+            "Nein, danke. Das ist alles.",
+            "Ja, ich habe Hunger.",
+            "Das macht drei Euro."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u10.l04.e06",
+          "type": "dialogue",
+          "itemIds": [
+            "item.zwoelf",
+            "item.zwanzig",
+            "item.machen",
+            "item.euro",
+            "item.das_macht",
+            "item.bitte",
+            "item.schoen",
+            "item.bitte_schoen"
+          ],
+          "targetItemIds": [
+            "item.das_macht"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Das macht zwölf Euro zwanzig.",
+              "translation": "On iki avro yirmi sent tutuyor."
+            }
+          ],
+          "choices": [
+            "Bitte schön.",
+            "Wie spät ist es?",
+            "Ich bin zwölf."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u10.l04.e07",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.kaufen",
+            "item.reis",
+            "item.packung"
+          ],
+          "targetItemIds": [
+            "item.packung"
+          ],
+          "sentence": "Ich kaufe eine ___ Reis.",
+          "translation": "Bir paket pirinç alıyorum.",
+          "choices": [
+            "Packung",
+            "Flasche",
+            "Stück"
+          ],
+          "answers": [
+            "Packung"
+          ]
+        },
+        {
+          "id": "tr-de.u10.l04.e08",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.kein",
+            "item.geld"
+          ],
+          "targetItemIds": [
+            "item.geld"
+          ],
+          "sentence": "Ich habe kein ___.",
+          "translation": "Param yok.",
+          "choices": [
+            "Geld",
+            "Gelds",
+            "Kasse"
+          ],
+          "answers": [
+            "Geld"
+          ]
+        },
+        {
+          "id": "tr-de.u10.l04.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.wo",
+            "item.kasse",
+            "item.woher"
+          ],
+          "targetItemIds": [
+            "item.kasse"
+          ],
+          "direction": "toTarget",
+          "prompt": "Kasa nerede?",
+          "answer": "Wo ist die Kasse?",
+          "distractors": [
+            "woher",
+            "Kassen"
+          ]
+        },
+        {
+          "id": "tr-de.u10.l04.e10",
+          "type": "wordBank",
+          "itemIds": [
+            "item.bitte",
+            "item.kuchen",
+            "item.stueck"
+          ],
+          "targetItemIds": [
+            "item.stueck"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bir dilim kek lütfen.",
+          "answer": "Ein Stück Kuchen, bitte.",
+          "distractors": [
+            "Stücke",
+            "eine"
+          ]
+        },
+        {
+          "id": "tr-de.u10.l04.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.fuenf",
+            "item.machen",
+            "item.euro",
+            "item.das_macht",
+            "item.fuenfzehn",
+            "item.kosten"
+          ],
+          "targetItemIds": [
+            "item.das_macht"
+          ],
+          "answer": "Das macht fünf Euro.",
+          "distractors": [
+            "fünfzehn",
+            "kostet"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u10.l04.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.kein",
+            "item.geld"
+          ],
+          "targetItemIds": [
+            "item.geld"
+          ],
+          "direction": "toTarget",
+          "prompt": "Param yok.",
+          "answers": [
+            "Ich habe kein Geld."
+          ]
+        },
+        {
+          "id": "tr-de.u10.l04.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.bitte",
+            "item.zwei",
+            "item.milch",
+            "item.packung"
+          ],
+          "targetItemIds": [
+            "item.packung"
+          ],
+          "direction": "toSource",
+          "prompt": "Zwei Packungen Milch, bitte.",
+          "answers": [
+            "İki kutu süt, lütfen.",
+            "İki paket süt, lütfen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u10.l05",
+      "order": 5,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        {
+          "id": "tr-de.u10.l05.e01",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.kaufen",
+            "item.fleisch",
+            "item.zwiebel",
+            "item.flasche",
+            "item.geld"
+          ],
+          "targetItemIds": [
+            "item.kaufen",
+            "item.fleisch",
+            "item.zwiebel",
+            "item.flasche",
+            "item.geld"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.kaufen",
+              "target": "kaufen",
+              "source": "satın almak"
+            },
+            {
+              "itemId": "item.fleisch",
+              "target": "das Fleisch",
+              "source": "et"
+            },
+            {
+              "itemId": "item.zwiebel",
+              "target": "die Zwiebel",
+              "source": "soğan"
+            },
+            {
+              "itemId": "item.flasche",
+              "target": "die Flasche",
+              "source": "şişe"
+            },
+            {
+              "itemId": "item.geld",
+              "target": "das Geld",
+              "source": "para"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u10.l05.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.wie",
+            "item.wie_viel",
+            "item.viel",
+            "item.tomate",
+            "item.kosten",
+            "item.wie_viel_kostet"
+          ],
+          "targetItemIds": [
+            "item.wie"
+          ],
+          "direction": "toTarget",
+          "prompt": "Domatesler ne kadar?",
+          "choices": [
+            "Wie viel kosten die Tomaten?",
+            "Wie viel kostet die Tomaten?",
+            "Was kosten die Tomate?"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u10.l05.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.kein",
+            "item.brauchen",
+            "item.reis"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich brauche keinen Reis.",
+          "choices": [
+            "Pirince ihtiyacım yok.",
+            "Pirinç alıyorum.",
+            "Pirinç yemeyi severim."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u10.l05.e04",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.zwei",
+            "item.kaufen",
+            "item.fisch"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "sentence": "Ich kaufe zwei ___.",
+          "translation": "İki balık alıyorum.",
+          "choices": [
+            "Fische",
+            "Fischen",
+            "Fisch"
+          ],
+          "answers": [
+            "Fische"
+          ],
+          "note": "der Fisch → die Fische."
+        },
+        {
+          "id": "tr-de.u10.l05.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.apfel",
+            "item.brauchen",
+            "item.kilo"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "sentence": "Du ___ ein Kilo Äpfel.",
+          "translation": "Bir kilo elmaya ihtiyacın var.",
+          "choices": [
+            "brauchst",
+            "braucht",
+            "brauche"
+          ],
+          "answers": [
+            "brauchst"
+          ]
+        },
+        {
+          "id": "tr-de.u10.l05.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.drei",
+            "item.obst",
+            "item.kosten",
+            "item.euro"
+          ],
+          "targetItemIds": [
+            "item.drei"
+          ],
+          "sentence": "Das Obst ___ drei Euro.",
+          "translation": "Meyve üç avro.",
+          "choices": [
+            "kostet",
+            "kosten",
+            "macht"
+          ],
+          "answers": [
+            "kostet"
+          ]
+        },
+        {
+          "id": "tr-de.u10.l05.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.du",
+            "item.was",
+            "item.im",
+            "item.kaufen",
+            "item.supermarkt",
+            "item.und",
+            "item.brot",
+            "item.milch",
+            "item.obst"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Was kaufst du im Supermarkt?",
+              "translation": "Süpermarketten ne alıyorsun?"
+            }
+          ],
+          "choices": [
+            "Brot, Milch und Obst.",
+            "Das macht zehn Euro.",
+            "Ich habe Durst."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u10.l05.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.aber",
+            "item.teuer",
+            "item.billig",
+            "item.gemuese",
+            "item.fleisch",
+            "item.kosten"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toTarget",
+          "prompt": "Sebze ucuz ama et pahalı.",
+          "answer": "Das Gemüse ist billig, aber das Fleisch ist teuer.",
+          "distractors": [
+            "Der",
+            "kostet"
+          ]
+        },
+        {
+          "id": "tr-de.u10.l05.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.wir",
+            "item.drei",
+            "item.kaufen",
+            "item.reis",
+            "item.packung"
+          ],
+          "targetItemIds": [
+            "item.wir"
+          ],
+          "direction": "toTarget",
+          "prompt": "Üç paket pirinç alıyoruz.",
+          "answer": "Wir kaufen drei Packungen Reis.",
+          "distractors": [
+            "Packung",
+            "kauft"
+          ]
+        },
+        {
+          "id": "tr-de.u10.l05.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.wie",
+            "item.wie_viel",
+            "item.viel",
+            "item.banane",
+            "item.kosten",
+            "item.wie_viel_kostet"
+          ],
+          "targetItemIds": [
+            "item.wie"
+          ],
+          "answer": "Wie viel kostet die Banane?",
+          "distractors": [
+            "kosten",
+            "Bananen"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u10.l05.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.wir",
+            "item.zwei",
+            "item.saft",
+            "item.brauchen",
+            "item.flasche"
+          ],
+          "targetItemIds": [
+            "item.wir"
+          ],
+          "answer": "Wir brauchen zwei Flaschen Saft.",
+          "distractors": [
+            "Flasche",
+            "braucht"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u10.l05.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.wie",
+            "item.wie_viel",
+            "item.viel",
+            "item.kosten",
+            "item.wie_viel_kostet"
+          ],
+          "targetItemIds": [
+            "item.wie"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bu ne kadar?",
+          "answers": [
+            "Wie viel kostet das?"
+          ]
+        },
+        {
+          "id": "tr-de.u10.l05.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.zwei",
+            "item.tomate",
+            "item.kosten",
+            "item.euro",
+            "item.kilo"
+          ],
+          "targetItemIds": [
+            "item.zwei"
+          ],
+          "direction": "toSource",
+          "prompt": "Ein Kilo Tomaten kostet zwei Euro.",
+          "answers": [
+            "Bir kilo domates iki avro.",
+            "Bir kilo domates iki avro tutuyor."
+          ]
+        },
+        {
+          "id": "tr-de.u10.l05.e14",
+          "type": "reading",
+          "itemIds": [
+            "item.im",
+            "item.supermarkt",
+            "item.und",
+            "item.sein",
+            "item.er",
+            "item.brauchen",
+            "item.kartoffel",
+            "item.zwiebel",
+            "item.fleisch",
+            "item.danke",
+            "item.tschuess",
+            "item.zwei",
+            "item.acht",
+            "item.zehn",
+            "item.zahlen",
+            "item.machen",
+            "item.kosten",
+            "item.euro",
+            "item.das_macht"
+          ],
+          "targetItemIds": [
+            "item.im"
+          ],
+          "title": "Im Supermarkt",
+          "paragraphs": [
+            {
+              "text": "Herr Demir ist im Supermarkt. Er braucht Kartoffeln, Zwiebeln und Fleisch.",
+              "translation": "Demir Bey süpermarkette. Patatese, soğana ve ete ihtiyacı var."
+            },
+            {
+              "text": "Die Kartoffeln kosten zwei Euro, das Fleisch kostet acht Euro. Das macht zehn Euro. Herr Demir zahlt. „Danke, tschüss!“",
+              "translation": "Patatesler iki avro, et sekiz avro. On avro tutuyor. Demir Bey ödüyor. \"Teşekkürler, hoşça kalın!\""
+            }
+          ],
+          "questions": [
+            {
+              "prompt": "Demir Bey neye ihtiyaç duyuyor?",
+              "choices": [
+                "Patates, soğan ve et",
+                "Balık ve pirinç",
+                "Meyve ve süt"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "prompt": "Toplam ne kadar tutuyor?",
+              "choices": [
+                "On avro",
+                "Sekiz avro",
+                "İki avro"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

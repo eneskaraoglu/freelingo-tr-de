@@ -3632,6 +3632,448 @@
       "pos": "preposition",
       "cefr": "A1",
       "note": "im = in dem: der ve das kelimelerinde im Garten, im Zimmer; die kelimelerinde in der Küche."
+    },
+    {
+      "id": "item.kaufen",
+      "text": "kaufen",
+      "translations": [
+        "satın almak",
+        "almak"
+      ],
+      "forms": [
+        "kaufe",
+        "kaufst",
+        "kauft",
+        "gekauft"
+      ],
+      "lex": {
+        "present": {
+          "ich": "kaufe",
+          "du": "kaufst",
+          "er": "kauft",
+          "wir": "kaufen",
+          "ihr": "kauft",
+          "sie": "kaufen"
+        },
+        "aux": "haben",
+        "partizip2": "gekauft"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.brauchen",
+      "text": "brauchen",
+      "translations": [
+        "ihtiyacı olmak",
+        "gerekmek"
+      ],
+      "forms": [
+        "brauche",
+        "brauchst",
+        "braucht",
+        "gebraucht"
+      ],
+      "lex": {
+        "present": {
+          "ich": "brauche",
+          "du": "brauchst",
+          "er": "braucht",
+          "wir": "brauchen",
+          "ihr": "braucht",
+          "sie": "brauchen"
+        },
+        "aux": "haben",
+        "partizip2": "gebraucht"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "brauchen + Akkusativ: Ich brauche einen Stift. = Bir kaleme ihtiyacım var."
+    },
+    {
+      "id": "item.supermarkt",
+      "text": "der Supermarkt",
+      "translations": [
+        "süpermarket",
+        "market"
+      ],
+      "forms": [
+        "Supermarkt",
+        "Supermärkte"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Supermärkte"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.obst",
+      "text": "das Obst",
+      "translations": [
+        "meyve"
+      ],
+      "forms": [
+        "Obst"
+      ],
+      "lex": {
+        "gender": "n",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1",
+      "note": "Obst tekil kullanılır: Ich kaufe Obst. = Meyve alıyorum."
+    },
+    {
+      "id": "item.gemuese",
+      "text": "das Gemüse",
+      "translations": [
+        "sebze"
+      ],
+      "forms": [
+        "Gemüse"
+      ],
+      "lex": {
+        "gender": "n",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1",
+      "note": "Gemüse tekil kullanılır."
+    },
+    {
+      "id": "item.banane",
+      "text": "die Banane",
+      "translations": [
+        "muz"
+      ],
+      "forms": [
+        "Banane",
+        "Bananen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Bananen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.kartoffel",
+      "text": "die Kartoffel",
+      "translations": [
+        "patates"
+      ],
+      "forms": [
+        "Kartoffel",
+        "Kartoffeln"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Kartoffeln"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.tomate",
+      "text": "die Tomate",
+      "translations": [
+        "domates"
+      ],
+      "forms": [
+        "Tomate",
+        "Tomaten"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Tomaten"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.zwiebel",
+      "text": "die Zwiebel",
+      "translations": [
+        "soğan"
+      ],
+      "forms": [
+        "Zwiebel",
+        "Zwiebeln"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Zwiebeln"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.fleisch",
+      "text": "das Fleisch",
+      "translations": [
+        "et"
+      ],
+      "forms": [
+        "Fleisch"
+      ],
+      "lex": {
+        "gender": "n",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.fisch",
+      "text": "der Fisch",
+      "translations": [
+        "balık"
+      ],
+      "forms": [
+        "Fisch",
+        "Fische"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Fische"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.reis",
+      "text": "der Reis",
+      "translations": [
+        "pirinç",
+        "pilav"
+      ],
+      "forms": [
+        "Reis"
+      ],
+      "lex": {
+        "gender": "m",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.kosten",
+      "text": "kosten",
+      "translations": [
+        "tutmak",
+        "(fiyatı) olmak"
+      ],
+      "forms": [
+        "koste",
+        "kostest",
+        "kostet",
+        "gekostet"
+      ],
+      "lex": {
+        "present": {
+          "ich": "koste",
+          "du": "kostest",
+          "er": "kostet",
+          "wir": "kosten",
+          "ihr": "kostet",
+          "sie": "kosten"
+        },
+        "aux": "haben",
+        "partizip2": "gekostet"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "Wie viel kostet das? = Bu ne kadar? Çoğul için: Wie viel kosten die Äpfel?"
+    },
+    {
+      "id": "item.wie_viel_kostet",
+      "text": "wie viel kostet",
+      "translations": [
+        "ne kadar",
+        "kaç para"
+      ],
+      "forms": [
+        "wie viel kosten"
+      ],
+      "pos": "phrase",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.euro",
+      "text": "der Euro",
+      "translations": [
+        "avro",
+        "euro"
+      ],
+      "forms": [
+        "Euro",
+        "Euros"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Euros"
+      },
+      "pos": "noun",
+      "cefr": "A1",
+      "note": "Sayıdan sonra tekil kalır: zwei Euro."
+    },
+    {
+      "id": "item.cent",
+      "text": "der Cent",
+      "translations": [
+        "sent"
+      ],
+      "forms": [
+        "Cent",
+        "Cents"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Cents"
+      },
+      "pos": "noun",
+      "cefr": "A1",
+      "note": "Sayıdan sonra tekil kalır: fünfzig Cent."
+    },
+    {
+      "id": "item.kilo",
+      "text": "das Kilo",
+      "translations": [
+        "kilo"
+      ],
+      "forms": [
+        "Kilo",
+        "Kilos"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Kilos"
+      },
+      "pos": "noun",
+      "cefr": "A1",
+      "note": "Sayıdan sonra tekil kalır: zwei Kilo Tomaten."
+    },
+    {
+      "id": "item.flasche",
+      "text": "die Flasche",
+      "translations": [
+        "şişe"
+      ],
+      "forms": [
+        "Flasche",
+        "Flaschen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Flaschen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.geld",
+      "text": "das Geld",
+      "translations": [
+        "para"
+      ],
+      "forms": [
+        "Geld"
+      ],
+      "lex": {
+        "gender": "n",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.kasse",
+      "text": "die Kasse",
+      "translations": [
+        "kasa"
+      ],
+      "forms": [
+        "Kasse",
+        "Kassen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Kassen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.packung",
+      "text": "die Packung",
+      "translations": [
+        "paket",
+        "kutu"
+      ],
+      "forms": [
+        "Packung",
+        "Packungen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Packungen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.stueck",
+      "text": "das Stück",
+      "translations": [
+        "parça",
+        "tane",
+        "dilim"
+      ],
+      "forms": [
+        "Stück",
+        "Stücke"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Stücke"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.sonst_noch_etwas",
+      "text": "sonst noch etwas",
+      "translations": [
+        "başka bir şey",
+        "başka bir arzunuz"
+      ],
+      "pos": "phrase",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.das_macht",
+      "text": "das macht",
+      "translations": [
+        "tutar",
+        "eder"
+      ],
+      "pos": "phrase",
+      "cefr": "A1",
+      "note": "Kasada: Das macht fünf Euro. = Beş avro tutuyor."
+    },
+    {
+      "id": "item.das_ist_alles",
+      "text": "das ist alles",
+      "translations": [
+        "hepsi bu",
+        "bu kadar"
+      ],
+      "pos": "phrase",
+      "cefr": "A1"
     }
   ]
 }
