@@ -1,0 +1,1256 @@
+{
+  "id": "tr-de.u16",
+  "sectionId": "tr-de.s3",
+  "order": 3,
+  "title": "Mein Alltag",
+  "canDo": "Günlük işlerimi sırasıyla anlatabilirim.",
+  "guidebook": "## Günüm\n\n- **Ich stehe um sechs Uhr auf.** = Saat altıda kalkarım.\n- **Zuerst dusche ich, dann frühstücke ich.** = Önce duş alırım, sonra kahvaltı yaparım.\n- **Danach rufe ich meine Mutter an.** = Ondan sonra annemi ararım.\n- **Am Abend sehe ich fern.** = Akşam televizyon izlerim.\n\n## Ayrılabilen fiiller ve V2\n\nÜnite 15'teki kural burada da geçerli: çekimli kısım **ikinci** sırada, ön ek **en sonda**:\n\n- auf|stehen → Ich **stehe** um sieben Uhr **auf**.\n- ein|kaufen → Am Samstag **kaufe** ich **ein**.\n- fern|sehen → Am Abend **sieht** er **fern**. (e → ie!)\n- an|rufen → **Rufst** du mich **an**? = Beni arar mısın?\n\nCümle **zuerst, dann, danach** ya da bir zaman ifadesiyle başlarsa, özne fiilden sonra gelir:\n\n- **Dann frühstücke ich.** (Dann ich frühstücke değil!)\n\n## Ne sıklıkla?\n\n**immer** (her zaman) → **oft** (sık sık) → **manchmal** (bazen) → **nie** (asla)\n\n- *Ich frühstücke immer um sieben Uhr.*\n- *Manchmal sehe ich fern.*\n- *Ich räume nie auf.* = Hiç toparlamam.\n\nTürkçede \"hiç\" fiili olumsuz yapar (*hiç toparlamam*). Almancada **nie** tek başına yeter; fiil olumlu kalır.\n\n## Okunuş\n\n- **äu** \"oy\": r**äu**men = \"roymın\"\n- **sch** = \"ş\": du**sch**en\n- **ü**: fr**üh**st**ü**cken, m**ü**de\n- **f** ve **v** ikisi de \"f\": **f**ern, **V**ater",
+  "lessons": [
+    {
+      "id": "tr-de.u16.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": [
+        "item.aufstehen",
+        "item.fruehstuecken",
+        "item.duschen",
+        "item.zuerst",
+        "item.danach",
+        "item.normalerweise"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u16.l01.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.aufstehen"
+          ],
+          "targetItemIds": [
+            "item.aufstehen"
+          ],
+          "direction": "toSource",
+          "prompt": "aufstehen",
+          "choices": [
+            "kalkmak",
+            "duş almak",
+            "uyumak"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u16.l01.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.zuerst"
+          ],
+          "targetItemIds": [
+            "item.zuerst"
+          ],
+          "direction": "toSource",
+          "prompt": "zuerst",
+          "choices": [
+            "önce",
+            "sonra",
+            "bazen"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u16.l01.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.fruehstuecken"
+          ],
+          "targetItemIds": [
+            "item.fruehstuecken"
+          ],
+          "direction": "toTarget",
+          "prompt": "kahvaltı yapmak",
+          "choices": [
+            "frühstücken",
+            "aufstehen",
+            "duschen"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u16.l01.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.aufstehen",
+            "item.fruehstuecken",
+            "item.duschen",
+            "item.zuerst",
+            "item.danach"
+          ],
+          "targetItemIds": [
+            "item.aufstehen",
+            "item.fruehstuecken",
+            "item.duschen",
+            "item.zuerst",
+            "item.danach"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.aufstehen",
+              "target": "aufstehen",
+              "source": "kalkmak"
+            },
+            {
+              "itemId": "item.fruehstuecken",
+              "target": "frühstücken",
+              "source": "kahvaltı yapmak"
+            },
+            {
+              "itemId": "item.duschen",
+              "target": "duschen",
+              "source": "duş almak"
+            },
+            {
+              "itemId": "item.zuerst",
+              "target": "zuerst",
+              "source": "önce"
+            },
+            {
+              "itemId": "item.danach",
+              "target": "danach",
+              "source": "ondan sonra"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u16.l01.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.sechs",
+            "item.uhr",
+            "item.um",
+            "item.aufstehen"
+          ],
+          "targetItemIds": [
+            "item.aufstehen"
+          ],
+          "sentence": "Ich stehe um sechs Uhr ___.",
+          "translation": "Saat altıda kalkarım.",
+          "choices": [
+            "auf",
+            "an",
+            "ab"
+          ],
+          "answers": [
+            "auf"
+          ],
+          "note": "Ön ek sona: stehe … auf."
+        },
+        {
+          "id": "tr-de.u16.l01.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.duschen",
+            "item.zuerst"
+          ],
+          "targetItemIds": [
+            "item.zuerst"
+          ],
+          "sentence": "Zuerst ___ ich.",
+          "translation": "Önce duş alırım.",
+          "choices": [
+            "dusche",
+            "ich dusche",
+            "duschst"
+          ],
+          "answers": [
+            "dusche"
+          ],
+          "note": "zuerst başta, fiil ikinci sırada."
+        },
+        {
+          "id": "tr-de.u16.l01.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.dann",
+            "item.fruehstuecken",
+            "item.duschen",
+            "item.zuerst"
+          ],
+          "targetItemIds": [
+            "item.fruehstuecken"
+          ],
+          "direction": "toTarget",
+          "prompt": "Önce duş alırım, sonra kahvaltı yaparım.",
+          "answer": "Zuerst dusche ich, dann frühstücke ich.",
+          "distractors": [
+            "ich dusche",
+            "ich frühstücke"
+          ]
+        },
+        {
+          "id": "tr-de.u16.l01.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.sieben",
+            "item.uhr",
+            "item.um",
+            "item.aufstehen",
+            "item.normalerweise"
+          ],
+          "targetItemIds": [
+            "item.normalerweise"
+          ],
+          "direction": "toTarget",
+          "prompt": "Normalde saat yedide kalkarım.",
+          "answer": "Normalerweise stehe ich um sieben Uhr auf.",
+          "distractors": [
+            "ich stehe",
+            "ab"
+          ]
+        },
+        {
+          "id": "tr-de.u16.l01.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.wir",
+            "item.fruehstuecken",
+            "item.danach",
+            "item.zuerst"
+          ],
+          "targetItemIds": [
+            "item.danach"
+          ],
+          "answer": "Danach frühstücken wir.",
+          "distractors": [
+            "frühstückt",
+            "zuerst"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u16.l01.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.sieben",
+            "item.uhr",
+            "item.um",
+            "item.aufstehen"
+          ],
+          "targetItemIds": [
+            "item.aufstehen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Saat yedide kalkarım.",
+          "answers": [
+            "Ich stehe um sieben Uhr auf.",
+            "Ich stehe um 7 Uhr auf.",
+            "Um sieben Uhr stehe ich auf."
+          ]
+        },
+        {
+          "id": "tr-de.u16.l01.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.du",
+            "item.wann",
+            "item.aufstehen"
+          ],
+          "targetItemIds": [
+            "item.aufstehen"
+          ],
+          "direction": "toSource",
+          "prompt": "Wann stehst du auf?",
+          "answers": [
+            "Ne zaman kalkarsın?",
+            "Ne zaman kalkıyorsun?",
+            "Saat kaçta kalkıyorsun?",
+            "Saat kaçta kalkarsın?"
+          ]
+        },
+        {
+          "id": "tr-de.u16.l01.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.dann",
+            "item.aufstehen",
+            "item.duschen",
+            "item.zuerst"
+          ],
+          "targetItemIds": [
+            "item.duschen"
+          ],
+          "text": "Zuerst stehe ich auf, dann dusche ich.",
+          "translation": "Önce kalkarım, sonra duş alırım."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u16.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": [
+        "item.einkaufen",
+        "item.aufraeumen",
+        "item.anrufen",
+        "item.fernsehen",
+        "item.abend",
+        "item.das_essen"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u16.l02.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.einkaufen"
+          ],
+          "targetItemIds": [
+            "item.einkaufen"
+          ],
+          "direction": "toSource",
+          "prompt": "einkaufen",
+          "choices": [
+            "alışveriş yapmak",
+            "satın almak",
+            "toplamak"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u16.l02.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.fernsehen"
+          ],
+          "targetItemIds": [
+            "item.fernsehen"
+          ],
+          "direction": "toSource",
+          "prompt": "fernsehen",
+          "choices": [
+            "televizyon izlemek",
+            "film yapmak",
+            "uzağı görmek"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u16.l02.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.anrufen"
+          ],
+          "targetItemIds": [
+            "item.anrufen"
+          ],
+          "direction": "toTarget",
+          "prompt": "telefon etmek",
+          "choices": [
+            "anrufen",
+            "aufräumen",
+            "ankommen"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u16.l02.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.einkaufen",
+            "item.aufraeumen",
+            "item.anrufen",
+            "item.fernsehen",
+            "item.abend"
+          ],
+          "targetItemIds": [
+            "item.einkaufen",
+            "item.aufraeumen",
+            "item.anrufen",
+            "item.fernsehen",
+            "item.abend"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.einkaufen",
+              "target": "einkaufen",
+              "source": "alışveriş yapmak"
+            },
+            {
+              "itemId": "item.aufraeumen",
+              "target": "aufräumen",
+              "source": "toplamak"
+            },
+            {
+              "itemId": "item.anrufen",
+              "target": "anrufen",
+              "source": "telefon etmek"
+            },
+            {
+              "itemId": "item.fernsehen",
+              "target": "fernsehen",
+              "source": "televizyon izlemek"
+            },
+            {
+              "itemId": "item.abend",
+              "target": "der Abend",
+              "source": "akşam"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u16.l02.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.am",
+            "item.samstag",
+            "item.kaufen",
+            "item.einkaufen"
+          ],
+          "targetItemIds": [
+            "item.einkaufen"
+          ],
+          "sentence": "Am Samstag kaufe ich ___.",
+          "translation": "Cumartesi alışveriş yaparım.",
+          "choices": [
+            "ein",
+            "an",
+            "auf"
+          ],
+          "answers": [
+            "ein"
+          ]
+        },
+        {
+          "id": "tr-de.u16.l02.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.er",
+            "item.am",
+            "item.sehen",
+            "item.fernsehen",
+            "item.abend"
+          ],
+          "targetItemIds": [
+            "item.fernsehen"
+          ],
+          "sentence": "Am Abend ___ er fern.",
+          "translation": "Akşam televizyon izler.",
+          "choices": [
+            "sieht",
+            "seht",
+            "fernsieht"
+          ],
+          "answers": [
+            "sieht"
+          ],
+          "note": "fernsehen: er sieht … fern (e → ie)."
+        },
+        {
+          "id": "tr-de.u16.l02.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.mutter",
+            "item.mein",
+            "item.anrufen"
+          ],
+          "targetItemIds": [
+            "item.anrufen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Annemi arıyorum.",
+          "answer": "Ich rufe meine Mutter an.",
+          "distractors": [
+            "anrufe",
+            "auf"
+          ]
+        },
+        {
+          "id": "tr-de.u16.l02.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.mein",
+            "item.heute",
+            "item.zimmer",
+            "item.aufraeumen"
+          ],
+          "targetItemIds": [
+            "item.aufraeumen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bugün odamı topluyorum.",
+          "answer": "Heute räume ich mein Zimmer auf.",
+          "distractors": [
+            "ich räume",
+            "an"
+          ]
+        },
+        {
+          "id": "tr-de.u16.l02.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.essen",
+            "item.lecker",
+            "item.das_essen"
+          ],
+          "targetItemIds": [
+            "item.das_essen"
+          ],
+          "answer": "Das Essen ist lecker.",
+          "distractors": [
+            "isst",
+            "Der"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u16.l02.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.am",
+            "item.sehen",
+            "item.fernsehen",
+            "item.abend"
+          ],
+          "targetItemIds": [
+            "item.abend"
+          ],
+          "direction": "toTarget",
+          "prompt": "Akşam televizyon izlerim.",
+          "answers": [
+            "Am Abend sehe ich fern.",
+            "Ich sehe am Abend fern."
+          ]
+        },
+        {
+          "id": "tr-de.u16.l02.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.du",
+            "item.morgen",
+            "item.anrufen"
+          ],
+          "targetItemIds": [
+            "item.anrufen"
+          ],
+          "direction": "toSource",
+          "prompt": "Rufst du mich morgen an?",
+          "answers": [
+            "Yarın beni arar mısın?",
+            "Beni yarın arar mısın?"
+          ]
+        },
+        {
+          "id": "tr-de.u16.l02.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.und",
+            "item.am",
+            "item.samstag",
+            "item.kaufen",
+            "item.dann",
+            "item.einkaufen",
+            "item.aufraeumen"
+          ],
+          "targetItemIds": [
+            "item.einkaufen"
+          ],
+          "text": "Am Samstag kaufe ich ein und dann räume ich auf.",
+          "translation": "Cumartesi alışveriş yaparım, sonra toparlarım."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u16.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": [
+        "item.immer",
+        "item.oft",
+        "item.manchmal",
+        "item.nie",
+        "item.jeden_tag",
+        "item.muede"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u16.l03.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.manchmal"
+          ],
+          "targetItemIds": [
+            "item.manchmal"
+          ],
+          "direction": "toSource",
+          "prompt": "manchmal",
+          "choices": [
+            "bazen",
+            "her zaman",
+            "asla"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u16.l03.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.muede"
+          ],
+          "targetItemIds": [
+            "item.muede"
+          ],
+          "direction": "toSource",
+          "prompt": "müde",
+          "choices": [
+            "yorgun",
+            "aç",
+            "hasta"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u16.l03.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.nie"
+          ],
+          "targetItemIds": [
+            "item.nie"
+          ],
+          "direction": "toTarget",
+          "prompt": "asla",
+          "choices": [
+            "nie",
+            "nicht",
+            "nein"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u16.l03.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.immer",
+            "item.oft",
+            "item.manchmal",
+            "item.nie",
+            "item.jeden_tag"
+          ],
+          "targetItemIds": [
+            "item.immer",
+            "item.oft",
+            "item.manchmal",
+            "item.nie",
+            "item.jeden_tag"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.immer",
+              "target": "immer",
+              "source": "her zaman"
+            },
+            {
+              "itemId": "item.oft",
+              "target": "oft",
+              "source": "sık sık"
+            },
+            {
+              "itemId": "item.manchmal",
+              "target": "manchmal",
+              "source": "bazen"
+            },
+            {
+              "itemId": "item.nie",
+              "target": "nie",
+              "source": "asla"
+            },
+            {
+              "itemId": "item.jeden_tag",
+              "target": "jeden Tag",
+              "source": "her gün"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u16.l03.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.immer",
+            "item.muede"
+          ],
+          "targetItemIds": [
+            "item.immer"
+          ],
+          "sentence": "Ich bin ___ müde.",
+          "translation": "Her zaman yorgunum.",
+          "choices": [
+            "immer",
+            "nie",
+            "jeden"
+          ],
+          "answers": [
+            "immer"
+          ]
+        },
+        {
+          "id": "tr-de.u16.l03.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.sehen",
+            "item.fernsehen",
+            "item.manchmal"
+          ],
+          "targetItemIds": [
+            "item.manchmal"
+          ],
+          "sentence": "___ sehe ich fern.",
+          "translation": "Bazen televizyon izlerim.",
+          "choices": [
+            "Manchmal",
+            "Nicht",
+            "Nein"
+          ],
+          "answers": [
+            "Manchmal"
+          ]
+        },
+        {
+          "id": "tr-de.u16.l03.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.aufraeumen",
+            "item.nie",
+            "item.nicht",
+            "item.kein"
+          ],
+          "targetItemIds": [
+            "item.nie"
+          ],
+          "direction": "toTarget",
+          "prompt": "Hiç toparlamam.",
+          "answer": "Ich räume nie auf.",
+          "distractors": [
+            "nicht",
+            "kein"
+          ],
+          "note": "nie tek başına olumsuzdur."
+        },
+        {
+          "id": "tr-de.u16.l03.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.deutsch",
+            "item.lernen",
+            "item.jeden_tag",
+            "item.nie"
+          ],
+          "targetItemIds": [
+            "item.jeden_tag"
+          ],
+          "direction": "toTarget",
+          "prompt": "Her gün Almanca öğreniyorum.",
+          "answer": "Jeden Tag lerne ich Deutsch.",
+          "distractors": [
+            "ich lerne",
+            "nie"
+          ]
+        },
+        {
+          "id": "tr-de.u16.l03.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.er",
+            "item.anrufen",
+            "item.oft",
+            "item.nie"
+          ],
+          "targetItemIds": [
+            "item.oft"
+          ],
+          "answer": "Er ruft oft an.",
+          "distractors": [
+            "auf",
+            "nie"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u16.l03.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.sehr",
+            "item.heute",
+            "item.muede"
+          ],
+          "targetItemIds": [
+            "item.muede"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bugün çok yorgunum.",
+          "answers": [
+            "Heute bin ich sehr müde.",
+            "Ich bin heute sehr müde."
+          ]
+        },
+        {
+          "id": "tr-de.u16.l03.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.wir",
+            "item.am",
+            "item.samstag",
+            "item.kaufen",
+            "item.einkaufen",
+            "item.oft"
+          ],
+          "targetItemIds": [
+            "item.oft"
+          ],
+          "direction": "toSource",
+          "prompt": "Wir kaufen oft am Samstag ein.",
+          "answers": [
+            "Sık sık cumartesi alışveriş yaparız.",
+            "Cumartesi sık sık alışveriş yaparız.",
+            "Genellikle cumartesi alışveriş yaparız."
+          ]
+        },
+        {
+          "id": "tr-de.u16.l03.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.sechs",
+            "item.uhr",
+            "item.um",
+            "item.aufstehen",
+            "item.jeden_tag"
+          ],
+          "targetItemIds": [
+            "item.jeden_tag"
+          ],
+          "text": "Ich stehe jeden Tag um sechs Uhr auf.",
+          "translation": "Her gün saat altıda kalkarım."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u16.l04",
+      "order": 4,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        {
+          "id": "tr-de.u16.l04.e01",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.aufstehen",
+            "item.einkaufen",
+            "item.anrufen",
+            "item.nie",
+            "item.danach"
+          ],
+          "targetItemIds": [
+            "item.aufstehen",
+            "item.einkaufen",
+            "item.anrufen",
+            "item.nie",
+            "item.danach"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.aufstehen",
+              "target": "aufstehen",
+              "source": "kalkmak"
+            },
+            {
+              "itemId": "item.einkaufen",
+              "target": "einkaufen",
+              "source": "alışveriş yapmak"
+            },
+            {
+              "itemId": "item.anrufen",
+              "target": "anrufen",
+              "source": "telefon etmek"
+            },
+            {
+              "itemId": "item.nie",
+              "target": "nie",
+              "source": "asla"
+            },
+            {
+              "itemId": "item.danach",
+              "target": "danach",
+              "source": "ondan sonra"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u16.l04.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.am",
+            "item.sehen",
+            "item.fernsehen",
+            "item.abend"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Akşam televizyon izlerim.",
+          "choices": [
+            "Am Abend sehe ich fern.",
+            "Am Abend ich sehe fern.",
+            "Am Abend fernsehe ich."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u16.l04.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ich",
+            "item.nicht",
+            "item.fruehstuecken",
+            "item.manchmal"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toSource",
+          "prompt": "Manchmal frühstücke ich nicht.",
+          "choices": [
+            "Bazen kahvaltı yapmam.",
+            "Asla kahvaltı yapmam.",
+            "Her zaman kahvaltı yaparım."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u16.l04.e04",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.er",
+            "item.sieben",
+            "item.uhr",
+            "item.um",
+            "item.aufstehen"
+          ],
+          "targetItemIds": [
+            "item.er"
+          ],
+          "sentence": "Er ___ um sieben Uhr auf.",
+          "translation": "O saat yedide kalkar.",
+          "choices": [
+            "steht",
+            "aufsteht",
+            "stehst"
+          ],
+          "answers": [
+            "steht"
+          ]
+        },
+        {
+          "id": "tr-de.u16.l04.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.du",
+            "item.dein",
+            "item.oma",
+            "item.wann",
+            "item.anrufen"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "sentence": "Wann rufst du deine Oma ___?",
+          "translation": "Büyükanneni ne zaman arıyorsun?",
+          "choices": [
+            "an",
+            "auf",
+            "ein"
+          ],
+          "answers": [
+            "an"
+          ]
+        },
+        {
+          "id": "tr-de.u16.l04.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.heute",
+            "item.muessen",
+            "item.einkaufen"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "sentence": "Ich muss heute ___.",
+          "translation": "Bugün alışveriş yapmam lazım.",
+          "choices": [
+            "einkaufen",
+            "kaufe ein",
+            "einkaufe"
+          ],
+          "answers": [
+            "einkaufen"
+          ],
+          "note": "Modal fiille ayrılmaz: muss … einkaufen."
+        },
+        {
+          "id": "tr-de.u16.l04.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.du",
+            "item.was",
+            "item.machen",
+            "item.normalerweise",
+            "item.ich",
+            "item.dann",
+            "item.aufstehen",
+            "item.duschen",
+            "item.zuerst",
+            "item.und",
+            "item.danach",
+            "item.fruehstuecken"
+          ],
+          "targetItemIds": [
+            "item.du"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Was machst du normalerweise?",
+              "translation": "Normalde ne yaparsın?"
+            },
+            {
+              "speaker": "b",
+              "text": "Zuerst stehe ich auf, dann dusche ich.",
+              "translation": "Önce kalkarım, sonra duş alırım."
+            },
+            {
+              "speaker": "a",
+              "text": "Und danach?",
+              "translation": "Ya ondan sonra?"
+            }
+          ],
+          "choices": [
+            "Danach frühstücke ich.",
+            "Danach ich frühstücke.",
+            "Ich bin nie."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u16.l04.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.kochen",
+            "item.am",
+            "item.abend",
+            "item.manchmal",
+            "item.frueh"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bazen akşam yemeği pişiririm.",
+          "answer": "Manchmal koche ich am Abend.",
+          "distractors": [
+            "ich koche",
+            "früh"
+          ]
+        },
+        {
+          "id": "tr-de.u16.l04.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.mein",
+            "item.zimmer",
+            "item.aufraeumen",
+            "item.jeden_tag"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Her gün odamı toplarım.",
+          "answer": "Jeden Tag räume ich mein Zimmer auf.",
+          "distractors": [
+            "aufräume",
+            "an"
+          ]
+        },
+        {
+          "id": "tr-de.u16.l04.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sie",
+            "item.sie_formal",
+            "item.sehen",
+            "item.fernsehen",
+            "item.nie",
+            "item.nicht"
+          ],
+          "targetItemIds": [
+            "item.sie"
+          ],
+          "answer": "Sie sieht nie fern.",
+          "distractors": [
+            "nicht",
+            "sehen"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u16.l04.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.wir",
+            "item.kaufen",
+            "item.zuerst",
+            "item.einkaufen",
+            "item.danach"
+          ],
+          "targetItemIds": [
+            "item.wir"
+          ],
+          "answer": "Zuerst kaufen wir ein.",
+          "distractors": [
+            "danach",
+            "kauft"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u16.l04.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.sechs",
+            "item.uhr",
+            "item.um",
+            "item.aufstehen"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Saat altıda kalkarım.",
+          "answers": [
+            "Ich stehe um sechs Uhr auf.",
+            "Ich stehe um 6 Uhr auf.",
+            "Um sechs Uhr stehe ich auf."
+          ]
+        },
+        {
+          "id": "tr-de.u16.l04.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.am",
+            "item.abend",
+            "item.immer",
+            "item.muede"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toSource",
+          "prompt": "Ich bin am Abend immer müde.",
+          "answers": [
+            "Akşamları hep yorgunum.",
+            "Akşam her zaman yorgunum.",
+            "Akşamları her zaman yorgunum."
+          ]
+        },
+        {
+          "id": "tr-de.u16.l04.e14",
+          "type": "reading",
+          "itemIds": [
+            "item.er",
+            "item.sechs",
+            "item.uhr",
+            "item.kaffee",
+            "item.trinken",
+            "item.um",
+            "item.dann",
+            "item.aufstehen",
+            "item.fruehstuecken",
+            "item.duschen",
+            "item.zuerst",
+            "item.immer",
+            "item.jeden_tag",
+            "item.sein",
+            "item.aber",
+            "item.am",
+            "item.sehen",
+            "item.kaufen",
+            "item.nachmittag",
+            "item.einkaufen",
+            "item.aufraeumen",
+            "item.fernsehen",
+            "item.abend",
+            "item.nie",
+            "item.muede"
+          ],
+          "targetItemIds": [
+            "item.er"
+          ],
+          "title": "Ein Tag",
+          "paragraphs": [
+            {
+              "text": "Max steht jeden Tag um sechs Uhr auf. Zuerst duscht er, dann frühstückt er. Er trinkt immer einen Kaffee.",
+              "translation": "Max her gün saat altıda kalkar. Önce duş alır, sonra kahvaltı yapar. Her zaman bir kahve içer."
+            },
+            {
+              "text": "Am Nachmittag kauft er ein. Am Abend ist er müde. Er sieht fern, aber er räumt nie auf!",
+              "translation": "Öğleden sonra alışveriş yapar. Akşam yorgundur. Televizyon izler ama hiç toparlamaz!"
+            }
+          ],
+          "questions": [
+            {
+              "prompt": "Max her sabah ne içer?",
+              "choices": [
+                "Bir kahve",
+                "Bir çay",
+                "Bir meyve suyu"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "prompt": "Max ne yapmaz?",
+              "choices": [
+                "Toparlamaz",
+                "Televizyon izlemez",
+                "Alışveriş yapmaz"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

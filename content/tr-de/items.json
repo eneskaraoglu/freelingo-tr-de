@@ -5859,6 +5859,335 @@
       "pos": "noun",
       "cefr": "A1",
       "note": "Der Zug hat Verspätung. = Trenin rötarı var."
+    },
+    {
+      "id": "item.aufstehen",
+      "text": "aufstehen",
+      "translations": [
+        "kalkmak (yataktan)"
+      ],
+      "forms": [
+        "stehe auf",
+        "stehst auf",
+        "steht auf",
+        "stehen auf",
+        "aufgestanden"
+      ],
+      "lex": {
+        "present": {
+          "ich": "stehe auf",
+          "du": "stehst auf",
+          "er": "steht auf",
+          "wir": "stehen auf",
+          "ihr": "steht auf",
+          "sie": "stehen auf"
+        },
+        "aux": "sein",
+        "partizip2": "aufgestanden",
+        "separablePrefix": "auf"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "Ich stehe um sieben Uhr auf. = Saat yedide kalkarım."
+    },
+    {
+      "id": "item.fruehstuecken",
+      "text": "frühstücken",
+      "translations": [
+        "kahvaltı yapmak"
+      ],
+      "forms": [
+        "frühstücke",
+        "frühstückst",
+        "frühstückt",
+        "gefrühstückt"
+      ],
+      "lex": {
+        "present": {
+          "ich": "frühstücke",
+          "du": "frühstückst",
+          "er": "frühstückt",
+          "wir": "frühstücken",
+          "ihr": "frühstückt",
+          "sie": "frühstücken"
+        },
+        "aux": "haben",
+        "partizip2": "gefrühstückt"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "Ayrılmaz: Ich frühstücke um acht Uhr."
+    },
+    {
+      "id": "item.duschen",
+      "text": "duschen",
+      "translations": [
+        "duş almak"
+      ],
+      "forms": [
+        "dusche",
+        "duschst",
+        "duscht",
+        "geduscht"
+      ],
+      "lex": {
+        "present": {
+          "ich": "dusche",
+          "du": "duschst",
+          "er": "duscht",
+          "wir": "duschen",
+          "ihr": "duscht",
+          "sie": "duschen"
+        },
+        "aux": "haben",
+        "partizip2": "geduscht"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.zuerst",
+      "text": "zuerst",
+      "translations": [
+        "önce",
+        "ilk önce"
+      ],
+      "pos": "adverb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.danach",
+      "text": "danach",
+      "translations": [
+        "ondan sonra",
+        "sonra"
+      ],
+      "pos": "adverb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.normalerweise",
+      "text": "normalerweise",
+      "translations": [
+        "normalde",
+        "genellikle"
+      ],
+      "pos": "adverb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.einkaufen",
+      "text": "einkaufen",
+      "translations": [
+        "alışveriş yapmak"
+      ],
+      "forms": [
+        "kaufe ein",
+        "kaufst ein",
+        "kauft ein",
+        "kaufen ein",
+        "eingekauft"
+      ],
+      "lex": {
+        "present": {
+          "ich": "kaufe ein",
+          "du": "kaufst ein",
+          "er": "kauft ein",
+          "wir": "kaufen ein",
+          "ihr": "kauft ein",
+          "sie": "kaufen ein"
+        },
+        "aux": "haben",
+        "partizip2": "eingekauft",
+        "separablePrefix": "ein"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.aufraeumen",
+      "text": "aufräumen",
+      "translations": [
+        "toplamak",
+        "toparlamak"
+      ],
+      "forms": [
+        "räume auf",
+        "räumst auf",
+        "räumt auf",
+        "räumen auf",
+        "aufgeräumt"
+      ],
+      "lex": {
+        "present": {
+          "ich": "räume auf",
+          "du": "räumst auf",
+          "er": "räumt auf",
+          "wir": "räumen auf",
+          "ihr": "räumt auf",
+          "sie": "räumen auf"
+        },
+        "aux": "haben",
+        "partizip2": "aufgeräumt",
+        "separablePrefix": "auf"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.anrufen",
+      "text": "anrufen",
+      "translations": [
+        "telefon etmek",
+        "aramak"
+      ],
+      "forms": [
+        "rufe an",
+        "rufst an",
+        "ruft an",
+        "rufen an",
+        "angerufen"
+      ],
+      "lex": {
+        "present": {
+          "ich": "rufe an",
+          "du": "rufst an",
+          "er": "ruft an",
+          "wir": "rufen an",
+          "ihr": "ruft an",
+          "sie": "rufen an"
+        },
+        "aux": "haben",
+        "partizip2": "angerufen",
+        "separablePrefix": "an"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "anrufen + Akkusativ: Ich rufe meine Mutter an. = Annemi arıyorum."
+    },
+    {
+      "id": "item.fernsehen",
+      "text": "fernsehen",
+      "translations": [
+        "televizyon izlemek"
+      ],
+      "forms": [
+        "sehe fern",
+        "siehst fern",
+        "sieht fern",
+        "sehen fern",
+        "seht fern",
+        "ferngesehen"
+      ],
+      "lex": {
+        "present": {
+          "ich": "sehe fern",
+          "du": "siehst fern",
+          "er": "sieht fern",
+          "wir": "sehen fern",
+          "ihr": "seht fern",
+          "sie": "sehen fern"
+        },
+        "aux": "haben",
+        "partizip2": "ferngesehen",
+        "separablePrefix": "fern",
+        "stemChange": "e>ie"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.abend",
+      "text": "der Abend",
+      "translations": [
+        "akşam"
+      ],
+      "forms": [
+        "Abend",
+        "Abende"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Abende"
+      },
+      "pos": "noun",
+      "cefr": "A1",
+      "note": "am Abend = akşamleyin"
+    },
+    {
+      "id": "item.das_essen",
+      "text": "das Essen",
+      "translations": [
+        "yemek"
+      ],
+      "forms": [
+        "Essen"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Essen"
+      },
+      "pos": "noun",
+      "cefr": "A1",
+      "note": "İsim büyük harfle: das Essen. Fiil küçük harfle: essen."
+    },
+    {
+      "id": "item.immer",
+      "text": "immer",
+      "translations": [
+        "her zaman",
+        "hep"
+      ],
+      "pos": "adverb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.oft",
+      "text": "oft",
+      "translations": [
+        "sık sık",
+        "çoğu zaman"
+      ],
+      "pos": "adverb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.manchmal",
+      "text": "manchmal",
+      "translations": [
+        "bazen"
+      ],
+      "pos": "adverb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.nie",
+      "text": "nie",
+      "translations": [
+        "asla",
+        "hiç"
+      ],
+      "pos": "adverb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.jeden_tag",
+      "text": "jeden Tag",
+      "translations": [
+        "her gün"
+      ],
+      "pos": "phrase",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.muede",
+      "text": "müde",
+      "translations": [
+        "yorgun",
+        "uykulu"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
     }
   ]
 }
