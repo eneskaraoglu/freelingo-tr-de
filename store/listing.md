@@ -18,17 +18,17 @@ descriptions may say that the app is free.
 
 ### Uygulama adı
 ```
-Freelingo: İngilizce Öğren
+Freelingo: Almanca Öğren
 ```
 
 ### Kısa açıklama
 ```
-Kısa derslerle İngilizce öğren. Ücretsiz, reklamsız, hesap gerektirmez.
+Kısa derslerle Almanca öğren. Ücretsiz, reklamsız, hesap gerektirmez.
 ```
 
 ### Tam açıklama
 ```
-Freelingo, Türkçe konuşanlar için hazırlanmış ücretsiz bir İngilizce öğrenme uygulamasıdır. Günde birkaç dakikalık kısa derslerle kelime ve cümle öğren, dinle, yaz ve sesli söyle.
+Freelingo, Türkçe konuşanlar için hazırlanmış ücretsiz bir Almanca öğrenme uygulamasıdır. Günde birkaç dakikalık kısa derslerle kelime ve cümle öğren, dinle, yaz ve sesli söyle.
 
 TAMAMEN ÜCRETSİZ
 • Reklam yok, abonelik yok, satın alma yok.
@@ -41,11 +41,11 @@ VERİLERİN SENDE KALIR
 • İnternetsiz de çalışır.
 
 NASIL ÖĞRENİRSİN?
-• Anlamını seç: kelimelerin Türkçesini ve İngilizcesini bul.
+• Anlamını seç: kelimelerin Türkçesini ve Almancasını bul.
 • Eşleştir: kelime çiftlerini birleştir.
 • Cümle kur: kelime kartlarıyla cümleyi oluştur.
 • Dinle ve yaz: duyduğun cümleyi kur; istersen yavaş dinle.
-• Yazarak cevap ver: küçük yazım hatalarında seni anlayışla düzeltir.
+• Yazarak cevap ver: ä, ö, ü ve ß için ayrı tuşlar var; küçük yazım hatalarında seni anlayışla düzeltir.
 • Sesli söyle: cümleyi yüksek sesle söyle, doğrusunu dinle, kendini değerlendir. Mikrofon kullanılmaz.
 
 AKILLI TEKRAR
@@ -54,20 +54,23 @@ AKILLI TEKRAR
 
 TÜRKÇE KONUŞANLAR İÇİN
 • Tüm açıklamalar Türkçe.
-• Her ünitede kısa bir dil bilgisi rehberi var.
-• Türkçe konuşanların zorlandığı konulara özel dikkat: he/she/it, "be" fiili, çoğul -s ve dahası.
+• Her ünitede Türkçeyle karşılaştıran kısa bir dil bilgisi rehberi var.
+• Türkçe konuşanların zorlandığı konulara özel dikkat: der/die/das, fiilin cümledeki yeri, haller, ayrılabilen fiiller.
+• Artikeller, fiil çekimi, zamirler ve sayılar için alıştırmalı başvuru kartları.
 
 MOTİVASYON
 • Günlük hedef, seri günleri ve XP.
 • İstersen günlük hatırlatma (yerel bildirim).
 
 ŞU AN UYGULAMADA
-• Başlangıç bölümü: selamlaşma, sayılar ve renkler, aile – 3 ünite, 17 ders ve yaklaşık 100 kelime.
+• Başlangıç ve A1 seviyesi: selamlaşmadan geçmiş zamana 20 ünite, 100 ders ve yaklaşık 480 kelime ve kalıp.
 • Yeni üniteler güncellemelerle eklenir; bitirdiğin dersler güncellemelerde korunur.
+
+Almanca sesler telefonunun metin okuma (TTS) motoruyla çalınır; Almanca ses yüklü değilse uygulama nasıl yükleyeceğini gösterir.
 
 Freelingo 13 yaş ve üzeri kullanıcılar için hazırlanmıştır.
 
-Gizlilik politikası: https://eneskaraoglu.github.io/freelingo/privacy/
+Gizlilik politikası: https://eneskaraoglu.github.io/freelingo-tr-de/privacy/
 ```
 
 ### Ekran görüntüsü açıklamaları (sıra ile)
@@ -77,7 +80,7 @@ Gizlilik politikası: https://eneskaraoglu.github.io/freelingo/privacy/
 | `screenshots/phone/2-choose.png` | Anında geri bildirim |
 | `screenshots/phone/3-match.png` | Kelimeleri eşleştir |
 | `screenshots/phone/4-wordbank.png` | Kelime kartlarıyla cümle kur |
-| `screenshots/phone/5-listen.png` | Dinle, istersen yavaş dinle |
+| `screenshots/phone/5-type.png` | ä, ö, ü ve ß tuşlarıyla yaz |
 | `screenshots/phone/6-speak.png` | Sesli söyle ve doğrusunu dinle |
 | `screenshots/phone/7-results.png` | XP, günlük hedef ve seri |
 | `screenshots/phone/8-guidebook.png` | Her ünitede Türkçe dil bilgisi rehberi |
@@ -88,17 +91,17 @@ Gizlilik politikası: https://eneskaraoglu.github.io/freelingo/privacy/
 
 ### App name
 ```
-Freelingo: Learn English
+Freelingo: Learn German
 ```
 
 ### Short description
 ```
-Learn English in short lessons. Free, no ads, no account needed.
+Learn German in short lessons. Free, no ads, no account needed.
 ```
 
 ### Full description
 ```
-Freelingo is a free app for Turkish speakers who want to learn English. Learn words and sentences in short lessons of a few minutes a day: listen, type, build sentences and speak aloud.
+Freelingo is a free app for Turkish speakers who want to learn German. Learn words and sentences in short lessons of a few minutes a day: listen, type, build sentences and speak aloud.
 
 COMPLETELY FREE
 • No ads, no subscription, no purchases.
@@ -111,11 +114,11 @@ YOUR DATA STAYS WITH YOU
 • Works offline.
 
 HOW YOU LEARN
-• Choose the meaning: find the Turkish or English for each word.
+• Choose the meaning: find the Turkish or German for each word.
 • Match: join word pairs.
 • Build sentences from word tiles.
 • Listen and build what you hear, with a slow option.
-• Type your answer: small typos are corrected kindly.
+• Type your answer: keys for ä, ö, ü and ß, and small typos are corrected kindly.
 • Speak aloud: say the sentence, hear the model and rate yourself. The microphone is not used.
 
 SMART REVIEW
@@ -124,20 +127,23 @@ SMART REVIEW
 
 MADE FOR TURKISH SPEAKERS
 • All explanations are in Turkish.
-• A short grammar guide in every unit.
-• Extra focus on what Turkish speakers find hard: he/she/it, the verb "be", plural -s and more.
+• A short grammar guide in every unit that compares German with Turkish.
+• Extra focus on what Turkish speakers find hard: der/die/das, word order, cases and separable verbs.
+• Reference sheets with practice for articles, verb forms, pronouns and numbers.
 
 MOTIVATION
 • Daily goal, streak days and XP.
 • Optional daily reminder (local notification).
 
 IN THE APP TODAY
-• Beginner section: greetings, numbers and colours, family – 3 units, 17 lessons and about 100 words.
+• Beginner and A1 level: 20 units from greetings to the past tense, 100 lessons and about 480 words and phrases.
 • New units are added in updates; the lessons you finished are kept across updates.
+
+German audio uses your phone's text-to-speech engine; if no German voice is installed, the app shows how to add one.
 
 Freelingo is for users aged 13 and over.
 
-Privacy policy: https://eneskaraoglu.github.io/freelingo/privacy/
+Privacy policy: https://eneskaraoglu.github.io/freelingo-tr-de/privacy/
 ```
 
 ### Screenshot captions (in order)
@@ -147,7 +153,7 @@ Privacy policy: https://eneskaraoglu.github.io/freelingo/privacy/
 | `screenshots/phone/2-choose.png` | Instant feedback |
 | `screenshots/phone/3-match.png` | Match the words |
 | `screenshots/phone/4-wordbank.png` | Build sentences from word tiles |
-| `screenshots/phone/5-listen.png` | Listen, slowly if you like |
+| `screenshots/phone/5-type.png` | Type with keys for ä, ö, ü and ß |
 | `screenshots/phone/6-speak.png` | Speak aloud and hear the model |
 | `screenshots/phone/7-results.png` | XP, daily goal and streak |
 | `screenshots/phone/8-guidebook.png` | A grammar guide in every unit (in Turkish) |
@@ -162,18 +168,18 @@ Privacy policy: https://eneskaraoglu.github.io/freelingo/privacy/
 | Tags | Education, Language learning |
 | Contact email | eneskaraoglu@gmail.com |
 | Website | https://eneskaraoglu.github.io |
-| Privacy policy | https://eneskaraoglu.github.io/freelingo/privacy/ |
+| Privacy policy | https://eneskaraoglu.github.io/freelingo-tr-de/privacy/ |
 
 ## Graphics checklist
 
 | Asset | Size | Status |
 |---|---|---|
-| Phone screenshots | 1080×2160 PNG, 8 files | Ready: `store/screenshots/phone/` |
+| Phone screenshots | 1080×2160 PNG, 8 files | To do: `store/screenshots/phone/` |
 | App icon | 512×512 PNG, 32-bit with alpha, max 1 MB | Ready: `store/icon-512.png` (28 KB) |
 | Feature graphic | 1024×500 JPEG or 24-bit PNG, no alpha | Ready: `store/feature-graphic.png` (24-bit) |
 
 Icon and feature graphic are original (blue `#1A6FD8`, white speech bubble
-with an "F", amber spark). Sources are in `store/graphics/`; after a change
+with an "F", amber spark, and a round black-red-gold badge for German). Sources are in `store/graphics/`; after a change
 run `npx tsx store/render-graphics.ts` (needs Chrome and ffmpeg), which also
 writes the app's icons, adaptive icon layers, splash image and favicon in
 `assets/`.
