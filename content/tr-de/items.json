@@ -944,6 +944,491 @@
       ],
       "pos": "adjective",
       "cefr": "preA1"
+    },
+    {
+      "id": "item.familie",
+      "text": "die Familie",
+      "translations": [
+        "aile"
+      ],
+      "forms": [
+        "Familie",
+        "Familien"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Familien"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.mutter",
+      "text": "die Mutter",
+      "translations": [
+        "anne"
+      ],
+      "forms": [
+        "Mutter",
+        "Mütter"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Mütter"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.vater",
+      "text": "der Vater",
+      "translations": [
+        "baba"
+      ],
+      "forms": [
+        "Vater",
+        "Väter"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Väter"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.eltern",
+      "text": "die Eltern",
+      "translations": [
+        "anne baba",
+        "ebeveyn"
+      ],
+      "forms": [
+        "Eltern"
+      ],
+      "lex": {
+        "pluralOnly": true
+      },
+      "pos": "noun",
+      "cefr": "preA1",
+      "note": "Sadece çoğul kullanılır: die Eltern."
+    },
+    {
+      "id": "item.mein",
+      "text": "mein",
+      "translations": [
+        "benim"
+      ],
+      "forms": [
+        "meine",
+        "meinen"
+      ],
+      "pos": "possessive",
+      "cefr": "preA1",
+      "note": "der ve das kelimelerinden önce mein, die ve çoğuldan önce meine: mein Vater, meine Mutter."
+    },
+    {
+      "id": "item.das_ist",
+      "text": "das ist",
+      "translations": [
+        "bu",
+        "bu …dir"
+      ],
+      "forms": [
+        "das sind"
+      ],
+      "pos": "phrase",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.bruder",
+      "text": "der Bruder",
+      "translations": [
+        "erkek kardeş",
+        "abi",
+        "ağabey"
+      ],
+      "forms": [
+        "Bruder",
+        "Brüder"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Brüder"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.schwester",
+      "text": "die Schwester",
+      "translations": [
+        "kız kardeş",
+        "abla"
+      ],
+      "forms": [
+        "Schwester",
+        "Schwestern"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Schwestern"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.geschwister",
+      "text": "die Geschwister",
+      "translations": [
+        "kardeşler"
+      ],
+      "forms": [
+        "Geschwister"
+      ],
+      "lex": {
+        "pluralOnly": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.dein",
+      "text": "dein",
+      "translations": [
+        "senin"
+      ],
+      "forms": [
+        "deine",
+        "deinen"
+      ],
+      "pos": "possessive",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.kind",
+      "text": "das Kind",
+      "translations": [
+        "çocuk"
+      ],
+      "forms": [
+        "Kind",
+        "Kinder"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Kinder"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.zusammen",
+      "text": "zusammen",
+      "translations": [
+        "birlikte",
+        "beraber"
+      ],
+      "pos": "adverb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.sohn",
+      "text": "der Sohn",
+      "translations": [
+        "oğul"
+      ],
+      "forms": [
+        "Sohn",
+        "Söhne"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Söhne"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.tochter",
+      "text": "die Tochter",
+      "translations": [
+        "kız",
+        "kız evlat"
+      ],
+      "forms": [
+        "Tochter",
+        "Töchter"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Töchter"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.oma",
+      "text": "die Oma",
+      "translations": [
+        "büyükanne",
+        "babaanne",
+        "anneanne",
+        "nine"
+      ],
+      "forms": [
+        "Oma",
+        "Omas"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Omas"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.opa",
+      "text": "der Opa",
+      "translations": [
+        "büyükbaba",
+        "dede"
+      ],
+      "forms": [
+        "Opa",
+        "Opas"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Opas"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.hund",
+      "text": "der Hund",
+      "translations": [
+        "köpek"
+      ],
+      "forms": [
+        "Hund",
+        "Hunde"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Hunde"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.katze",
+      "text": "die Katze",
+      "translations": [
+        "kedi"
+      ],
+      "forms": [
+        "Katze",
+        "Katzen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Katzen"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.mann",
+      "text": "der Mann",
+      "translations": [
+        "adam",
+        "erkek",
+        "koca",
+        "eş"
+      ],
+      "forms": [
+        "Mann",
+        "Männer"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Männer"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.frau",
+      "text": "die Frau",
+      "translations": [
+        "kadın",
+        "karı",
+        "eş",
+        "hanım"
+      ],
+      "forms": [
+        "Frau",
+        "Frauen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Frauen"
+      },
+      "pos": "noun",
+      "cefr": "preA1",
+      "note": "Frau + soyadı = … Hanım: Frau Müller."
+    },
+    {
+      "id": "item.verheiratet",
+      "text": "verheiratet",
+      "translations": [
+        "evli"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.ledig",
+      "text": "ledig",
+      "translations": [
+        "bekâr",
+        "bekar"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.geschieden",
+      "text": "geschieden",
+      "translations": [
+        "boşanmış"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.lieben",
+      "text": "lieben",
+      "translations": [
+        "sevmek"
+      ],
+      "forms": [
+        "liebe",
+        "liebst",
+        "liebt",
+        "geliebt"
+      ],
+      "lex": {
+        "present": {
+          "ich": "liebe",
+          "du": "liebst",
+          "er": "liebt",
+          "wir": "lieben",
+          "ihr": "liebt",
+          "sie": "lieben"
+        },
+        "aux": "haben",
+        "partizip2": "geliebt"
+      },
+      "pos": "verb",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.freund",
+      "text": "der Freund",
+      "translations": [
+        "arkadaş",
+        "erkek arkadaş"
+      ],
+      "forms": [
+        "Freund",
+        "Freunde"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Freunde"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.freundin",
+      "text": "die Freundin",
+      "translations": [
+        "arkadaş (kız)",
+        "kız arkadaş"
+      ],
+      "forms": [
+        "Freundin",
+        "Freundinnen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Freundinnen"
+      },
+      "pos": "noun",
+      "cefr": "preA1",
+      "note": "-in eki kadınları gösterir: der Freund → die Freundin."
+    },
+    {
+      "id": "item.foto",
+      "text": "das Foto",
+      "translations": [
+        "fotoğraf"
+      ],
+      "forms": [
+        "Foto",
+        "Fotos"
+      ],
+      "lex": {
+        "gender": "n",
+        "plural": "die Fotos"
+      },
+      "pos": "noun",
+      "cefr": "preA1"
+    },
+    {
+      "id": "item.unser",
+      "text": "unser",
+      "translations": [
+        "bizim"
+      ],
+      "forms": [
+        "unsere",
+        "unseren"
+      ],
+      "pos": "possessive",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.nett",
+      "text": "nett",
+      "translations": [
+        "iyi kalpli",
+        "sevimli",
+        "kibar",
+        "hoş"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.grosseltern",
+      "text": "die Großeltern",
+      "translations": [
+        "büyükanne ve büyükbaba",
+        "büyükler"
+      ],
+      "forms": [
+        "Großeltern"
+      ],
+      "lex": {
+        "pluralOnly": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
     }
   ]
 }

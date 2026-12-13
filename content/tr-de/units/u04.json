@@ -1,0 +1,1797 @@
+{
+  "id": "tr-de.u04",
+  "sectionId": "tr-de.s1",
+  "order": 4,
+  "title": "Meine Familie",
+  "canDo": "Ailemi tanıtabilir, kardeşlerimi ve ebeveynlerimi anlatabilirim.",
+  "guidebook": "## der, die, das\n\nTürkçede kelimelerin cinsiyeti yoktur. Almancada her ismin bir cinsiyeti ve kendi artikeli vardır:\n\n- **der** (eril): der Vater, der Bruder, der Sohn\n- **die** (dişil): die Mutter, die Schwester, die Tochter\n- **das** (nötr): das Kind, das Foto\n- Çoğulda hepsi **die** olur: die Eltern, die Kinder\n\nArtikel çoğu zaman anlamdan tahmin edilemez (das Kind = çocuk, nötr). Bu yüzden her ismi artikeliyle birlikte öğren: *der Hund*, *die Katze*.\n\nİsimler her zaman büyük harfle yazılır: der **H**und.\n\n## Benim, senin: mein, dein\n\n- der ve das kelimeleri: **mein** Vater, **mein** Kind, **dein** Bruder\n- die ve çoğul: **meine** Mutter, **meine** Eltern, **deine** Schwester\n- **unser** = bizim: *unser Hund*, *unsere Familie*\n\n## Bu kim?\n\n- **Wer ist das?** = Bu kim?\n- **Das ist mein Bruder.** = Bu benim erkek kardeşim.\n- **Das sind meine Eltern.** = Bunlar benim annemle babam.\n\n## Kardeşim var: haben + einen / eine / ein\n\nTürkçede \"bir kardeşim var\" deriz. Almancada **haben** kullanılır ve der kelimelerinde artikel **einen** olur:\n\n- der Bruder → Ich habe **einen** Bruder.\n- die Schwester → Ich habe **eine** Schwester.\n- das Kind → Ich habe **ein** Kind.\n\nBunun nedenini (Akkusativ) Ünite 6'da öğreneceksin; şimdilik kalıp olarak öğren.\n\n## Medeni durum\n\n- **Ich bin verheiratet.** = Evliyim. **Ich bin ledig.** = Bekârım. **Ich bin geschieden.** = Boşandım.\n- **mein Mann** = kocam / eşim, **meine Frau** = karım / eşim\n\n## Okunuş\n\n- **V** \"f\" okunur: **V**ater = \"faatır\"\n- **sch** = \"ş\": **Sch**wester = \"şvestır\"\n- **ch** a, o, u'dan sonra gırtlaktan: To**ch**ter\n- **ä** \"e\" gibi okunur: V**ä**ter; **ü**: Br**ü**der",
+  "lessons": [
+    {
+      "id": "tr-de.u04.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": [
+        "item.familie",
+        "item.mutter",
+        "item.vater",
+        "item.eltern",
+        "item.mein",
+        "item.das_ist"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u04.l01.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.mutter"
+          ],
+          "targetItemIds": [
+            "item.mutter"
+          ],
+          "direction": "toSource",
+          "prompt": "die Mutter",
+          "choices": [
+            "anne",
+            "baba",
+            "aile"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u04.l01.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.vater"
+          ],
+          "targetItemIds": [
+            "item.vater"
+          ],
+          "direction": "toSource",
+          "prompt": "der Vater",
+          "choices": [
+            "baba",
+            "anne",
+            "kardeş"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u04.l01.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.familie"
+          ],
+          "targetItemIds": [
+            "item.familie"
+          ],
+          "direction": "toTarget",
+          "prompt": "aile",
+          "choices": [
+            "die Familie",
+            "die Eltern",
+            "die Mutter"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u04.l01.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.familie",
+            "item.mutter",
+            "item.vater",
+            "item.eltern"
+          ],
+          "targetItemIds": [
+            "item.familie",
+            "item.mutter",
+            "item.vater",
+            "item.eltern"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.familie",
+              "target": "die Familie",
+              "source": "aile"
+            },
+            {
+              "itemId": "item.mutter",
+              "target": "die Mutter",
+              "source": "anne"
+            },
+            {
+              "itemId": "item.vater",
+              "target": "der Vater",
+              "source": "baba"
+            },
+            {
+              "itemId": "item.eltern",
+              "target": "die Eltern",
+              "source": "anne baba"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u04.l01.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.mutter",
+            "item.mein",
+            "item.das_ist"
+          ],
+          "targetItemIds": [
+            "item.mein"
+          ],
+          "sentence": "Das ist ___ Mutter.",
+          "translation": "Bu benim annem.",
+          "choices": [
+            "meine",
+            "mein",
+            "meinen"
+          ],
+          "answers": [
+            "meine"
+          ],
+          "note": "die Mutter → meine Mutter."
+        },
+        {
+          "id": "tr-de.u04.l01.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.vater",
+            "item.mein",
+            "item.das_ist"
+          ],
+          "targetItemIds": [
+            "item.mein"
+          ],
+          "sentence": "Das ist ___ Vater.",
+          "translation": "Bu benim babam.",
+          "choices": [
+            "mein",
+            "meine",
+            "meinen"
+          ],
+          "answers": [
+            "mein"
+          ],
+          "note": "der Vater → mein Vater."
+        },
+        {
+          "id": "tr-de.u04.l01.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.familie",
+            "item.mein",
+            "item.das_ist"
+          ],
+          "targetItemIds": [
+            "item.familie"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bu benim ailem.",
+          "answer": "Das ist meine Familie.",
+          "distractors": [
+            "mein",
+            "sind"
+          ]
+        },
+        {
+          "id": "tr-de.u04.l01.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.eltern",
+            "item.mein",
+            "item.das_ist",
+            "item.vater"
+          ],
+          "targetItemIds": [
+            "item.eltern"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bunlar benim annemle babam.",
+          "answer": "Das sind meine Eltern.",
+          "distractors": [
+            "ist",
+            "Vater"
+          ],
+          "note": "Çoğul için: das sind."
+        },
+        {
+          "id": "tr-de.u04.l01.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.heissen",
+            "item.vater",
+            "item.mein",
+            "item.mutter"
+          ],
+          "targetItemIds": [
+            "item.vater"
+          ],
+          "answer": "Mein Vater heißt Ali.",
+          "distractors": [
+            "Mutter",
+            "meine"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u04.l01.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.mutter",
+            "item.mein",
+            "item.das_ist"
+          ],
+          "targetItemIds": [
+            "item.mutter"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bu benim annem.",
+          "answers": [
+            "Das ist meine Mutter."
+          ]
+        },
+        {
+          "id": "tr-de.u04.l01.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.wohnen",
+            "item.in",
+            "item.eltern",
+            "item.mein"
+          ],
+          "targetItemIds": [
+            "item.eltern"
+          ],
+          "direction": "toSource",
+          "prompt": "Meine Eltern wohnen in Ankara.",
+          "answers": [
+            "Annemle babam Ankara'da oturuyor.",
+            "Ailem Ankara'da oturuyor.",
+            "Annem ve babam Ankara'da oturuyor.",
+            "Annemle babam Ankara'da yaşıyor.",
+            "Annem ve babam Ankara'da yaşıyor."
+          ]
+        },
+        {
+          "id": "tr-de.u04.l01.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.und",
+            "item.sein",
+            "item.familie",
+            "item.mutter",
+            "item.vater",
+            "item.mein",
+            "item.das_ist"
+          ],
+          "targetItemIds": [
+            "item.das_ist"
+          ],
+          "text": "Das ist meine Familie: meine Mutter und mein Vater.",
+          "translation": "Bu benim ailem: annem ve babam."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u04.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": [
+        "item.bruder",
+        "item.schwester",
+        "item.geschwister",
+        "item.dein",
+        "item.kind",
+        "item.zusammen"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u04.l02.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.bruder"
+          ],
+          "targetItemIds": [
+            "item.bruder"
+          ],
+          "direction": "toSource",
+          "prompt": "der Bruder",
+          "choices": [
+            "erkek kardeş",
+            "kız kardeş",
+            "baba"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u04.l02.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.schwester"
+          ],
+          "targetItemIds": [
+            "item.schwester"
+          ],
+          "direction": "toSource",
+          "prompt": "die Schwester",
+          "choices": [
+            "kız kardeş",
+            "erkek kardeş",
+            "anne"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u04.l02.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.kind"
+          ],
+          "targetItemIds": [
+            "item.kind"
+          ],
+          "direction": "toTarget",
+          "prompt": "çocuk",
+          "choices": [
+            "das Kind",
+            "der Kind",
+            "die Kind"
+          ],
+          "answerIndex": 0,
+          "note": "Kind nötrdür: das Kind."
+        },
+        {
+          "id": "tr-de.u04.l02.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.bruder",
+            "item.schwester",
+            "item.kind",
+            "item.geschwister",
+            "item.zusammen"
+          ],
+          "targetItemIds": [
+            "item.bruder",
+            "item.schwester",
+            "item.kind",
+            "item.geschwister",
+            "item.zusammen"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.bruder",
+              "target": "der Bruder",
+              "source": "erkek kardeş"
+            },
+            {
+              "itemId": "item.schwester",
+              "target": "die Schwester",
+              "source": "kız kardeş"
+            },
+            {
+              "itemId": "item.kind",
+              "target": "das Kind",
+              "source": "çocuk"
+            },
+            {
+              "itemId": "item.geschwister",
+              "target": "die Geschwister",
+              "source": "kardeşler"
+            },
+            {
+              "itemId": "item.zusammen",
+              "target": "zusammen",
+              "source": "birlikte"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u04.l02.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.heissen",
+            "item.wie",
+            "item.schwester",
+            "item.dein"
+          ],
+          "targetItemIds": [
+            "item.dein"
+          ],
+          "sentence": "Wie heißt ___ Schwester?",
+          "translation": "Kız kardeşinin adı ne?",
+          "choices": [
+            "deine",
+            "dein",
+            "meinen"
+          ],
+          "answers": [
+            "deine"
+          ]
+        },
+        {
+          "id": "tr-de.u04.l02.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.bruder"
+          ],
+          "targetItemIds": [
+            "item.bruder"
+          ],
+          "sentence": "Ich habe ___ Bruder.",
+          "translation": "Bir erkek kardeşim var.",
+          "choices": [
+            "einen",
+            "eine",
+            "ein"
+          ],
+          "answers": [
+            "einen"
+          ],
+          "note": "haben ile der kelimeleri einen olur: einen Bruder."
+        },
+        {
+          "id": "tr-de.u04.l02.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.schwester",
+            "item.bruder"
+          ],
+          "targetItemIds": [
+            "item.schwester"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bir kız kardeşim var.",
+          "answer": "Ich habe eine Schwester.",
+          "distractors": [
+            "einen",
+            "Bruder"
+          ]
+        },
+        {
+          "id": "tr-de.u04.l02.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.ich",
+            "item.und",
+            "item.wohnen",
+            "item.mein",
+            "item.geschwister",
+            "item.zusammen",
+            "item.dein"
+          ],
+          "targetItemIds": [
+            "item.zusammen"
+          ],
+          "direction": "toTarget",
+          "prompt": "Kardeşlerim ve ben birlikte oturuyoruz.",
+          "answer": "Meine Geschwister und ich wohnen zusammen.",
+          "distractors": [
+            "wohnt",
+            "dein"
+          ]
+        },
+        {
+          "id": "tr-de.u04.l02.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.du",
+            "item.haben",
+            "item.geschwister",
+            "item.kind"
+          ],
+          "targetItemIds": [
+            "item.geschwister"
+          ],
+          "answer": "Hast du Geschwister?",
+          "distractors": [
+            "Kind",
+            "hat"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u04.l02.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.kind"
+          ],
+          "targetItemIds": [
+            "item.kind"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bir çocuğum var.",
+          "answers": [
+            "Ich habe ein Kind."
+          ]
+        },
+        {
+          "id": "tr-de.u04.l02.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.heissen",
+            "item.wie",
+            "item.bruder",
+            "item.dein"
+          ],
+          "targetItemIds": [
+            "item.dein"
+          ],
+          "direction": "toSource",
+          "prompt": "Wie heißt dein Bruder?",
+          "answers": [
+            "Erkek kardeşinin adı ne?",
+            "Kardeşinin adı ne?",
+            "Abinin adı ne?",
+            "Ağabeyinin adı ne?"
+          ]
+        },
+        {
+          "id": "tr-de.u04.l02.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.und",
+            "item.haben",
+            "item.bruder",
+            "item.schwester"
+          ],
+          "targetItemIds": [
+            "item.bruder"
+          ],
+          "text": "Ich habe einen Bruder und eine Schwester.",
+          "translation": "Bir erkek kardeşim ve bir kız kardeşim var."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u04.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": [
+        "item.sohn",
+        "item.tochter",
+        "item.oma",
+        "item.opa",
+        "item.hund",
+        "item.katze"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u04.l03.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.tochter"
+          ],
+          "targetItemIds": [
+            "item.tochter"
+          ],
+          "direction": "toSource",
+          "prompt": "die Tochter",
+          "choices": [
+            "kız (evlat)",
+            "oğul",
+            "anne"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u04.l03.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.opa"
+          ],
+          "targetItemIds": [
+            "item.opa"
+          ],
+          "direction": "toSource",
+          "prompt": "der Opa",
+          "choices": [
+            "dede",
+            "baba",
+            "oğul"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u04.l03.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.katze"
+          ],
+          "targetItemIds": [
+            "item.katze"
+          ],
+          "direction": "toTarget",
+          "prompt": "kedi",
+          "choices": [
+            "die Katze",
+            "der Hund",
+            "die Oma"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u04.l03.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.sohn",
+            "item.tochter",
+            "item.oma",
+            "item.opa",
+            "item.hund"
+          ],
+          "targetItemIds": [
+            "item.sohn",
+            "item.tochter",
+            "item.oma",
+            "item.opa",
+            "item.hund"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.sohn",
+              "target": "der Sohn",
+              "source": "oğul"
+            },
+            {
+              "itemId": "item.tochter",
+              "target": "die Tochter",
+              "source": "kız"
+            },
+            {
+              "itemId": "item.oma",
+              "target": "die Oma",
+              "source": "büyükanne"
+            },
+            {
+              "itemId": "item.opa",
+              "target": "der Opa",
+              "source": "dede"
+            },
+            {
+              "itemId": "item.hund",
+              "target": "der Hund",
+              "source": "köpek"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u04.l03.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.das_ist",
+            "item.hund"
+          ],
+          "targetItemIds": [
+            "item.hund"
+          ],
+          "sentence": "Das ist ___ Hund.",
+          "translation": "Bu benim köpeğim.",
+          "choices": [
+            "mein",
+            "meine",
+            "einen"
+          ],
+          "answers": [
+            "mein"
+          ]
+        },
+        {
+          "id": "tr-de.u04.l03.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.katze"
+          ],
+          "targetItemIds": [
+            "item.katze"
+          ],
+          "sentence": "Ich habe ___ Katze.",
+          "translation": "Bir kedim var.",
+          "choices": [
+            "eine",
+            "einen",
+            "ein"
+          ],
+          "answers": [
+            "eine"
+          ]
+        },
+        {
+          "id": "tr-de.u04.l03.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.zehn",
+            "item.alt",
+            "item.jahr",
+            "item.mein",
+            "item.sohn",
+            "item.tochter"
+          ],
+          "targetItemIds": [
+            "item.sohn"
+          ],
+          "direction": "toTarget",
+          "prompt": "Oğlum on yaşında.",
+          "answer": "Mein Sohn ist zehn Jahre alt.",
+          "distractors": [
+            "Tochter",
+            "meine"
+          ]
+        },
+        {
+          "id": "tr-de.u04.l03.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.und",
+            "item.wohnen",
+            "item.in",
+            "item.mein",
+            "item.oma",
+            "item.opa",
+            "item.mutter"
+          ],
+          "targetItemIds": [
+            "item.oma"
+          ],
+          "direction": "toTarget",
+          "prompt": "Babaannem ve dedem Berlin'de oturuyor.",
+          "answer": "Meine Oma und mein Opa wohnen in Berlin.",
+          "distractors": [
+            "wohnt",
+            "Mutter"
+          ]
+        },
+        {
+          "id": "tr-de.u04.l03.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.haben",
+            "item.mein",
+            "item.tochter",
+            "item.hund",
+            "item.sohn"
+          ],
+          "targetItemIds": [
+            "item.tochter"
+          ],
+          "answer": "Meine Tochter hat einen Hund.",
+          "distractors": [
+            "Sohn",
+            "eine"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u04.l03.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.hund"
+          ],
+          "targetItemIds": [
+            "item.hund"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bir köpeğim var.",
+          "answers": [
+            "Ich habe einen Hund."
+          ],
+          "note": "der Hund → einen Hund."
+        },
+        {
+          "id": "tr-de.u04.l03.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.und",
+            "item.wohnen",
+            "item.zusammen",
+            "item.hund",
+            "item.katze"
+          ],
+          "targetItemIds": [
+            "item.katze"
+          ],
+          "direction": "toSource",
+          "prompt": "Der Hund und die Katze wohnen zusammen.",
+          "answers": [
+            "Köpek ve kedi birlikte yaşıyor.",
+            "Köpekle kedi birlikte yaşıyor.",
+            "Köpek ve kedi birlikte oturuyor."
+          ]
+        },
+        {
+          "id": "tr-de.u04.l03.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.haben",
+            "item.mein",
+            "item.oma",
+            "item.katze"
+          ],
+          "targetItemIds": [
+            "item.oma"
+          ],
+          "text": "Meine Oma hat eine Katze.",
+          "translation": "Büyükannemin bir kedisi var."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u04.l04",
+      "order": 4,
+      "kind": "learn",
+      "newItemIds": [
+        "item.mann",
+        "item.frau",
+        "item.verheiratet",
+        "item.ledig",
+        "item.geschieden",
+        "item.lieben"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u04.l04.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.verheiratet"
+          ],
+          "targetItemIds": [
+            "item.verheiratet"
+          ],
+          "direction": "toSource",
+          "prompt": "verheiratet",
+          "choices": [
+            "evli",
+            "bekâr",
+            "boşanmış"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u04.l04.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.ledig"
+          ],
+          "targetItemIds": [
+            "item.ledig"
+          ],
+          "direction": "toSource",
+          "prompt": "ledig",
+          "choices": [
+            "bekâr",
+            "evli",
+            "yaşlı"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u04.l04.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.frau"
+          ],
+          "targetItemIds": [
+            "item.frau"
+          ],
+          "direction": "toTarget",
+          "prompt": "kadın",
+          "choices": [
+            "die Frau",
+            "der Mann",
+            "das Kind"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u04.l04.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.mann",
+            "item.frau",
+            "item.verheiratet",
+            "item.geschieden"
+          ],
+          "targetItemIds": [
+            "item.mann",
+            "item.frau",
+            "item.verheiratet",
+            "item.geschieden"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.mann",
+              "target": "der Mann",
+              "source": "adam"
+            },
+            {
+              "itemId": "item.frau",
+              "target": "die Frau",
+              "source": "kadın"
+            },
+            {
+              "itemId": "item.verheiratet",
+              "target": "verheiratet",
+              "source": "evli"
+            },
+            {
+              "itemId": "item.geschieden",
+              "target": "geschieden",
+              "source": "boşanmış"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u04.l04.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.familie",
+            "item.mein",
+            "item.lieben"
+          ],
+          "targetItemIds": [
+            "item.lieben"
+          ],
+          "sentence": "Ich ___ meine Familie.",
+          "translation": "Ailemi seviyorum.",
+          "choices": [
+            "liebe",
+            "liebst",
+            "liebt"
+          ],
+          "answers": [
+            "liebe"
+          ]
+        },
+        {
+          "id": "tr-de.u04.l04.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.nein",
+            "item.ich",
+            "item.du",
+            "item.sein",
+            "item.verheiratet",
+            "item.ledig"
+          ],
+          "targetItemIds": [
+            "item.ledig"
+          ],
+          "sentence": "Bist du verheiratet? – Nein, ich bin ___.",
+          "translation": "Evli misin? – Hayır, bekârım.",
+          "choices": [
+            "ledig",
+            "verheiratet",
+            "alt"
+          ],
+          "answers": [
+            "ledig"
+          ]
+        },
+        {
+          "id": "tr-de.u04.l04.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.kommen",
+            "item.aus",
+            "item.deutschland",
+            "item.mein",
+            "item.mann",
+            "item.frau"
+          ],
+          "targetItemIds": [
+            "item.mann"
+          ],
+          "direction": "toTarget",
+          "prompt": "Kocam Almanya'dan geliyor.",
+          "answer": "Mein Mann kommt aus Deutschland.",
+          "distractors": [
+            "Frau",
+            "meine"
+          ]
+        },
+        {
+          "id": "tr-de.u04.l04.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.kommen",
+            "item.aus",
+            "item.mein",
+            "item.frau",
+            "item.mann"
+          ],
+          "targetItemIds": [
+            "item.frau"
+          ],
+          "direction": "toTarget",
+          "prompt": "Karım İzmirli.",
+          "answer": "Meine Frau kommt aus Izmir.",
+          "distractors": [
+            "Mann",
+            "mein"
+          ]
+        },
+        {
+          "id": "tr-de.u04.l04.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.er",
+            "item.geschieden",
+            "item.verheiratet"
+          ],
+          "targetItemIds": [
+            "item.geschieden"
+          ],
+          "answer": "Er ist geschieden.",
+          "distractors": [
+            "verheiratet",
+            "bin"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u04.l04.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.sein",
+            "item.verheiratet"
+          ],
+          "targetItemIds": [
+            "item.verheiratet"
+          ],
+          "direction": "toTarget",
+          "prompt": "Evliyim.",
+          "answers": [
+            "Ich bin verheiratet."
+          ]
+        },
+        {
+          "id": "tr-de.u04.l04.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.sie",
+            "item.sie_formal",
+            "item.das_ist",
+            "item.frau",
+            "item.verheiratet"
+          ],
+          "targetItemIds": [
+            "item.frau"
+          ],
+          "direction": "toSource",
+          "prompt": "Das ist Frau Kaya. Sie ist verheiratet.",
+          "answers": [
+            "Bu, Kaya Hanım. O evli.",
+            "Bu Kaya Hanım. Evli."
+          ]
+        },
+        {
+          "id": "tr-de.u04.l04.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.ich",
+            "item.heissen",
+            "item.sein",
+            "item.mein",
+            "item.mann",
+            "item.verheiratet"
+          ],
+          "targetItemIds": [
+            "item.mann"
+          ],
+          "text": "Ich bin verheiratet. Mein Mann heißt Emre.",
+          "translation": "Evliyim. Kocamın adı Emre."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u04.l05",
+      "order": 5,
+      "kind": "learn",
+      "newItemIds": [
+        "item.freund",
+        "item.freundin",
+        "item.foto",
+        "item.unser",
+        "item.nett",
+        "item.grosseltern"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u04.l05.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.foto"
+          ],
+          "targetItemIds": [
+            "item.foto"
+          ],
+          "direction": "toSource",
+          "prompt": "das Foto",
+          "choices": [
+            "fotoğraf",
+            "aile",
+            "numara"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u04.l05.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.nett"
+          ],
+          "targetItemIds": [
+            "item.nett"
+          ],
+          "direction": "toSource",
+          "prompt": "nett",
+          "choices": [
+            "sevimli",
+            "evli",
+            "yaşlı"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u04.l05.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.freundin"
+          ],
+          "targetItemIds": [
+            "item.freundin"
+          ],
+          "direction": "toTarget",
+          "prompt": "kız arkadaş",
+          "choices": [
+            "die Freundin",
+            "der Freund",
+            "die Frau"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u04.l05.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.freund",
+            "item.freundin",
+            "item.foto",
+            "item.grosseltern",
+            "item.nett"
+          ],
+          "targetItemIds": [
+            "item.freund",
+            "item.freundin",
+            "item.foto",
+            "item.grosseltern",
+            "item.nett"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.freund",
+              "target": "der Freund",
+              "source": "arkadaş"
+            },
+            {
+              "itemId": "item.freundin",
+              "target": "die Freundin",
+              "source": "kız arkadaş"
+            },
+            {
+              "itemId": "item.foto",
+              "target": "das Foto",
+              "source": "fotoğraf"
+            },
+            {
+              "itemId": "item.grosseltern",
+              "target": "die Großeltern",
+              "source": "büyükanne ve büyükbaba"
+            },
+            {
+              "itemId": "item.nett",
+              "target": "nett",
+              "source": "sevimli"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u04.l05.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.das_ist",
+            "item.hund",
+            "item.unser"
+          ],
+          "targetItemIds": [
+            "item.unser"
+          ],
+          "sentence": "Das ist ___ Hund.",
+          "translation": "Bu bizim köpeğimiz.",
+          "choices": [
+            "unser",
+            "unsere",
+            "unseren"
+          ],
+          "answers": [
+            "unser"
+          ]
+        },
+        {
+          "id": "tr-de.u04.l05.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.familie",
+            "item.das_ist",
+            "item.unser"
+          ],
+          "targetItemIds": [
+            "item.unser"
+          ],
+          "sentence": "Das ist ___ Familie.",
+          "translation": "Bu bizim ailemiz.",
+          "choices": [
+            "unsere",
+            "unser",
+            "unseren"
+          ],
+          "answers": [
+            "unsere"
+          ]
+        },
+        {
+          "id": "tr-de.u04.l05.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.das_ist",
+            "item.freund",
+            "item.freundin"
+          ],
+          "targetItemIds": [
+            "item.freund"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bu benim arkadaşım Tom.",
+          "answer": "Das ist mein Freund Tom.",
+          "distractors": [
+            "meine",
+            "Freundin"
+          ]
+        },
+        {
+          "id": "tr-de.u04.l05.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.sehr",
+            "item.mein",
+            "item.nett",
+            "item.grosseltern"
+          ],
+          "targetItemIds": [
+            "item.grosseltern"
+          ],
+          "direction": "toTarget",
+          "prompt": "Büyükannemle büyükbabam çok sevimli.",
+          "answer": "Meine Großeltern sind sehr nett.",
+          "distractors": [
+            "ist",
+            "mein"
+          ]
+        },
+        {
+          "id": "tr-de.u04.l05.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.sehr",
+            "item.freundin",
+            "item.unser",
+            "item.nett",
+            "item.freund"
+          ],
+          "targetItemIds": [
+            "item.nett"
+          ],
+          "answer": "Unsere Freundin ist sehr nett.",
+          "distractors": [
+            "unser",
+            "Freund"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u04.l05.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.das_ist",
+            "item.foto"
+          ],
+          "targetItemIds": [
+            "item.foto"
+          ],
+          "answer": "Das ist ein Foto.",
+          "distractors": [
+            "eine",
+            "Fotos"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u04.l05.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.das_ist",
+            "item.freundin"
+          ],
+          "targetItemIds": [
+            "item.freundin"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bu benim kız arkadaşım.",
+          "answers": [
+            "Das ist meine Freundin."
+          ]
+        },
+        {
+          "id": "tr-de.u04.l05.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.das_ist",
+            "item.unser",
+            "item.grosseltern"
+          ],
+          "targetItemIds": [
+            "item.grosseltern"
+          ],
+          "direction": "toSource",
+          "prompt": "Das sind unsere Großeltern.",
+          "answers": [
+            "Bunlar bizim büyükanne ve büyükbabamız.",
+            "Bunlar büyükanne ve büyükbabamız.",
+            "Bunlar dedemizle ninemiz."
+          ]
+        },
+        {
+          "id": "tr-de.u04.l05.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.sein",
+            "item.er",
+            "item.sehr",
+            "item.mein",
+            "item.das_ist",
+            "item.freund",
+            "item.nett"
+          ],
+          "targetItemIds": [
+            "item.freund"
+          ],
+          "text": "Das ist mein Freund. Er ist sehr nett.",
+          "translation": "Bu benim arkadaşım. Çok sevimli."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u04.l06",
+      "order": 6,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        {
+          "id": "tr-de.u04.l06.e01",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.mutter",
+            "item.bruder",
+            "item.tochter",
+            "item.opa",
+            "item.kind"
+          ],
+          "targetItemIds": [
+            "item.mutter",
+            "item.bruder",
+            "item.tochter",
+            "item.opa",
+            "item.kind"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.mutter",
+              "target": "die Mutter",
+              "source": "anne"
+            },
+            {
+              "itemId": "item.bruder",
+              "target": "der Bruder",
+              "source": "erkek kardeş"
+            },
+            {
+              "itemId": "item.tochter",
+              "target": "die Tochter",
+              "source": "kız"
+            },
+            {
+              "itemId": "item.opa",
+              "target": "der Opa",
+              "source": "dede"
+            },
+            {
+              "itemId": "item.kind",
+              "target": "das Kind",
+              "source": "çocuk"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u04.l06.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.hund"
+          ],
+          "targetItemIds": [
+            "item.hund"
+          ],
+          "direction": "toTarget",
+          "prompt": "köpek",
+          "choices": [
+            "der Hund",
+            "die Hund",
+            "das Hund"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u04.l06.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.das_ist",
+            "item.geschwister"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toSource",
+          "prompt": "Das sind meine Geschwister.",
+          "choices": [
+            "Bunlar benim kardeşlerim.",
+            "Bunlar benim annemle babam.",
+            "Bu benim çocuğum."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u04.l06.e04",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.das_ist",
+            "item.kind"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "sentence": "Das ist ___ Kind.",
+          "translation": "Bu benim çocuğum.",
+          "choices": [
+            "mein",
+            "meine",
+            "meinen"
+          ],
+          "answers": [
+            "mein"
+          ],
+          "note": "das Kind → mein Kind."
+        },
+        {
+          "id": "tr-de.u04.l06.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.ich",
+            "item.und",
+            "item.haben",
+            "item.sohn",
+            "item.tochter"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "sentence": "Ich habe ___ Sohn und eine Tochter.",
+          "translation": "Bir oğlum ve bir kızım var.",
+          "choices": [
+            "einen",
+            "eine",
+            "ein"
+          ],
+          "answers": [
+            "einen"
+          ]
+        },
+        {
+          "id": "tr-de.u04.l06.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.heissen",
+            "item.wie",
+            "item.dein",
+            "item.mann"
+          ],
+          "targetItemIds": [
+            "item.heissen"
+          ],
+          "sentence": "Wie heißt ___ Mann?",
+          "translation": "Kocanın adı ne?",
+          "choices": [
+            "dein",
+            "deine",
+            "deinen"
+          ],
+          "answers": [
+            "dein"
+          ]
+        },
+        {
+          "id": "tr-de.u04.l06.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.sein",
+            "item.wer",
+            "item.heissen",
+            "item.sie",
+            "item.sie_formal",
+            "item.mein",
+            "item.das_ist",
+            "item.schwester",
+            "item.wie",
+            "item.wie_alt",
+            "item.alt",
+            "item.sechzehn"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Wer ist das?",
+              "translation": "Bu kim?"
+            },
+            {
+              "speaker": "b",
+              "text": "Das ist meine Schwester. Sie heißt Zeynep.",
+              "translation": "Bu benim kız kardeşim. Adı Zeynep."
+            },
+            {
+              "speaker": "a",
+              "text": "Wie alt ist sie?",
+              "translation": "Kaç yaşında?"
+            }
+          ],
+          "choices": [
+            "Sie ist sechzehn.",
+            "Sie ist meine Schwester.",
+            "Sie wohnt in Köln."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u04.l06.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.eltern",
+            "item.mein",
+            "item.verheiratet",
+            "item.ledig"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toTarget",
+          "prompt": "Annemle babam evli.",
+          "answer": "Meine Eltern sind verheiratet.",
+          "distractors": [
+            "ist",
+            "ledig"
+          ]
+        },
+        {
+          "id": "tr-de.u04.l06.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.sehr",
+            "item.mein",
+            "item.freund",
+            "item.nett"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toTarget",
+          "prompt": "Arkadaşım çok sevimli.",
+          "answer": "Mein Freund ist sehr nett.",
+          "distractors": [
+            "meine",
+            "sind"
+          ]
+        },
+        {
+          "id": "tr-de.u04.l06.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.zwei",
+            "item.haben",
+            "item.oma",
+            "item.katze",
+            "item.unser",
+            "item.opa"
+          ],
+          "targetItemIds": [
+            "item.zwei"
+          ],
+          "answer": "Unsere Oma hat zwei Katzen.",
+          "distractors": [
+            "Katze",
+            "Opa"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u04.l06.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.ich",
+            "item.mein",
+            "item.kind",
+            "item.lieben"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "answer": "Ich liebe meine Kinder.",
+          "distractors": [
+            "Kind",
+            "mein"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u04.l06.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.ich",
+            "item.haben",
+            "item.schwester"
+          ],
+          "targetItemIds": [
+            "item.ich"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bir kız kardeşim var.",
+          "answers": [
+            "Ich habe eine Schwester."
+          ]
+        },
+        {
+          "id": "tr-de.u04.l06.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.bruder",
+            "item.ledig"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toSource",
+          "prompt": "Mein Bruder ist ledig.",
+          "answers": [
+            "Erkek kardeşim bekâr.",
+            "Kardeşim bekâr.",
+            "Erkek kardeşim bekar.",
+            "Kardeşim bekar.",
+            "Abim bekâr.",
+            "Abim bekar."
+          ]
+        },
+        {
+          "id": "tr-de.u04.l06.e14",
+          "type": "reading",
+          "itemIds": [
+            "item.familie",
+            "item.und",
+            "item.sein",
+            "item.sie",
+            "item.sie_formal",
+            "item.zwei",
+            "item.haben",
+            "item.das_ist",
+            "item.kind",
+            "item.sohn",
+            "item.tochter",
+            "item.frau",
+            "item.verheiratet",
+            "item.heissen",
+            "item.er",
+            "item.auch",
+            "item.acht",
+            "item.zwoelf",
+            "item.hund"
+          ],
+          "targetItemIds": [
+            "item.familie"
+          ],
+          "title": "Die Familie Yılmaz",
+          "paragraphs": [
+            {
+              "text": "Das ist die Familie Yılmaz. Herr Yılmaz und Frau Yılmaz sind verheiratet. Sie haben zwei Kinder: einen Sohn und eine Tochter.",
+              "translation": "Bu Yılmaz ailesi. Yılmaz Bey ile Yılmaz Hanım evli. İki çocukları var: bir oğul ve bir kız."
+            },
+            {
+              "text": "Der Sohn heißt Emre. Er ist zwölf. Die Tochter heißt Elif. Sie ist acht. Sie haben auch einen Hund.",
+              "translation": "Oğlun adı Emre. On iki yaşında. Kızın adı Elif. Sekiz yaşında. Bir de köpekleri var."
+            }
+          ],
+          "questions": [
+            {
+              "prompt": "Yılmaz ailesinin kaç çocuğu var?",
+              "choices": [
+                "İki",
+                "Bir",
+                "Üç"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "prompt": "Elif kaç yaşında?",
+              "choices": [
+                "Sekiz",
+                "On iki",
+                "Yirmi"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
