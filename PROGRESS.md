@@ -37,7 +37,7 @@ Known state after Phase 1: `content/en-tr/` is gone, so `src/data/bundledContent
 - [x] Voice status check and "German voice missing" card with Android TTS settings intents; listenTap skipped while no voice
 
 ## Phase 5 – Git protections
-- [ ] `package.json` `prepare` → `git config core.hooksPath .githooks`; tests for `.githooks/rules.js`
+- [x] `package.json` `prepare` → `git config core.hooksPath .githooks`; tests for `.githooks/rules.js`
 - [ ] CI: `validate:content`, commit-message lint, gitleaks
 - [ ] `.claude/settings.json`: empty attribution, ask before `git push`, deny reading keystore/env files
 
@@ -75,3 +75,4 @@ Owner answer needed first: privacy policy location (open question 8).
 - 2026-12-13 – German content rules – profiles may define `checkItem`; the German one requires nouns with the article of their gender, a capital and a plural (`die …`) or `pluralNone` (`pluralOnly` for die Eltern), verbs with `present` and `aux`, separable verbs starting with their prefix, prepositions with `governs`. The validator reports them under rule 14 (`lex`). 7 new tests.
 - 2026-12-13 – Special-letter bar – profiles may list `keyboardLetters` (German: ä ö ü ß Ä Ö Ü); the new `features/ui/AnswerInput` puts them above the text field of typeAnswer and typed fillBlank, typing at the cursor (`insertText`), 48 dp keys labelled "ö harfini ekle". Not shown for Turkish answers. 5 new tests.
 - 2026-12-13 – Voice missing card – `voiceStatus` (ok / missing / unknown; an empty voice list is unknown, so no false alarm); AppRoot checks the target voice on start and whenever the app returns to the front and exposes `voiceMissing`; lessons and practice then skip listenTap like "Şimdi dinleyemiyorum", and the path shows "Almanca ses yüklü değil" with "Ses ayarlarını aç" (Android TTS settings intent, app settings as fallback). 7 new tests. Phase 4 done.
+- 2026-12-13 – Git hooks on – `npm install` runs `scripts/install-hooks.js` (`git config core.hooksPath .githooks`, skipped outside a git checkout); the hooks are committed as executable; `tests/githooks.test.ts` covers the Conventional Commits header, AI attribution, git comment lines and the forbidden files. Hooks are active in this checkout from this commit on.
