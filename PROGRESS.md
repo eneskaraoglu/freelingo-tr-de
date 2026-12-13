@@ -44,7 +44,7 @@ Known state after Phase 1: `content/en-tr/` is gone, so `src/data/bundledContent
 ## Phase 6 – German A1 course
 Owner answers needed first: word/sentence sources (open question 5), Perfekt in A1 (6), native reviewer (7).
 - [x] Review the interface texts that describe the course for German: Settings `contentNote` (who reviews the content), the sheets hint ("düzensiz fiiller, zamanlar, edatlar")
-- [ ] `docs/curriculum-tr-de-a1.md`: sections, ~20 units, can-do goals, grammar, word lists, Turkish speakers' typical errors
+- [x] `docs/curriculum-tr-de-a1.md`: sections, ~20 units, can-do goals, grammar, word lists, Turkish speakers' typical errors
 - [ ] Units, one per session (`content: …`), each passing `validate:content` and sent for review (u01 "Hallo!" is a draft written for the first phone test; it still needs the curriculum fit and the native review)
 - [x] Adapt or drop `scripts/import-tatoeba.ts` (English–Turkish pairs) for German–Turkish sentences (depends on open question 5)
 - [ ] Reference sheets (articles and cases, verb conjugation, separable verbs, question words, pronouns, numbers)
@@ -79,3 +79,4 @@ Owner answer needed first: privacy policy location (open question 8).
 - 2026-12-13 – CI – `.github/workflows/ci.yml` checks out the full history and adds: commit messages of the push/PR range with the hook rules (`scripts/check-commits.js`), gitleaks (`gitleaks/gitleaks-action@v2`), `npm run validate:content`. Locally all 20 commits pass the message rules and gitleaks (Docker) finds no leaks. 8 new tests.
 - 2026-12-13 – Claude settings – `.claude/settings.json` has empty `attribution` (commit, pr), asks before `git push`, and denies reading `.env*`, `keystore.properties`, `*.jks`, `*.keystore` and Firebase configs; `tests/claude-settings.test.ts` guards it. Phase 5 done.
 - 2026-12-13 – Course texts and Tatoeba – the sheets hint lists the course's own sheet titles ("Konu kartları: artikeller ve haller, …") instead of English topics; the Settings content note says the text is original and reviewed by a native speaker of the target language. Dropped `scripts/import-tatoeba.ts`, `scripts/sentences/` and the `tatoeba` script (owner decision: all sentences original); the generic `source`/credits support stays.
+- 2026-12-13 – Curriculum – `docs/curriculum-tr-de-a1.md`: principles, Turkish speakers' typical errors and where each is drilled, 3 sections / 20 units (Pre-A1 u01–u05, A1 u06–u13, A1 with Perfekt u14–u20) with can-do, grammar and main words, 6 reference sheets. The review checklist now asks for a native German reviewer and German checks.

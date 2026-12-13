@@ -1,8 +1,10 @@
 # Native-speaker content review – checklist
 
-Every unit is a draft until a native Turkish speaker with good English has
-reviewed it (CONTENT_SOURCES.md "Original content" status). The reviewer
-should not be its author. A teacher of English is ideal.
+Every unit is a draft until it has been reviewed by a **native German
+speaker** (CLAUDE.md) and a native Turkish speaker; one person who is both,
+such as a German teacher who grew up bilingual, is ideal
+(CONTENT_SOURCES.md "Original content" status). The reviewer should not be
+its author.
 
 ## How to review a unit
 
@@ -17,7 +19,7 @@ should not be its author. A teacher of English is ideal.
    the fixes, and the unit's status in `docs/CONTENT_SOURCES.md` becomes
    "Reviewed by <name>, <date>".
 
-Fixing a released word: its English text cannot change (released-content
+Fixing a released word: its German text cannot change (released-content
 gate, `docs/RELEASE.md` §5). Add a new item and stop using the old one in
 new exercises; translations, notes and sentences can be corrected freely.
 
@@ -31,10 +33,11 @@ new exercises; translations, notes and sentences can be corrected freely.
 - [ ] Grammar notes and the guidebook explain the point correctly and simply, with correct examples.
 - [ ] The tone is friendly and neutral; nothing childish, rude or culturally insensitive.
 
-### English
-- [ ] Every English word and sentence is correct US English; UK spellings are listed as accepted variants (`variants`).
-- [ ] Sentences sound natural and are at the unit's level (CEFR-J level of the words, grammar of the unit).
-- [ ] Typed answers accept every reasonable correct answer (word order variants, contractions, *mom/mother*), and nothing wrong.
+### German
+- [ ] Every German word and sentence is correct standard German (Germany); spelling follows the current rules (ß, capitals).
+- [ ] Every noun item has the right article, gender and plural; verbs have the right present-tense forms, auxiliary and Partizip II.
+- [ ] Sentences sound natural and are at the unit's level (A1 words, the unit's grammar, `docs/curriculum-tr-de-a1.md`).
+- [ ] Typed answers accept every reasonable correct answer (word order variants such as *Heute arbeite ich / Ich arbeite heute*, *Mama/Mutter*), and nothing wrong.
 - [ ] Word-bank and listening tiles: no wrong tile could also form a correct answer.
 - [ ] Spoken sentences ("Sesli söyle") are sensible to say aloud.
 
@@ -45,11 +48,10 @@ new exercises; translations, notes and sentences can be corrected freely.
 - [ ] The guidebook covers what the lessons practise, including the Turkish-speaker difficulty of the unit.
 
 ### Rights and safety
-- [ ] All text is original or comes from a dataset listed in CONTENT_SOURCES.md with its `source` (Tatoeba ID).
+- [ ] All text is original (CONTENT_SOURCES.md lists no datasets for this course).
 - [ ] No names of real people, brands or other apps; nothing unsuitable for ages 13+.
 
 ## Status
 
 The status of each unit lives in `docs/CONTENT_SOURCES.md` ("Original
-content" table). Units u01–u04 are drafts pending this review
-(PROGRESS.md Phase 9).
+content" table). All units are drafts until this review (PROGRESS.md Phase 6).
