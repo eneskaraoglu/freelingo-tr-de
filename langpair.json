@@ -1,0 +1,14 @@
+{
+  "sourceLang": "tr",
+  "targetLang": "de",
+  "pairId": "tr-de",
+  "packageName": "com.freelingo.tr.de",
+  "ttsLocale": "de-DE",
+  "appName": "Freelingo",
+  "storeTitle": "Freelingo: Almanca Öğren",
+  "slug": "freelingo-tr-de",
+  "dbName": "freelingo-tr-de.db",
+  "brandColor": "#0F7B6C",
+  "privacyPolicyUrl": "https://eneskaraoglu.github.io/freelingo-tr-de/privacy/",
+  "signingPropertyPrefix": "FREELINGO_TR_DE_UPLOAD"
+}

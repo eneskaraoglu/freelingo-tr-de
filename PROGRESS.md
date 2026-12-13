@@ -1,0 +1,56 @@
+# Progress
+
+Current phase: **Phase 2 – Pair identity**
+
+Rule: one task per session. Tick the box, add a log line, commit.
+
+The `tr -> en` reference app is `D:\CODE-BASE\MOBIL\codeek-lang` (read only). Its
+`docs/SPEC.md` was copied as a starting point and still describes `tr -> en`; it is
+adapted to `tr -> de` in the tasks below.
+
+## Phase 1 – Bootstrap
+- [x] Copy the tracked files of the `tr -> en` code base (no history, no build output), drop its course content, phase docs, phone checks, store screenshots and English-only scripts; add LICENSE, TRADEMARKS.md, langpair.json, `.example` templates, CLAUDE.md, README.md
+
+Known state after Phase 1: `content/en-tr/` is gone, so `src/data/bundledContent.ts`,
+`validate:content` and the tests that load the bundled course fail until Phase 3.
+
+## Phase 2 – Pair identity
+- [ ] `app.json` → `app.config.ts` reading `langpair.json` (name, slug, `com.freelingo.tr.de`, brand color), version 1.0.0, versionCode 1; `package.json` name/version
+- [ ] `plugins/withReleaseSigning.js` reads `keystore.properties` or `<signingPropertyPrefix>_*`; DB name and privacy URL from `langpair.json`; `release-tests/phone-smoke.yaml` appId
+- [ ] Rewrite `docs/BUILD.md` and `docs/RELEASE.md` for this app (placeholder key path, no `tr -> en` release history)
+
+## Phase 3 – Language-pair abstraction
+- [ ] `src/config/langPair.ts` (zod-validated `langpair.json`)
+- [ ] UI strings to `src/i18n/tr.ts` with a target-language name table (no "İngilizce" literals)
+- [ ] Language profiles `src/lang/{tr,en,de}`; grading takes `source`/`target` instead of `'en'`/`'tr'`
+- [ ] Neutral content fields: `direction: toSource|toTarget`, matchPairs/sheet `{ target, source }`; item `forms` and `lex` (validated per target profile)
+- [ ] `npm run content:index` generates the static content imports from `course.json`; validation fails when it is stale
+- [ ] Move tests to a neutral fixture course; `tests/no-hardcoded-lang.test.ts`
+- [ ] Adapt `docs/SPEC.md` to `tr -> de` (content dir, grading, TTS) and add `docs/LANG_PAIR.md`
+
+## Phase 4 – German answer checking and TTS
+- [ ] German profile: ae/oe/ue/ss → ä/ö/ü/ß accepted with a note; umlaut-less typo only when not another course word; strict words (articles, kein-, possessives, pronouns); inflection-suffix rule
+- [ ] Capitalisation: `correctWithCase` for lower-case nouns, `caseStrict` exercises
+- [ ] Special-letter bar (ä ö ü ß Ä Ö Ü) above typing inputs
+- [ ] `speakTarget()` with `ttsLocale`; voice status check and "German voice missing" card with Android TTS settings intents; listenTap skipped while no voice
+
+## Phase 5 – Git protections
+- [ ] `package.json` `prepare` → `git config core.hooksPath .githooks`; tests for `.githooks/rules.js`
+- [ ] CI: `validate:content`, commit-message lint, gitleaks
+- [ ] `.claude/settings.json`: empty attribution, ask before `git push`, deny reading keystore/env files
+
+## Phase 6 – German A1 course
+Owner answers needed first: word/sentence sources (open question 5), Perfekt in A1 (6), native reviewer (7).
+- [ ] `docs/curriculum-tr-de-a1.md`: sections, ~20 units, can-do goals, grammar, word lists, Turkish speakers' typical errors
+- [ ] Units, one per session (`content: …`), each passing `validate:content` and sent for review
+- [ ] Reference sheets (articles and cases, verb conjugation, separable verbs, question words, pronouns, numbers)
+
+## Phase 7 – Brand, store and first release
+Owner answer needed first: privacy policy location (open question 8).
+- [ ] Icons, splash, feature graphic and listing for "Freelingo: Almanca Öğren"; new phone screenshots
+- [ ] New upload key outside the repo; privacy policy page
+- [ ] First signed AAB 1.0.0 (versionCode 1), phone smoke test; Play Console upload is the owner's step
+
+## Log
+
+- 2026-12-13 – Bootstrap – Plan approved by the owner (no Firebase/AdMob/IAP; code Apache-2.0, content CC BY-SA 4.0; launcher name "Freelingo", store title "Freelingo: Almanca Öğren"; repo `freelingo-tr-de`). Tracked files of the `tr -> en` code base exported with `git archive` (no `.git`, `android/`, `node_modules`, `release/`); removed `content/en-tr/`, phase docs, phone checks, store screenshots, the CEFR-J wordlist and lesson-draft scripts; added LICENSE, `content/LICENSE`, TRADEMARKS.md, `langpair.json`, `.example` templates, `.githooks/` (not enabled yet), CLAUDE.md, README.md and this file. Tests that need the bundled course fail until Phase 3.
