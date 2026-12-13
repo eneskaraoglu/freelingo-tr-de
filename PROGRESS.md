@@ -1,6 +1,6 @@
 # Progress
 
-Current phase: **Phase 4 – German answer checking and TTS**
+Current phase: **Phase 5 – Git protections**
 
 Rule: one task per session. Tick the box, add a log line, commit.
 
@@ -34,7 +34,7 @@ Known state after Phase 1: `content/en-tr/` is gone, so `src/data/bundledContent
 - [x] German content rules in `validate:content`: nouns have `lex.gender`, start with the matching article and a capital, have `plural` or `pluralNone`; verbs have `present` and `aux`; separable verbs start with their prefix; prepositions have `governs`
 - [x] Special-letter bar (ä ö ü ß Ä Ö Ü) above typing inputs
 - [x] `speakTarget()` with `ttsLocale` (voice of the exact locale first, then of another country of the language)
-- [ ] Voice status check and "German voice missing" card with Android TTS settings intents; listenTap skipped while no voice
+- [x] Voice status check and "German voice missing" card with Android TTS settings intents; listenTap skipped while no voice
 
 ## Phase 5 – Git protections
 - [ ] `package.json` `prepare` → `git config core.hooksPath .githooks`; tests for `.githooks/rules.js`
@@ -74,3 +74,4 @@ Owner answer needed first: privacy policy location (open question 8).
 - 2026-12-13 – Capitals – the German profile has `capitalNouns` (polite Sie/Ihnen/Ihr exempt); a typed answer keeps its result and gets `caseWords` ("İsimler büyük harfle başlar: Morgen" in the feedback) when a noun is typed in lower case, except a sentence's first word; `caseStrict: true` on typeAnswer/fillBlank makes it wrong. Implemented as a flag, not a new result, so ratings, XP and accuracy are unchanged (SPEC §6.4 updated). 7 new tests.
 - 2026-12-13 – German content rules – profiles may define `checkItem`; the German one requires nouns with the article of their gender, a capital and a plural (`die …`) or `pluralNone` (`pluralOnly` for die Eltern), verbs with `present` and `aux`, separable verbs starting with their prefix, prepositions with `governs`. The validator reports them under rule 14 (`lex`). 7 new tests.
 - 2026-12-13 – Special-letter bar – profiles may list `keyboardLetters` (German: ä ö ü ß Ä Ö Ü); the new `features/ui/AnswerInput` puts them above the text field of typeAnswer and typed fillBlank, typing at the cursor (`insertText`), 48 dp keys labelled "ö harfini ekle". Not shown for Turkish answers. 5 new tests.
+- 2026-12-13 – Voice missing card – `voiceStatus` (ok / missing / unknown; an empty voice list is unknown, so no false alarm); AppRoot checks the target voice on start and whenever the app returns to the front and exposes `voiceMissing`; lessons and practice then skip listenTap like "Şimdi dinleyemiyorum", and the path shows "Almanca ses yüklü değil" with "Ses ayarlarını aç" (Android TTS settings intent, app settings as fallback). 7 new tests. Phase 4 done.

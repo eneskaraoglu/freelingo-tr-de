@@ -104,6 +104,14 @@ describe('listenTap exercise', () => {
     expect(screen.getByText('Doğru cevap: No, please.')).toBeOnTheScreen();
   });
 
+  it('skips listening exercises while the phone has no voice for the language', async () => {
+    await renderApp({ profile, course: course(), voice: 'missing' });
+    fireEvent.press(await screen.findByRole('button', { name: 'Ders 1, şimdi' }));
+    await screen.findByTestId('lesson-screen');
+    expect(screen.getByText('hello')).toBeOnTheScreen();
+    expect(speak).not.toHaveBeenCalled();
+  });
+
   it('"can\'t listen now" skips the exercise without a rating', async () => {
     const { db } = await openLesson();
     fireEvent.press(screen.getByRole('button', { name: 'Şimdi dinleyemiyorum' }));

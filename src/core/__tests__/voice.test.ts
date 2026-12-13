@@ -1,4 +1,4 @@
-import { pickVoice, speechRate } from '../voice';
+import { pickVoice, speechRate, voiceStatus } from '../voice';
 
 const voice = (identifier: string, language: string) => ({ identifier, language });
 
@@ -27,6 +27,20 @@ describe('pickVoice (docs/spikes/tts.md)', () => {
 
   it('returns undefined when there is no voice for the language', () => {
     expect(pickVoice([voice('tr-tr-x-tmc-local', 'tr-TR')], 'en-US')).toBeUndefined();
+  });
+});
+
+describe('voiceStatus (German voice missing card)', () => {
+  it('is ok when a voice of the language exists, from any country', () => {
+    expect(voiceStatus([voice('de-at-x', 'de-AT')], 'de-DE')).toBe('ok');
+  });
+
+  it('is missing when the phone lists voices but none of the language', () => {
+    expect(voiceStatus([voice('tr-tr-x', 'tr-TR'), voice('en-us-x', 'en-US')], 'de-DE')).toBe('missing');
+  });
+
+  it('is unknown when the phone lists no voices at all (the list could not be read)', () => {
+    expect(voiceStatus([], 'de-DE')).toBe('unknown');
   });
 });
 

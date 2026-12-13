@@ -30,7 +30,7 @@ export const MISTAKE_DAYS = 14;
 export function PracticeScreen({ params, onExit }: { params: PracticeParams; onExit: () => void }) {
   const styles = useThemedStyles(makeStyles);
   const colors = useTheme();
-  const { db, course, now, listeningPausedUntil } = useApp();
+  const { db, course, now, listeningPausedUntil, voiceMissing } = useApp();
   const profile = useProfile();
   const [exercises, setExercises] = useState<CourseExercise[] | null>(null);
   const kind = params.mode === 'due' ? 'review' : 'practice';
@@ -45,7 +45,7 @@ export function PracticeScreen({ params, onExit }: { params: PracticeParams; onE
       const mistakeIds = params.mode === 'mistakes' ? (await listRecentMistakes(db, since)).map((m) => m.itemId) : [];
       const queue = queueFor(params, { course, memories, clock, mistakeIds });
       const learned = new Set(memories.filter((m) => m.state !== 'new').map((m) => m.itemId));
-      const listening = today.getTime() >= listeningPausedUntil;
+      const listening = !voiceMissing && today.getTime() >= listeningPausedUntil;
       // Grouped pairs and generated listening only here, never in lessons or the jump test (SPEC §5.5).
       const built = buildReviewExercises(course, queue, learned, { groupPairs: true, listening }).filter(
         (e) => isSupported(e.type) && (listening || e.type !== 'listenTap'),

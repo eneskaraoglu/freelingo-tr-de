@@ -18,6 +18,9 @@ export type AppState = {
   // "Can't speak now" does the same for speaking exercises (SPEC §6.9).
   speakingPausedUntil: number;
   pauseSpeaking: (untilMs: number) => void;
+  // The phone has no voice for the target language (SPEC §8.9): listening
+  // exercises are skipped and the path shows how to install one.
+  voiceMissing: boolean;
   // Streak freezes applied when the app opened (SPEC §7.5); 0 if none.
   freezesUsedOnOpen: number;
 };

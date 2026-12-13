@@ -2,7 +2,7 @@ import { DarkTheme, DefaultTheme, NavigationContainer, type Theme } from '@react
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { StatusBar } from 'expo-status-bar';
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
-import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
+import { ActivityIndicator, AppState as RNAppState, StyleSheet, Text, View } from 'react-native';
 import { initialWindowMetrics, SafeAreaProvider, type Metrics } from 'react-native-safe-area-context';
 
 import type { Course } from '../core/content/buildCourse';
@@ -30,6 +30,8 @@ import { Screen } from '../features/ui/Screen';
 import { darkColors, ThemeProvider, useThemedStyles, useTheme, type Palette, type ThemeChoice } from '../features/ui/theme';
 import { WelcomeScreen } from '../features/welcome/WelcomeScreen';
 import { AppContext, type AppState } from './AppContext';
+import type { VoiceStatus } from '../core/voice';
+import { checkTargetVoice } from '../features/audio/speech';
 
 export type RootStackParamList = {
   Welcome: undefined;
@@ -58,6 +60,8 @@ type Props = {
   safeAreaMetrics?: Metrics | null;
   // Tests can force a theme; otherwise the saved choice applies (SPEC §8.10).
   colorScheme?: ThemeChoice;
+  // Tests pass a fixed answer; the app asks the phone's speech engine.
+  checkVoice?: () => Promise<VoiceStatus>;
 };
 
 type Loaded = { db: Db; course: Course; profile: Profile | null; freezesUsedOnOpen: number };
@@ -73,11 +77,25 @@ export function AppRoot(props: Props) {
 // Module-level so its identity is stable across renders.
 const systemNow = () => new Date();
 
-function AppContent({ loadDb, loadCourse, now = systemNow, colorScheme }: Props) {
+function AppContent({ loadDb, loadCourse, now = systemNow, colorScheme, checkVoice = checkTargetVoice }: Props) {
   const [loaded, setLoaded] = useState<Loaded | null>(null);
   const [failed, setFailed] = useState(false);
   const [listeningPausedUntil, pauseListening] = useState(0);
   const [speakingPausedUntil, pauseSpeaking] = useState(0);
+  const [voice, setVoice] = useState<VoiceStatus>('unknown');
+
+  // Checked on start and whenever the app comes back to the front, e.g.
+  // after installing a voice in the phone's settings.
+  useEffect(() => {
+    let active = true;
+    const check = () => checkVoice().then((status) => active && setVoice(status));
+    void check();
+    const subscription = RNAppState.addEventListener('change', (next) => next === 'active' && void check());
+    return () => {
+      active = false;
+      subscription.remove();
+    };
+  }, [checkVoice]);
 
   useEffect(() => {
     let active = true;
@@ -104,8 +122,9 @@ function AppContent({ loadDb, loadCourse, now = systemNow, colorScheme }: Props)
         pauseListening,
         speakingPausedUntil,
         pauseSpeaking,
+        voiceMissing: voice === 'missing',
       },
-    [loaded, now, listeningPausedUntil, speakingPausedUntil],
+    [loaded, now, listeningPausedUntil, speakingPausedUntil, voice],
   );
 
   // Before the profile loads (and during onboarding) the phone's setting applies.

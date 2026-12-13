@@ -47,6 +47,11 @@ export function trStrings(pair: PairForStrings) {
       minutes: (n: number) => `yaklaşık ${n * 5}–${n * 8} dakika`,
       continue: 'Devam',
     },
+    voice: {
+      missingTitle: `${target.name} ses yüklü değil`,
+      missingText: `Dinleme alıştırmaları ses yüklenene kadar atlanır. Telefonun metin okuma ayarlarından ${target.name} sesi indirebilirsin.`,
+      openSettings: 'Ses ayarlarını aç',
+    },
     path: {
       cefr: (code: string) => (code === 'preA1' ? 'Pre-A1' : code),
       sectionProgress: (cefr: string, done: number, total: number) => `${cefr} · ${done}/${total} ünite`,

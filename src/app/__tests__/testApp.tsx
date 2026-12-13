@@ -10,13 +10,14 @@ import type { Db } from '../../data/db';
 import { migrate } from '../../data/migrations';
 import { saveProfile } from '../../data/profileRepo';
 import { AppRoot } from '../AppRoot';
+import type { VoiceStatus } from '../../core/voice';
 
 export const TEST_NOW = new Date('2026-10-18T09:00:00.000Z');
 
 type Insets = { top: number; bottom: number; left: number; right: number };
 
 export async function renderApp(
-  options: { profile?: Profile; course?: Course; prepare?: (db: Db) => Promise<void>; insets?: Insets; scheme?: ThemeChoice } = {},
+  options: { profile?: Profile; course?: Course; prepare?: (db: Db) => Promise<void>; insets?: Insets; scheme?: ThemeChoice; voice?: VoiceStatus } = {},
 ) {
   const db: Db = await createTestDb();
   await migrate(db);
@@ -28,7 +29,7 @@ export async function renderApp(
     frame: { x: 0, y: 0, width: 400, height: 800 },
   };
   const utils = render(
-    <AppRoot loadDb={async () => db} loadCourse={() => course} now={() => TEST_NOW} safeAreaMetrics={safeAreaMetrics} colorScheme={options.scheme} />,
+    <AppRoot loadDb={async () => db} loadCourse={() => course} now={() => TEST_NOW} safeAreaMetrics={safeAreaMetrics} colorScheme={options.scheme} checkVoice={async () => options.voice ?? 'unknown'} />,
   );
   return { ...utils, db, course };
 }

@@ -33,12 +33,12 @@ export function LessonScreen({
 }) {
   const styles = useThemedStyles(makeStyles);
   const colors = useTheme();
-  const { db, course, now, listeningPausedUntil, speakingPausedUntil } = useApp();
+  const { db, course, now, listeningPausedUntil, speakingPausedUntil, voiceMissing } = useApp();
   const profile = useProfile();
   const lesson = course.lessons.find((l) => l.id === lessonId);
 
   // Listening is left out while the learner has paused it (SPEC §8.9).
-  const [listeningPausedAtStart] = useState(() => now().getTime() < listeningPausedUntil);
+  const [listeningPausedAtStart] = useState(() => voiceMissing || now().getTime() < listeningPausedUntil);
   const [speakingPausedAtStart] = useState(() => now().getTime() < speakingPausedUntil);
   const exercises = useMemo(
     () =>

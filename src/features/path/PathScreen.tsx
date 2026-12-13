@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useRef, useState, type ComponentRef } from 'react';
 import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 
+import { openSpeechSettings } from '../audio/speechSettings';
+
 import { useApp, useProfile } from '../../app/AppContext';
 import { currentPosition, defaultOpenSection, learnedWordsInUnit, type LessonStatus, type PathLesson } from '../../core/path';
 import { t } from '../../i18n';
@@ -29,7 +31,7 @@ type Props = {
 export function PathScreen({ onOpenLesson, onOpenReview, onOpenGuidebook, onOpenSettings, onOpenJump, onOpenProgress, onOpenSheets }: Props) {
   const styles = useThemedStyles(makeStyles);
   const colors = useTheme();
-  const { db, now, course, freezesUsedOnOpen, setProfile } = useApp();
+  const { db, now, course, freezesUsedOnOpen, setProfile, voiceMissing } = useApp();
   const [backoffDismissed, setBackoffDismissed] = useState(false);
   const profile = useProfile();
   const data = usePathData();
@@ -131,6 +133,13 @@ export function PathScreen({ onOpenLesson, onOpenReview, onOpenGuidebook, onOpen
               <Button label={t.reminders.changeTime} onPress={() => { setBackoffDismissed(true); onOpenSettings(); }} />
               <Button label={t.reminders.pause} onPress={pauseReminders} />
             </View>
+          </View>
+        )}
+        {voiceMissing && (
+          <View style={styles.backoff}>
+            <Text style={styles.headerStrong}>{t.voice.missingTitle}</Text>
+            <Text style={styles.headerText}>{t.voice.missingText}</Text>
+            <Button label={t.voice.openSettings} onPress={() => void openSpeechSettings()} />
           </View>
         )}
         {freezesUsedOnOpen > 0 && <Text style={styles.note}>{t.streak.freezeNote(freezesUsedOnOpen)}</Text>}

@@ -17,6 +17,15 @@ export function pickVoice(voices: readonly { identifier: string; language: strin
   );
 }
 
+export type VoiceStatus = 'ok' | 'missing' | 'unknown';
+
+// Can the phone speak this language? An empty list means the voices could
+// not be read (some engines answer late), so nothing is claimed.
+export function voiceStatus(voices: readonly { identifier: string; language: string }[], language: string): VoiceStatus {
+  if (voices.length === 0) return 'unknown';
+  return pickVoice(voices, language) ? 'ok' : 'missing';
+}
+
 // Normal 1.0, "slow" setting 0.7 (SPEC §8.8); the slow-play button is
 // slower than either (SPEC §8.4).
 export function speechRate(setting: SpeechRate, slowButton: boolean): number {
