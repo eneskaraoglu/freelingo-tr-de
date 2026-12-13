@@ -3,8 +3,9 @@
 Free, ad-free, offline-first Android app that teaches German to Turkish speakers.
 Short lessons, spaced repetition (FSRS), on-device text-to-speech. No account, no tracking.
 
-> Status: early setup. The code base comes from the `tr -> en` Freelingo app and is being
-> made language-pair neutral; the German course is not written yet. See `PROGRESS.md`.
+> Status: release candidate 1.0.0. The course (Basic + A1: 20 units, 100 lessons, about
+> 480 words and phrases, six reference sheets) is written and waits for its native German
+> review before the first Google Play release. See `PROGRESS.md`.
 
 ## Language-pair architecture
 
@@ -45,7 +46,7 @@ See `docs/BUILD.md`.
 4. Write the course in `content/<source>-<target>/` from scratch for the target language's
    grammar. Never translate another pair's course.
 5. `npm run content:index && npm run check`.
-6. New brand assets (`assets/brand/`, `store/`), new upload key, new Play Console app, versionCode 1.
+6. New brand assets (`store/graphics/`, rendered by `store/render-graphics.ts`), new upload key, new Play Console app, versionCode 1.
 
 Full checklist: `docs/LANG_PAIR.md`.
 
