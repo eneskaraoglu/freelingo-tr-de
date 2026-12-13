@@ -47,7 +47,7 @@ package name.
    | `appName` | `Freelingo` | launcher name |
    | `storeTitle` | `Freelingo: Almanca Öğren` | at most 30 characters |
    | `slug`, `dbName` | `freelingo-tr-de`, `freelingo-tr-de.db` | lower case; the database file never changes after release |
-   | `brandColor` | `#0F7B6C` | splash and adaptive icon background |
+   | `brandColor` | `#1A6FD8` | splash and adaptive icon background (the icon art's blue) |
    | `privacyPolicyUrl` | `https://…/privacy/` | https |
    | `signingPropertyPrefix` | `FREELINGO_TR_DE_UPLOAD` | Gradle property and environment prefix of the upload key |
 
