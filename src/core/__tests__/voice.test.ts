@@ -20,6 +20,11 @@ describe('pickVoice (docs/spikes/tts.md)', () => {
     expect(pickVoice([voice('v1', 'en_us')], 'en-US')).toBe('v1');
   });
 
+  it('uses a voice of another country of the language when the locale has none (de-AT for de-DE)', () => {
+    expect(pickVoice([voice('tr-tr-x-tmc-local', 'tr-TR'), voice('de-at-x-net', 'de-AT')], 'de-DE')).toBe('de-at-x-net');
+    expect(pickVoice([voice('de-at-x-net', 'de-AT'), voice('de-de-x-net', 'de-DE')], 'de-DE')).toBe('de-de-x-net');
+  });
+
   it('returns undefined when there is no voice for the language', () => {
     expect(pickVoice([voice('tr-tr-x-tmc-local', 'tr-TR')], 'en-US')).toBeUndefined();
   });

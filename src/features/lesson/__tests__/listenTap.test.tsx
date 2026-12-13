@@ -10,13 +10,14 @@ import { validCourse } from '../../../core/content/__tests__/fixtures';
 import type { Profile } from '../../../core/types';
 import { getLessonProgress } from '../../../data/lessonProgressRepo';
 import { getMemory } from '../../../data/memoryRepo';
+import { langPair } from '../../../config/langPair';
 
 jest.mock('expo-speech', () => ({
   speak: jest.fn(),
   stop: jest.fn(async () => {}),
   getAvailableVoicesAsync: jest.fn(async () => [
-    { identifier: 'en-us-x-sfg-network', language: 'en-US' },
-    { identifier: 'en-us-x-tpf-local', language: 'en-US' },
+    { identifier: 'de-de-x-deb-network', language: 'de-DE' },
+    { identifier: 'de-de-x-nfh-local', language: 'de-DE' },
   ]),
 }));
 const speak = Speech.speak as jest.Mock;
@@ -76,10 +77,10 @@ async function openLesson() {
 beforeEach(() => speak.mockClear());
 
 describe('listenTap exercise', () => {
-  it('plays the sentence on open with an offline en-US voice', async () => {
+  it('plays the sentence on open with an offline voice of the TTS locale', async () => {
     await openLesson();
     await waitFor(() =>
-      expect(speak).toHaveBeenCalledWith('No, please.', expect.objectContaining({ language: 'en-US', voice: 'en-us-x-tpf-local', rate: 1 })),
+      expect(speak).toHaveBeenCalledWith('No, please.', expect.objectContaining({ language: langPair.ttsLocale, voice: 'de-de-x-nfh-local', rate: 1 })),
     );
   });
 

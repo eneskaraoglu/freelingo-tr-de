@@ -1,7 +1,7 @@
 import { Pressable, StyleSheet, Text } from 'react-native';
 
 import { space, useThemedStyles, type Palette } from '../ui/theme';
-import { speakEnglish } from './speech';
+import { speakTarget } from './speech';
 
 // Small "play" button that speaks an English text.
 export function AudioButton({ text, label, rate = 1 }: { text: string; label: string; rate?: number }) {
@@ -10,7 +10,7 @@ export function AudioButton({ text, label, rate = 1 }: { text: string; label: st
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={label}
-      onPress={() => speakEnglish(text, rate)}
+      onPress={() => speakTarget(text, rate)}
       hitSlop={8}
       style={({ pressed }) => [styles.button, pressed && styles.pressed]}
     >

@@ -8,6 +8,7 @@ import { renderApp } from '../../../app/__tests__/testApp';
 import { buildCourse } from '../../../core/content/buildCourse';
 import { validCourse, validSheet } from '../../../core/content/__tests__/fixtures';
 import type { Profile } from '../../../core/types';
+import { langPair } from '../../../config/langPair';
 
 jest.mock('expo-speech', () => ({
   speak: jest.fn(),
@@ -76,7 +77,7 @@ describe('Kaynaklar – reference sheets (SPEC §8.12, Phase 12 K2)', () => {
     fireEvent.press(await screen.findByRole('button', { name: 'Kaynaklar' }));
     fireEvent.press(await screen.findByRole('button', { name: 'Kaynak: Selamlaşma' }));
     fireEvent.press(await screen.findByRole('button', { name: 'Dinle: please' }));
-    await waitFor(() => expect(Speech.speak).toHaveBeenCalledWith('please', expect.objectContaining({ language: 'en-US' })));
+    await waitFor(() => expect(Speech.speak).toHaveBeenCalledWith('please', expect.objectContaining({ language: langPair.ttsLocale })));
   });
 
   it('links to the related units’ guidebooks and shows group notes', async () => {

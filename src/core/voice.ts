@@ -4,11 +4,17 @@ import type { SpeechRate } from './types';
 
 const sameLanguage = (a: string, b: string) => a.replace('_', '-').toLowerCase() === b.toLowerCase();
 
-// Prefer an offline voice (identifier ending in "-local"); otherwise any
-// voice of the language. Undefined = let the platform choose by language.
+const languageOf = (locale: string) => locale.split(/[-_]/)[0]!.toLowerCase();
+
+// Prefer a voice of the exact locale ("de-DE"), then of another country of
+// the same language ("de-AT"); within each, an offline voice (identifier
+// ending in "-local") first. Undefined = let the platform choose by language.
 export function pickVoice(voices: readonly { identifier: string; language: string }[], language: string): string | undefined {
-  const matching = voices.filter((v) => sameLanguage(v.language, language));
-  return (matching.find((v) => v.identifier.endsWith('-local')) ?? matching[0])?.identifier;
+  const best = (matching: readonly { identifier: string }[]) => (matching.find((v) => v.identifier.endsWith('-local')) ?? matching[0])?.identifier;
+  return (
+    best(voices.filter((v) => sameLanguage(v.language, language))) ??
+    best(voices.filter((v) => languageOf(v.language) === languageOf(language)))
+  );
 }
 
 // Normal 1.0, "slow" setting 0.7 (SPEC §8.8); the slow-play button is
