@@ -45,3 +45,4 @@ file:
 | `content/tr-de/units/u08.json` | Draft – 4 lessons + review (24 words): hobbies, stem-changing verbs (liest, sieht, fährt, läuft), gern / nicht gern, yes/no questions; pending native-speaker review (Phase 6) |
 | `content/tr-de/units/u09.json` | Draft – 4 lessons + review (28 words): rooms and furniture, es gibt + Akk, kein + Akk, im / in der, adjectives after sein, numbers 21–100; pending native-speaker review (Phase 6) |
 | `content/tr-de/units/u10.json` | Draft – 4 lessons + review (27 words): shopping, kaufen, brauchen + Akk, kosten, prices, plural patterns; pending native-speaker review (Phase 6) |
+| `content/tr-de/units/u11.json` | Draft – 5 lessons + review (31 words): weather with es, seasons and months with im, Geburtstag; pending native-speaker review (Phase 6) |

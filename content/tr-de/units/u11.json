@@ -1,0 +1,1838 @@
+{
+  "id": "tr-de.u11",
+  "sectionId": "tr-de.s2",
+  "order": 6,
+  "title": "Wetter und Jahreszeiten",
+  "canDo": "Havayı ve mevsimleri anlatabilirim.",
+  "guidebook": "## Hava nasıl?\n\n- **Wie ist das Wetter?** = Hava nasıl?\n- **Das Wetter ist schön.** = Hava güzel.\n- **Die Sonne scheint.** = Güneş parlıyor.\n- **Es ist warm / kalt / heiß.** = Hava ılık / soğuk / çok sıcak.\n\n## es regnet: özne her zaman var\n\nTürkçede \"Yağmur yağıyor\" ya da sadece \"Yağıyor\" deriz. Almancada cümlenin bir öznesi olmak zorundadır. Hava için özne **es**'tir:\n\n- **Es regnet.** = Yağmur yağıyor.\n- **Es schneit.** = Kar yağıyor.\n- **Es ist kalt.** = Hava soğuk.\n- V2'yi unutma: **Heute regnet es.** = Bugün yağmur yağıyor.\n\n## im: aylar ve mevsimler\n\nAy ve mevsimlerle **im** kullanılır (gün için **am**, saat için **um**):\n\n- **im Sommer** = yazın, **im Winter** = kışın\n- **im Januar** = ocakta, **im Mai** = mayısta\n- **Im Winter schneit es.** = Kışın kar yağar.\n\nAyların hepsi erildir (**der**): der Januar, der Februar, der März …\n\n## Doğum günü\n\n- **Mein Geburtstag ist im Mai.** = Doğum günüm mayısta.\n- **Ist dein Geburtstag im Juli?** = Doğum günün temmuzda mı?\n\n## Okunuş\n\n- **ei** \"ay\": sch**ei**nen, schn**ei**t\n- **ä** \"e\": M**ä**rz\n- **j** \"y\": **J**anuar = \"yanuar\", **J**uni, **J**uli\n- **v** \"v\" okunur yabancı kelimelerde: No**v**ember\n- **üh**: h okunmaz, ü uzun okunur: Fr**üh**ling = \"früüling\"",
+  "lessons": [
+    {
+      "id": "tr-de.u11.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": [
+        "item.wetter",
+        "item.wie_ist_das_wetter",
+        "item.sonne",
+        "item.scheinen",
+        "item.warm",
+        "item.kalt"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u11.l01.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.wetter"
+          ],
+          "targetItemIds": [
+            "item.wetter"
+          ],
+          "direction": "toSource",
+          "prompt": "das Wetter",
+          "choices": [
+            "hava",
+            "güneş",
+            "rüzgâr"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u11.l01.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.kalt"
+          ],
+          "targetItemIds": [
+            "item.kalt"
+          ],
+          "direction": "toSource",
+          "prompt": "kalt",
+          "choices": [
+            "soğuk",
+            "sıcak",
+            "güzel"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u11.l01.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.sonne"
+          ],
+          "targetItemIds": [
+            "item.sonne"
+          ],
+          "direction": "toTarget",
+          "prompt": "güneş",
+          "choices": [
+            "die Sonne",
+            "der Sonne",
+            "das Sonne"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u11.l01.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.wetter",
+            "item.sonne",
+            "item.warm",
+            "item.kalt"
+          ],
+          "targetItemIds": [
+            "item.wetter",
+            "item.sonne",
+            "item.warm",
+            "item.kalt"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.wetter",
+              "target": "das Wetter",
+              "source": "hava"
+            },
+            {
+              "itemId": "item.sonne",
+              "target": "die Sonne",
+              "source": "güneş"
+            },
+            {
+              "itemId": "item.warm",
+              "target": "warm",
+              "source": "ılık"
+            },
+            {
+              "itemId": "item.kalt",
+              "target": "kalt",
+              "source": "soğuk"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u11.l01.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.wie",
+            "item.sein",
+            "item.wetter",
+            "item.wie_ist_das_wetter"
+          ],
+          "targetItemIds": [
+            "item.wie_ist_das_wetter"
+          ],
+          "sentence": "Wie ist das ___?",
+          "translation": "Hava nasıl?",
+          "choices": [
+            "Wetter",
+            "Sonne",
+            "warm"
+          ],
+          "answers": [
+            "Wetter"
+          ]
+        },
+        {
+          "id": "tr-de.u11.l01.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sonne",
+            "item.scheinen"
+          ],
+          "targetItemIds": [
+            "item.scheinen"
+          ],
+          "sentence": "Die Sonne ___.",
+          "translation": "Güneş parlıyor.",
+          "choices": [
+            "scheint",
+            "scheinst",
+            "scheinen"
+          ],
+          "answers": [
+            "scheint"
+          ]
+        },
+        {
+          "id": "tr-de.u11.l01.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.heute",
+            "item.es",
+            "item.warm",
+            "item.kalt"
+          ],
+          "targetItemIds": [
+            "item.warm"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bugün hava ılık.",
+          "answer": "Heute ist es warm.",
+          "distractors": [
+            "es ist",
+            "kalt"
+          ],
+          "note": "Zaman başta: Heute ist es …"
+        },
+        {
+          "id": "tr-de.u11.l01.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.schoen",
+            "item.wetter",
+            "item.sonne",
+            "item.scheinen"
+          ],
+          "targetItemIds": [
+            "item.sonne"
+          ],
+          "direction": "toTarget",
+          "prompt": "Hava güzel, güneş parlıyor.",
+          "answer": "Das Wetter ist schön, die Sonne scheint.",
+          "distractors": [
+            "Der",
+            "scheinen"
+          ]
+        },
+        {
+          "id": "tr-de.u11.l01.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.sehr",
+            "item.es",
+            "item.kalt",
+            "item.warm"
+          ],
+          "targetItemIds": [
+            "item.kalt"
+          ],
+          "answer": "Es ist sehr kalt.",
+          "distractors": [
+            "warm",
+            "ist es"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u11.l01.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.wie",
+            "item.sein",
+            "item.wetter",
+            "item.wie_ist_das_wetter"
+          ],
+          "targetItemIds": [
+            "item.wie_ist_das_wetter"
+          ],
+          "direction": "toTarget",
+          "prompt": "Hava nasıl?",
+          "answers": [
+            "Wie ist das Wetter?"
+          ]
+        },
+        {
+          "id": "tr-de.u11.l01.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.schoen",
+            "item.heute",
+            "item.wetter"
+          ],
+          "targetItemIds": [
+            "item.wetter"
+          ],
+          "direction": "toSource",
+          "prompt": "Das Wetter ist heute schön.",
+          "answers": [
+            "Bugün hava güzel.",
+            "Hava bugün güzel."
+          ]
+        },
+        {
+          "id": "tr-de.u11.l01.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.wie",
+            "item.sein",
+            "item.wetter",
+            "item.wie_ist_das_wetter",
+            "item.sonne",
+            "item.scheinen"
+          ],
+          "targetItemIds": [
+            "item.scheinen"
+          ],
+          "text": "Wie ist das Wetter? Die Sonne scheint.",
+          "translation": "Hava nasıl? Güneş parlıyor."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u11.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": [
+        "item.regen",
+        "item.es_regnet",
+        "item.schnee",
+        "item.es_schneit",
+        "item.wind",
+        "item.heiss"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u11.l02.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.es",
+            "item.es_regnet"
+          ],
+          "targetItemIds": [
+            "item.es_regnet"
+          ],
+          "direction": "toSource",
+          "prompt": "Es regnet.",
+          "choices": [
+            "Yağmur yağıyor.",
+            "Kar yağıyor.",
+            "Güneş parlıyor."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u11.l02.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.heiss"
+          ],
+          "targetItemIds": [
+            "item.heiss"
+          ],
+          "direction": "toSource",
+          "prompt": "heiß",
+          "choices": [
+            "çok sıcak",
+            "soğuk",
+            "rüzgârlı"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u11.l02.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.schnee"
+          ],
+          "targetItemIds": [
+            "item.schnee"
+          ],
+          "direction": "toTarget",
+          "prompt": "kar",
+          "choices": [
+            "der Schnee",
+            "der Regen",
+            "der Wind"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u11.l02.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.regen",
+            "item.schnee",
+            "item.wind",
+            "item.heiss"
+          ],
+          "targetItemIds": [
+            "item.regen",
+            "item.schnee",
+            "item.wind",
+            "item.heiss"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.regen",
+              "target": "der Regen",
+              "source": "yağmur"
+            },
+            {
+              "itemId": "item.schnee",
+              "target": "der Schnee",
+              "source": "kar"
+            },
+            {
+              "itemId": "item.wind",
+              "target": "der Wind",
+              "source": "rüzgâr"
+            },
+            {
+              "itemId": "item.heiss",
+              "target": "heiß",
+              "source": "çok sıcak"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u11.l02.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.heute",
+            "item.es",
+            "item.es_regnet"
+          ],
+          "targetItemIds": [
+            "item.es_regnet"
+          ],
+          "sentence": "Heute ___ es.",
+          "translation": "Bugün yağmur yağıyor.",
+          "choices": [
+            "regnet",
+            "regnen",
+            "Regen"
+          ],
+          "answers": [
+            "regnet"
+          ],
+          "note": "Zaman başta, fiil ikinci, es üçüncü: Heute regnet es."
+        },
+        {
+          "id": "tr-de.u11.l02.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.es",
+            "item.es_schneit"
+          ],
+          "targetItemIds": [
+            "item.es_schneit"
+          ],
+          "sentence": "___ schneit.",
+          "translation": "Kar yağıyor.",
+          "choices": [
+            "Es",
+            "Er",
+            "Das"
+          ],
+          "answers": [
+            "Es"
+          ],
+          "note": "Havada özne es."
+        },
+        {
+          "id": "tr-de.u11.l02.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.kalt",
+            "item.wind",
+            "item.regen"
+          ],
+          "targetItemIds": [
+            "item.wind"
+          ],
+          "direction": "toTarget",
+          "prompt": "Rüzgâr soğuk.",
+          "answer": "Der Wind ist kalt.",
+          "distractors": [
+            "Die",
+            "Regen"
+          ]
+        },
+        {
+          "id": "tr-de.u11.l02.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.sehr",
+            "item.heute",
+            "item.es",
+            "item.heiss",
+            "item.warm"
+          ],
+          "targetItemIds": [
+            "item.heiss"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bugün çok sıcak.",
+          "answer": "Heute ist es sehr heiß.",
+          "distractors": [
+            "es ist",
+            "warm"
+          ]
+        },
+        {
+          "id": "tr-de.u11.l02.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.heute",
+            "item.es",
+            "item.es_schneit",
+            "item.es_regnet",
+            "item.schnee"
+          ],
+          "targetItemIds": [
+            "item.es_schneit"
+          ],
+          "answer": "Es schneit heute.",
+          "distractors": [
+            "regnet",
+            "Schnee"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u11.l02.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.kalt",
+            "item.regen",
+            "item.wind",
+            "item.es_regnet"
+          ],
+          "targetItemIds": [
+            "item.regen"
+          ],
+          "answer": "Der Regen ist kalt.",
+          "distractors": [
+            "Wind",
+            "regnet"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u11.l02.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.es",
+            "item.es_regnet"
+          ],
+          "targetItemIds": [
+            "item.es_regnet"
+          ],
+          "direction": "toTarget",
+          "prompt": "Yağmur yağıyor.",
+          "answers": [
+            "Es regnet."
+          ]
+        },
+        {
+          "id": "tr-de.u11.l02.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.heute",
+            "item.es",
+            "item.es_schneit"
+          ],
+          "targetItemIds": [
+            "item.es_schneit"
+          ],
+          "direction": "toSource",
+          "prompt": "Heute schneit es.",
+          "answers": [
+            "Bugün kar yağıyor."
+          ]
+        },
+        {
+          "id": "tr-de.u11.l02.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.und",
+            "item.sein",
+            "item.es",
+            "item.kalt",
+            "item.es_regnet"
+          ],
+          "targetItemIds": [
+            "item.es_regnet"
+          ],
+          "text": "Es regnet und es ist kalt.",
+          "translation": "Yağmur yağıyor ve hava soğuk."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u11.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": [
+        "item.fruehling",
+        "item.sommer",
+        "item.herbst",
+        "item.winter",
+        "item.jahreszeit",
+        "item.monat"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u11.l03.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.winter"
+          ],
+          "targetItemIds": [
+            "item.winter"
+          ],
+          "direction": "toSource",
+          "prompt": "der Winter",
+          "choices": [
+            "kış",
+            "yaz",
+            "sonbahar"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u11.l03.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.herbst"
+          ],
+          "targetItemIds": [
+            "item.herbst"
+          ],
+          "direction": "toSource",
+          "prompt": "der Herbst",
+          "choices": [
+            "sonbahar",
+            "ilkbahar",
+            "kış"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u11.l03.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.jahreszeit"
+          ],
+          "targetItemIds": [
+            "item.jahreszeit"
+          ],
+          "direction": "toTarget",
+          "prompt": "mevsim",
+          "choices": [
+            "die Jahreszeit",
+            "der Monat",
+            "das Jahr"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u11.l03.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.fruehling",
+            "item.sommer",
+            "item.herbst",
+            "item.winter",
+            "item.monat"
+          ],
+          "targetItemIds": [
+            "item.fruehling",
+            "item.sommer",
+            "item.herbst",
+            "item.winter",
+            "item.monat"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.fruehling",
+              "target": "der Frühling",
+              "source": "ilkbahar"
+            },
+            {
+              "itemId": "item.sommer",
+              "target": "der Sommer",
+              "source": "yaz"
+            },
+            {
+              "itemId": "item.herbst",
+              "target": "der Herbst",
+              "source": "sonbahar"
+            },
+            {
+              "itemId": "item.winter",
+              "target": "der Winter",
+              "source": "kış"
+            },
+            {
+              "itemId": "item.monat",
+              "target": "der Monat",
+              "source": "ay"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u11.l03.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.es",
+            "item.im",
+            "item.heiss",
+            "item.sommer"
+          ],
+          "targetItemIds": [
+            "item.sommer"
+          ],
+          "sentence": "___ Sommer ist es heiß.",
+          "translation": "Yazın hava çok sıcak.",
+          "choices": [
+            "Im",
+            "Am",
+            "Um"
+          ],
+          "answers": [
+            "Im"
+          ],
+          "note": "Mevsimle im: im Sommer."
+        },
+        {
+          "id": "tr-de.u11.l03.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.jahr",
+            "item.zwoelf",
+            "item.haben",
+            "item.monat"
+          ],
+          "targetItemIds": [
+            "item.monat"
+          ],
+          "sentence": "Ein Jahr hat zwölf ___.",
+          "translation": "Bir yılda on iki ay vardır.",
+          "choices": [
+            "Monate",
+            "Monat",
+            "Monaten"
+          ],
+          "answers": [
+            "Monate"
+          ]
+        },
+        {
+          "id": "tr-de.u11.l03.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.es",
+            "item.im",
+            "item.es_schneit",
+            "item.winter",
+            "item.am"
+          ],
+          "targetItemIds": [
+            "item.winter"
+          ],
+          "direction": "toTarget",
+          "prompt": "Kışın kar yağar.",
+          "answer": "Im Winter schneit es.",
+          "distractors": [
+            "es schneit",
+            "Am"
+          ]
+        },
+        {
+          "id": "tr-de.u11.l03.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.viel",
+            "item.es",
+            "item.im",
+            "item.es_regnet",
+            "item.herbst",
+            "item.um"
+          ],
+          "targetItemIds": [
+            "item.herbst"
+          ],
+          "direction": "toTarget",
+          "prompt": "Sonbaharda çok yağmur yağar.",
+          "answer": "Im Herbst regnet es viel.",
+          "distractors": [
+            "es regnet",
+            "Um"
+          ]
+        },
+        {
+          "id": "tr-de.u11.l03.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.schoen",
+            "item.fruehling",
+            "item.herbst"
+          ],
+          "targetItemIds": [
+            "item.fruehling"
+          ],
+          "answer": "Der Frühling ist schön.",
+          "distractors": [
+            "Herbst",
+            "Die"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u11.l03.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.es",
+            "item.im",
+            "item.warm",
+            "item.sommer"
+          ],
+          "targetItemIds": [
+            "item.sommer"
+          ],
+          "direction": "toTarget",
+          "prompt": "Yazın hava sıcak.",
+          "answers": [
+            "Im Sommer ist es warm.",
+            "Im Sommer ist es heiß.",
+            "Im Sommer ist es heiss."
+          ]
+        },
+        {
+          "id": "tr-de.u11.l03.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.vier",
+            "item.es",
+            "item.es_gibt",
+            "item.jahreszeit"
+          ],
+          "targetItemIds": [
+            "item.jahreszeit"
+          ],
+          "direction": "toSource",
+          "prompt": "Es gibt vier Jahreszeiten.",
+          "answers": [
+            "Dört mevsim var."
+          ]
+        },
+        {
+          "id": "tr-de.u11.l03.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.sein",
+            "item.schoen",
+            "item.im",
+            "item.wetter",
+            "item.fruehling"
+          ],
+          "targetItemIds": [
+            "item.fruehling"
+          ],
+          "text": "Im Frühling ist das Wetter schön.",
+          "translation": "İlkbaharda hava güzel."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u11.l04",
+      "order": 4,
+      "kind": "learn",
+      "newItemIds": [
+        "item.januar",
+        "item.februar",
+        "item.maerz",
+        "item.april",
+        "item.mai",
+        "item.juni"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u11.l04.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.maerz"
+          ],
+          "targetItemIds": [
+            "item.maerz"
+          ],
+          "direction": "toSource",
+          "prompt": "der März",
+          "choices": [
+            "mart",
+            "mayıs",
+            "nisan"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u11.l04.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.juni"
+          ],
+          "targetItemIds": [
+            "item.juni"
+          ],
+          "direction": "toSource",
+          "prompt": "der Juni",
+          "choices": [
+            "haziran",
+            "temmuz",
+            "ocak"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u11.l04.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.februar"
+          ],
+          "targetItemIds": [
+            "item.februar"
+          ],
+          "direction": "toTarget",
+          "prompt": "şubat",
+          "choices": [
+            "der Februar",
+            "der Januar",
+            "der April"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u11.l04.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.januar",
+            "item.februar",
+            "item.maerz",
+            "item.april",
+            "item.mai"
+          ],
+          "targetItemIds": [
+            "item.januar",
+            "item.februar",
+            "item.maerz",
+            "item.april",
+            "item.mai"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.januar",
+              "target": "der Januar",
+              "source": "ocak"
+            },
+            {
+              "itemId": "item.februar",
+              "target": "der Februar",
+              "source": "şubat"
+            },
+            {
+              "itemId": "item.maerz",
+              "target": "der März",
+              "source": "mart"
+            },
+            {
+              "itemId": "item.april",
+              "target": "der April",
+              "source": "nisan"
+            },
+            {
+              "itemId": "item.mai",
+              "target": "der Mai",
+              "source": "mayıs"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u11.l04.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.es",
+            "item.im",
+            "item.kalt",
+            "item.januar"
+          ],
+          "targetItemIds": [
+            "item.januar"
+          ],
+          "sentence": "___ Januar ist es kalt.",
+          "translation": "Ocakta hava soğuk.",
+          "choices": [
+            "Im",
+            "Am",
+            "Um"
+          ],
+          "answers": [
+            "Im"
+          ],
+          "note": "Aylarla im: im Januar."
+        },
+        {
+          "id": "tr-de.u11.l04.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.es",
+            "item.im",
+            "item.warm",
+            "item.juni"
+          ],
+          "targetItemIds": [
+            "item.juni"
+          ],
+          "sentence": "Im ___ ist es warm.",
+          "translation": "Haziranda hava ılık.",
+          "choices": [
+            "Juni",
+            "Januar",
+            "Februar"
+          ],
+          "answers": [
+            "Juni"
+          ]
+        },
+        {
+          "id": "tr-de.u11.l04.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.viel",
+            "item.es",
+            "item.im",
+            "item.es_regnet",
+            "item.april",
+            "item.am"
+          ],
+          "targetItemIds": [
+            "item.april"
+          ],
+          "direction": "toTarget",
+          "prompt": "Nisanda çok yağmur yağar.",
+          "answer": "Im April regnet es viel.",
+          "distractors": [
+            "es regnet",
+            "Am"
+          ]
+        },
+        {
+          "id": "tr-de.u11.l04.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.und",
+            "item.sein",
+            "item.im",
+            "item.fruehling",
+            "item.maerz",
+            "item.mai",
+            "item.am"
+          ],
+          "targetItemIds": [
+            "item.mai"
+          ],
+          "direction": "toTarget",
+          "prompt": "Mart ve mayıs ilkbaharda.",
+          "answer": "Der März und der Mai sind im Frühling.",
+          "distractors": [
+            "ist",
+            "am"
+          ]
+        },
+        {
+          "id": "tr-de.u11.l04.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.es",
+            "item.im",
+            "item.es_schneit",
+            "item.februar",
+            "item.januar",
+            "item.es_regnet"
+          ],
+          "targetItemIds": [
+            "item.februar"
+          ],
+          "answer": "Im Februar schneit es.",
+          "distractors": [
+            "Januar",
+            "regnet"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u11.l04.e10",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.es",
+            "item.im",
+            "item.es_schneit",
+            "item.januar"
+          ],
+          "targetItemIds": [
+            "item.januar"
+          ],
+          "direction": "toTarget",
+          "prompt": "Ocakta kar yağar.",
+          "answers": [
+            "Im Januar schneit es.",
+            "Es schneit im Januar."
+          ]
+        },
+        {
+          "id": "tr-de.u11.l04.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.schoen",
+            "item.im",
+            "item.wetter",
+            "item.maerz"
+          ],
+          "targetItemIds": [
+            "item.maerz"
+          ],
+          "direction": "toSource",
+          "prompt": "Im März ist das Wetter schön.",
+          "answers": [
+            "Martta hava güzel.",
+            "Mart ayında hava güzel.",
+            "Martta hava güzeldir."
+          ]
+        },
+        {
+          "id": "tr-de.u11.l04.e12",
+          "type": "speak",
+          "itemIds": [
+            "item.im",
+            "item.sonne",
+            "item.scheinen",
+            "item.mai"
+          ],
+          "targetItemIds": [
+            "item.mai"
+          ],
+          "text": "Im Mai scheint die Sonne.",
+          "translation": "Mayısta güneş parlar."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u11.l05",
+      "order": 5,
+      "kind": "learn",
+      "newItemIds": [
+        "item.juli",
+        "item.august",
+        "item.september",
+        "item.oktober",
+        "item.november",
+        "item.dezember",
+        "item.geburtstag"
+      ],
+      "exercises": [
+        {
+          "id": "tr-de.u11.l05.e01",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.oktober"
+          ],
+          "targetItemIds": [
+            "item.oktober"
+          ],
+          "direction": "toSource",
+          "prompt": "der Oktober",
+          "choices": [
+            "ekim",
+            "eylül",
+            "ağustos"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u11.l05.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.geburtstag"
+          ],
+          "targetItemIds": [
+            "item.geburtstag"
+          ],
+          "direction": "toSource",
+          "prompt": "der Geburtstag",
+          "choices": [
+            "doğum günü",
+            "tatil",
+            "ay"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u11.l05.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.dezember"
+          ],
+          "targetItemIds": [
+            "item.dezember"
+          ],
+          "direction": "toTarget",
+          "prompt": "aralık",
+          "choices": [
+            "der Dezember",
+            "der November",
+            "der September"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u11.l05.e04",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.juli",
+            "item.august",
+            "item.september",
+            "item.november",
+            "item.dezember"
+          ],
+          "targetItemIds": [
+            "item.juli",
+            "item.august",
+            "item.september",
+            "item.november",
+            "item.dezember"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.juli",
+              "target": "der Juli",
+              "source": "temmuz"
+            },
+            {
+              "itemId": "item.august",
+              "target": "der August",
+              "source": "ağustos"
+            },
+            {
+              "itemId": "item.september",
+              "target": "der September",
+              "source": "eylül"
+            },
+            {
+              "itemId": "item.november",
+              "target": "der November",
+              "source": "kasım"
+            },
+            {
+              "itemId": "item.dezember",
+              "target": "der Dezember",
+              "source": "aralık"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u11.l05.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.im",
+            "item.oktober",
+            "item.geburtstag"
+          ],
+          "targetItemIds": [
+            "item.geburtstag"
+          ],
+          "sentence": "Mein Geburtstag ist ___ Oktober.",
+          "translation": "Doğum günüm ekimde.",
+          "choices": [
+            "im",
+            "am",
+            "um"
+          ],
+          "answers": [
+            "im"
+          ]
+        },
+        {
+          "id": "tr-de.u11.l05.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.es",
+            "item.im",
+            "item.heiss",
+            "item.august"
+          ],
+          "targetItemIds": [
+            "item.august"
+          ],
+          "sentence": "Im ___ ist es heiß.",
+          "translation": "Ağustosta hava çok sıcak.",
+          "choices": [
+            "August",
+            "Dezember",
+            "November"
+          ],
+          "answers": [
+            "August"
+          ]
+        },
+        {
+          "id": "tr-de.u11.l05.e07",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.dein",
+            "item.im",
+            "item.juli",
+            "item.geburtstag",
+            "item.am"
+          ],
+          "targetItemIds": [
+            "item.juli"
+          ],
+          "direction": "toTarget",
+          "prompt": "Doğum günün temmuzda mı?",
+          "answer": "Ist dein Geburtstag im Juli?",
+          "distractors": [
+            "deine",
+            "am"
+          ]
+        },
+        {
+          "id": "tr-de.u11.l05.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.es",
+            "item.im",
+            "item.kalt",
+            "item.november",
+            "item.am"
+          ],
+          "targetItemIds": [
+            "item.november"
+          ],
+          "direction": "toTarget",
+          "prompt": "Kasımda hava soğuk.",
+          "answer": "Im November ist es kalt.",
+          "distractors": [
+            "es ist",
+            "Am"
+          ]
+        },
+        {
+          "id": "tr-de.u11.l05.e09",
+          "type": "listenTap",
+          "itemIds": [
+            "item.es",
+            "item.im",
+            "item.es_schneit",
+            "item.dezember",
+            "item.november",
+            "item.es_regnet"
+          ],
+          "targetItemIds": [
+            "item.dezember"
+          ],
+          "answer": "Im Dezember schneit es.",
+          "distractors": [
+            "November",
+            "regnet"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u11.l05.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.im",
+            "item.september",
+            "item.geburtstag",
+            "item.dezember",
+            "item.am"
+          ],
+          "targetItemIds": [
+            "item.september"
+          ],
+          "answer": "Mein Geburtstag ist im September.",
+          "distractors": [
+            "Dezember",
+            "am"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u11.l05.e11",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.im",
+            "item.dezember",
+            "item.geburtstag"
+          ],
+          "targetItemIds": [
+            "item.dezember"
+          ],
+          "direction": "toTarget",
+          "prompt": "Doğum günüm aralıkta.",
+          "answers": [
+            "Mein Geburtstag ist im Dezember."
+          ]
+        },
+        {
+          "id": "tr-de.u11.l05.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.viel",
+            "item.es",
+            "item.im",
+            "item.es_regnet",
+            "item.oktober"
+          ],
+          "targetItemIds": [
+            "item.oktober"
+          ],
+          "direction": "toSource",
+          "prompt": "Im Oktober regnet es viel.",
+          "answers": [
+            "Ekimde çok yağmur yağar.",
+            "Ekim ayında çok yağmur yağar.",
+            "Ekimde çok yağmur yağıyor."
+          ]
+        },
+        {
+          "id": "tr-de.u11.l05.e13",
+          "type": "speak",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.im",
+            "item.august",
+            "item.geburtstag"
+          ],
+          "targetItemIds": [
+            "item.geburtstag"
+          ],
+          "text": "Mein Geburtstag ist im August.",
+          "translation": "Doğum günüm ağustosta."
+        }
+      ]
+    },
+    {
+      "id": "tr-de.u11.l06",
+      "order": 6,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        {
+          "id": "tr-de.u11.l06.e01",
+          "type": "matchPairs",
+          "itemIds": [
+            "item.sonne",
+            "item.schnee",
+            "item.herbst",
+            "item.maerz",
+            "item.oktober"
+          ],
+          "targetItemIds": [
+            "item.sonne",
+            "item.schnee",
+            "item.herbst",
+            "item.maerz",
+            "item.oktober"
+          ],
+          "pairs": [
+            {
+              "itemId": "item.sonne",
+              "target": "die Sonne",
+              "source": "güneş"
+            },
+            {
+              "itemId": "item.schnee",
+              "target": "der Schnee",
+              "source": "kar"
+            },
+            {
+              "itemId": "item.herbst",
+              "target": "der Herbst",
+              "source": "sonbahar"
+            },
+            {
+              "itemId": "item.maerz",
+              "target": "der März",
+              "source": "mart"
+            },
+            {
+              "itemId": "item.oktober",
+              "target": "der Oktober",
+              "source": "ekim"
+            }
+          ]
+        },
+        {
+          "id": "tr-de.u11.l06.e02",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.heute",
+            "item.es",
+            "item.es_regnet"
+          ],
+          "targetItemIds": [
+            "item.heute"
+          ],
+          "direction": "toTarget",
+          "prompt": "Bugün yağmur yağıyor.",
+          "choices": [
+            "Heute regnet es.",
+            "Heute es regnet.",
+            "Heute regnet."
+          ],
+          "answerIndex": 0,
+          "note": "Hava cümlesinde özne es, fiil ikinci sırada."
+        },
+        {
+          "id": "tr-de.u11.l06.e03",
+          "type": "selectMeaning",
+          "itemIds": [
+            "item.sein",
+            "item.es",
+            "item.im",
+            "item.kalt",
+            "item.winter"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toSource",
+          "prompt": "Im Winter ist es kalt.",
+          "choices": [
+            "Kışın hava soğuk.",
+            "Yazın hava sıcak.",
+            "Kışın kar yağar."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u11.l06.e04",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.sein",
+            "item.es",
+            "item.im",
+            "item.heiss",
+            "item.juli"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "sentence": "___ Juli ist es heiß.",
+          "translation": "Temmuzda hava çok sıcak.",
+          "choices": [
+            "Im",
+            "Am",
+            "Um"
+          ],
+          "answers": [
+            "Im"
+          ]
+        },
+        {
+          "id": "tr-de.u11.l06.e05",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.montag",
+            "item.am",
+            "item.es",
+            "item.es_regnet"
+          ],
+          "targetItemIds": [
+            "item.montag"
+          ],
+          "sentence": "___ Montag regnet es.",
+          "translation": "Pazartesi yağmur yağıyor.",
+          "choices": [
+            "Am",
+            "Im",
+            "Um"
+          ],
+          "answers": [
+            "Am"
+          ],
+          "note": "Gün için am, ay için im, saat için um."
+        },
+        {
+          "id": "tr-de.u11.l06.e06",
+          "type": "fillBlank",
+          "itemIds": [
+            "item.heute",
+            "item.sonne",
+            "item.scheinen"
+          ],
+          "targetItemIds": [
+            "item.heute"
+          ],
+          "sentence": "Die Sonne ___ heute.",
+          "translation": "Bugün güneş parlıyor.",
+          "choices": [
+            "scheint",
+            "scheinen",
+            "es scheint"
+          ],
+          "answers": [
+            "scheint"
+          ]
+        },
+        {
+          "id": "tr-de.u11.l06.e07",
+          "type": "dialogue",
+          "itemIds": [
+            "item.wie",
+            "item.sein",
+            "item.in",
+            "item.wetter",
+            "item.wie_ist_das_wetter",
+            "item.und",
+            "item.es",
+            "item.kalt",
+            "item.es_regnet",
+            "item.wind",
+            "item.dort",
+            "item.sonne",
+            "item.scheinen"
+          ],
+          "targetItemIds": [
+            "item.wie"
+          ],
+          "lines": [
+            {
+              "speaker": "a",
+              "text": "Wie ist das Wetter in Hamburg?",
+              "translation": "Hamburg'da hava nasıl?"
+            },
+            {
+              "speaker": "b",
+              "text": "Es regnet und der Wind ist kalt.",
+              "translation": "Yağmur yağıyor ve rüzgâr soğuk."
+            },
+            {
+              "speaker": "a",
+              "text": "Und in Izmir?",
+              "translation": "Ya İzmir'de?"
+            }
+          ],
+          "choices": [
+            "Dort scheint die Sonne.",
+            "Dort ist mein Geburtstag.",
+            "Im Januar."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "tr-de.u11.l06.e08",
+          "type": "wordBank",
+          "itemIds": [
+            "item.und",
+            "item.sein",
+            "item.sehr",
+            "item.es",
+            "item.im",
+            "item.kalt",
+            "item.es_schneit",
+            "item.winter",
+            "item.am"
+          ],
+          "targetItemIds": [
+            "item.und"
+          ],
+          "direction": "toTarget",
+          "prompt": "Kışın kar yağar ve hava çok soğuk.",
+          "answer": "Im Winter schneit es und es ist sehr kalt.",
+          "distractors": [
+            "es schneit",
+            "Am"
+          ]
+        },
+        {
+          "id": "tr-de.u11.l06.e09",
+          "type": "wordBank",
+          "itemIds": [
+            "item.sein",
+            "item.mein",
+            "item.im",
+            "item.juni",
+            "item.geburtstag",
+            "item.am",
+            "item.januar"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "direction": "toTarget",
+          "prompt": "Doğum günüm haziranda.",
+          "answer": "Mein Geburtstag ist im Juni.",
+          "distractors": [
+            "am",
+            "Januar"
+          ]
+        },
+        {
+          "id": "tr-de.u11.l06.e10",
+          "type": "listenTap",
+          "itemIds": [
+            "item.wie",
+            "item.sein",
+            "item.heute",
+            "item.wetter",
+            "item.wie_ist_das_wetter",
+            "item.spaet"
+          ],
+          "targetItemIds": [
+            "item.wie"
+          ],
+          "answer": "Wie ist das Wetter heute?",
+          "distractors": [
+            "Wetter ist",
+            "Wie spät"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u11.l06.e11",
+          "type": "listenTap",
+          "itemIds": [
+            "item.sein",
+            "item.im",
+            "item.kalt",
+            "item.wind",
+            "item.herbst",
+            "item.fruehling",
+            "item.regen"
+          ],
+          "targetItemIds": [
+            "item.sein"
+          ],
+          "answer": "Im Herbst ist der Wind kalt.",
+          "distractors": [
+            "Frühling",
+            "Regen"
+          ],
+          "slowAudio": true
+        },
+        {
+          "id": "tr-de.u11.l06.e12",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.es",
+            "item.es_schneit"
+          ],
+          "targetItemIds": [
+            "item.es"
+          ],
+          "direction": "toTarget",
+          "prompt": "Kar yağıyor.",
+          "answers": [
+            "Es schneit."
+          ]
+        },
+        {
+          "id": "tr-de.u11.l06.e13",
+          "type": "typeAnswer",
+          "itemIds": [
+            "item.im",
+            "item.sonne",
+            "item.scheinen",
+            "item.sommer"
+          ],
+          "targetItemIds": [
+            "item.im"
+          ],
+          "direction": "toSource",
+          "prompt": "Im Sommer scheint die Sonne.",
+          "answers": [
+            "Yazın güneş parlar.",
+            "Yazın güneş parlıyor.",
+            "Yaz aylarında güneş parlar."
+          ]
+        },
+        {
+          "id": "tr-de.u11.l06.e14",
+          "type": "reading",
+          "itemIds": [
+            "item.deutschland",
+            "item.in",
+            "item.wetter",
+            "item.und",
+            "item.sein",
+            "item.aber",
+            "item.sehr",
+            "item.nicht",
+            "item.vier",
+            "item.viel",
+            "item.es",
+            "item.es_gibt",
+            "item.im",
+            "item.warm",
+            "item.kalt",
+            "item.es_regnet",
+            "item.wind",
+            "item.heiss",
+            "item.sommer",
+            "item.herbst",
+            "item.jahreszeit",
+            "item.schoen",
+            "item.sonne",
+            "item.scheinen",
+            "item.es_schneit",
+            "item.fruehling",
+            "item.winter",
+            "item.januar",
+            "item.februar"
+          ],
+          "targetItemIds": [
+            "item.deutschland"
+          ],
+          "title": "Das Wetter in Deutschland",
+          "paragraphs": [
+            {
+              "text": "In Deutschland gibt es vier Jahreszeiten. Im Sommer ist es warm, aber nicht sehr heiß. Im Herbst regnet es viel und der Wind ist kalt.",
+              "translation": "Almanya'da dört mevsim var. Yazın hava ılık ama çok sıcak değil. Sonbaharda çok yağmur yağar ve rüzgâr soğuktur."
+            },
+            {
+              "text": "Im Winter ist es kalt. Im Januar und im Februar schneit es. Im Frühling scheint die Sonne und das Wetter ist schön.",
+              "translation": "Kışın hava soğuk. Ocak ve şubatta kar yağar. İlkbaharda güneş parlar ve hava güzeldir."
+            }
+          ],
+          "questions": [
+            {
+              "prompt": "Sonbaharda hava nasıl?",
+              "choices": [
+                "Çok yağmurlu, rüzgâr soğuk",
+                "Çok sıcak",
+                "Karlı"
+              ],
+              "answerIndex": 0
+            },
+            {
+              "prompt": "Ocak ve şubatta ne olur?",
+              "choices": [
+                "Kar yağar",
+                "Güneş parlar",
+                "Hava çok sıcak olur"
+              ],
+              "answerIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

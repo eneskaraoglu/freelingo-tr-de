@@ -12,6 +12,7 @@ import unitU07 from '../../../content/tr-de/units/u07.json';
 import unitU08 from '../../../content/tr-de/units/u08.json';
 import unitU09 from '../../../content/tr-de/units/u09.json';
 import unitU10 from '../../../content/tr-de/units/u10.json';
+import unitU11 from '../../../content/tr-de/units/u11.json';
 
 export { course, items, released };
 export const units: Record<string, unknown> = {
@@ -25,5 +26,6 @@ export const units: Record<string, unknown> = {
   'u08.json': unitU08,
   'u09.json': unitU09,
   'u10.json': unitU10,
+  'u11.json': unitU11,
 };
 export const sheets: Record<string, unknown> = {};

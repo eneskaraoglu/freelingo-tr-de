@@ -89,3 +89,4 @@ Owner answer needed first: privacy policy location (open question 8).
 - 2026-12-13 – Unit 8 "Hobbys" – 24 words, 4 lessons + review (e>ie, a>ä, au>äu stem changes, du tanzt, gern / nicht gern, verb-first yes/no questions).
 - 2026-12-13 – Unit 9 "Wohnen" – 28 words, 4 lessons + review (es gibt + Akk, keinen/keine/kein, im as a chunk, hell/dunkel/teuer/billig, tens to hundert and einundzwanzig).
 - 2026-12-13 – Unit 10 "Einkaufen" – 27 words, 4 lessons + review (kaufen, brauchen + Akk, Wie viel kostet/kosten …?, Euro/Cent/Kilo stay singular after numbers, plural patterns, shop dialogues).
+- 2026-12-13 – Unit 11 "Wetter und Jahreszeiten" – 31 words, 5 lessons + review (es regnet / es schneit, Heute regnet es, im + season and month vs am + day vs um + time, all twelve months, Geburtstag).

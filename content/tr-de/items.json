@@ -4074,6 +4074,487 @@
       ],
       "pos": "phrase",
       "cefr": "A1"
+    },
+    {
+      "id": "item.wetter",
+      "text": "das Wetter",
+      "translations": [
+        "hava",
+        "hava durumu"
+      ],
+      "forms": [
+        "Wetter"
+      ],
+      "lex": {
+        "gender": "n",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.wie_ist_das_wetter",
+      "text": "wie ist das Wetter",
+      "translations": [
+        "hava nasıl"
+      ],
+      "pos": "phrase",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.sonne",
+      "text": "die Sonne",
+      "translations": [
+        "güneş"
+      ],
+      "forms": [
+        "Sonne",
+        "Sonnen"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Sonnen"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.scheinen",
+      "text": "scheinen",
+      "translations": [
+        "parlamak"
+      ],
+      "forms": [
+        "scheint"
+      ],
+      "lex": {
+        "present": {
+          "ich": "scheine",
+          "du": "scheinst",
+          "er": "scheint",
+          "wir": "scheinen",
+          "ihr": "scheint",
+          "sie": "scheinen"
+        },
+        "aux": "haben",
+        "partizip2": "geschienen"
+      },
+      "pos": "verb",
+      "cefr": "A1",
+      "note": "Die Sonne scheint. = Güneş parlıyor / Hava güneşli."
+    },
+    {
+      "id": "item.warm",
+      "text": "warm",
+      "translations": [
+        "sıcak",
+        "ılık"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.kalt",
+      "text": "kalt",
+      "translations": [
+        "soğuk"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.regen",
+      "text": "der Regen",
+      "translations": [
+        "yağmur"
+      ],
+      "forms": [
+        "Regen"
+      ],
+      "lex": {
+        "gender": "m",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.es_regnet",
+      "text": "es regnet",
+      "translations": [
+        "yağmur yağıyor"
+      ],
+      "forms": [
+        "regnet"
+      ],
+      "pos": "phrase",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.schnee",
+      "text": "der Schnee",
+      "translations": [
+        "kar"
+      ],
+      "forms": [
+        "Schnee"
+      ],
+      "lex": {
+        "gender": "m",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.es_schneit",
+      "text": "es schneit",
+      "translations": [
+        "kar yağıyor"
+      ],
+      "forms": [
+        "schneit"
+      ],
+      "pos": "phrase",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.wind",
+      "text": "der Wind",
+      "translations": [
+        "rüzgâr",
+        "rüzgar"
+      ],
+      "forms": [
+        "Wind",
+        "Winde"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Winde"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.heiss",
+      "text": "heiß",
+      "translations": [
+        "çok sıcak",
+        "sıcak"
+      ],
+      "pos": "adjective",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.fruehling",
+      "text": "der Frühling",
+      "translations": [
+        "ilkbahar",
+        "bahar"
+      ],
+      "forms": [
+        "Frühling",
+        "Frühlinge"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Frühlinge"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.sommer",
+      "text": "der Sommer",
+      "translations": [
+        "yaz"
+      ],
+      "forms": [
+        "Sommer"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Sommer"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.herbst",
+      "text": "der Herbst",
+      "translations": [
+        "sonbahar"
+      ],
+      "forms": [
+        "Herbst",
+        "Herbste"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Herbste"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.winter",
+      "text": "der Winter",
+      "translations": [
+        "kış"
+      ],
+      "forms": [
+        "Winter"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Winter"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.jahreszeit",
+      "text": "die Jahreszeit",
+      "translations": [
+        "mevsim"
+      ],
+      "forms": [
+        "Jahreszeit",
+        "Jahreszeiten"
+      ],
+      "lex": {
+        "gender": "f",
+        "plural": "die Jahreszeiten"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.monat",
+      "text": "der Monat",
+      "translations": [
+        "ay"
+      ],
+      "forms": [
+        "Monat",
+        "Monate"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Monate"
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.januar",
+      "text": "der Januar",
+      "translations": [
+        "ocak"
+      ],
+      "forms": [
+        "Januar"
+      ],
+      "lex": {
+        "gender": "m",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.februar",
+      "text": "der Februar",
+      "translations": [
+        "şubat"
+      ],
+      "forms": [
+        "Februar"
+      ],
+      "lex": {
+        "gender": "m",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.maerz",
+      "text": "der März",
+      "translations": [
+        "mart"
+      ],
+      "forms": [
+        "März"
+      ],
+      "lex": {
+        "gender": "m",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.april",
+      "text": "der April",
+      "translations": [
+        "nisan"
+      ],
+      "forms": [
+        "April"
+      ],
+      "lex": {
+        "gender": "m",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.mai",
+      "text": "der Mai",
+      "translations": [
+        "mayıs"
+      ],
+      "forms": [
+        "Mai"
+      ],
+      "lex": {
+        "gender": "m",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.juni",
+      "text": "der Juni",
+      "translations": [
+        "haziran"
+      ],
+      "forms": [
+        "Juni"
+      ],
+      "lex": {
+        "gender": "m",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.juli",
+      "text": "der Juli",
+      "translations": [
+        "temmuz"
+      ],
+      "forms": [
+        "Juli"
+      ],
+      "lex": {
+        "gender": "m",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.august",
+      "text": "der August",
+      "translations": [
+        "ağustos"
+      ],
+      "forms": [
+        "August"
+      ],
+      "lex": {
+        "gender": "m",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.september",
+      "text": "der September",
+      "translations": [
+        "eylül"
+      ],
+      "forms": [
+        "September"
+      ],
+      "lex": {
+        "gender": "m",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.oktober",
+      "text": "der Oktober",
+      "translations": [
+        "ekim"
+      ],
+      "forms": [
+        "Oktober"
+      ],
+      "lex": {
+        "gender": "m",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.november",
+      "text": "der November",
+      "translations": [
+        "kasım"
+      ],
+      "forms": [
+        "November"
+      ],
+      "lex": {
+        "gender": "m",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.dezember",
+      "text": "der Dezember",
+      "translations": [
+        "aralık"
+      ],
+      "forms": [
+        "Dezember"
+      ],
+      "lex": {
+        "gender": "m",
+        "pluralNone": true
+      },
+      "pos": "noun",
+      "cefr": "A1"
+    },
+    {
+      "id": "item.geburtstag",
+      "text": "der Geburtstag",
+      "translations": [
+        "doğum günü"
+      ],
+      "forms": [
+        "Geburtstag",
+        "Geburtstage"
+      ],
+      "lex": {
+        "gender": "m",
+        "plural": "die Geburtstage"
+      },
+      "pos": "noun",
+      "cefr": "A1"
     }
   ]
 }
