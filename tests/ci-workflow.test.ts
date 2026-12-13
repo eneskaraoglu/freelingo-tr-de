@@ -35,6 +35,21 @@ describe('CI workflow', () => {
     expect(commands.some((cmd) => cmd?.startsWith(`npm ${script === 'test' ? 'test' : `run ${script}`}`))).toBe(true);
   });
 
+  it('validates the course content', () => {
+    expect(pkg.scripts['validate:content']).toBeDefined();
+    expect(commands).toContain('npm run validate:content');
+  });
+
+  it('checks every new commit message with the git hook rules, on the full history', () => {
+    const checkout = steps.find((step) => step.uses?.startsWith('actions/checkout'));
+    expect(checkout?.with?.['fetch-depth']).toBe(0);
+    expect(commands.some((cmd) => cmd?.includes('node scripts/check-commits.js'))).toBe(true);
+  });
+
+  it('scans the history for leaked secrets with gitleaks', () => {
+    expect(steps.some((step) => step.uses?.startsWith('gitleaks/gitleaks-action@'))).toBe(true);
+  });
+
   it('uses a Node major version allowed by package.json engines', () => {
     const setupNode = steps.find((step) => step.uses?.startsWith('actions/setup-node'));
     const major = Number(setupNode?.with?.['node-version']);

@@ -10,6 +10,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Full history: commit messages and gitleaks look at every new commit.
+          fetch-depth: 0
 
       - uses: actions/setup-node@v4
         with:
@@ -19,11 +22,24 @@ jobs:
       - name: Install
         run: npm ci
 
+      - name: Commit messages
+        run: node scripts/check-commits.js
+        env:
+          BEFORE: ${{ github.event.before }}
+
+      - name: Secret scan
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Type check
         run: npm run typecheck
 
       - name: Lint
         run: npm run lint
+
+      - name: Content
+        run: npm run validate:content
 
       - name: Tests
         run: npm test -- --ci
