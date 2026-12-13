@@ -325,14 +325,18 @@ translation). §3.3 turns this into an FSRS rating per item.
 |---|---|---|---|---|
 | `selectMeaning` | A word or short phrase, target or source language | Picks 1 of 3–4 choices | `direction`, `prompt`, `choices[]`, `answerIndex` | The chosen index equals `answerIndex` |
 | `matchPairs` | 4–5 target words and their source meanings | Taps matching pairs | `pairs[]` of `{itemId, target, source}` | Graded **per item**: an item with any mismatch is `wrong` for that item, the others `correct`. A wrong pair counts against **both** items in it. The exercise as a whole is `wrong` (and repeats once) if any pair was mismatched |
-| `wordBank` | A sentence in one language | Builds the translation from tiles | `direction`, `prompt`, `answer` (canonical), `distractors[]` (2–4 tiles) | The tile sequence equals the canonical answer's tiles |
+| `wordBank` | A sentence in one language | Builds the translation from tiles | `direction`, `prompt`, `answer` (canonical), `alternatives[]` (optional), `distractors[]` (2–4 tiles) | The tile sequence equals the canonical answer's tiles or one of the `alternatives` |
 | `listenTap` | A play button (on-device TTS reads `answer` in the target language) | Builds what they heard from tiles | `answer`, `distractors[]`, `slowAudio: true` | Same as `wordBank` |
 | `typeAnswer` | A word or sentence, target or source language | Types the translation | `direction`, `prompt`, `answers[]` (first is canonical) | Matches any accepted answer after §6.3, or within §6.4 typo rules |
 
 - `direction` is `toTarget` (prompt in the source language, answer in the
   target language) or `toSource` (the other way).
-- Tiles always build exactly one answer (the canonical one), so tile
-  exercises need no variant lists (research §2.4).
+- Tiles usually build exactly one answer (the canonical one), so tile
+  exercises need no variant lists (research §2.4). German word order is
+  freer: the same tiles can make another correct sentence ("Heute koche
+  ich." / "Ich koche heute."). A `wordBank` lists those in `alternatives`:
+  the answer's words in another order, never the answer again (validator
+  rule 6). Feedback still shows the canonical answer.
 - Distractor choices and tiles come from items of the same or earlier units,
   preferably the same part of speech.
 

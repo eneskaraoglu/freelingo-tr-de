@@ -81,7 +81,7 @@ function sentenceLine(e: Exercise): string | null {
   const note = e.note ? ` _(not: ${e.note})_` : '';
   switch (e.type) {
     case 'wordBank':
-      return `${e.prompt} → ${e.answer}${note}`;
+      return `${e.prompt} → ${[e.answer, ...(e.alternatives ?? [])].join('  |  ')}${note}`;
     case 'listenTap':
       return `🔊 ${e.answer}${note}`;
     case 'typeAnswer':

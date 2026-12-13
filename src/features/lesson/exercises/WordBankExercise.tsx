@@ -55,7 +55,7 @@ function WordBankExercise({ exercise, onAnswer, locked, outcome }: ExerciseProps
 export const wordBank: ExerciseDefinition<WordBank, Answer> = {
   Component: WordBankExercise,
   grade: (exercise, answer, languages) =>
-    gradeTiles(exercise.answer, languages[answerSide(exercise.direction)], answer.words, answer.usedHint),
+    gradeTiles(exercise.answer, languages[answerSide(exercise.direction)], answer.words, answer.usedHint, exercise.alternatives),
 };
 
 const makeStyles = (colors: Palette) =>

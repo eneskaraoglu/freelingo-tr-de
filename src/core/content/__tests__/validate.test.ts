@@ -207,6 +207,22 @@ describe('validateCourse (SPEC §9.4)', () => {
     expect(fine.errors).toEqual([]);
   });
 
+  it('rule 6: wordBank alternatives are other orders of the same words, not the answer again', () => {
+    const withAlternatives = (alternatives: string[]) =>
+      check((c) => {
+        const ex = lesson(c, 1).exercises.find((e: { type: string }) => e.type === 'wordBank');
+        ex.alternatives = alternatives;
+      });
+    const wordBank = validCourse().units['u01.json']!.lessons.flatMap((l) => l.exercises).find((e) => e.type === 'wordBank');
+    if (wordBank?.type !== 'wordBank') throw new Error('fixture needs a wordBank');
+    const words = wordBank.answer.replace(/[.,!?]/g, '').split(' ');
+    const reordered = [...words].reverse().join(' ');
+    expect(withAlternatives([reordered]).errors).toEqual([]);
+    for (const bad of [[wordBank.answer.toUpperCase()], [`${reordered} extra`], [words.slice(1).join(' ')]]) {
+      expect(withAlternatives(bad).errors).toContainEqual(expect.objectContaining({ rule: 'answers', id: wordBank.id }));
+    }
+  });
+
   it('rule 10: rejects bold inside italics, which the guidebook Markdown cannot nest', () => {
     for (const line of ['- *Ich trinke **den** Kaffee.* = Kahveyi içiyorum.', 'Ich **stehe** auf: *Ich **stehe** auf.*']) {
       const { errors } = check((c) => {

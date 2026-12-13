@@ -46,6 +46,12 @@ describe('gradeTiles (SPEC §6.2: tile sequence equals the canonical answer)', (
     expect(gradeTiles(exercise.answer, en, ['Yes', 'please'], true).usedHint).toBe(true);
   });
 
+  it('also accepts another correct word order listed in alternatives, still showing the canonical answer', () => {
+    const outcome = gradeTiles('Heute koche ich.', en, ['ich', 'koche', 'heute'], false, ['Ich koche heute.']);
+    expect(outcome).toEqual({ result: 'correct', usedHint: false, correctAnswer: 'Heute koche ich.' });
+    expect(gradeTiles('Heute koche ich.', en, ['heute', 'ich', 'koche'], false, ['Ich koche heute.']).result).toBe('wrong');
+  });
+
   it('uses Turkish casing for Turkish answers', () => {
     expect(gradeTiles('İyiyim.', tr, ['iyiyim'], false).result).toBe('correct');
   });

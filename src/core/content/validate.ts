@@ -341,6 +341,14 @@ function checkExercise(
       else if (ex.distractors.some((d) => answerWords.has(normalizeAnswer(d, lang)))) {
         error('distractors', file, 'a distractor is also a word of the answer', ex.id);
       }
+      // Alternatives are built from the answer's own tiles: the same words in another order.
+      if (ex.type === 'wordBank') {
+        const sorted = (s: string) => [...wordsOf(s, lang)].sort().join(' ');
+        for (const alt of ex.alternatives ?? []) {
+          if (normalizeAnswer(alt, lang) === normalizeAnswer(ex.answer, lang)) error('answers', file, `alternative repeats the answer: "${alt}"`, ex.id);
+          else if (sorted(alt) !== sorted(ex.answer)) error('answers', file, `alternative is not the answer's words in another order: "${alt}"`, ex.id);
+        }
+      }
       return;
     }
     case 'reading': {

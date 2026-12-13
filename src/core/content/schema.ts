@@ -85,6 +85,9 @@ const WordBank = z.strictObject({
   direction: Direction,
   prompt: Text,
   answer: Text,
+  // Other correct orders of the same words (German "Heute koche ich" /
+  // "Ich koche heute"); the canonical answer is still the one shown.
+  alternatives: z.array(Text).optional(),
   distractors: z.array(Text),
 });
 
