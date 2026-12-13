@@ -23,7 +23,7 @@ env:
     commands:
       - pressKey: back
 - extendedWaitUntil:
-    visible: Ücretsiz İngilizce öğren
+    visible: Ücretsiz Almanca öğren
     timeout: 10000
 
 # Onboarding
@@ -40,53 +40,51 @@ env:
 - tapOn: evet
 - tapOn: Kontrol et
 - tapOn: Devam
-- tapOn: "no"
+- tapOn: nein
 - tapOn: Kontrol et
 - tapOn: Devam
-# matchPairs: tap both sides of each pair
-- tapOn: hello
+- tapOn: hallo
 - tapOn: merhaba
-- tapOn: "yes"
+- tapOn: ja
 - tapOn: evet
-- tapOn: "no"
+- tapOn: nein
 - tapOn: hayır
-- tapOn: please
+- tapOn: bitte
 - tapOn: lütfen
 - tapOn: Kontrol et
 - tapOn: Devam
 - tapOn: teşekkürler
 - tapOn: Kontrol et
 - tapOn: Devam
-- tapOn: goodbye
+- tapOn: hoşça kal
 - tapOn: Kontrol et
 - tapOn: Devam
-# wordBank "Evet, lütfen."
-- tapOn: Yes, ekle
-- tapOn: please, ekle
+- tapOn: Ja, ekle
+- tapOn: bitte, ekle
 - tapOn: Kontrol et
 - tapOn: Devam
-# listenTap "No, thank you."
-- tapOn: No, ekle
-- tapOn: thank, ekle
-- tapOn: you, ekle
+- tapOn: Nein, ekle
+- tapOn: danke, ekle
 - tapOn: Kontrol et
 - tapOn: Devam
-# speak "No, thank you." (self-check, no Check button)
+- tapOn: Danke, ekle
+- tapOn: tschüss, ekle
+- tapOn: Kontrol et
+- tapOn: Devam
+- tapOn: Cevabını yaz
+- inputText: Hallo!
+- hideKeyboard
+- tapOn: Kontrol et
+- tapOn: Devam
+- tapOn: Cevabını yaz
+- inputText: hosca kal
+- hideKeyboard
+- tapOn: Kontrol et
+- tapOn: Devam
 - tapOn: Doğrusunu dinle
 - tapOn: Doğru söyledim
 - tapOn: Devam
-# typeAnswer
-- tapOn: Cevabını yaz
-- inputText: Hello
-- tapOn: Kontrol et
-- tapOn: Devam
-# Plain letters for "hoşça kal" are accepted (Turkish-letter fallback, §6.3).
-- tapOn: Cevabını yaz
-- inputText: hosca kal
-- tapOn: Kontrol et
-- tapOn: Devam
 
-# Results, then the one-time reminder question, then back on the path
 - extendedWaitUntil:
     visible: Ders tamamlandı!
     timeout: 15000

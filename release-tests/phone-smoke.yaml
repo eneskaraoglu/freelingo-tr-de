@@ -24,44 +24,49 @@ appId: com.freelingo.tr.de
 - tapOn: evet
 - tapOn: Kontrol et
 - tapOn: Devam
-- tapOn: "no"
+- tapOn: nein
 - tapOn: Kontrol et
 - tapOn: Devam
-- tapOn: hello
+- tapOn: hallo
 - tapOn: merhaba
-- tapOn: "yes"
+- tapOn: ja
 - tapOn: evet
-- tapOn: "no"
+- tapOn: nein
 - tapOn: hayır
-- tapOn: please
+- tapOn: bitte
 - tapOn: lütfen
 - tapOn: Kontrol et
 - tapOn: Devam
 - tapOn: teşekkürler
 - tapOn: Kontrol et
 - tapOn: Devam
-- tapOn: goodbye
+- tapOn: hoşça kal
 - tapOn: Kontrol et
 - tapOn: Devam
-- tapOn: Yes, ekle
-- tapOn: please, ekle
+- tapOn: Ja, ekle
+- tapOn: bitte, ekle
 - tapOn: Kontrol et
 - tapOn: Devam
-- tapOn: No, ekle
-- tapOn: thank, ekle
-- tapOn: you, ekle
+- tapOn: Nein, ekle
+- tapOn: danke, ekle
 - tapOn: Kontrol et
 - tapOn: Devam
-- tapOn: Doğrusunu dinle
-- tapOn: Doğru söyledim
+- tapOn: Danke, ekle
+- tapOn: tschüss, ekle
+- tapOn: Kontrol et
 - tapOn: Devam
 - tapOn: Cevabını yaz
-- inputText: Hello
+- inputText: Hallo!
+- hideKeyboard
 - tapOn: Kontrol et
 - tapOn: Devam
 - tapOn: Cevabını yaz
 - inputText: hosca kal
+- hideKeyboard
 - tapOn: Kontrol et
+- tapOn: Devam
+- tapOn: Doğrusunu dinle
+- tapOn: Doğru söyledim
 - tapOn: Devam
 
 - extendedWaitUntil:

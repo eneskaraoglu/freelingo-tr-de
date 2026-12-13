@@ -1,4 +1,4 @@
-# End-to-end: a new learner opens Kaynaklar, reads the irregular verbs sheet
+# End-to-end: a new learner opens Kaynaklar, reads the articles sheet
 # and starts its drill (SPEC §8.12, Phase 12). Runs the app inside Expo Go
 # against a running Metro server; `npm run e2e` wipes Expo Go's data on the
 # emulator first (e2e/README.md).
@@ -24,7 +24,7 @@ env:
     commands:
       - pressKey: back
 - extendedWaitUntil:
-    visible: Ücretsiz İngilizce öğren
+    visible: Ücretsiz Almanca öğren
     timeout: 10000
 
 # Onboarding
@@ -35,14 +35,14 @@ env:
 
 # Kaynaklar from the path header, before anything is learned
 - tapOn: Kaynaklar
-- assertVisible: Düzensiz fiiller
-- assertVisible: Zamanlar
-- tapOn: "Kaynak: Düzensiz fiiller"
-- assertVisible: Düzensiz fiil nedir\?
-- assertVisible: Üçü de aynı.*
+- assertVisible: Artikeller ve haller
+- assertVisible: Fiil çekimi
+- tapOn: "Kaynak: Artikeller ve haller"
+- assertVisible: Neden bu kadar artikel\?
+- assertVisible: Belirli artikel
 
-# The drill: a fill-in-the-blank from the verb table, no word memory touched
-- tapOn: "Pratik yap: Düzensiz fiiller"
+# The drill: a fill-in-the-blank from the article table, no word memory touched
+- tapOn: "Pratik yap: Artikeller ve haller"
 - extendedWaitUntil:
     visible: Boşluğu doldur
     timeout: 10000
@@ -53,4 +53,4 @@ env:
 - tapOn: Kapat
 - assertVisible: Dersten çıkılsın mı\?
 - tapOn: Çık
-- assertVisible: Düzensiz fiiller
+- assertVisible: Artikeller ve haller
