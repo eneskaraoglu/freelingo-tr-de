@@ -24,12 +24,12 @@ describe('buildReviewExercises (SPEC §5.5, §6.8)', () => {
 
   it('uses an authored recognition exercise for a recently learned word', () => {
     const [ex] = buildReviewExercises(course, [memory('item.hello', 2)], learned);
-    expect(ex).toMatchObject({ id: 'en-tr.u01.l01.e01', type: 'selectMeaning' });
+    expect(ex).toMatchObject({ id: 'test.u01.l01.e01', type: 'selectMeaning' });
   });
 
   it('uses an authored production exercise for a stable word', () => {
     const [ex] = buildReviewExercises(course, [memory('item.yes', 10)], learned);
-    expect(ex).toMatchObject({ id: 'en-tr.u01.l01.e02', type: 'typeAnswer' });
+    expect(ex).toMatchObject({ id: 'test.u01.l01.e02', type: 'typeAnswer' });
   });
 
   it('generates a selectMeaning exercise when no authored recognition exercise targets the word', () => {
@@ -127,7 +127,7 @@ describe('buildReviewExercises – generated variety (SPEC §5.5, Phase 12 R6)',
     const learned = new Set(['item.hello', 'item.yes', 'item.no', 'item.please']);
     // hello has an authored selectMeaning; the other three are too few for a group.
     const built = buildReviewExercises(course, recognition(['item.hello', 'item.yes', 'item.please', 'item.no']), learned, { groupPairs: true });
-    expect(built[0]).toMatchObject({ id: 'en-tr.u01.l01.e01' });
+    expect(built[0]).toMatchObject({ id: 'test.u01.l01.e01' });
     expect(built.some((e) => e.type === 'matchPairs')).toBe(false);
   });
 

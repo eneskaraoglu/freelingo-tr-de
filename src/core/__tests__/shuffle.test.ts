@@ -5,7 +5,7 @@ describe('seededShuffle', () => {
 
   it('returns a permutation and does not change the input', () => {
     const copy = [...items];
-    const result = seededShuffle(items, 'en-tr.u01.l01.e01');
+    const result = seededShuffle(items, 'test.u01.l01.e01');
     expect([...result].sort()).toEqual(items);
     expect(items).toEqual(copy);
   });

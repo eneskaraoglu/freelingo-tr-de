@@ -12,7 +12,7 @@ import { listReviewLogForItem } from '../../../data/reviewLogRepo';
 import { t } from '../../../i18n';
 
 const profile: Profile = {
-  courseId: 'en-tr',
+  courseId: 'test',
   createdAt: '2026-10-17T09:00:00.000Z',
   dailyGoal: 1,
   startingPoint: 'new',
@@ -34,7 +34,7 @@ function course() {
   unit.lessons[0]!.newItemIds = ['item.hello', 'item.yes', 'item.thank_you'];
   unit.lessons[0]!.exercises = [
     {
-      id: 'en-tr.u01.l01.e01',
+      id: 'test.u01.l01.e01',
       type: 'typeAnswer',
       itemIds: ['item.thank_you'],
       targetItemIds: ['item.thank_you'],
@@ -43,7 +43,7 @@ function course() {
       answers: ['Thank you.'],
     },
     {
-      id: 'en-tr.u01.l01.e02',
+      id: 'test.u01.l01.e02',
       type: 'typeAnswer',
       itemIds: ['item.thank_you'],
       targetItemIds: ['item.thank_you'],
@@ -112,7 +112,7 @@ describe('typeAnswer exercise', () => {
     fireEvent.press(screen.getByRole('button', { name: 'Cevabım doğru olmalı' }));
     expect(await screen.findByText('Teşekkürler, kaydedildi.')).toBeOnTheScreen();
     expect(await listAnswerReports(db)).toEqual([
-      { exerciseId: 'en-tr.u01.l01.e01', answer: 'Thanks', reportedAt: '2026-10-18T09:00:00.000Z' },
+      { exerciseId: 'test.u01.l01.e01', answer: 'Thanks', reportedAt: '2026-10-18T09:00:00.000Z' },
     ]);
   });
 });

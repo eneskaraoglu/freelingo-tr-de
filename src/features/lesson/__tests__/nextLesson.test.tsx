@@ -11,7 +11,7 @@ import { upsertDailyActivity } from '../../../data/dailyActivityRepo';
 import { getLessonProgress, recordLessonCompletion } from '../../../data/lessonProgressRepo';
 
 const profile: Profile = {
-  courseId: 'en-tr',
+  courseId: 'test',
   createdAt: '2026-10-01T09:00:00.000Z',
   dailyGoal: 1,
   startingPoint: 'new',
@@ -59,7 +59,7 @@ describe('"Sonraki ders" after a lesson (SPEC §8.5)', () => {
     fireEvent.press(await screen.findByRole('button', { name: 'Sonraki ders' }));
     expect(await screen.findByText('Eşleştir')).toBeOnTheScreen();
     expect(screen.getByTestId('lesson-screen')).toBeOnTheScreen();
-    expect(await getLessonProgress(db, 'en-tr.u01.l01')).not.toBeNull();
+    expect(await getLessonProgress(db, 'test.u01.l01')).not.toBeNull();
   });
 
   it('shows milestones first, then opens the next lesson', async () => {
@@ -84,7 +84,7 @@ describe('"Sonraki ders" after a lesson (SPEC §8.5)', () => {
 
   it('after a replay, opens the lesson the learner is up to', async () => {
     await finishLesson1('Ders 1, tamamlandı', {
-      prepare: (db) => recordLessonCompletion(db, 'en-tr.u01.l01', 1, '2026-10-17T08:00:00.000Z'),
+      prepare: (db) => recordLessonCompletion(db, 'test.u01.l01', 1, '2026-10-17T08:00:00.000Z'),
     });
     fireEvent.press(await screen.findByRole('button', { name: 'Sonraki ders' }));
     expect(await screen.findByText('Eşleştir')).toBeOnTheScreen();
@@ -95,8 +95,8 @@ describe('"Sonraki ders" after a lesson (SPEC §8.5)', () => {
       'Ders 1, tamamlandı',
       {
         prepare: async (db) => {
-          await recordLessonCompletion(db, 'en-tr.u01.l01', 1, '2026-10-17T08:00:00.000Z');
-          await recordLessonCompletion(db, 'en-tr.u01.l02', 1, '2026-10-17T08:30:00.000Z');
+          await recordLessonCompletion(db, 'test.u01.l01', 1, '2026-10-17T08:00:00.000Z');
+          await recordLessonCompletion(db, 'test.u01.l02', 1, '2026-10-17T08:30:00.000Z');
         },
       },
       'Merhaba!, üniteyi aç',

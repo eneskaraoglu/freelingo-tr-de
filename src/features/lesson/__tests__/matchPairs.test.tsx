@@ -10,7 +10,7 @@ import type { Profile } from '../../../core/types';
 import { getMemory } from '../../../data/memoryRepo';
 
 const profile: Profile = {
-  courseId: 'en-tr',
+  courseId: 'test',
   createdAt: '2026-10-17T09:00:00.000Z',
   dailyGoal: 1,
   startingPoint: 'new',
@@ -32,7 +32,7 @@ function course() {
   unit.lessons[1]!.newItemIds = [];
   unit.lessons[0]!.exercises = [
     {
-      id: 'en-tr.u01.l01.e01',
+      id: 'test.u01.l01.e01',
       type: 'matchPairs',
       itemIds: ['item.hello', 'item.yes', 'item.no', 'item.please'],
       targetItemIds: ['item.hello', 'item.yes', 'item.no', 'item.please'],

@@ -108,7 +108,7 @@ export function answerCurrent(
 }
 
 // Items whose first answer in this session was wrong, in answer order
-// (SPEC §8.5: the results screen lists them as English – Turkish).
+// (SPEC §8.5: the results screen lists them as target – source).
 export function wrongItemIds(s: Session): string[] {
   return [...s.ratings].filter(([, r]) => !r.correct).map(([itemId]) => itemId);
 }

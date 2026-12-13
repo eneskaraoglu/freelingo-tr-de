@@ -11,7 +11,7 @@ import { appendReviewLog } from '../../../data/reviewLogRepo';
 import type { Db } from '../../../data/db';
 
 const profile: Profile = {
-  courseId: 'en-tr',
+  courseId: 'test',
   createdAt: '2026-10-01T09:00:00.000Z',
   dailyGoal: 1,
   startingPoint: 'new',
@@ -42,7 +42,7 @@ async function learnedWords(db: Db, helloDue = true) {
   for (const id of ['item.yes', 'item.no', 'item.please']) {
     await upsertMemory(db, { ...due, itemId: id, due: '2026-10-30T08:00:00.000Z' });
   }
-  await recordLessonCompletion(db, 'en-tr.u01.l01', 1, '2026-10-15T08:00:00.000Z');
+  await recordLessonCompletion(db, 'test.u01.l01', 1, '2026-10-15T08:00:00.000Z');
 }
 
 describe('review hub (SPEC §5.5, Phase 12 R4)', () => {

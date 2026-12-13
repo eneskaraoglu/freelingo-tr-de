@@ -12,7 +12,7 @@ import { recordLessonCompletion } from '../../../data/lessonProgressRepo';
 import { upsertMemory } from '../../../data/memoryRepo';
 
 const profile: Profile = {
-  courseId: 'en-tr',
+  courseId: 'test',
   createdAt: '2026-10-17T09:00:00.000Z',
   dailyGoal: 2,
   startingPoint: 'new',
@@ -55,7 +55,7 @@ describe('PathScreen (SPEC §8.3)', () => {
 
   it('reflects completed lessons, due reviews and today’s sessions from storage', async () => {
     const { db } = await renderApp({ profile, prepare: async (database) => {
-      await recordLessonCompletion(database, 'en-tr.u01.l01', 0.9, '2026-10-17T10:00:00.000Z');
+      await recordLessonCompletion(database, 'test.u01.l01', 0.9, '2026-10-17T10:00:00.000Z');
       await upsertMemory(database, {
         itemId: 'item.hello',
         state: 'review',
@@ -91,22 +91,22 @@ describe('PathScreen (SPEC §8.3)', () => {
 
   it('folds every section except the one with the current lesson; a tap opens or closes it', async () => {
     const files = validCourse();
-    files.course.sections.push({ id: 'en-tr.s2', order: 2, cefr: 'A1', title: 'Temel 1', unitFiles: ['u02.json'] });
+    files.course.sections.push({ id: 'test.s2', order: 2, cefr: 'A1', title: 'Temel 1', unitFiles: ['u02.json'] });
     files.units['u02.json'] = {
-      id: 'en-tr.u02',
-      sectionId: 'en-tr.s2',
+      id: 'test.u02',
+      sectionId: 'test.s2',
       order: 1,
       title: 'Evim',
       canDo: 'Evimi anlatabilirim.',
       guidebook: '',
-      lessons: [{ id: 'en-tr.u02.l01', order: 1, kind: 'learn', newItemIds: [], exercises: [files.units['u01.json']!.lessons[0]!.exercises[0]!] }],
+      lessons: [{ id: 'test.u02.l01', order: 1, kind: 'learn', newItemIds: [], exercises: [files.units['u01.json']!.lessons[0]!.exercises[0]!] }],
     };
     await renderApp({
       profile,
       course: buildCourse(files),
       prepare: async (db) => {
-        await recordLessonCompletion(db, 'en-tr.u01.l01', 1, '2026-10-17T08:00:00.000Z');
-        await recordLessonCompletion(db, 'en-tr.u01.l02', 1, '2026-10-17T08:30:00.000Z');
+        await recordLessonCompletion(db, 'test.u01.l01', 1, '2026-10-17T08:00:00.000Z');
+        await recordLessonCompletion(db, 'test.u01.l02', 1, '2026-10-17T08:30:00.000Z');
       },
     });
     expect(await screen.findByRole('button', { name: 'Ders 1, şimdi' })).toBeOnTheScreen();
@@ -125,7 +125,7 @@ describe('PathScreen: finding the current lesson (SPEC §8.3, Phase 12 R0)', () 
   it('shows where the learner left off and opens that lesson from the card', async () => {
     await renderApp({
       profile,
-      prepare: (db) => recordLessonCompletion(db, 'en-tr.u01.l01', 1, '2026-10-17T08:00:00.000Z'),
+      prepare: (db) => recordLessonCompletion(db, 'test.u01.l01', 1, '2026-10-17T08:00:00.000Z'),
     });
     expect(await screen.findByText('Kaldığın yer: Merhaba! · Ders 2')).toBeOnTheScreen();
     fireEvent.press(screen.getByRole('button', { name: 'Devam et: Merhaba!, Ders 2' }));
@@ -136,8 +136,8 @@ describe('PathScreen: finding the current lesson (SPEC §8.3, Phase 12 R0)', () 
     await renderApp({
       profile,
       prepare: async (db) => {
-        await recordLessonCompletion(db, 'en-tr.u01.l01', 1, '2026-10-17T08:00:00.000Z');
-        await recordLessonCompletion(db, 'en-tr.u01.l02', 1, '2026-10-17T08:30:00.000Z');
+        await recordLessonCompletion(db, 'test.u01.l01', 1, '2026-10-17T08:00:00.000Z');
+        await recordLessonCompletion(db, 'test.u01.l02', 1, '2026-10-17T08:30:00.000Z');
       },
     });
     expect(await screen.findByText('Başlangıç')).toBeOnTheScreen();
@@ -147,22 +147,22 @@ describe('PathScreen: finding the current lesson (SPEC §8.3, Phase 12 R0)', () 
 
   it('folds a finished unit to one row until it is tapped; the unit in progress stays open', async () => {
     const files = validCourse();
-    files.course.sections.push({ id: 'en-tr.s2', order: 2, cefr: 'A1', title: 'Temel 1', unitFiles: ['u02.json'] });
+    files.course.sections.push({ id: 'test.s2', order: 2, cefr: 'A1', title: 'Temel 1', unitFiles: ['u02.json'] });
     files.units['u02.json'] = {
-      id: 'en-tr.u02',
-      sectionId: 'en-tr.s2',
+      id: 'test.u02',
+      sectionId: 'test.s2',
       order: 1,
       title: 'Evim',
       canDo: 'Evimi anlatabilirim.',
       guidebook: '',
-      lessons: [{ id: 'en-tr.u02.l01', order: 1, kind: 'learn', newItemIds: [], exercises: [files.units['u01.json']!.lessons[0]!.exercises[0]!] }],
+      lessons: [{ id: 'test.u02.l01', order: 1, kind: 'learn', newItemIds: [], exercises: [files.units['u01.json']!.lessons[0]!.exercises[0]!] }],
     };
     await renderApp({
       profile,
       course: buildCourse(files),
       prepare: async (db) => {
-        await recordLessonCompletion(db, 'en-tr.u01.l01', 1, '2026-10-17T08:00:00.000Z');
-        await recordLessonCompletion(db, 'en-tr.u01.l02', 1, '2026-10-17T08:30:00.000Z');
+        await recordLessonCompletion(db, 'test.u01.l01', 1, '2026-10-17T08:00:00.000Z');
+        await recordLessonCompletion(db, 'test.u01.l02', 1, '2026-10-17T08:30:00.000Z');
       },
     });
     // The unit in progress shows its lessons straight away.

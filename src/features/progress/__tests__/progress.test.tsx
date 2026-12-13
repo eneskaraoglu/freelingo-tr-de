@@ -15,7 +15,7 @@ import { auditScreen, uncoloredText } from '../../ui/__tests__/a11yAudit';
 // SPEC §8.11. The test clock is Sunday 2026-10-18 (testApp TEST_NOW).
 
 const profile: Profile = {
-  courseId: 'en-tr',
+  courseId: 'test',
   createdAt: '2026-10-10T09:00:00.000Z',
   dailyGoal: 1,
   startingPoint: 'new',
@@ -55,7 +55,7 @@ async function someProgress(db: Db) {
   await upsertDailyActivity(db, day('2026-10-18', 15, true));
   await upsertMemory(db, memory('item.hello', 'review'));
   await upsertMemory(db, memory('item.yes', 'learning'));
-  await recordLessonCompletion(db, 'en-tr.u01.l01', 1, '2026-10-16T09:00:00.000Z');
+  await recordLessonCompletion(db, 'test.u01.l01', 1, '2026-10-16T09:00:00.000Z');
 }
 
 async function openProgress(options: { p?: Profile; prepare?: (db: Db) => Promise<void>; scheme?: 'light' | 'dark' } = {}) {

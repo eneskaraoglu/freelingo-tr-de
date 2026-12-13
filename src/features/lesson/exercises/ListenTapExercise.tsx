@@ -16,7 +16,7 @@ import { TileBuilder } from './TileBuilder';
 type ListenTap = Extract<CourseExercise, { type: 'listenTap' }>;
 type Answer = { words: string[] };
 
-// Hear an English sentence (on-device speech) and build it from tiles.
+// Hear a target-language sentence (on-device speech) and build it from tiles.
 function ListenTapExercise({ exercise, onAnswer, locked, onCantListen, outcome }: ExerciseProps<ListenTap, Answer>) {
   const styles = useThemedStyles(makeStyles);
   const { speechRate: setting } = useProfile();

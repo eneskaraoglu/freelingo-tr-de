@@ -73,9 +73,9 @@ describe('validateCourse (SPEC §9.4)', () => {
 
   it('rule 2: rejects duplicate IDs', () => {
     const { errors } = check((c) => {
-      lesson(c, 1).exercises[0].id = 'en-tr.u01.l01.e01';
+      lesson(c, 1).exercises[0].id = 'test.u01.l01.e01';
     });
-    expect(errors).toContainEqual(expect.objectContaining({ rule: 'uniqueId', id: 'en-tr.u01.l01.e01' }));
+    expect(errors).toContainEqual(expect.objectContaining({ rule: 'uniqueId', id: 'test.u01.l01.e01' }));
   });
 
   it('rule 2: rejects IDs without the course or item prefix', () => {
@@ -88,10 +88,10 @@ describe('validateCourse (SPEC §9.4)', () => {
   it('rule 3: rejects references to missing items and sections', () => {
     const { errors } = check((c) => {
       lesson(c, 0).exercises[0].itemIds.push('item.missing');
-      unit(c).sectionId = 'en-tr.s9';
+      unit(c).sectionId = 'test.s9';
     });
-    expect(errors).toContainEqual(expect.objectContaining({ rule: 'reference', id: 'en-tr.u01.l01.e01' }));
-    expect(errors).toContainEqual(expect.objectContaining({ rule: 'reference', id: 'en-tr.u01' }));
+    expect(errors).toContainEqual(expect.objectContaining({ rule: 'reference', id: 'test.u01.l01.e01' }));
+    expect(errors).toContainEqual(expect.objectContaining({ rule: 'reference', id: 'test.u01' }));
   });
 
   it('rule 3: rejects a unit file listed in course.json but missing', () => {
@@ -125,7 +125,7 @@ describe('validateCourse (SPEC §9.4)', () => {
       lesson(c, 0).exercises[0].itemIds.push('item.please');
     });
     expect(errors).toContainEqual(
-      expect.objectContaining({ rule: 'introductionOrder', id: 'en-tr.u01.l01.e01' }),
+      expect.objectContaining({ rule: 'introductionOrder', id: 'test.u01.l01.e01' }),
     );
   });
 
@@ -156,7 +156,7 @@ describe('validateCourse (SPEC §9.4)', () => {
   it('rule 7: warns, but does not fail, on lesson sizes', () => {
     const { errors, warnings } = validateCourse(validCourse());
     expect(errors).toEqual([]);
-    expect(warnings).toContainEqual(expect.objectContaining({ rule: 'lessonSize', id: 'en-tr.u01.l01' }));
+    expect(warnings).toContainEqual(expect.objectContaining({ rule: 'lessonSize', id: 'test.u01.l01' }));
   });
 
   it('rule 8: rejects a source whose dataset is not listed in CONTENT_SOURCES.md', () => {
@@ -185,7 +185,7 @@ describe('validateCourse (SPEC §9.4)', () => {
     const { errors } = check((c) => {
       lesson(c, 1).order = 3;
     });
-    expect(errors).toContainEqual(expect.objectContaining({ rule: 'order', id: 'en-tr.u01' }));
+    expect(errors).toContainEqual(expect.objectContaining({ rule: 'order', id: 'test.u01' }));
   });
 
   it('rule 10: rejects guidebook Markdown the app cannot show (tables, other heading levels)', () => {
@@ -193,7 +193,7 @@ describe('validateCourse (SPEC §9.4)', () => {
       const { errors } = check((c) => {
         unit(c).guidebook = `## Fine\n\n- ok\n${line}`;
       });
-      expect(errors).toContainEqual(expect.objectContaining({ rule: 'guidebook', id: 'en-tr.u01' }));
+      expect(errors).toContainEqual(expect.objectContaining({ rule: 'guidebook', id: 'test.u01' }));
     }
     const fine = check((c) => {
       unit(c).guidebook = '## Heading\n\n- **bold** and *italic*\n\nText.';
@@ -205,7 +205,7 @@ describe('validateCourse (SPEC §9.4)', () => {
     const blank = (extra: object) =>
       check((c) => {
         lesson(c, 0).exercises.push({
-          id: 'en-tr.u01.l01.f01',
+          id: 'test.u01.l01.f01',
           type: 'fillBlank',
           itemIds: ['item.hello'],
           targetItemIds: ['item.hello'],
@@ -226,7 +226,7 @@ describe('validateCourse (SPEC §9.4)', () => {
     const dialogue = (extra: object) =>
       check((c) => {
         lesson(c, 0).exercises.push({
-          id: 'en-tr.u01.l01.d01',
+          id: 'test.u01.l01.d01',
           type: 'dialogue',
           itemIds: ['item.hello'],
           targetItemIds: ['item.hello'],
@@ -246,7 +246,7 @@ describe('validateCourse (SPEC §9.4)', () => {
     const reading = (extra: object) =>
       check((c) => {
         lesson(c, 0).exercises.push({
-          id: 'en-tr.u01.l01.r01',
+          id: 'test.u01.l01.r01',
           type: 'reading',
           itemIds: ['item.hello'],
           targetItemIds: ['item.hello'],
@@ -266,15 +266,15 @@ describe('validateCourse (SPEC §9.4)', () => {
   it('rule 11: a section review is the last lesson of the last unit of its section', () => {
     const sectionReview = (id: string, order: number) => ({ id, order, kind: 'sectionReview', newItemIds: [] });
     const atEnd = check((c) => {
-      unit(c).lessons.push({ ...sectionReview('en-tr.u01.l03', 3), exercises: [{ ...lesson(c, 0).exercises[0], id: 'en-tr.u01.l03.e01' }] });
+      unit(c).lessons.push({ ...sectionReview('test.u01.l03', 3), exercises: [{ ...lesson(c, 0).exercises[0], id: 'test.u01.l03.e01' }] });
     });
     expect(atEnd.errors).toEqual([]);
 
     const inMiddle = check((c) => {
       unit(c).lessons[1].order = 3;
-      unit(c).lessons.push({ ...sectionReview('en-tr.u01.l03', 2), exercises: [{ ...lesson(c, 0).exercises[0], id: 'en-tr.u01.l03.e01' }] });
+      unit(c).lessons.push({ ...sectionReview('test.u01.l03', 2), exercises: [{ ...lesson(c, 0).exercises[0], id: 'test.u01.l03.e01' }] });
     });
-    expect(inMiddle.errors).toContainEqual(expect.objectContaining({ rule: 'sectionReview', id: 'en-tr.u01.l03' }));
+    expect(inMiddle.errors).toContainEqual(expect.objectContaining({ rule: 'sectionReview', id: 'test.u01.l03' }));
   });
 });
 
@@ -303,12 +303,12 @@ describe('validateCourse – sheets (SPEC §9.4 rule 12, §9.5)', () => {
   });
 
   it('rule 2: sheet IDs are unique and carry the course prefix', () => {
-    expect(rulesOf(checkSheet((c) => { sheet(c).id = 'en-tr.u01'; }).errors)).toContain('uniqueId');
+    expect(rulesOf(checkSheet((c) => { sheet(c).id = 'test.u01'; }).errors)).toContain('uniqueId');
     expect(rulesOf(checkSheet((c) => { sheet(c).id = 'sheet.greetings'; }).errors)).toContain('idPrefix');
   });
 
   it('rule 3: related units, row items and listed files must exist', () => {
-    expect(rulesOf(checkSheet((c) => { sheet(c).relatedUnitIds = ['en-tr.u99']; }).errors)).toEqual(['reference']);
+    expect(rulesOf(checkSheet((c) => { sheet(c).relatedUnitIds = ['test.u99']; }).errors)).toEqual(['reference']);
     expect(rulesOf(checkSheet((c) => { sheet(c).groups[0].rows[0].itemId = 'item.ghost'; }).errors)).toEqual(['reference']);
     expect(rulesOf(checkSheet((c) => { c.course.sheetFiles = ['greetings.json', 'missing.json']; }).errors)).toEqual(['reference']);
   });
@@ -316,7 +316,7 @@ describe('validateCourse – sheets (SPEC §9.4 rule 12, §9.5)', () => {
   it('rule 9: sheet orders are consecutive', () => {
     const { errors } = checkSheet((c) => {
       c.course.sheetFiles = ['greetings.json', 'other.json'];
-      c.sheets['other.json'] = { ...validSheet(), id: 'en-tr.sheet.other', order: 3 };
+      c.sheets['other.json'] = { ...validSheet(), id: 'test.sheet.other', order: 3 };
     });
     expect(rulesOf(errors)).toEqual(['order']);
   });
@@ -332,7 +332,7 @@ describe('validateCourse – sheets (SPEC §9.4 rule 12, §9.5)', () => {
     const { errors } = checkSheet((c) => {
       sheet(c).groups[0].rows[1].cells = ['yes', 'evet'];
     });
-    expect(errors).toEqual([expect.objectContaining({ rule: 'sheet', file: 'sheets/greetings.json', id: 'en-tr.sheet.greetings' })]);
+    expect(errors).toEqual([expect.objectContaining({ rule: 'sheet', file: 'sheets/greetings.json', id: 'test.sheet.greetings' })]);
   });
 
   it('rule 12: drill columns and blank patterns point at real columns', () => {

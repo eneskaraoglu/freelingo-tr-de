@@ -16,7 +16,7 @@ jest.mock('expo-speech', () => ({
 }));
 
 const profile: Profile = {
-  courseId: 'en-tr',
+  courseId: 'test',
   createdAt: '2026-10-01T09:00:00.000Z',
   dailyGoal: 1,
   startingPoint: 'new',
@@ -31,7 +31,7 @@ const profile: Profile = {
 };
 
 const choose: Exercise = {
-  id: 'en-tr.u01.l01.f01',
+  id: 'test.u01.l01.f01',
   type: 'fillBlank',
   itemIds: ['item.yes'],
   targetItemIds: ['item.yes'],
@@ -41,7 +41,7 @@ const choose: Exercise = {
   answers: ['Yes'],
 };
 const typed: Exercise = {
-  id: 'en-tr.u01.l01.f02',
+  id: 'test.u01.l01.f02',
   type: 'fillBlank',
   itemIds: ['item.hello'],
   targetItemIds: ['item.hello'],

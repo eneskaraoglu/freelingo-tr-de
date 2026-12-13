@@ -23,7 +23,7 @@ jest.mock('expo-speech', () => ({
 const speak = Speech.speak as jest.Mock;
 
 const profile: Profile = {
-  courseId: 'en-tr',
+  courseId: 'test',
   createdAt: '2026-10-17T09:00:00.000Z',
   dailyGoal: 1,
   startingPoint: 'new',
@@ -45,7 +45,7 @@ function course() {
   unit.lessons[1]!.newItemIds = [];
   unit.lessons[0]!.exercises = [
     {
-      id: 'en-tr.u01.l01.e01',
+      id: 'test.u01.l01.e01',
       type: 'listenTap',
       itemIds: ['item.no', 'item.please'],
       targetItemIds: ['item.no'],
@@ -54,7 +54,7 @@ function course() {
       slowAudio: true,
     },
     {
-      id: 'en-tr.u01.l01.e02',
+      id: 'test.u01.l01.e02',
       type: 'selectMeaning',
       itemIds: ['item.hello'],
       targetItemIds: ['item.hello'],
@@ -113,7 +113,7 @@ describe('listenTap exercise', () => {
     fireEvent.press(await screen.findByRole('button', { name: 'Devam' }));
     await screen.findByText('Ders tamamlandı!');
 
-    expect(await getLessonProgress(db, 'en-tr.u01.l01')).toMatchObject({ bestAccuracy: 1 });
+    expect(await getLessonProgress(db, 'test.u01.l01')).toMatchObject({ bestAccuracy: 1 });
     expect(await getMemory(db, 'item.no')).toMatchObject({ state: 'new', reps: 0 });
   });
 });

@@ -39,7 +39,7 @@ describe('migrate', () => {
     await db.run(
       `INSERT INTO profile (id, courseId, createdAt, dailyGoal, reminderEnabled, reminderTime,
          freezesHeld, showStreak, speechRate, soundEffects)
-       VALUES (1, 'en-tr', '2026-10-18T09:00:00.000Z', 2, 0, NULL, 1, 1, 'normal', 1)`,
+       VALUES (1, 'test', '2026-10-18T09:00:00.000Z', 2, 0, NULL, 1, 1, 'normal', 1)`,
     );
 
     await migrate(db);
@@ -56,7 +56,7 @@ describe('migrate', () => {
     await db.run(
       `INSERT INTO profile (id, courseId, createdAt, dailyGoal, startingPoint, reminderEnabled, reminderTime,
          freezesHeld, showStreak, speechRate, soundEffects)
-       VALUES (1, 'en-tr', '2026-10-18T09:00:00.000Z', 1, 'new', 0, NULL, 1, 1, 'normal', 1)`,
+       VALUES (1, 'test', '2026-10-18T09:00:00.000Z', 1, 'new', 0, NULL, 1, 1, 'normal', 1)`,
     );
     await migrate(db);
     expect(await db.first('SELECT reminderAsked FROM profile')).toEqual({ reminderAsked: 0 });
@@ -68,7 +68,7 @@ describe('migrate', () => {
     await db.run(
       `INSERT INTO profile (id, courseId, createdAt, dailyGoal, startingPoint, reminderEnabled, reminderTime,
          freezesHeld, showStreak, speechRate, soundEffects, reminderAsked)
-       VALUES (1, 'en-tr', '2026-10-18T09:00:00.000Z', 1, 'new', 0, NULL, 1, 1, 'normal', 1, 1)`,
+       VALUES (1, 'test', '2026-10-18T09:00:00.000Z', 1, 'new', 0, NULL, 1, 1, 'normal', 1, 1)`,
     );
     await migrate(db);
     expect(await db.first('SELECT theme FROM profile')).toEqual({ theme: 'system' });

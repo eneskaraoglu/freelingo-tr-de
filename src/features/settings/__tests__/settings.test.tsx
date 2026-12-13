@@ -22,7 +22,7 @@ const cancelAll = Notifications.cancelAllScheduledNotificationsAsync as jest.Moc
 const requestPermission = Notifications.requestPermissionsAsync as jest.Mock;
 
 const profile: Profile = {
-  courseId: 'en-tr',
+  courseId: 'test',
   createdAt: '2026-10-01T09:00:00.000Z',
   dailyGoal: 1,
   startingPoint: 'new',
@@ -37,7 +37,7 @@ const profile: Profile = {
 };
 
 async function openSettings(p: Profile = profile, course?: Course) {
-  const app = await renderApp({ profile: p, course, prepare: (db) => recordLessonCompletion(db, 'en-tr.u01.l01', 1, '2026-10-15T08:00:00.000Z') });
+  const app = await renderApp({ profile: p, course, prepare: (db) => recordLessonCompletion(db, 'test.u01.l01', 1, '2026-10-15T08:00:00.000Z') });
   fireEvent.press(await screen.findByRole('button', { name: 'Ayarlar' }));
   await screen.findByTestId('settings-screen');
   return app;

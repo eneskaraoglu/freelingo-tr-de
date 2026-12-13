@@ -17,7 +17,7 @@ jest.mock('expo-speech', () => ({
 }));
 
 const profile: Profile = {
-  courseId: 'en-tr',
+  courseId: 'test',
   createdAt: '2026-10-17T09:00:00.000Z',
   dailyGoal: 1,
   startingPoint: 'new',
@@ -66,10 +66,10 @@ describe('Unit guidebook (SPEC §8.7)', () => {
     files.course.sections[0]!.unitFiles.push('u02.json');
     files.units['u02.json'] = {
       ...files.units['u01.json']!,
-      id: 'en-tr.u02',
+      id: 'test.u02',
       order: 2,
       title: 'Ünite 2',
-      lessons: [{ ...files.units['u01.json']!.lessons[0]!, id: 'en-tr.u02.l01', newItemIds: [] }],
+      lessons: [{ ...files.units['u01.json']!.lessons[0]!, id: 'test.u02.l01', newItemIds: [] }],
     };
     await renderApp({ profile, course: buildCourse(files) });
 

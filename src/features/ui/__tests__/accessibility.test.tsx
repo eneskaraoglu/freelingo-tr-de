@@ -19,7 +19,7 @@ jest.mock('expo-speech', () => ({
 }));
 
 const profile: Profile = {
-  courseId: 'en-tr',
+  courseId: 'test',
   createdAt: '2026-10-01T09:00:00.000Z',
   dailyGoal: 1,
   startingPoint: 'new',
@@ -42,7 +42,7 @@ function everyExerciseCourse() {
   l1!.exercises = [
     ...l1!.exercises,
     ...l2!.exercises,
-    { id: 'en-tr.u01.l01.s01', type: 'speak', itemIds: ['item.hello'], targetItemIds: ['item.hello'], text: 'Hello!', translation: 'Merhaba!' },
+    { id: 'test.u01.l01.s01', type: 'speak', itemIds: ['item.hello'], targetItemIds: ['item.hello'], text: 'Hello!', translation: 'Merhaba!' },
   ];
   l2!.exercises = [l1!.exercises[0]!];
   return buildCourse(files);
@@ -100,7 +100,7 @@ describe('accessibility audit (SPEC §8.9): every control has a role and a label
   });
 
   it('settings and the empty review screen', async () => {
-    await renderApp({ profile, scheme: 'dark', prepare: (db) => recordLessonCompletion(db, 'en-tr.u01.l01', 1, '2026-10-15T08:00:00.000Z') });
+    await renderApp({ profile, scheme: 'dark', prepare: (db) => recordLessonCompletion(db, 'test.u01.l01', 1, '2026-10-15T08:00:00.000Z') });
     fireEvent.press(await screen.findByRole('button', { name: 'Ayarlar' }));
     await screen.findByTestId('settings-screen');
     noProblems();

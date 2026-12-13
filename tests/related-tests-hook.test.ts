@@ -19,7 +19,7 @@ describe('related-tests hook', () => {
     it.each([
       'docs/SPEC.md',
       'PROGRESS.md',
-      'content/en-tr/units/u01.json',
+      'content/tr-de/units/u01.json',
       'node_modules/expo/index.js',
       'D:\\CODE-BASE\\MOBIL\\codeek-lang\\node_modules\\x\\y.ts',
       '',

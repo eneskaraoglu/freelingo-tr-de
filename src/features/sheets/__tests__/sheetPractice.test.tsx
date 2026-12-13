@@ -11,7 +11,7 @@ import { getDailyActivity } from '../../../data/dailyActivityRepo';
 import { listMemories } from '../../../data/memoryRepo';
 
 const profile: Profile = {
-  courseId: 'en-tr',
+  courseId: 'test',
   createdAt: '2026-10-17T09:00:00.000Z',
   dailyGoal: 1,
   startingPoint: 'new',

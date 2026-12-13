@@ -28,6 +28,6 @@ export function sentenceCredits(course: Course): DatasetCredits[] {
     group.sentences.push({ ref: s.ref ?? '', authors: s.authors ?? [] });
   }
   const groups = [...byDataset.values()].sort((a, b) => a.dataset.localeCompare(b.dataset));
-  for (const g of groups) g.sentences.sort((a, b) => a.ref.localeCompare(b.ref, 'en', { numeric: true }));
+  for (const g of groups) g.sentences.sort((a, b) => a.ref.localeCompare(b.ref, undefined, { numeric: true }));
   return groups;
 }

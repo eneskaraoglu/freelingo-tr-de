@@ -3,7 +3,7 @@ import { Pressable, StyleSheet, Text } from 'react-native';
 import { space, useThemedStyles, type Palette } from '../ui/theme';
 import { speakTarget } from './speech';
 
-// Small "play" button that speaks an English text.
+// Small "play" button that speaks a target-language text.
 export function AudioButton({ text, label, rate = 1 }: { text: string; label: string; rate?: number }) {
   const styles = useThemedStyles(makeStyles);
   return (

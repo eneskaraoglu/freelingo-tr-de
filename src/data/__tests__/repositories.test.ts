@@ -19,7 +19,7 @@ async function freshDb(): Promise<Db> {
 }
 
 const profile: Profile = {
-  courseId: 'en-tr',
+  courseId: 'test',
   createdAt: '2026-10-18T09:00:00.000Z',
   dailyGoal: 1,
   startingPoint: 'new',
@@ -123,7 +123,7 @@ describe('reviewLogRepo', () => {
     const db = await freshDb();
     const entry: ReviewLogEntry = {
       itemId: 'item.hello',
-      exerciseId: 'en-tr.u01.l01.e01',
+      exerciseId: 'test.u01.l01.e01',
       reviewedAt: '2026-10-18T09:05:00.000Z',
       rating: 3,
       correct: true,
@@ -143,10 +143,10 @@ describe('reviewLogRepo', () => {
 describe('lessonProgressRepo', () => {
   it('records the first completion', async () => {
     const db = await freshDb();
-    await recordLessonCompletion(db, 'en-tr.u01.l01', 0.8, '2026-10-18T09:15:00.000Z');
+    await recordLessonCompletion(db, 'test.u01.l01', 0.8, '2026-10-18T09:15:00.000Z');
 
-    expect(await getLessonProgress(db, 'en-tr.u01.l01')).toEqual({
-      lessonId: 'en-tr.u01.l01',
+    expect(await getLessonProgress(db, 'test.u01.l01')).toEqual({
+      lessonId: 'test.u01.l01',
       firstCompletedAt: '2026-10-18T09:15:00.000Z',
       timesCompleted: 1,
       bestAccuracy: 0.8,
@@ -155,12 +155,12 @@ describe('lessonProgressRepo', () => {
 
   it('counts replays, keeps the first date and the best accuracy', async () => {
     const db = await freshDb();
-    await recordLessonCompletion(db, 'en-tr.u01.l01', 0.8, '2026-10-18T09:15:00.000Z');
-    await recordLessonCompletion(db, 'en-tr.u01.l01', 0.6, '2026-10-19T09:15:00.000Z');
-    await recordLessonCompletion(db, 'en-tr.u01.l01', 0.95, '2026-10-20T09:15:00.000Z');
+    await recordLessonCompletion(db, 'test.u01.l01', 0.8, '2026-10-18T09:15:00.000Z');
+    await recordLessonCompletion(db, 'test.u01.l01', 0.6, '2026-10-19T09:15:00.000Z');
+    await recordLessonCompletion(db, 'test.u01.l01', 0.95, '2026-10-20T09:15:00.000Z');
 
-    expect(await getLessonProgress(db, 'en-tr.u01.l01')).toEqual({
-      lessonId: 'en-tr.u01.l01',
+    expect(await getLessonProgress(db, 'test.u01.l01')).toEqual({
+      lessonId: 'test.u01.l01',
       firstCompletedAt: '2026-10-18T09:15:00.000Z',
       timesCompleted: 3,
       bestAccuracy: 0.95,
@@ -170,7 +170,7 @@ describe('lessonProgressRepo', () => {
 
   it('returns null for a lesson never completed', async () => {
     const db = await freshDb();
-    expect(await getLessonProgress(db, 'en-tr.u09.l01')).toBeNull();
+    expect(await getLessonProgress(db, 'test.u09.l01')).toBeNull();
   });
 });
 

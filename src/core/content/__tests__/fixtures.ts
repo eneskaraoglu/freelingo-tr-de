@@ -5,12 +5,12 @@ import type { CourseFiles } from '../schema';
 export function validCourse(): CourseFiles {
   return {
     course: {
-      id: 'en-tr',
+      id: 'test',
       sourceLang: 'tr',
       targetLang: 'en',
       title: 'İngilizce',
       contentVersion: 1,
-      sections: [{ id: 'en-tr.s1', order: 1, cefr: 'preA1', title: 'Başlangıç', unitFiles: ['u01.json'] }],
+      sections: [{ id: 'test.s1', order: 1, cefr: 'preA1', title: 'Başlangıç', unitFiles: ['u01.json'] }],
     },
     items: {
       items: [
@@ -22,21 +22,21 @@ export function validCourse(): CourseFiles {
     },
     units: {
       'u01.json': {
-        id: 'en-tr.u01',
-        sectionId: 'en-tr.s1',
+        id: 'test.u01',
+        sectionId: 'test.s1',
         order: 1,
         title: 'Merhaba!',
         canDo: 'Selam verebilirim.',
         guidebook: '## Selamlaşma',
         lessons: [
           {
-            id: 'en-tr.u01.l01',
+            id: 'test.u01.l01',
             order: 1,
             kind: 'learn',
             newItemIds: ['item.hello', 'item.yes'],
             exercises: [
               {
-                id: 'en-tr.u01.l01.e01',
+                id: 'test.u01.l01.e01',
                 type: 'selectMeaning',
                 itemIds: ['item.hello'],
                 targetItemIds: ['item.hello'],
@@ -46,7 +46,7 @@ export function validCourse(): CourseFiles {
                 answerIndex: 0,
               },
               {
-                id: 'en-tr.u01.l01.e02',
+                id: 'test.u01.l01.e02',
                 type: 'typeAnswer',
                 itemIds: ['item.yes'],
                 targetItemIds: ['item.yes'],
@@ -57,13 +57,13 @@ export function validCourse(): CourseFiles {
             ],
           },
           {
-            id: 'en-tr.u01.l02',
+            id: 'test.u01.l02',
             order: 2,
             kind: 'learn',
             newItemIds: ['item.no', 'item.please'],
             exercises: [
               {
-                id: 'en-tr.u01.l02.e01',
+                id: 'test.u01.l02.e01',
                 type: 'matchPairs',
                 itemIds: ['item.hello', 'item.yes', 'item.no', 'item.please'],
                 targetItemIds: ['item.no', 'item.please'],
@@ -75,7 +75,7 @@ export function validCourse(): CourseFiles {
                 ],
               },
               {
-                id: 'en-tr.u01.l02.e02',
+                id: 'test.u01.l02.e02',
                 type: 'wordBank',
                 itemIds: ['item.yes', 'item.please'],
                 targetItemIds: ['item.please'],
@@ -85,7 +85,7 @@ export function validCourse(): CourseFiles {
                 distractors: ['no', 'hello'],
               },
               {
-                id: 'en-tr.u01.l02.e03',
+                id: 'test.u01.l02.e03',
                 type: 'listenTap',
                 itemIds: ['item.no', 'item.please'],
                 targetItemIds: ['item.no'],
@@ -105,7 +105,7 @@ export function validCourse(): CourseFiles {
 // to the fixture's items where they can.
 export function validSheet() {
   return {
-    id: 'en-tr.sheet.greetings',
+    id: 'test.sheet.greetings',
     order: 1,
     title: 'Selamlaşma',
     intro: '## Nasıl kullanılır?\n\nKısa bir giriş.',
@@ -122,6 +122,6 @@ export function validSheet() {
       },
     ],
     drill: { kinds: [{ type: 'meaning' as const, promptColumn: 0, answerColumn: 1 }] },
-    relatedUnitIds: ['en-tr.u01'],
+    relatedUnitIds: ['test.u01'],
   };
 }

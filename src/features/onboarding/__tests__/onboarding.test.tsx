@@ -28,7 +28,7 @@ describe('onboarding', () => {
 
     expect(await screen.findByTestId('path-screen')).toBeOnTheScreen();
     expect(await getProfile(db)).toMatchObject({
-      courseId: 'en-tr',
+      courseId: 'test',
       dailyGoal: 2,
       startingPoint: 'new',
       createdAt: '2026-10-18T09:00:00.000Z',
@@ -51,7 +51,7 @@ describe('onboarding', () => {
 
   it('offers "I know some basics" when there is a second section, and saves it', async () => {
     const files = validCourse();
-    files.course.sections.push({ id: 'en-tr.s2', order: 2, cefr: 'A1', title: 'A1', unitFiles: [] });
+    files.course.sections.push({ id: 'test.s2', order: 2, cefr: 'A1', title: 'A1', unitFiles: [] });
     const { db } = await renderApp({ course: buildCourse(files) });
 
     fireEvent.press(await screen.findByRole('button', { name: 'Başla' }));
@@ -65,7 +65,7 @@ describe('onboarding', () => {
   it('skips onboarding when a profile already exists', async () => {
     await renderApp({
       profile: {
-        courseId: 'en-tr',
+        courseId: 'test',
         createdAt: '2026-10-17T09:00:00.000Z',
         dailyGoal: 1,
         startingPoint: 'new',

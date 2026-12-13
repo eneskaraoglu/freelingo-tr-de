@@ -17,7 +17,7 @@ describe('resetProgress (SPEC §8.8)', () => {
     const db = await createTestDb();
     await migrate(db);
     const now = '2026-10-18T09:00:00.000Z';
-    await saveProfile(db, createInitialProfile({ courseId: 'en-tr', now, dailyGoal: 1, startingPoint: 'new' }));
+    await saveProfile(db, createInitialProfile({ courseId: 'test', now, dailyGoal: 1, startingPoint: 'new' }));
     await upsertMemory(db, { itemId: 'item.a', state: 'review', difficulty: 5, stability: 2, due: now, lastReview: now, reps: 1, lapses: 0 });
     await appendReviewLog(db, { itemId: 'item.a', exerciseId: 'e', reviewedAt: now, rating: 3, correct: true, usedHint: false, hadTypo: false, durationMs: 0 });
     await recordLessonCompletion(db, 'l1', 1, now);

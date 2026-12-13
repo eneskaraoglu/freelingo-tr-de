@@ -5,22 +5,22 @@ import type { ItemMemory } from '../types';
 
 // Fixture: section s1 → unit u01 → lessons l01, l02. Tests add a second
 // section where needed.
-const L1 = 'en-tr.u01.l01';
-const L2 = 'en-tr.u01.l02';
+const L1 = 'test.u01.l01';
+const L2 = 'test.u01.l02';
 
 function twoSectionCourse() {
   const files = validCourse();
-  files.course.sections.push({ id: 'en-tr.s2', order: 2, cefr: 'A1', title: 'A1', unitFiles: ['u02.json'] });
+  files.course.sections.push({ id: 'test.s2', order: 2, cefr: 'A1', title: 'A1', unitFiles: ['u02.json'] });
   files.units['u02.json'] = {
-    id: 'en-tr.u02',
-    sectionId: 'en-tr.s2',
+    id: 'test.u02',
+    sectionId: 'test.s2',
     order: 1,
     title: 'Ünite 2',
     canDo: 'x',
     guidebook: '',
     lessons: [
       {
-        id: 'en-tr.u02.l01',
+        id: 'test.u02.l01',
         order: 1,
         kind: 'learn',
         newItemIds: [],
@@ -72,7 +72,7 @@ describe('computePath (SPEC §4.3)', () => {
     expect(statuses(path)).toEqual([
       [L1, 'open'],
       [L2, 'open'],
-      ['en-tr.u02.l01', 'current'],
+      ['test.u02.l01', 'current'],
     ]);
   });
 
@@ -81,7 +81,7 @@ describe('computePath (SPEC §4.3)', () => {
     expect(statuses(path)).toEqual([
       [L1, 'completed'],
       [L2, 'current'],
-      ['en-tr.u02.l01', 'locked'],
+      ['test.u02.l01', 'locked'],
     ]);
   });
 
@@ -111,7 +111,7 @@ describe('learnedWordsInUnit (SPEC §4.4)', () => {
       ['item.yes', memory('item.yes', 'relearning')],
       ['item.no', memory('item.no', 'review')],
     ]);
-    expect(learnedWordsInUnit(course, 'en-tr.u01', memories)).toEqual({ learned: 2, total: 4 });
+    expect(learnedWordsInUnit(course, 'test.u01', memories)).toEqual({ learned: 2, total: 4 });
   });
 });
 
@@ -119,20 +119,20 @@ describe('computePath after an update adds lessons behind the learner (SPEC §4.
   // Two sections; unit 2 gets a second lesson so there is something after.
   function course() {
     const base = twoSectionCourse();
-    const second = { ...base.lessons.find((l) => l.id === 'en-tr.u02.l01')!, id: 'en-tr.u02.l02', order: 2 };
+    const second = { ...base.lessons.find((l) => l.id === 'test.u02.l01')!, id: 'test.u02.l02', order: 2 };
     return { ...base, lessons: [...base.lessons, second] };
   }
 
   it('makes a new lesson behind the furthest completed one open, and keeps going after it', () => {
     // The learner finished L1 and unit 2's first lesson before L2 existed.
-    const path = computePath(course(), { completedLessonIds: new Set([L1, 'en-tr.u02.l01']), startingPoint: 'new' });
+    const path = computePath(course(), { completedLessonIds: new Set([L1, 'test.u02.l01']), startingPoint: 'new' });
     expect(statuses(path)).toEqual([
       [L1, 'completed'],
       [L2, 'open'],
-      ['en-tr.u02.l01', 'completed'],
-      ['en-tr.u02.l02', 'current'],
+      ['test.u02.l01', 'completed'],
+      ['test.u02.l02', 'current'],
     ]);
-    expect(path.currentLessonId).toBe('en-tr.u02.l02');
+    expect(path.currentLessonId).toBe('test.u02.l02');
   });
 
   it('still plays in order when nothing was skipped', () => {
@@ -140,19 +140,19 @@ describe('computePath after an update adds lessons behind the learner (SPEC §4.
     expect(statuses(path)).toEqual([
       [L1, 'completed'],
       [L2, 'current'],
-      ['en-tr.u02.l01', 'locked'],
-      ['en-tr.u02.l02', 'locked'],
+      ['test.u02.l01', 'locked'],
+      ['test.u02.l02', 'locked'],
     ]);
   });
 
   it('offers the first new lesson behind the learner once nothing is left ahead', () => {
-    const done = new Set([L1, 'en-tr.u02.l01', 'en-tr.u02.l02']);
+    const done = new Set([L1, 'test.u02.l01', 'test.u02.l02']);
     const path = computePath(course(), { completedLessonIds: done, startingPoint: 'new' });
     expect(statuses(path)).toEqual([
       [L1, 'completed'],
       [L2, 'current'],
-      ['en-tr.u02.l01', 'completed'],
-      ['en-tr.u02.l02', 'completed'],
+      ['test.u02.l01', 'completed'],
+      ['test.u02.l02', 'completed'],
     ]);
     expect(path.currentLessonId).toBe(L2);
   });
@@ -161,16 +161,16 @@ describe('computePath after an update adds lessons behind the learner (SPEC §4.
 describe('defaultOpenSection (path folding)', () => {
   it('opens the section of the current lesson', () => {
     const path = computePath(twoSectionCourse(), { completedLessonIds: new Set([L1, L2]), startingPoint: 'new' });
-    expect(defaultOpenSection(path)).toBe('en-tr.s2');
+    expect(defaultOpenSection(path)).toBe('test.s2');
   });
 
   it('opens the last section when everything is done', () => {
-    const done = new Set([L1, L2, 'en-tr.u02.l01']);
-    expect(defaultOpenSection(computePath(twoSectionCourse(), { completedLessonIds: done, startingPoint: 'new' }))).toBe('en-tr.s2');
+    const done = new Set([L1, L2, 'test.u02.l01']);
+    expect(defaultOpenSection(computePath(twoSectionCourse(), { completedLessonIds: done, startingPoint: 'new' }))).toBe('test.s2');
   });
 
   it('opens the first section for a new learner', () => {
-    expect(defaultOpenSection(computePath(twoSectionCourse(), { completedLessonIds: new Set(), startingPoint: 'new' }))).toBe('en-tr.s1');
+    expect(defaultOpenSection(computePath(twoSectionCourse(), { completedLessonIds: new Set(), startingPoint: 'new' }))).toBe('test.s1');
   });
 });
 
@@ -179,9 +179,9 @@ describe('currentPosition (SPEC §8.3 "Devam et" card)', () => {
     const course = twoSectionCourse();
     const path = computePath(course, { completedLessonIds: new Set([L1, L2]), startingPoint: 'new' });
     const position = currentPosition(path);
-    expect(position?.section.section.id).toBe('en-tr.s2');
+    expect(position?.section.section.id).toBe('test.s2');
     expect(position?.unit.unit.title).toBe('Ünite 2');
-    expect(position?.lesson.lesson.id).toBe('en-tr.u02.l01');
+    expect(position?.lesson.lesson.id).toBe('test.u02.l01');
   });
 
   it('is null when everything is completed', () => {

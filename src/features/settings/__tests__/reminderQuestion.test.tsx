@@ -14,7 +14,7 @@ import { getProfile } from '../../../data/profileRepo';
 const schedule = Notifications.scheduleNotificationAsync as jest.Mock;
 
 const profile: Profile = {
-  courseId: 'en-tr',
+  courseId: 'test',
   createdAt: '2026-10-01T09:00:00.000Z',
   dailyGoal: 1,
   startingPoint: 'new',

@@ -11,7 +11,7 @@ import { recordLessonCompletion } from '../../../data/lessonProgressRepo';
 import { getMemory, upsertMemory } from '../../../data/memoryRepo';
 
 const profile: Profile = {
-  courseId: 'en-tr',
+  courseId: 'test',
   createdAt: '2026-10-01T09:00:00.000Z',
   dailyGoal: 1,
   startingPoint: 'new',
@@ -43,9 +43,9 @@ function course() {
     answerIndex: 0,
   });
   l2.exercises = [
-    sm('en-tr.u01.l02.e01', 'item.no', 'no', ['hayır', 'evet', 'lütfen']),
-    sm('en-tr.u01.l02.e02', 'item.please', 'please', ['lütfen', 'evet', 'hayır']),
-    sm('en-tr.u01.l02.e03', 'item.thanks', 'thanks', ['sağ ol', 'evet', 'hayır']),
+    sm('test.u01.l02.e01', 'item.no', 'no', ['hayır', 'evet', 'lütfen']),
+    sm('test.u01.l02.e02', 'item.please', 'please', ['lütfen', 'evet', 'hayır']),
+    sm('test.u01.l02.e03', 'item.thanks', 'thanks', ['sağ ol', 'evet', 'hayır']),
   ];
   return buildCourse(files);
 }
@@ -56,7 +56,7 @@ describe('due reviews inside a learn lesson (SPEC §5.4)', () => {
       profile,
       course: course(),
       prepare: async (database) => {
-        await recordLessonCompletion(database, 'en-tr.u01.l01', 1, '2026-10-15T08:00:00.000Z');
+        await recordLessonCompletion(database, 'test.u01.l01', 1, '2026-10-15T08:00:00.000Z');
         await upsertMemory(database, {
           itemId: 'item.hello',
           state: 'review',
@@ -90,7 +90,7 @@ describe('due reviews inside a learn lesson (SPEC §5.4)', () => {
   });
 
   it('adds no reviews when nothing is due', async () => {
-    await renderApp({ profile, course: course(), prepare: (db) => recordLessonCompletion(db, 'en-tr.u01.l01', 1, '2026-10-15T08:00:00.000Z') });
+    await renderApp({ profile, course: course(), prepare: (db) => recordLessonCompletion(db, 'test.u01.l01', 1, '2026-10-15T08:00:00.000Z') });
     fireEvent.press(await screen.findByRole('button', { name: 'Ders 2, şimdi' }));
     expect(await screen.findByLabelText('İlerleme: 0/3')).toBeOnTheScreen();
   });

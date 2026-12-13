@@ -45,7 +45,7 @@ function course({ withReview = false, levels = {} as Record<string, string> } = 
   const files = validCourse();
   for (const item of files.items.items) if (levels[item.id]) item.cefr = levels[item.id] as typeof item.cefr;
   if (withReview) {
-    files.units['u01.json']!.lessons.push({ id: 'en-tr.u01.l03', order: 3, kind: 'unitReview', newItemIds: [], exercises: [] } as never);
+    files.units['u01.json']!.lessons.push({ id: 'test.u01.l03', order: 3, kind: 'unitReview', newItemIds: [], exercises: [] } as never);
   }
   return buildCourse(files);
 }
@@ -129,23 +129,23 @@ describe('xpInLastDays', () => {
 describe('sectionProgress', () => {
   it('reports completed and total units per section', () => {
     const c = course();
-    const path = computePath(c, { completedLessonIds: new Set(['en-tr.u01.l01', 'en-tr.u01.l02']), startingPoint: 'new' });
-    expect(sectionProgress(path)).toEqual([{ id: 'en-tr.s1', title: 'Başlangıç', cefr: 'preA1', completedUnits: 1, totalUnits: 1 }]);
+    const path = computePath(c, { completedLessonIds: new Set(['test.u01.l01', 'test.u01.l02']), startingPoint: 'new' });
+    expect(sectionProgress(path)).toEqual([{ id: 'test.s1', title: 'Başlangıç', cefr: 'preA1', completedUnits: 1, totalUnits: 1 }]);
   });
 });
 
 describe('courseProgress', () => {
   it('counts learn lessons only and rounds the percent down', () => {
     const c = course({ withReview: true });
-    expect(courseProgress(c, new Set(['en-tr.u01.l01', 'en-tr.u01.l03']))).toEqual({ completedLearn: 1, totalLearn: 2, percent: 50 });
+    expect(courseProgress(c, new Set(['test.u01.l01', 'test.u01.l03']))).toEqual({ completedLearn: 1, totalLearn: 2, percent: 50 });
   });
 
   it('rounds down so 100 % means really done', () => {
     const files = validCourse();
     const lessons = files.units['u01.json']!.lessons;
-    lessons.push({ ...lessons[1]!, id: 'en-tr.u01.l03', order: 3, newItemIds: [], exercises: [] } as never);
+    lessons.push({ ...lessons[1]!, id: 'test.u01.l03', order: 3, newItemIds: [], exercises: [] } as never);
     const c = buildCourse(files);
-    expect(courseProgress(c, new Set(['en-tr.u01.l01', 'en-tr.u01.l02'])).percent).toBe(66);
+    expect(courseProgress(c, new Set(['test.u01.l01', 'test.u01.l02'])).percent).toBe(66);
   });
 
   it('is 0 % for a course without learn lessons', () => {
@@ -159,7 +159,7 @@ describe('computeStats', () => {
   it('gathers everything the progress screen shows', () => {
     const c = course();
     const days = [day('2026-10-18', 12), day('2026-10-19', 10), day('2026-10-20', 15)];
-    const done = new Set(['en-tr.u01.l01']);
+    const done = new Set(['test.u01.l01']);
     const stats = computeStats({
       course: c,
       days,
@@ -177,7 +177,7 @@ describe('computeStats', () => {
       wordsByCefr: [{ level: 'preA1', learned: 1, total: 4 }],
       xp30Days: 37,
       course: { completedLearn: 1, totalLearn: 2, percent: 50 },
-      sections: [{ id: 'en-tr.s1', completedUnits: 0, totalUnits: 1 }],
+      sections: [{ id: 'test.s1', completedUnits: 0, totalUnits: 1 }],
     });
     expect(stats.last7Days).toHaveLength(7);
     expect(stats.last7Days.at(-1)).toEqual({ date: '2026-10-20', xp: 15, goalMet: true });

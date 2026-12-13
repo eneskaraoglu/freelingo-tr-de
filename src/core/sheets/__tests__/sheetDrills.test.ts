@@ -8,7 +8,7 @@ import { buildSheetDrill, canDrill, DRILL_SIZE } from '../sheetDrills';
 const languages = { source: tr, target: en };
 
 const verbs: CourseSheet = {
-  id: 'en-tr.sheet.irregular-verbs',
+  id: 'test.sheet.irregular-verbs',
   order: 1,
   title: 'Düzensiz fiiller',
   intro: '',
@@ -31,7 +31,7 @@ const verbs: CourseSheet = {
 };
 
 const linking: CourseSheet = {
-  id: 'en-tr.sheet.linking-words',
+  id: 'test.sheet.linking-words',
   order: 2,
   title: 'Bağlaçlar',
   intro: '',

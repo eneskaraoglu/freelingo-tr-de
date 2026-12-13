@@ -218,7 +218,7 @@ export function validateCourse(
       error('source', file, `dataset "${source.dataset}" is not listed in docs/CONTENT_SOURCES.md`, id);
     } else if (source?.dataset === 'Tatoeba' && (!/^\d+\/\d+$/.test(source.ref ?? '') || !source.authors?.length)) {
       // Needed for the credits list (CC BY).
-      error('source', file, 'a Tatoeba source needs ref "<English ID>/<Turkish ID>" and its authors', id);
+      error('source', file, 'a Tatoeba source needs ref "<target sentence ID>/<source sentence ID>" and its authors', id);
     }
   };
   items.items.forEach((i) => checkSource(i.source, 'items.json', i.id));

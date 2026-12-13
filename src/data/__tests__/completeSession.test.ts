@@ -18,7 +18,7 @@ const NOW = new Date('2026-10-18T09:00:00.000Z');
 const NOW_ISO = NOW.toISOString();
 
 const profile: Profile = {
-  courseId: 'en-tr',
+  courseId: 'test',
   createdAt: '2026-10-01T09:00:00.000Z',
   dailyGoal: 1,
   startingPoint: 'new',
@@ -53,7 +53,7 @@ function playedSession() {
 
 const lessonInput = (p: Profile = profile) => ({
   kind: 'lesson' as const,
-  lessonId: 'en-tr.u01.l01',
+  lessonId: 'test.u01.l01',
   newItemIds: ['item.hello', 'item.yes', 'item.no'],
   session: playedSession(),
   now: NOW,
@@ -82,8 +82,8 @@ describe('completeSession – memory and progress (SPEC §3.3, §5.3)', () => {
     expect(await listReviewLogForItem(db, 'item.yes')).toEqual([
       expect.objectContaining({ exerciseId: 'e2', rating: 1, correct: false, reviewedAt: NOW_ISO }),
     ]);
-    expect(await getLessonProgress(db, 'en-tr.u01.l01')).toEqual({
-      lessonId: 'en-tr.u01.l01',
+    expect(await getLessonProgress(db, 'test.u01.l01')).toEqual({
+      lessonId: 'test.u01.l01',
       firstCompletedAt: NOW_ISO,
       timesCompleted: 1,
       bestAccuracy: 0.5,
@@ -96,7 +96,7 @@ describe('completeSession – memory and progress (SPEC §3.3, §5.3)', () => {
     await completeSession(db, lessonInput());
     await completeSession(db, { ...lessonInput(), now: new Date('2026-10-25T09:00:00.000Z') });
     expect(await getMemory(db, 'item.hello')).toMatchObject({ reps: 2 });
-    expect(await getLessonProgress(db, 'en-tr.u01.l01')).toMatchObject({ timesCompleted: 2 });
+    expect(await getLessonProgress(db, 'test.u01.l01')).toMatchObject({ timesCompleted: 2 });
   });
 });
 
@@ -181,7 +181,7 @@ describe('completeSession – practice sessions (SPEC §5.5, Phase 12)', () => {
     const summary = await completeSession(db, { ...lessonInput(), kind: 'practice', lessonId: undefined, newItemIds: [] });
     expect(summary.sessionsToday).toBe(1);
     expect((await getDailyActivity(db, '2026-10-18'))?.reviewsCompleted).toBe(1);
-    expect(await getLessonProgress(db, 'en-tr.u01.l01')).toBeNull();
+    expect(await getLessonProgress(db, 'test.u01.l01')).toBeNull();
     expect(await getMemory(db, 'item.hello')).not.toBeNull();
   });
 });

@@ -11,7 +11,7 @@ import type { Profile } from '../../../core/types';
 import { getLessonProgress } from '../../../data/lessonProgressRepo';
 
 const profile: Profile = {
-  courseId: 'en-tr',
+  courseId: 'test',
   createdAt: '2026-10-17T09:00:00.000Z',
   dailyGoal: 1,
   startingPoint: 'new',
@@ -31,7 +31,7 @@ function course() {
   const lesson = files.units['u01.json']!.lessons[0]!;
   lesson.exercises = [
     {
-      id: 'en-tr.u01.l01.e01',
+      id: 'test.u01.l01.e01',
       type: 'selectMeaning',
       itemIds: ['item.hello'],
       targetItemIds: ['item.hello'],
@@ -41,7 +41,7 @@ function course() {
       answerIndex: 0,
     },
     {
-      id: 'en-tr.u01.l01.e02',
+      id: 'test.u01.l01.e02',
       type: 'selectMeaning',
       itemIds: ['item.yes'],
       targetItemIds: ['item.yes'],
@@ -110,7 +110,7 @@ describe('lesson player with selectMeaning (SPEC §8.4, §6.5)', () => {
     next();
 
     expect(await screen.findByText('Ders tamamlandı!')).toBeOnTheScreen();
-    expect(await getLessonProgress(db, 'en-tr.u01.l01')).toMatchObject({ timesCompleted: 1, bestAccuracy: 0.5 });
+    expect(await getLessonProgress(db, 'test.u01.l01')).toMatchObject({ timesCompleted: 1, bestAccuracy: 0.5 });
 
     fireEvent.press(await screen.findByRole('button', { name: 'Derslere dön' }));
     expect(await screen.findByRole('button', { name: 'Ders 1, tamamlandı' })).toBeOnTheScreen();
@@ -128,7 +128,7 @@ describe('lesson player with selectMeaning (SPEC §8.4, §6.5)', () => {
     fireEvent.press(screen.getByRole('button', { name: 'Kapat' }));
     fireEvent.press(await screen.findByRole('button', { name: 'Çık' }));
     expect(await screen.findByRole('button', { name: 'Ders 1, şimdi' })).toBeOnTheScreen();
-    expect(await getLessonProgress(db, 'en-tr.u01.l01')).toBeNull();
+    expect(await getLessonProgress(db, 'test.u01.l01')).toBeNull();
   });
 
   it('Android back asks before leaving too, and closes the question again', async () => {
@@ -147,7 +147,7 @@ describe('lesson player with selectMeaning (SPEC §8.4, §6.5)', () => {
     pressBack();
     expect(screen.queryByText('Dersten çıkılsın mı?')).toBeNull();
     expect(screen.getByTestId('lesson-screen')).toBeOnTheScreen();
-    expect(await getLessonProgress(db, 'en-tr.u01.l01')).toBeNull();
+    expect(await getLessonProgress(db, 'test.u01.l01')).toBeNull();
     jest.restoreAllMocks();
   });
 

@@ -114,8 +114,8 @@ function rankedOthers(course: Course, itemId: string) {
   ];
 }
 
-// Word → pick its meaning among 3 choices. en-tr shows the English word and
-// Turkish choices; tr-en the other way round (for words with lapses).
+// Word → pick its meaning among 3 choices. toSource shows the target word and
+// source-language choices; toTarget the other way round (for words with lapses).
 function generatedChoice(course: Course, itemId: string, direction: Direction): CourseExercise | null {
   const item = course.items.get(itemId);
   if (!item) return null;
@@ -163,7 +163,7 @@ function generatedListen(course: Course, itemId: string, learnedItemIds: Readonl
   };
 }
 
-// Match each English word with its Turkish meaning; only due words, so
+// Match each target word with its source-language meaning; only due words, so
 // only due words are rated (SPEC §5.5).
 function generatedPairs(course: Course, itemIds: string[]): CourseExercise | null {
   const items = itemIds.map((id) => course.items.get(id)!);
@@ -178,7 +178,7 @@ function generatedPairs(course: Course, itemIds: string[]): CourseExercise | nul
   };
 }
 
-// Turkish meaning → type the English word.
+// Source-language meaning → type the target word.
 function generatedTyping(course: Course, itemId: string): CourseExercise | null {
   const item = course.items.get(itemId);
   if (!item) return null;

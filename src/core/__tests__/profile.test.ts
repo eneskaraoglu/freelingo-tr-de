@@ -4,13 +4,13 @@ describe('createInitialProfile (SPEC §7, §8.2)', () => {
   it('uses the onboarding answers and the spec defaults', () => {
     expect(
       createInitialProfile({
-        courseId: 'en-tr',
+        courseId: 'test',
         now: '2026-10-18T09:00:00.000Z',
         dailyGoal: 2,
         startingPoint: 'basics',
       }),
     ).toEqual({
-      courseId: 'en-tr',
+      courseId: 'test',
       createdAt: '2026-10-18T09:00:00.000Z',
       dailyGoal: 2,
       startingPoint: 'basics',

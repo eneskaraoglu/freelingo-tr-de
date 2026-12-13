@@ -10,7 +10,7 @@ import { createTestDb } from './testDb';
 
 const NOW = new Date('2026-10-18T09:00:00.000Z');
 const profile: Profile = {
-  courseId: 'en-tr',
+  courseId: 'test',
   createdAt: '2026-10-01T09:00:00.000Z',
   dailyGoal: 1,
   startingPoint: 'new',

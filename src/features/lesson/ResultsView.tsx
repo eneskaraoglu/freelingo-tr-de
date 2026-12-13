@@ -22,7 +22,7 @@ export function ResultsView({
   summary: SessionSummary;
   kind?: 'lesson' | 'review' | 'practice';
   showStreak: boolean;
-  // Words answered wrong in this session (SPEC §8.5), English – Turkish.
+  // Words answered wrong in this session (SPEC §8.5), target – source.
   mistakes?: Mistake[];
   onContinue: () => void;
   onNext?: () => void;
