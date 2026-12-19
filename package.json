@@ -52,6 +52,7 @@
     "content:release": "tsx scripts/snapshot-release.ts",
     "review:export": "tsx scripts/review-export.ts",
     "sounds": "tsx scripts/sounds/make.ts",
+    "store:graphics": "tsx store/render-graphics.ts",
     "content:index": "tsx scripts/content-index.ts",
     "prepare": "node scripts/install-hooks.js"
   },

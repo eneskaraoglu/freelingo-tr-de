@@ -179,8 +179,9 @@ Privacy policy: https://eneskaraoglu.github.io/freelingo-tr-de/privacy/
 | Feature graphic | 1024×500 JPEG or 24-bit PNG, no alpha | Ready: `store/feature-graphic.png` (24-bit) |
 
 Icon and feature graphic are original (blue `#1A6FD8`, white speech bubble
-with an "F", amber spark, and a round black-red-gold badge for German). Sources are in `store/graphics/`; after a change
-run `npx tsx store/render-graphics.ts` (needs Chrome and ffmpeg), which also
+with an "F", amber spark, and the Turkish flag behind the German flag). The pair-specific part is
+`store/brand.json`; after a change run `npm run store:graphics` (needs Chrome
+and ffmpeg), which writes the sources in `store/graphics/` and also
 writes the app's icons, adaptive icon layers, splash image and favicon in
 `assets/`.
 

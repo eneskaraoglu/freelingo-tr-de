@@ -18,7 +18,7 @@ the interface and explanation language; the TARGET language is taught.
 | Interface text | `src/i18n/<source>.ts`, registered in `src/i18n/index.ts`; target language names in its `LANGUAGE_NAMES` | New source language: a whole catalog. New target language: one row in `LANGUAGE_NAMES` |
 | Course | `content/<pairId>/` | Always, written from scratch for the target language |
 | Bundled imports of the course | `src/data/generated/contentIndex.ts` (`npm run content:index`) | Regenerated |
-| Icon badge and store graphics | `store/graphics/*.svg`, `feature-graphic.html`, `npx tsx store/render-graphics.ts` | The badge and the tagline |
+| Icon flags and store graphics | `store/brand.json` (two flags, feature graphic text); `npm run store:graphics` writes `store/graphics/` and the PNGs | Always |
 | Store listing, privacy page | `store/listing.md`, the page at `privacyPolicyUrl` | Always |
 | Upload key | outside the repository (`docs/BUILD.md`) | Always a new key |
 
@@ -69,11 +69,16 @@ package name.
    CLAUDE.md's content rules: no machine translation, nothing translated
    from another pair's course. Then `npm run content:index` and
    `npm run validate:content`.
-6. **Graphics.** Change the badge in `store/graphics/icon.svg`,
-   `icon-foreground.svg` and `feature-graphic.html` (the bubble, F and
-   spark stay; `icon-monochrome.svg` shows the badge as a striped disc) and
-   the feature graphic's tagline, then run
-   `npx tsx store/render-graphics.ts`.
+6. **Graphics.** Every Freelingo app has the same mark (bubble, F, spark,
+   blue `#1A6FD8`) with two flags at its bottom right: the source language's,
+   small and behind, and the target language's, large and in front. Set
+   them and the feature graphic's text in `store/brand.json`, then run
+   `npm run store:graphics` (Chrome and ffmpeg). A language without a flag
+   yet gets one in `store/graphics/flags.ts` (colour and monochrome) and
+   `LANGUAGE_FLAGS` in `store/graphics/build.ts`; keep these files and
+   `store/render-graphics.ts` identical in every Freelingo app.
+   `store/__tests__/graphics.test.ts` fails when the sources in
+   `store/graphics/` are stale or the flags do not match the pair.
 7. **Release set-up.** New upload key and its `keystore.properties` or
    `<signingPropertyPrefix>_*` variables (`docs/BUILD.md`), privacy page,
    `store/listing.md`, phone screenshots (`docs/RELEASE.md`).

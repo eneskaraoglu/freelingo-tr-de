@@ -46,7 +46,7 @@ See `docs/BUILD.md`.
 4. Write the course in `content/<source>-<target>/` from scratch for the target language's
    grammar. Never translate another pair's course.
 5. `npm run content:index && npm run check`.
-6. New brand assets (`store/graphics/`, rendered by `store/render-graphics.ts`), new upload key, new Play Console app, versionCode 1.
+6. The pair's two flags and feature graphic text in `store/brand.json` (`npm run store:graphics`), new upload key, new Play Console app, versionCode 1.
 
 Full checklist: `docs/LANG_PAIR.md`.
 
