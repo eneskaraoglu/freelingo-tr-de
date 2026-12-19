@@ -14,10 +14,12 @@ describe('app identity from langpair.json', () => {
     expect(app.ios?.bundleIdentifier).toBe(langPair.packageName);
   });
 
-  it('starts at version 1.0.0, versionCode 1, with the version from package.json', () => {
+  // VERSION_CODE grows with every Google Play upload (docs/BUILD.md).
+  it('takes the version from package.json and has a whole-number versionCode', () => {
     expect(app.version).toBe(pkg.version);
-    expect(pkg.version).toBe('1.0.0');
-    expect(app.android?.versionCode).toBe(1);
+    expect(pkg.version).toMatch(/^\d+\.\d+\.\d+$/);
+    expect(Number.isInteger(app.android?.versionCode)).toBe(true);
+    expect(app.android?.versionCode).toBeGreaterThanOrEqual(2);
   });
 
   it('names the npm package after the pair', () => {
