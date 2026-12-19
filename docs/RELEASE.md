@@ -9,7 +9,7 @@ A separate app in the owner's Google Play developer account, next to the
 |---|---|
 | App name | Freelingo (launcher, `appName` in `langpair.json`); store title "Freelingo: Almanca Öğren" (`storeTitle`) |
 | Package (application ID) | `com.freelingo.tr.de` – permanent after the first upload |
-| Version | 1.0.0 (versionCode 1), not uploaded yet; versionCode is raised for every upload |
+| Version | 1.0.1 (versionCode 2), built 2026-12-19 with the two-flag icon; 1.0.0 (1) is on internal and closed testing. versionCode is raised for every upload |
 | Default language | Turkish (tr-TR) |
 | Category | Education |
 | Price | Free; no ads; no in-app purchases |
@@ -107,4 +107,5 @@ checked by `npx tsx store/check-listing.ts`.
 
 | Date | What | Result |
 |---|---|---|
-| – | – | Nothing submitted yet |
+| 2026-12-13 | 1.0.0 (versionCode 1) | Internal testing live; closed testing and the store listing sent for review |
+| 2026-12-19 | 1.0.1 (versionCode 2) | Two-flag icon; signed AAB `release/freelingo-tr-de-1.0.1-2.aab` built, upload and the new store icon and feature graphic are the owner's step |
