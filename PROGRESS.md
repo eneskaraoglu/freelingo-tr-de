@@ -4,7 +4,7 @@ Current phase: **Phase 6 – German A1 course**
 
 Rule: one task per session. Tick the box, add a log line, commit.
 
-The `tr -> en` reference app is `D:\CODE-BASE\MOBIL\codeek-lang` (read only). Its
+The `tr -> en` reference app is `D:\CODE-BASE\MOBIL\freelingo\freelingo-tr-en` (repo `codeek-lang`, read only). Its
 `docs/SPEC.md` was copied as a starting point and still describes `tr -> en`; it is
 adapted to `tr -> de` in the tasks below.
 
@@ -119,3 +119,4 @@ Privacy policy location: the owner's site repo eneskaraoglu.github.io (owner, 20
 - 2026-12-19 – Two-flag icon – owner standardised the icon of all five Freelingo apps (codeek-lang, tr-de, tr-ko, tr-es, es-en): same mark and blue, launcher name "Freelingo", and at the bubble's bottom right the source flag (small, behind) and the target flag (large, in front); layout E of five drafts. New shared files `store/graphics/{flags,build}.ts` and `store/__tests__/graphics.test.ts` (identical in every app) write the SVG/HTML sources from `store/brand.json`; `npm run store:graphics` renders them. The adaptive mark is re-centred and scaled 0.73 (was 0.68), still inside the safe zone (tested); the themed icon cuts the crescent and star and the stripes out of the flags. 14 tests.
 - 2026-12-19 – Release 1.0.1 – owner asked for a versionCode 2 build with the two-flag icon. Version 1.0.1 (visible change), `VERSION_CODE` 2; the app config test no longer pins 1.0.0 / 1. Prebuild and `bundleRelease assembleRelease` (6 min) signed with the same upload key as 1.0.0 (SHA-256 26:E3:EE:…:8E:81, checked); AAB 59 MB and APK 86 MB in `release/`. First `content:release` record (100 lessons, 482 items, schema v4; the content is unchanged since the 1.0.0 build) with the schema v4 sample `src/data/__tests__/releases/1.0.1.sql` (from the `tr -> en` 1.0.4 sample, IDs for `tr-de`), so `releaseUpgrade.test.ts` now checks it. Not uploaded: this session has no browser or Play API access, and the AAB was already too large for the browser extension; the phone was not connected, so the update-over-1.0.0 test is still to do.
 - 2026-12-19 – Play Console – 1.0.1 (2) published on internal testing and promoted to closed testing; the closed testing release and the two-flag icon and feature graphic were sent for Google review (the AAB dropped in by the owner, the rest through Claude in Chrome).
+- 2026-12-19 – Folder move – the Freelingo checkouts and the signing folder now live (this one after its own move) under `D:\CODE-BASE\MOBIL\freelingo\` (`freelingo-tr-en` is the `codeek-lang` checkout, renamed locally; the GitHub repo keeps its name); the upload key paths in `~/.gradle/gradle.properties` and tr-es `keystore.properties` point to `freelingo\freelingo-signing`.
