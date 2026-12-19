@@ -191,10 +191,10 @@ export function graphicsSources(brand: Brand): GraphicsSources {
   .mark { width: 300px; height: 300px; flex: none; }
   h1 { font-size: 92px; line-height: 1; margin: 0 0 18px; font-weight: 800; letter-spacing: -1px; }
   .tagline { font-size: 40px; margin: 0 0 26px; font-weight: 600; }
-  .facts { display: flex; gap: 12px; flex-wrap: wrap; }
+  .facts { display: flex; gap: 10px; flex-wrap: wrap; }
   .facts span {
-    font-size: 24px; font-weight: 600;
-    padding: 8px 18px; border-radius: 999px;
+    font-size: 22px; font-weight: 600;
+    padding: 8px 16px; border-radius: 999px;
     background: rgba(255, 255, 255, 0.16); border: 2px solid rgba(255, 255, 255, 0.45);
   }
 </style>
